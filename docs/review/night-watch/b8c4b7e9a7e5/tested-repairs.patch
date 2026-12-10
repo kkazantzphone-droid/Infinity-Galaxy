@@ -1,0 +1,79 @@
+diff --git a/src/ui/infinity-galaxy/CometOrchard.tsx b/src/ui/infinity-galaxy/CometOrchard.tsx
+index fe81987ffdd5b3d4435d80ff200bbe5447e8ad02..7978dad295f625694ed8d45f02cd83a6f2ab8976 100644
+--- a/src/ui/infinity-galaxy/CometOrchard.tsx
++++ b/src/ui/infinity-galaxy/CometOrchard.tsx
+@@ -116,7 +116,7 @@ export function CometOrchard({
+   const [miss, setMiss] = useState<OrchardAction | null>(null);
+   const ui = cometOrchardCopy(locale);
+   const stage = orchardStage(history);
+-  const available = availableOrchardActions(history);
++  const [suggestion] = availableOrchardActions(history);
+   const finished = stage === 'harbour';
+   const scene =
+     stage === 'sprout' && history.includes('sun')
+@@ -152,19 +152,13 @@ export function CometOrchard({
+             alt={scene}
+             draggable={false}
+           />
+-          {available.length > 0 && (
++          {suggestion && (
+             <div
+               className="orchard-wish"
+               role="img"
+-              aria-label={
+-                ui.next +
+-                ': ' +
+-                available.map((tool) => ui.actions[tool]).join(', ')
+-              }
++              aria-label={ui.next + ': ' + ui.actions[suggestion]}
+             >
+-              {available.map((tool) => (
+-                <OrchardSymbol key={tool} name={tool} />
+-              ))}
++              <OrchardSymbol name={suggestion} />
+             </div>
+           )}
+         </figure>
+@@ -180,8 +174,7 @@ export function CometOrchard({
+                   key={tool}
+                   data-orchard-action={tool}
+                   data-cue={
+-                    available.includes(tool) &&
+-                    (stage === 'empty' || miss !== null)
++                    suggestion === tool && (stage === 'empty' || miss !== null)
+                   }
+                   aria-disabled={history.includes(tool)}
+                   onClick={() => choose(tool)}
+diff --git a/src/ui/infinity-galaxy/desktop/DesktopGame.tsx b/src/ui/infinity-galaxy/desktop/DesktopGame.tsx
+index 7a88be4ce1b21c7085f08e412c45e197e14c3a47..600b083b1f5e7ac8144379a7862f2057d0177c02 100644
+--- a/src/ui/infinity-galaxy/desktop/DesktopGame.tsx
++++ b/src/ui/infinity-galaxy/desktop/DesktopGame.tsx
+@@ -182,7 +182,12 @@ export function DesktopGame() {
+   useLayoutEffect(() => {
+     if (!playing || leaving || paused) return;
+     function pauseKey(event: KeyboardEvent) {
+-      if (event.key === 'Escape' && !event.repeat && !event.defaultPrevented) {
++      if (
++        event.key === 'Escape' &&
++        !event.repeat &&
++        !event.defaultPrevented &&
++        !document.querySelector('dialog:modal')
++      ) {
+         event.preventDefault();
+         setPaused(true);
+       }
+diff --git a/tests/e2e/comet-orchard.mjs b/tests/e2e/comet-orchard.mjs
+index e8b16ef9da05726c6fe1a213a8b07283bc1ce4b6..164b2992cd43e1e0d415e9e568f4dea28269e460 100644
+--- a/tests/e2e/comet-orchard.mjs
++++ b/tests/e2e/comet-orchard.mjs
+@@ -53,7 +53,9 @@ test('Comet Orchard plays and rewinds offline in all three languages and preserv
+           );
+           return paint.getAttribute('src');
+         };
+-        const checkpoint = await page.locator('[data-flight-code]').textContent();
++        const checkpoint = await page
++          .locator('[data-flight-code]')
++          .textContent();
+         await click(enter);
+         assert.ok(
+           await page

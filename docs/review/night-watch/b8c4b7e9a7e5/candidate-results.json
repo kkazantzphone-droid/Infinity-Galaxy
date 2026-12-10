@@ -1,0 +1,46 @@
+{
+  "test": "Local candidate from the base plus tested-repairs.patch",
+  "baseCommit": "b8c4b7e9a7e5d77fbe4f158fc600921127d5155c",
+  "patchSHA256": "e7433a3950a5b8acdacdc650d7c95892a9fe400a1300c7d81d64e1bd26dd214c",
+  "executableSHA256": "19dcfb8803704e3f964dfbc3872ff5cb1e5b7b064b796bb774846c3d6989f1eb",
+  "webview": "158.0.4370.61",
+  "orchard": {
+    "planted": {
+      "icons": 1,
+      "suggested": "Δοκίμασε: Πότισε το φυτό",
+      "highlighted": []
+    },
+    "prematureBee": {
+      "icons": 1,
+      "suggested": "Δοκίμασε: Πότισε το φυτό",
+      "highlighted": [
+        "water"
+      ],
+      "retryFeedback": true
+    },
+    "waterFirst": "bloom",
+    "sunFirst": "bloom"
+  },
+  "escapedStories": [
+    {
+      "name": "cloudwhale-post",
+      "dialogs": [],
+      "focusBack": true
+    },
+    {
+      "name": "comet-orchard",
+      "dialogs": [],
+      "focusBack": true
+    },
+    {
+      "name": "firefly-choir",
+      "dialogs": [],
+      "focusBack": true
+    }
+  ],
+  "flightPause": [
+    "desktop-pause-dialog"
+  ],
+  "threeShipSlotsUnchanged": true,
+  "status": "PASS"
+}
