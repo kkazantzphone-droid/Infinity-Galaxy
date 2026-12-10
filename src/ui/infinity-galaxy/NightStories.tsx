@@ -36,7 +36,10 @@ export function NightStories({
       image: orchardFruit,
     },
   ] as const;
-  const close = () => dialog.current?.close();
+  function close() {
+    setActive(null);
+    dialog.current?.close();
+  }
   return (
     <div className="night-stories">
       {stories.map((story) => (
@@ -60,7 +63,10 @@ export function NightStories({
         className="night-story-dialog"
         ref={dialog}
         aria-label={stories.find((story) => story.id === active)?.title}
-        onClose={() => setActive(null)}
+        onCancel={(event) => {
+          event.preventDefault();
+          close();
+        }}
       >
         {active === 'cloudwhale-post' && (
           <CloudwhalePostOffice locale={locale} onHome={close} />

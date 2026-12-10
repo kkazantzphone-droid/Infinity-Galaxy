@@ -13,5 +13,7 @@ export function reflectedWingSquare(square: number): number {
 
 export function placeWingMark(placed: number, square: number): number {
   const mark = moonMothMarks[placed];
-  return mark && square === reflectedWingSquare(mark.square) ? placed + 1 : placed;
+  return mark && square === reflectedWingSquare(mark.square)
+    ? placed + 1
+    : placed;
 }
