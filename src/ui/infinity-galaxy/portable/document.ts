@@ -18,7 +18,7 @@ export function portableDocument(
   if (code !== null) {
     if (
       code.length > 32 ||
-      !/^(?:IG1-[HV]|IG2-E|IG3-[TG])-/.test(code) ||
+      !/^(?:IG1-[HV]|IG2-E|IG3-[TG]|IG4-I)-/.test(code) ||
       /[^A-Z0-9-]/.test(code)
     )
       throw new RangeError('invalid_checkpoint');

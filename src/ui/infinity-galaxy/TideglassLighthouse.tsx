@@ -19,6 +19,7 @@ type Props = {
   readonly instructionLocale: PrototypeLocale;
   readonly onChange: (next: TideglassState) => void;
   readonly onReturn: () => void;
+  readonly onFollowGulls: () => void;
 };
 
 function LighthouseWaters({
@@ -84,6 +85,7 @@ export function TideglassLighthouse({
   instructionLocale,
   onChange,
   onReturn,
+  onFollowGulls,
 }: Props) {
   const story = tideglassCopy(instructionLocale);
   const ui = tideglassCopy(uiLocale);
@@ -312,6 +314,7 @@ export function TideglassLighthouse({
                 variant={state.chart}
                 uiLocale={uiLocale}
                 instructionLocale={instructionLocale}
+                onFollowGulls={onFollowGulls}
               />
             </div>
             <div className="tide-actions" lang={uiLocale}>

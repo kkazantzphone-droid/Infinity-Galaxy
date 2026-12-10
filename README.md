@@ -1,6 +1,6 @@
 # Infinity Galaxy
 
-Pilot a scout from Star Harbour, rescue a stranded ferry, explore four puzzle worlds and bring the boats through Tideglass Lighthouse. Both editions offer draft Greek (el-GR), British English (en-GB) and German (de-DE). The [player guide](docs/INFINITY_GALAXY_FIRST_MISSION.md) explains the controls, the Star Atlas and the flight codes.
+Pilot a scout from Star Harbour, rescue a stranded ferry and explore four puzzle worlds. Bring the boats home through Tideglass Lighthouse, then find a brass compass and follow the gulls to the island light. Both editions offer draft Greek (el-GR), British English (en-GB) and German (de-DE). The [player guide](docs/INFINITY_GALAXY_FIRST_MISSION.md) explains the controls, the Star Atlas and the flight codes.
 
 ## Play
 
@@ -39,7 +39,9 @@ With Google Chrome installed and the portable game built, run:
 node --test tests/e2e/portable-flight.mjs tests/e2e/galaxy-atlas.mjs tests/e2e/desktop-flight-import.mjs
 ```
 
-These tests use synthetic flights to exercise portable saves, Tideglass, the three-language atlas and the Windows interface's import flow in Chrome. The Windows ZIP can also be extracted and run to verify the native host.
+These tests use synthetic flights to exercise portable saves, Tideglass and the island crossing, the three-language atlas and the Windows interface's import flow in Chrome.
+
+To check the Windows host, extract the ZIP, close any running copy of Infinity Galaxy, and run `node tests/e2e/native-gulls.mjs "<path to extracted InfinityGalaxy.exe>"`. The check uses a fresh test profile and relaunches the game at the first buoy and again at the island landing.
 
 ## Source and notices
 

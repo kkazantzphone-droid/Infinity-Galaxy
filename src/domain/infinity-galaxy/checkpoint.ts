@@ -1,6 +1,11 @@
 import type { Landmark, MissionState } from './mission';
 import { isReachableVoyage, type VoyageState } from './voyage';
 import {
+  decodeGullCrossing,
+  encodeGullCrossing,
+  type GullCrossingState,
+} from './gull-crossing';
+import {
   decodeTideglass,
   encodeTideglass,
   type TideglassState,
@@ -18,6 +23,7 @@ export type GalaxyCheckpoint =
       readonly location: Landmark;
     }
   | { readonly kind: 'voyage'; readonly voyage: VoyageState }
+  | { readonly kind: 'gulls'; readonly gulls: GullCrossingState }
   | { readonly kind: 'expedition'; readonly expedition: ExpeditionState }
   | {
       readonly kind: 'tideglass';
@@ -26,6 +32,7 @@ export type GalaxyCheckpoint =
     };
 
 export function checkpointDifficulty(checkpoint: GalaxyCheckpoint) {
+  if (checkpoint.kind === 'gulls') return checkpoint.gulls.difficulty;
   if (checkpoint.kind === 'expedition') return checkpoint.expedition.difficulty;
   if (checkpoint.kind === 'tideglass') return checkpoint.tideglass.difficulty;
   return null;
@@ -43,6 +50,7 @@ const stages: readonly MissionState[] = [
 ];
 
 export function encodeCheckpoint(checkpoint: GalaxyCheckpoint): string {
+  if (checkpoint.kind === 'gulls') return encodeGullCrossing(checkpoint.gulls);
   if (checkpoint.kind === 'tideglass') {
     const code = encodeTideglass(checkpoint.tideglass);
     if (!checkpoint.atGate) return code;
@@ -71,6 +79,10 @@ export function encodeCheckpoint(checkpoint: GalaxyCheckpoint): string {
 export function decodeCheckpoint(code: unknown): GalaxyCheckpoint | null {
   if (typeof code !== 'string' || code.length > MAX_CHECKPOINT_LENGTH)
     return null;
+  if (code.startsWith('IG4-I-')) {
+    const gulls = decodeGullCrossing(code);
+    return gulls ? { kind: 'gulls', gulls } : null;
+  }
   if (code.startsWith('IG3-T-') || code.startsWith('IG3-G-')) {
     const atGate = code.startsWith('IG3-G-');
     const tideglass = decodeTideglass(

@@ -6,6 +6,7 @@ import {
   treasureChart,
 } from '../../domain/infinity-galaxy/treasure-chart';
 import type { PrototypeLocale } from '../../presentation/localisation/locales';
+import { gullCrossingCopy } from '../../presentation/localisation/gull-crossing-copy';
 import { treasureChartCopy } from '../../presentation/localisation/treasure-chart-copy';
 import './treasure-chart.css';
 
@@ -16,11 +17,13 @@ export function TreasureChart({
   variant,
   uiLocale,
   instructionLocale,
+  onFollowGulls,
 }: {
   readonly difficulty: Difficulty;
   readonly variant: number;
   readonly uiLocale: PrototypeLocale;
   readonly instructionLocale: PrototypeLocale;
+  readonly onFollowGulls: () => void;
 }) {
   const [round, setRound] = useState(0);
   const [searched, setSearched] = useState<{
@@ -97,19 +100,31 @@ export function TreasureChart({
           : searched && story.retry(searched.row, searched.column)}
       </p>
       {found && (
-        <button
-          type="button"
-          className="treasure-replay"
-          lang={uiLocale}
-          data-treasure-replay=""
-          onClick={() => {
-            setSearched(null);
-            setRound(nextTreasureRound(round));
-            requestAnimationFrame(() => heading.current?.focus());
-          }}
-        >
-          {ui.again}
-        </button>
+        <div className="tide-actions" lang={uiLocale}>
+          {round === treasures.length - 1 && (
+            <button
+              type="button"
+              className="treasure-replay"
+              data-gulls-start
+              onClick={onFollowGulls}
+            >
+              {gullCrossingCopy(uiLocale).launch}
+            </button>
+          )}
+          <button
+            type="button"
+            className="treasure-replay"
+            lang={uiLocale}
+            data-treasure-replay=""
+            onClick={() => {
+              setSearched(null);
+              setRound(nextTreasureRound(round));
+              requestAnimationFrame(() => heading.current?.focus());
+            }}
+          >
+            {ui.again}
+          </button>
+        </div>
       )}
     </section>
   );

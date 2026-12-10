@@ -171,7 +171,7 @@ internal sealed class GameWindow : Form
         args.Cancel = true;
         var download = args.DownloadOperation;
         var checkpoint = Regex.Match(Path.GetFileName(args.ResultFilePath),
-            @"\AInfinity-Galaxy-((?:IG1-[HV]|IG2-E|IG3-[TG])-[A-Z0-9-]{1,26})(?: \([0-9]{1,5}\))?\.txt\z");
+            @"\AInfinity-Galaxy-((?:IG1-[HV]|IG2-E|IG3-[TG]|IG4-I)-[A-Z0-9-]{1,26})(?: \([0-9]{1,5}\))?\.txt\z");
         if (controller == null || controller.CoreWebView2.Source != GameUrl ||
             !download.Uri.StartsWith(GameBlobOrigin, StringComparison.Ordinal) ||
             !String.Equals(download.MimeType.Split(';')[0].Trim(), "text/plain", StringComparison.OrdinalIgnoreCase) ||

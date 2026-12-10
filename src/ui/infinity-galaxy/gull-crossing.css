@@ -1,0 +1,237 @@
+.gull-crossing {
+  margin-block: 0.8rem 1.2rem;
+  padding: clamp(0.8rem, 3vw, 1.6rem);
+  color: #eef6f6;
+  background: linear-gradient(135deg, #173b46, #102536);
+  border: 1px solid #769699;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.gull-crossing p,
+.gull-crossing h2,
+.gull-crossing fieldset {
+  margin: 0;
+}
+
+.gull-log h2 {
+  color: #ffe3a3;
+  line-height: 1.15;
+}
+
+.gull-log p {
+  max-inline-size: 64ch;
+  margin-block-start: 0.45rem;
+  line-height: 1.5;
+}
+
+.gull-deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-block-start: 1rem;
+}
+
+.gull-chart {
+  inline-size: 100%;
+  table-layout: fixed;
+  border-spacing: 3px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.gull-chart caption {
+  padding-block-end: 0.25rem;
+  color: #fff2cc;
+  text-align: start;
+  font-weight: 700;
+}
+
+.gull-chart caption span {
+  display: inline-block;
+  margin-inline-start: 0.45em;
+  color: #b6e4da;
+  font-size: 0.85em;
+  font-weight: 550;
+}
+
+.gull-chart th {
+  color: #b6e4da;
+}
+
+.gull-chart thead td {
+  inline-size: 1.1em;
+}
+
+.gull-square {
+  height: 4.5rem;
+  padding: 0.18rem;
+  border: 1px solid #68959c;
+  border-radius: 0.4rem;
+  background: linear-gradient(150deg, #235a66, #173d4a);
+  line-height: 1.12;
+  font-size: 0.93em;
+  font-weight: 650;
+  vertical-align: middle;
+}
+
+.gull-square[data-landmark='island'] {
+  color: #ffe4a3;
+  background: radial-gradient(ellipse at 50% 20%, #5f6447, #23454b 75%);
+}
+
+.gull-square[aria-current='location'] {
+  outline: 2px solid #ffdc88;
+  outline-offset: -2px;
+  background: #315a5b;
+}
+
+.gull-square img {
+  display: block;
+  inline-size: min(4.5rem, 85%);
+  height: 2.25rem;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.gull-symbol {
+  min-height: 1.45em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b6ddd6;
+  font-size: 1.35em;
+}
+
+[data-landmark='island'] .gull-symbol {
+  color: #ffdf90;
+}
+
+.gull-bird {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  inline-size: 1.2em;
+}
+
+.gull-bird::before,
+.gull-bird::after {
+  content: '';
+  width: 0.55em;
+  height: 0.38em;
+  border-top: 0.12em solid #fff3cc;
+  border-radius: 50%;
+}
+
+.gull-bird::before {
+  transform: rotate(25deg);
+}
+
+.gull-bird::after {
+  transform: rotate(-25deg);
+}
+
+.gull-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.gull-status {
+  margin-block-end: 0.8rem;
+  line-height: 1.45;
+}
+
+.gull-status > p + p {
+  margin-block-start: 0.4em;
+}
+
+.gull-clue {
+  color: #b9f4e4;
+  font-weight: 650;
+}
+
+.gull-notice {
+  padding-inline-start: 0.65em;
+  border-inline-start: 2px solid #ffdc88;
+  color: #ffe3a3;
+}
+
+.gull-pilot fieldset {
+  min-inline-size: 0;
+  padding: 0.7rem;
+  border: 1px solid #658790;
+  border-radius: 0.65rem;
+}
+
+.gull-pilot legend {
+  padding-inline: 0.35em;
+  color: #ffe3a3;
+  font-weight: 650;
+}
+
+.gull-pilot fieldset p {
+  line-height: 1.4;
+  font-size: 0.95em;
+}
+
+.gull-helm {
+  display: grid;
+  grid-template-areas: '. north .' 'west . east' '. south .';
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25em;
+  margin-block: 0.45rem 0.65rem;
+}
+
+.gull-helm [data-gulls-action='north'] {
+  grid-area: north;
+}
+.gull-helm [data-gulls-action='south'] {
+  grid-area: south;
+}
+.gull-helm [data-gulls-action='east'] {
+  grid-area: east;
+}
+.gull-helm [data-gulls-action='west'] {
+  grid-area: west;
+}
+
+.gull-crossing button {
+  min-height: 44px;
+  padding: 0.45em 0.25em;
+  border: 1px solid #a2cec7;
+  border-radius: 0.55rem;
+  color: #e8faf6;
+  background: #214853;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.gull-helm button span {
+  display: block;
+}
+
+.gull-crossing [data-gulls-action='dock'],
+.gull-crossing [data-gulls-explore] {
+  width: 100%;
+  background: #b9ecda;
+  color: #153335;
+}
+
+.gull-crossing :focus-visible {
+  outline: 3px solid #ffe3a3;
+  outline-offset: 3px;
+}
+
+@media (max-width: 46rem) {
+  .gull-deck {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
