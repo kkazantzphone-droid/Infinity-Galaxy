@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+.cache/
+dist/
+coverage/
+pnpm-lock.yaml
+LICENSE
+public/THIRD_PARTY_NOTICES.txt
+desktop/WEBVIEW2-LICENSE.txt

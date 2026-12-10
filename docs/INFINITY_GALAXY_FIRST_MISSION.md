@@ -1,0 +1,58 @@
+# Infinity Galaxy player guide
+
+## Opening the game
+
+Open **Infinity-Galaxy.html** in a browser to start at Star Harbour. Choose Greek, British English or German from the language selector. In the browser edition, **Save game** creates a playable HTML file at your current flight position. Reopen that file to continue. You can also import a flight file or enter a flight code.
+
+On Windows x64, extract **Infinity-Galaxy-Windows-x64.zip** and open **InfinityGalaxy.exe** alongside the other extracted files. The game uses .NET Framework 4.8 and the Microsoft Edge WebView2 Evergreen Runtime. Choose a comet, moon or sun ship for an independent save slot. The title screen opens in Greek and also offers British English and German.
+
+**Start the story** takes you from the sleeping observatory to a stranded ferry. Pilot the rescue ship, light three navigation beacons, collect two engine cells and tow the ferry through the guiding buoys into harbour. Its homecoming opens the four-world chart. **Explore the four worlds** takes a new slot directly to that chart.
+
+Visit the four destinations in any order. Each solved puzzle lights a beacon on the chart. Lighting all four opens the Infinity Gate and unlocks the next chart. Three chart arrangements are available at each difficulty. Explorer uses short counts and directly visible targets. Navigator introduces descending sequences and larger constructions. Captain adds alternating intervals, factory dimensions hidden in an order and bridge gears that turn their neighbours. A player chooses the difficulty without an age or time gate.
+
+| Destination         | Adventure                                                                                                |
+| ------------------- | -------------------------------------------------------------------------------------------------------- |
+| Planet Numeria      | Find the missing numbered buoy on each leg of the ferry route.                                           |
+| Crystal Caverns     | Transfer crystals between two lifts until both satisfy their delivery target.                            |
+| Robot Factory       | Build rows and columns of robots to fill the order.                                                      |
+| Geometry Islands    | Turn bridge pieces until their paths connect both shores. In Captain, the next gear turns too.           |
+| The Infinity Galaxy | Carry a spark from the moon to the harbour, build a lantern and light the observatory to reveal a comet. |
+
+The Windows app saves each move on this Windows account. Close the game and choose the same slot and **Continue** to return. You can leave a world for another and come back to its unfinished puzzle. Flight codes and files offer a manual backup. **Esc** pauses play. Sound effects are opt-in. Mouse and keyboard controls and an on-screen motion switch are available.
+
+## Beyond the Infinity Gate
+
+When the four beacons are lit, fly through the Infinity Gate and choose **Follow the signal**. If your ship was already at the gate in an earlier build, choose that ship and **Continue flight**. You can also explore another four-world chart from the gate.
+
+Mara, the keeper of Tideglass Lighthouse, is tapping on the brass rail. Her lantern boats are waiting in fog, and her lamp points at her boots. Sail to her jetty using either of the two distances on your controls. You can return to the start of the channel to try another route. At the tower, load the counterweight basket and aim the lens. Work the shutter to send the harbour signal. The length of a flash is a button choice, so you can pause between flashes.
+
+After the last boat ties up, open the blue biscuit tin its sailor brings ashore. Read Mara's sister's clue. Count rows down from the top and columns across from the left, then select the square where they meet. An empty square lets you try again. Find all three keepsakes by unfolding the next chart after each discovery. Explorer uses a 3 × 3 chart, Navigator a 3 × 4 chart and Captain a 4 × 4 chart. The search is for this visit only. Your ship still resumes at the lighthouse homecoming.
+
+To try the ending from a clean browser flight, open **Flight code** and enter `IG3-T-0-0-3-5-3-3`. This opens Explorer's first chart with the boats already home. To start that lighthouse crossing instead, enter `IG3-T-0-0-0-0-0-0`.
+
+In the Windows game, importing a different flight file or code previews the replacement for your selected ship. Cancel to keep sailing from your current position. Early harbour and ferry codes (`IG1`) carry the position only. If you move one to another ship, that ship's difficulty applies when you reach the four worlds.
+
+## Playing the first flight
+
+In the Windows game choose **Start the story**. The browser edition opens directly into the harbour. The painted harbour and moon, movable ship and comet artwork were generated for this game.
+
+1. Star Harbour has nine loose sparks. Fly to Spark Moon and pick up the missing spark.
+2. Return to Star Harbour. Combine the nine sparks and the carried spark into one lantern. The rack empties as the lantern moves onto the ship.
+3. At the observatory, add the lantern to the nine already there. Ten lanterns with ten sparks apiece light the telescope. A comet appears.
+4. Open the onboard Star Atlas whenever you like. Zoom out to see ten groups the size of the previous view, or zoom in to examine one group. The atlas ranges from one star through **10¹⁸ = 1,000,000,000,000,000,000**.
+
+Landmarks can be selected in the painting or with labelled buttons. With the flight scene focused, arrow keys move the ship between landmarks and Enter or Space interacts. The mission text follows the instruction language and the controls follow the UI language. Greek, British English and German wording is draft.
+
+A visit out of sequence leaves the inventory intact, and the atlas is accessible before the first collection. The domain model supplies the counts. Changing the atlas zoom is an exploratory action. Saved game positions contain the state of the adventure.
+
+### Reading the star map
+
+The first four views draw 1, 10, 100 and 1,000 individual stars. At 1,000, each of ten panels contains ten rows of ten. Zoom out once more and the lens shows ten miniatures of that thousand-star field, for a total of 10,000.
+
+On wider views a symbol beside the lens shows how many stars it represents. A spiral represents a million stars. At the widest view, 1,000 constellation symbols each represent 1,000,000,000,000,000 stars. Zooming in retraces the same maps in reverse order.
+
+### Motion during flight
+
+The harbour lamp sweeps the sky as the scout hovers. Choose a destination to fire the engine or change course while the ship is moving. **Look around** sends a scan across the selected landmark. Picking up the spark and building the lantern move the cargo aboard. Lighting the telescope sends the comet across the painting. In the Star Atlas, zooming moves the stars inside the lens while the count and controls stay in place.
+
+The **Scene motion** switch in the header turns movement off for the visit. The mission follows the device's reduced-motion setting, including changes made during play. Every action can be taken immediately, even during a flight.

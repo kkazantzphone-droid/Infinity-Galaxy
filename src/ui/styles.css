@@ -1,0 +1,28 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #f5f3ff;
+  background: #111c35;
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-inline-size: 0;
+}
+
+button {
+  font: inherit;
+  touch-action: manipulation;
+}
+
+svg {
+  flex-shrink: 0;
+}
