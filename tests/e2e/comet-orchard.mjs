@@ -53,7 +53,9 @@ test('Comet Orchard plays and rewinds offline in all three languages and preserv
           );
           return paint.getAttribute('src');
         };
-        const checkpoint = await page.locator('[data-flight-code]').textContent();
+        const checkpoint = await page
+          .locator('[data-flight-code]')
+          .textContent();
         await click(enter);
         assert.ok(
           await page

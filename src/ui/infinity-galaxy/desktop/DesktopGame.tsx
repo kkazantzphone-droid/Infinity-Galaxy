@@ -182,7 +182,12 @@ export function DesktopGame() {
   useLayoutEffect(() => {
     if (!playing || leaving || paused) return;
     function pauseKey(event: KeyboardEvent) {
-      if (event.key === 'Escape' && !event.repeat && !event.defaultPrevented) {
+      if (
+        event.key === 'Escape' &&
+        !event.repeat &&
+        !event.defaultPrevented &&
+        !document.querySelector('dialog:modal')
+      ) {
         event.preventDefault();
         setPaused(true);
       }

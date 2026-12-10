@@ -116,7 +116,7 @@ export function CometOrchard({
   const [miss, setMiss] = useState<OrchardAction | null>(null);
   const ui = cometOrchardCopy(locale);
   const stage = orchardStage(history);
-  const available = availableOrchardActions(history);
+  const [suggestion] = availableOrchardActions(history);
   const finished = stage === 'harbour';
   const scene =
     stage === 'sprout' && history.includes('sun')
@@ -152,19 +152,13 @@ export function CometOrchard({
             alt={scene}
             draggable={false}
           />
-          {available.length > 0 && (
+          {suggestion && (
             <div
               className="orchard-wish"
               role="img"
-              aria-label={
-                ui.next +
-                ': ' +
-                available.map((tool) => ui.actions[tool]).join(', ')
-              }
+              aria-label={ui.next + ': ' + ui.actions[suggestion]}
             >
-              {available.map((tool) => (
-                <OrchardSymbol key={tool} name={tool} />
-              ))}
+              <OrchardSymbol name={suggestion} />
             </div>
           )}
         </figure>
@@ -180,8 +174,7 @@ export function CometOrchard({
                   key={tool}
                   data-orchard-action={tool}
                   data-cue={
-                    available.includes(tool) &&
-                    (stage === 'empty' || miss !== null)
+                    suggestion === tool && (stage === 'empty' || miss !== null)
                   }
                   aria-disabled={history.includes(tool)}
                   onClick={() => choose(tool)}
