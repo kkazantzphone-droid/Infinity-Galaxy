@@ -134,9 +134,10 @@ async function checkBoard(name, game, result) {
   await tabTo(page, card(page));
   await page.keyboard.press('Enter');
   await board.start(page);
-  await board.wrong(page, enter);
-  await board.first(page, enter);
-  await board.finish(page, enter);
+  const keyboardPress = board.keyboardPress ?? enter;
+  await board.wrong(page, keyboardPress);
+  await board.first(page, keyboardPress);
+  await board.finish(page, keyboardPress);
   await home(page, enter);
   await page.locator('[data-desktop-menu]').waitFor();
   assert.equal(
@@ -186,13 +187,15 @@ async function checkBoard(name, game, result) {
       await content.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
     );
     if (locale === 'el-GR') await capture(page, 'narrow-start');
+    await board.wrong(page, tap);
     await board.first(page, tap);
+    await board.finish(page, tap);
     await home(page, tap);
     await assertThreeBeacons(page);
   }
   assert.equal(new Set(titles).size, 3);
   result.passed.push(
-    'three locales at 360×740, reduced motion, synthetic touch, no board overflow',
+    'three locales at 360×740, reduced motion, touch recovery and ending, no board overflow',
   );
 
   await page.locator('[data-expedition-visit="numeria"]').click();

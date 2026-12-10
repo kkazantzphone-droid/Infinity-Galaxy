@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { theatre } from './theatre.mjs';
 
 const stamp = (page, size) => page.locator(`[data-cloudwhale-stamp="${size}"]`);
 const orchard = (page, stage) =>
@@ -12,6 +13,7 @@ const choir = (page, round, matched) =>
   );
 
 export const boards = {
+  'shadow-theatre': theatre,
   'moon-moth': {
     root: '[data-moth-placed]',
     home: '[data-moth-placed] [data-night-home]',
