@@ -1,3 +1,6 @@
+import { MoonMoth } from './MoonMoth';
+import { moonMothCopy } from '../../presentation/localisation/moon-moth-copy';
+import moonGarden from './art/moon-moth-garden.webp';
 import { FireflyBellChoir } from './firefly-choir/FireflyBellChoir';
 import { choirCopy } from './firefly-choir/copy';
 import bellStage from './firefly-choir/choir-stage.webp';
@@ -20,13 +23,20 @@ export function NightStories({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
-    'cloudwhale-post' | 'comet-orchard' | 'firefly-choir' | null
+    'cloudwhale-post' | 'comet-orchard' | 'firefly-choir' | 'moon-moth' | null
   >(null);
 
   const post = cloudwhalePostCopy(locale);
   const orchard = cometOrchardCopy(locale);
   const choir = choirCopy(locale);
+  const moth = moonMothCopy(locale);
   const stories = [
+    {
+      id: 'moon-moth',
+      invitation: moth.play,
+      title: moth.title,
+      image: moonGarden,
+    },
     {
       id: 'cloudwhale-post',
       invitation: post.title,
@@ -87,6 +97,7 @@ export function NightStories({
         {active === 'firefly-choir' && (
           <FireflyBellChoir uiLocale={locale} onHome={close} />
         )}
+        {active === 'moon-moth' && <MoonMoth locale={locale} onHome={close} />}
       </dialog>
     </div>
   );

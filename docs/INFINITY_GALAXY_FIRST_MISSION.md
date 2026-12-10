@@ -32,6 +32,8 @@ The illustrated story buttons appear on the Windows start screen and in the adve
 
 - **Firefly Bell Choir.** Watch the firefly conduct the three bell perches. Echo its pictured tune to wake the lanterns. Use replay to see a sequence again, even with sound turned off.
 
+- **The Moon Moth’s Mirror Garden.** Match each bright wing marking to its reflected position. Restoring all three markings opens the moonflower garden. The map button returns to the same flight.
+
 ## Beyond the Infinity Gate
 
 When the four beacons are lit, fly through the Infinity Gate and choose **Follow the signal**. If your ship was already at the gate in an earlier build, choose that ship and **Continue flight**. You can also explore another four-world chart from the gate.
