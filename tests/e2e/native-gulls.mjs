@@ -43,7 +43,6 @@ let browser;
 async function openGame() {
   host = spawn(executable, [], {
     cwd: dirname(executable),
-    windowsHide: true,
     stdio: 'ignore',
     env: {
       ...process.env,

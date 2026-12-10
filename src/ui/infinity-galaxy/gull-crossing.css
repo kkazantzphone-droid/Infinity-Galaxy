@@ -235,3 +235,16 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+@media (max-width: 26rem) {
+  .gull-helm {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: 'north north' 'west east' 'south south';
+  }
+
+  .gull-helm [data-gulls-action='north'],
+  .gull-helm [data-gulls-action='south'] {
+    justify-self: center;
+    inline-size: calc(50% - 0.125em);
+  }
+}
