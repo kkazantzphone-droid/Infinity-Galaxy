@@ -1,0 +1,86 @@
+diff --git a/src/ui/infinity-galaxy/ExpeditionWorlds.tsx b/src/ui/infinity-galaxy/ExpeditionWorlds.tsx
+index 8ae91bf..e31f65b 100644
+--- a/src/ui/infinity-galaxy/ExpeditionWorlds.tsx
++++ b/src/ui/infinity-galaxy/ExpeditionWorlds.tsx
+@@ -487,7 +487,12 @@ function ExpeditionScene({
+   const format = (n: number) =>
+     new Intl.NumberFormat(instructionLocale).format(n);
+   useLayoutEffect(() => {
+-    if (!disabled) (lit ? back : heading).current?.focus();
++    if (disabled) return;
++    if (lit) back.current?.focus();
++    else {
++      heading.current?.focus({ preventScroll: true });
++      heading.current?.scrollIntoView({ block: 'start' });
++    }
+   }, [disabled, lit]);
+
+   function act(action: ExpeditionAction) {
+diff --git a/src/ui/infinity-galaxy/InfinityGalaxy.tsx b/src/ui/infinity-galaxy/InfinityGalaxy.tsx
+index 825e1f1..749e3d2 100644
+--- a/src/ui/infinity-galaxy/InfinityGalaxy.tsx
++++ b/src/ui/infinity-galaxy/InfinityGalaxy.tsx
+@@ -38,6 +38,7 @@ import {
+   type VoyageState,
+ } from '../../domain/infinity-galaxy/voyage';
+ import { campaignCopy } from '../../presentation/localisation/galaxy-campaign-copy';
++import { expeditionCopy } from '../../presentation/localisation/expedition-copy';
+ import { galaxyCopy } from '../../presentation/localisation/infinity-galaxy-copy';
+ import type { PrototypeLocale } from '../../presentation/localisation/locales';
+ import { StarAtlas } from './StarAtlas';
+@@ -166,6 +167,11 @@ export function InfinityGalaxy({
+   const motionOn = !disabled && !systemReduced && !motionPaused;
+   const id = useId();
+   const ui = galaxyCopy(uiLocale);
++  const atlasCopy = expeditionCopy(uiLocale);
++  const activePlace =
++    expedition && !gulls && (!tideglass || lighthouse?.atGate)
++      ? expedition.place
++      : null;
+   const story = galaxyCopy(instructionLocale);
+   const stock = missionInventory(mission);
+   const next = interactAt(mission, location);
+@@ -382,6 +388,31 @@ export function InfinityGalaxy({
+           <span aria-hidden="true">←</span> {ui.exit}
+         </button>
+       </header>
++      {activePlace && (
++        <button
++          type="button"
++          className="night-story-card"
++          data-expedition-jump
++          disabled={disabled}
++          onClick={() => {
++            const target = sectionRef.current?.querySelector<HTMLElement>(
++              '[data-expedition-heading]',
++            );
++            target?.focus({ preventScroll: true });
++            target?.scrollIntoView({ block: 'start' });
++          }}
++        >
++          <img src={shipArt} alt="" draggable={false} />
++          <strong>
++            {activePlace === 'hub'
++              ? atlasCopy.hub
++              : activePlace === 'ending'
++                ? atlasCopy.finale
++                : atlasCopy.worlds[activePlace]}
++          </strong>
++          <span aria-hidden="true">↓</span>
++        </button>
++      )}
+       <NightStories locale={uiLocale} disabled={disabled} />
+       {!expedition && !chapter && (
+         <CampaignRoute
+diff --git a/src/ui/infinity-galaxy/expedition-worlds.css b/src/ui/infinity-galaxy/expedition-worlds.css
+index 912a31e..80fb856 100644
+--- a/src/ui/infinity-galaxy/expedition-worlds.css
++++ b/src/ui/infinity-galaxy/expedition-worlds.css
+@@ -33,6 +33,7 @@
+   flex: 1 1 17rem;
+ }
+ .exp-head h2 {
++  scroll-margin-block-start: clamp(0px, calc(100vh - 33rem), 34vh);
+   margin: 0;
+   color: #fff1d2;
+   font-size: clamp(1.45rem, 3.6vw, 2.3rem);
