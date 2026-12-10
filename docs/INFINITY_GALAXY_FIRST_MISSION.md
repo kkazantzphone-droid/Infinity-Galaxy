@@ -30,6 +30,8 @@ The illustrated story buttons appear on the Windows start screen and in the adve
 
 - **Comet Orchard.** Choose what the seed, sprout and blossom need next. The painted orchard changes after each step. Finish by carrying the ripe comet fruit to the harbour.
 
+- **Firefly Bell Choir.** Watch the firefly conduct the three bell perches. Echo its pictured tune to wake the lanterns. Use replay to see a sequence again, even with sound turned off.
+
 ## Beyond the Infinity Gate
 
 When the four beacons are lit, fly through the Infinity Gate and choose **Follow the signal**. If your ship was already at the gate in an earlier build, choose that ship and **Continue flight**. You can also explore another four-world chart from the gate.
