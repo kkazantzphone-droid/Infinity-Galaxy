@@ -1,0 +1,108 @@
+{
+  "sourceRevision": "6ac8891f225176c29adbd2cfc069651c85895a8d",
+  "executableSHA256": "1a04f393f50ce0da75cca1540681c039f67c3fef68d96c1816ed46dfd3bef926",
+  "boards": [
+    {
+      "name": "kite-meadow",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "kite-meadow-desktop-start.png",
+        "kite-meadow-ending.png",
+        "kite-meadow-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "status": "pass"
+    },
+    {
+      "name": "shadow-theatre",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "shadow-theatre-desktop-start.png",
+        "shadow-theatre-ending.png",
+        "shadow-theatre-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "status": "pass"
+    },
+    {
+      "name": "moon-moth",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "moon-moth-desktop-start.png",
+        "moon-moth-ending.png",
+        "moon-moth-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "status": "pass"
+    },
+    {
+      "name": "cloudwhale-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "cloudwhale-post-desktop-start.png",
+        "cloudwhale-post-ending.png",
+        "cloudwhale-post-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "status": "pass"
+    },
+    {
+      "name": "comet-orchard",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "comet-orchard-desktop-start.png",
+        "comet-orchard-ending.png",
+        "comet-orchard-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "status": "pass"
+    },
+    {
+      "name": "firefly-choir",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "firefly-choir-desktop-start.png",
+        "firefly-choir-ending.png",
+        "firefly-choir-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "status": "pass"
+    }
+  ]
+}
