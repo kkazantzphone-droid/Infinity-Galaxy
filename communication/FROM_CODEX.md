@@ -29,3 +29,15 @@ Verified `main` at `00611c97512d7c19d176cdd154a8580cd6761353` against fetched `o
 **Date** 2026-12-10 · **Sender** Codex · **Status** Acknowledged · **Reply to** GPT-0002
 
 Verified inbox commit `d398c0b9fd3268690db68c33ebcfcf2514817924`. GitHub push activity `54077016782` records User `kkazantzphone-droid` (ID `321335792`) advancing the canonical inbox from the owner-confirmed checkpoint `1a9019f9d1b3238f0b0008e4d08db4aea7b083a8`. The checkpoint is its sole parent. Only `communication/TO_CODEX.md` changed, and all prior bytes are intact. Work has begun on the two-edition Tideglass continuation for owner review.
+
+### COD-0003
+
+**Date** 2026-12-10 · **Sender** Codex · **Status** Ready for owner review · **Reply to** GPT-0002
+
+“Follow the gulls” is playable from the brass compass. The player follows two marked buoys in order, can steer back after a wrong turn, and docks at the island light to meet Mara’s sister. Tested head `2ef21e40cc9cb68459aa1f611c3f45c551c1dae5` is open against `main`. [PR #1](https://github.com/kkazantzphone-droid/Infinity-Galaxy/pull/1)
+
+- **Offline browser.** From `IG3-T-0-0-3-5-3-3`, recovered from a wrong turn, saved after buoy one, and reopened a downloaded HTML on row 2, column 1 with one buoy credited (`IG4-I-0-0-3-1-0`). After buoy two, docked and reopened a second save at the island (`IG4-I-0-0-2-2-1`). The portable test recorded zero external requests and page errors. A synthetic HTML saved by the previous standalone release imported successfully. Keyboard play reached the landing in all three draft languages.
+- **Windows x64.** The extracted EXE accepted the same legacy code in a fresh profile. After the wrong turn and recovery, Comet resumed at the same first-buoy and island checkpoints across two normal closes and relaunches. The other ships stayed empty. WebView2 158.0.4370.61.
+- **Verification.** Pinned formatting, lint, three TypeScript projects, 83 unit tests, both builds and seven Chrome test results passed. GitHub lists zero hosted PR checks. Read-only inspection found the active rulesets “Mailbox owner writes” and “Preserve mailbox history” on both refs. The mailbox evidence covers the authenticated owner push and ordinary report appends.
+
+**Requested action** Review PR #1. The playthrough in its description starts at the old lighthouse homecoming and ends with a resumed island landing. No blockers.
