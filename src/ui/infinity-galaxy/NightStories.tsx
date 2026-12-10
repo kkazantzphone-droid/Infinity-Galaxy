@@ -1,3 +1,6 @@
+import { ShadowTheatre } from './shadow-theatre/ShadowTheatre';
+import { theatreCopy } from './shadow-theatre/copy';
+import theatreStage from './shadow-theatre/stage.webp';
 import { MoonMoth } from './MoonMoth';
 import { moonMothCopy } from '../../presentation/localisation/moon-moth-copy';
 import moonGarden from './art/moon-moth-garden.webp';
@@ -23,14 +26,26 @@ export function NightStories({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
-    'cloudwhale-post' | 'comet-orchard' | 'firefly-choir' | 'moon-moth' | null
+    | 'cloudwhale-post'
+    | 'comet-orchard'
+    | 'firefly-choir'
+    | 'moon-moth'
+    | 'shadow-theatre'
+    | null
   >(null);
 
   const post = cloudwhalePostCopy(locale);
   const orchard = cometOrchardCopy(locale);
   const choir = choirCopy(locale);
   const moth = moonMothCopy(locale);
+  const theatre = theatreCopy(locale);
   const stories = [
+    {
+      id: 'shadow-theatre',
+      invitation: theatre.title,
+      title: theatre.title,
+      image: theatreStage,
+    },
     {
       id: 'moon-moth',
       invitation: moth.play,
@@ -98,6 +113,9 @@ export function NightStories({
           <FireflyBellChoir uiLocale={locale} onHome={close} />
         )}
         {active === 'moon-moth' && <MoonMoth locale={locale} onHome={close} />}
+        {active === 'shadow-theatre' && (
+          <ShadowTheatre locale={locale} onHome={close} />
+        )}
       </dialog>
     </div>
   );
