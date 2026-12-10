@@ -1,3 +1,6 @@
+import { KiteMeadow } from './kite-meadow/KiteMeadow';
+import { kiteCopy } from './kite-meadow/copy';
+import flyingKites from './kite-meadow/flight.webp';
 import { ShadowTheatre } from './shadow-theatre/ShadowTheatre';
 import { theatreCopy } from './shadow-theatre/copy';
 import theatreStage from './shadow-theatre/stage.webp';
@@ -30,6 +33,7 @@ export function NightStories({
     | 'comet-orchard'
     | 'firefly-choir'
     | 'moon-moth'
+    | 'kite-meadow'
     | 'shadow-theatre'
     | null
   >(null);
@@ -39,7 +43,14 @@ export function NightStories({
   const choir = choirCopy(locale);
   const moth = moonMothCopy(locale);
   const theatre = theatreCopy(locale);
+  const kite = kiteCopy(locale);
   const stories = [
+    {
+      id: 'kite-meadow',
+      invitation: kite.title,
+      title: kite.title,
+      image: flyingKites,
+    },
     {
       id: 'shadow-theatre',
       invitation: theatre.title,
@@ -113,6 +124,9 @@ export function NightStories({
           <FireflyBellChoir uiLocale={locale} onHome={close} />
         )}
         {active === 'moon-moth' && <MoonMoth locale={locale} onHome={close} />}
+        {active === 'kite-meadow' && (
+          <KiteMeadow locale={locale} onHome={close} />
+        )}
         {active === 'shadow-theatre' && (
           <ShadowTheatre locale={locale} onHome={close} />
         )}

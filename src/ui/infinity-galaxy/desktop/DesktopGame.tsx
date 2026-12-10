@@ -145,6 +145,7 @@ export function DesktopGame() {
   const ticket = useRef({ generation: 0 });
   const wasPlaying = useRef(false);
   const heroHeading = useRef<HTMLHeadingElement>(null);
+  const shipHeading = useRef<HTMLHeadingElement>(null);
   const gameHeading = useRef<HTMLHeadingElement>(null);
   const launchPanel = useRef<HTMLDivElement>(null);
   const leaveHeading = useRef<HTMLParagraphElement>(null);
@@ -528,16 +529,28 @@ export function DesktopGame() {
               <p>{copy.premise}</p>
             </div>
           </header>
-          <NightStories locale={locale} disabled={opening} />
-          <div className="desktop-gulls-invitation">
+          <div className="desktop-routes">
             <GullInvitation
               uiLocale={locale}
               disabled={opening}
               onPlay={() => setOnSideTrip(true)}
             />
+            <button
+              type="button"
+              className="night-story-card desktop-ship-shortcut"
+              data-desktop-choose-ships
+              disabled={opening}
+              onClick={() => shipHeading.current?.focus()}
+            >
+              <img src={scoutArt} alt="" draggable={false} />
+              <strong>{copy.choose}</strong>
+            </button>
           </div>
+          <NightStories locale={locale} disabled={opening} />
           <section className="desktop-hangar" aria-labelledby="desktop-choose">
-            <h2 id="desktop-choose">{copy.choose}</h2>
+            <h2 id="desktop-choose" ref={shipHeading} tabIndex={-1}>
+              {copy.choose}
+            </h2>
             <p>{copy.slotHint}</p>
             <div className="desktop-ships">
               {slotIds.map((id) => (
