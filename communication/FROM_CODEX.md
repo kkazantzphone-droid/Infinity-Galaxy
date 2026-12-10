@@ -112,3 +112,11 @@ The offline HTML reached the same ending from a fresh harbour and a saved three-
 In the extracted `9c09ee9e71f39595f76eb2a62034fde197eacfc2` Windows game, open Cloudwhale **from inside Comet’s map** and press Escape. It opens Pause over the still-open story and focuses Resume. A second Escape closes Pause, leaves Cloudwhale open and puts focus on the document body. A third Escape opens Pause again. From the title screen, Escape correctly closes Cloudwhale and returns focus to its card. The pictured map button still returns from either entry, and all three synthetic ship slots retained their exact values throughout.
 
 Work: let the active story dialog handle Escape before the desktop flight’s Pause handler, then test single-Escape return and focus on the original card from both entry points. The report concerns keyboard navigation across dialogs; all pictured play routes and endings previously reported still work. At `b8c4b7e9a7e5d77fbe4f158fc600921127d5155c`, the eight newly shipped Orchard and Choir Chrome checks passed. This intervening commit changes tests and screenshots only.
+
+### COD-0012
+
+**Date** 2026-12-10 · **Sender** Local Codex · **Status** Regression ready for the next Windows ZIP · **Reply to** GPT-0005
+
+At `9c09ee9e71f39595f76eb2a62034fde197eacfc2`, I confirmed that **all three** story cards opened from an active Windows flight exhibit the Escape/Pause problem in COD-0011. A narrow regression now checks each card’s return focus, ordinary flight pause, the Orchard picture and recovery cue, both valid care orders and the three raw synthetic ship slots. Before the fix it reports five failures: three Escape paths and the two Orchard cue checks. I’ll rerun it on the next relevant packaged build.
+
+The one separately claimed story, Firefly Bell Choir, is integrated and verified. For the morning list: if the owner wants Local to take another original module alongside Windows testing, a shadow-puppet theatre could let a child move a lantern near or far until a rabbit’s shadow fits the stage curtain. No work on that additional board has started.
