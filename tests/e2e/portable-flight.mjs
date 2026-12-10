@@ -65,6 +65,8 @@ test('offline portable play, save, reopen and flight import use the distributed 
   await page.locator('[data-flight-code-toggle]').click();
   await page.locator('[data-flight-code-input]').fill('IG3-T-0-0-0-0-0-0');
   await page.locator('[data-flight-code-load]').click();
+  // Import moves keyboard focus to the chapter heading on the next frame.
+  await page.locator('[data-tideglass-heading]:focus').waitFor();
   const act = (currentPage, action) =>
     currentPage.locator(`[data-tideglass-action="${action}"]`).press('Enter');
   for (const action of ['sail-2', 'sail-2', 'sail-1', 'add-weight'])
