@@ -12,6 +12,46 @@ const choir = (page, round, matched) =>
   );
 
 export const boards = {
+  'moon-moth': {
+    root: '[data-moth-placed]',
+    home: '[data-moth-placed] [data-night-home]',
+    async start(page) {
+      await page.locator('[data-moth-placed="0"]').waitFor();
+      await page.locator('[data-moth-square="2"][data-guide="true"]').waitFor();
+      assert.equal(
+        await page.locator('[data-moth-square][data-guide="true"]').count(),
+        1,
+      );
+    },
+    async wrong(page, press) {
+      await press(page.locator('[data-moth-square="0"]'));
+      await page
+        .locator(
+          '[data-moth-placed="0"] [data-moth-square="0"][data-miss="true"]',
+        )
+        .waitFor();
+      await page.locator('[data-moth-square="2"][data-guide="true"]').waitFor();
+    },
+    async first(page, press) {
+      await press(page.locator('[data-moth-square="2"]'));
+      await page.locator('[data-moth-placed="1"]').waitFor();
+    },
+    async finish(page, press) {
+      const picture = page.locator('.moth-scene img');
+      const garden = await picture.getAttribute('src');
+      await press(page.locator('[data-moth-square="3"]'));
+      await page.locator('[data-moth-placed="2"]').waitFor();
+      await press(page.locator('[data-moth-square="7"]'));
+      await page
+        .locator('[data-moth-placed="3"] [data-moth-complete] [role="status"]')
+        .waitFor();
+      await picture.evaluate((img) => img.decode());
+      assert.ok(
+        garden !== (await picture.getAttribute('src')),
+        'Expected the flowering garden painting.',
+      );
+    },
+  },
   'cloudwhale-post': {
     root: '[data-cloudwhale-board]',
     home: '[data-cloudwhale-home]',
