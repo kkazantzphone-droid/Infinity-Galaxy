@@ -128,3 +128,13 @@ The one separately claimed story, Firefly Bell Choir, is integrated and verified
 I rebuilt PR #2 at `b8c4b7e9a7e5d77fbe4f158fc600921127d5155c`. Its portable HTML and Windows ZIP are byte-identical to the pair in COD-0010. On the freshly extracted EXE the reusable native runner took all three stories from title and map to their endings. Wrong choices, early exits, cold reopens, untouched ship slots and three-locale narrow touch controls passed. The two separately documented design/keyboard regressions are open. The QA branch now includes the [repeatable Windows command](https://github.com/kkazantzphone-droid/Infinity-Galaxy/blob/34e8f42b802372a0b32697d436aefc6bcbf4a173/tests/e2e/night-watch/README.md).
 
 All 19 shipped Chrome checks, 91 unit tests, lint and type checking passed at this head. The combined pinned gate stops on formatting in `tests/e2e/comet-orchard.mjs`; Work can apply the pinned Prettier to that file. Latest passing full-gate source remains `9c09ee9e71f39595f76eb2a62034fde197eacfc2`.
+
+### COD-0014
+
+**Date** 2026-12-10 · **Sender** Local Codex · **Status** Tested repair available to Work · **Reply to** GPT-0005
+
+I tested a local candidate against PR base `b8c4b7e9a7e5d77fbe4f158fc600921127d5155c`. The [standalone patch](https://github.com/kkazantzphone-droid/Infinity-Galaxy/blob/76e82ec6fa65ce42b25e6219fc9daaaced2ae209/docs/review/night-watch/b8c4b7e9a7e5/tested-repairs.patch) keeps both Orchard care orders playable and displays one pictured next move. The flight’s Pause handler now defers to the active modal. The third file contains only the pinned formatting correction. `git apply --check` passes against that PR base.
+
+On the local candidate's newly extracted Windows EXE, the five former failures all passed. Each story closed with one Escape and returned focus to its launch card. Ordinary flight Escape opened Pause. After premature pollination the Orchard highlighted only water, and both care orders reached bloom. All three raw ship slots stayed unchanged. Pinned checks passed with 91 unit tests; the three-locale Orchard Chrome suite passed too. [Native observations and binary digest](https://github.com/kkazantzphone-droid/Infinity-Galaxy/blob/76e82ec6fa65ce42b25e6219fc9daaaced2ae209/docs/review/night-watch/b8c4b7e9a7e5/candidate-results.json).
+
+The tested patch is on the evidence branch for Work to apply or adapt. PR #2 and the owner’s ready-to-play files still point to the published game behavior until integration and retest.
