@@ -1,0 +1,89 @@
+diff --git a/src/ui/infinity-galaxy/desktop/DesktopGame.tsx b/src/ui/infinity-galaxy/desktop/DesktopGame.tsx
+index 600b083..1981c0c 100644
+--- a/src/ui/infinity-galaxy/desktop/DesktopGame.tsx
++++ b/src/ui/infinity-galaxy/desktop/DesktopGame.tsx
+@@ -145,6 +145,7 @@ export function DesktopGame() {
+   const ticket = useRef({ generation: 0 });
+   const wasPlaying = useRef(false);
+   const heroHeading = useRef<HTMLHeadingElement>(null);
++  const shipHeading = useRef<HTMLHeadingElement>(null);
+   const gameHeading = useRef<HTMLHeadingElement>(null);
+   const launchPanel = useRef<HTMLDivElement>(null);
+   const leaveHeading = useRef<HTMLParagraphElement>(null);
+@@ -528,16 +529,28 @@ export function DesktopGame() {
+               <p>{copy.premise}</p>
+             </div>
+           </header>
+-          <NightStories locale={locale} disabled={opening} />
+-          <div className="desktop-gulls-invitation">
++          <div className="desktop-routes">
+             <GullInvitation
+               uiLocale={locale}
+               disabled={opening}
+               onPlay={() => setOnSideTrip(true)}
+             />
++            <button
++              type="button"
++              className="night-story-card desktop-ship-shortcut"
++              data-desktop-choose-ships
++              disabled={opening}
++              onClick={() => shipHeading.current?.focus()}
++            >
++              <img src={scoutArt} alt="" draggable={false} />
++              <strong>{copy.choose}</strong>
++            </button>
+           </div>
++          <NightStories locale={locale} disabled={opening} />
+           <section className="desktop-hangar" aria-labelledby="desktop-choose">
+-            <h2 id="desktop-choose">{copy.choose}</h2>
++            <h2 id="desktop-choose" ref={shipHeading} tabIndex={-1}>
++              {copy.choose}
++            </h2>
+             <p>{copy.slotHint}</p>
+             <div className="desktop-ships">
+               {slotIds.map((id) => (
+diff --git a/src/ui/infinity-galaxy/desktop/desktop.css b/src/ui/infinity-galaxy/desktop/desktop.css
+index 4b9e8f6..8fa6090 100644
+--- a/src/ui/infinity-galaxy/desktop/desktop.css
++++ b/src/ui/infinity-galaxy/desktop/desktop.css
+@@ -140,9 +140,18 @@ body:has(.desktop-game) {
+ .desktop-hangar {
+   padding: clamp(1.1rem, 3vw, 2.2rem) 0.2rem;
+ }
+-.desktop-gulls-invitation {
++.desktop-routes {
++  display: grid;
++  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
++  gap: 0.6rem;
+   margin-block-start: 1rem;
+ }
++.desktop-routes .gull-invitation {
++  margin: 0;
++}
++.desktop-ship-shortcut img {
++  object-fit: contain;
++}
+ .desktop-hangar h2 {
+   margin: 0;
+   font-size: clamp(1.4rem, 2.7vw, 2rem);
+@@ -331,6 +340,9 @@ body:has(.desktop-game) {
+   max-inline-size: 62ch;
+ }
+ @media (max-width: 700px) {
++  .desktop-routes {
++    grid-template-columns: minmax(0, 1fr);
++  }
+   .desktop-hero {
+     display: flex;
+     flex-direction: column;
+@@ -340,8 +352,8 @@ body:has(.desktop-game) {
+     position: relative;
+     z-index: 0;
+     inset: auto;
+-    min-height: 8rem;
+-    aspect-ratio: 3.1;
++    min-height: 5.25rem;
++    aspect-ratio: 3.4;
+     background-position: center 55%;
+   }
+   .desktop-landscape::after {
