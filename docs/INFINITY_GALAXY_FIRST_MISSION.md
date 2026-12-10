@@ -8,6 +8,8 @@ On Windows x64, extract **Infinity-Galaxy-Windows-x64.zip** and open **InfinityG
 
 **Start the story** takes you from the sleeping observatory to a stranded ferry. Pilot the rescue ship, light three navigation beacons, collect two engine cells and tow the ferry through the guiding buoys into harbour. Its homecoming opens the four-world chart. **Explore the four worlds** takes a new slot directly to that chart.
 
+On the four-world chart, tap the picture of the gull on its boat for a side trip. On Windows you can also tap the same picture on the start screen before choosing a ship. Tap the highlighted square to move, use the steering arrows, or press an arrow key. The map button takes you back at any time. The side trip starts fresh on each visit and your story keeps its place. With three beacons lit, the arrow on the remaining world shows where to continue the story.
+
 Visit the four destinations in any order. Each solved puzzle lights a beacon on the chart. Lighting all four opens the Infinity Gate and unlocks the next chart. Three chart arrangements are available at each difficulty. Explorer uses short counts and directly visible targets. Navigator introduces descending sequences and larger constructions. Captain adds alternating intervals, factory dimensions hidden in an order and bridge gears that turn their neighbours. A player chooses the difficulty without an age or time gate.
 
 | Destination         | Adventure                                                                                                |
@@ -26,7 +28,9 @@ When the four beacons are lit, fly through the Infinity Gate and choose **Follow
 
 Mara, the keeper of Tideglass Lighthouse, is tapping on the brass rail. Her lantern boats are waiting in fog, and her lamp points at her boots. Sail to her jetty using either of the two distances on your controls. You can return to the start of the channel to try another route. At the tower, load the counterweight basket and aim the lens. Work the shutter to send the harbour signal. The length of a flash is a button choice, so you can pause between flashes.
 
-After the last boat ties up, open the blue biscuit tin its sailor brings ashore. Read Mara's sister's clue. Count rows down from the top and columns across from the left, then select the square where they meet. An empty square lets you try again. Find all three keepsakes by unfolding the next chart after each discovery. Explorer uses a 3 × 3 chart, Navigator a 3 × 4 chart and Captain a 4 × 4 chart. The search is for this visit only. Your ship still resumes at the lighthouse homecoming.
+After the last boat ties up, open the blue biscuit tin its sailor brings ashore. Read Mara's sister's clue. Count rows down from the top and columns across from the left, then select the square where they meet. An empty square lets you try again. Find all three keepsakes by unfolding the next chart after each discovery. Explorer uses a 3 × 3 chart, Navigator a 3 × 4 chart and Captain a 4 × 4 chart. Until you set sail with the brass compass, a saved flight resumes at the lighthouse homecoming.
+
+When you find the compass, choose **Follow the gulls**. Steer one square per move on the island chart. Look for the two gull-marked buoys and visit them in order. If you stray, turn back or approach from another direction. A buoy you have passed stays credited. After the second buoy, sail to the island light and dock to meet Mara's sister. Use the direction buttons with a mouse or with Tab and Enter. A portable save or Windows ship slot remembers your square, your buoys and your landing.
 
 To try the ending from a clean browser flight, open **Flight code** and enter `IG3-T-0-0-3-5-3-3`. This opens Explorer's first chart with the boats already home. To start that lighthouse crossing instead, enter `IG3-T-0-0-0-0-0-0`.
 

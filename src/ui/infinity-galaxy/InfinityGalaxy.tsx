@@ -28,6 +28,7 @@ import {
   type ExpeditionState,
 } from '../../domain/infinity-galaxy/expedition';
 import { beginTideglass } from '../../domain/infinity-galaxy/tideglass';
+import { beginGullCrossing } from '../../domain/infinity-galaxy/gull-crossing';
 import {
   beginVoyage,
   continueVoyage,
@@ -45,6 +46,8 @@ import { FlightSaves, type FlightRestoreMode } from './FlightSaves';
 import { RescueVoyage } from './RescueVoyage';
 import { ExpeditionWorlds } from './ExpeditionWorlds';
 import { TideglassLighthouse } from './TideglassLighthouse';
+import { GullCrossing } from './GullCrossing';
+import { GullSideTrip } from './GullSideTrip';
 import harbourArt from './art/lantern-harbour.webp';
 import shipArt from './art/scout-ship.webp';
 import './infinity-galaxy.css';
@@ -122,12 +125,20 @@ export function InfinityGalaxy({
   const [expedition, setExpedition] = useState(() =>
     expeditionAt(initialCheckpoint),
   );
-  const [lighthouse, setLighthouse] = useState<Extract<
+  const [chapter, setChapter] = useState<Extract<
     GalaxyCheckpoint,
-    { kind: 'tideglass' }
-  > | null>(initialCheckpoint?.kind === 'tideglass' ? initialCheckpoint : null);
+    { kind: 'tideglass' | 'gulls' }
+  > | null>(
+    initialCheckpoint?.kind === 'tideglass' ||
+      initialCheckpoint?.kind === 'gulls'
+      ? initialCheckpoint
+      : null,
+  );
+  const lighthouse = chapter?.kind === 'tideglass' ? chapter : null;
   const tideglass = lighthouse?.tideglass;
+  const gulls = chapter?.kind === 'gulls' ? chapter.gulls : null;
   const [chapterRestore, setChapterRestore] = useState(0);
+  const [onSideTrip, setOnSideTrip] = useState(false);
   const [flight, setFlight] = useState<{
     location: Landmark;
     facing: 'left' | 'right' | null;
@@ -168,11 +179,11 @@ export function InfinityGalaxy({
           : 'build';
   const Heading = headingLevel === 1 ? 'h1' : 'h2';
   const checkpoint = useMemo<GalaxyCheckpoint>(() => {
-    if (lighthouse) return lighthouse;
+    if (chapter) return chapter;
     if (expedition) return { kind: 'expedition', expedition };
     if (voyage) return { kind: 'voyage', voyage };
     return { kind: 'harbour', location, mission };
-  }, [lighthouse, expedition, voyage, location, mission]);
+  }, [chapter, expedition, voyage, location, mission]);
   const lastReported = useRef<string | null>(null);
   useLayoutEffect(() => {
     if (!onCheckpointChange || disabled) return;
@@ -200,8 +211,12 @@ export function InfinityGalaxy({
 
   function resume(saved: GalaxyCheckpoint) {
     if (disabled) return;
-    setLighthouse(saved.kind === 'tideglass' ? saved : null);
-    if (saved.kind === 'tideglass') setChapterRestore((count) => count + 1);
+    if (saved.kind === 'tideglass' || saved.kind === 'gulls') {
+      setChapter(saved);
+      setChapterRestore((count) => count + 1);
+    } else {
+      setChapter(null);
+    }
     setExpedition(expeditionAt(saved));
     if (saved.kind === 'harbour') {
       setVoyage(null);
@@ -217,9 +232,11 @@ export function InfinityGalaxy({
       const section = sectionRef.current;
       if (!section) return;
       const target =
-        saved.kind === 'tideglass' || saved.kind === 'expedition'
+        saved.kind === 'gulls' ||
+        saved.kind === 'tideglass' ||
+        saved.kind === 'expedition'
           ? section.querySelector<HTMLElement>(
-              '[data-tideglass-heading], [data-expedition-heading]',
+              '[data-gulls-heading], [data-tideglass-heading], [data-expedition-heading]',
             )
           : saved.kind === 'voyage'
             ? (section.querySelector<HTMLElement>(
@@ -300,6 +317,27 @@ export function InfinityGalaxy({
 
   const count =
     location === 'dock' ? stock.dockLights : stock.observatoryLanterns;
+  if (onSideTrip)
+    return (
+      <div
+        className="infinity-galaxy"
+        data-motion={motionOn ? 'on' : 'off'}
+        inert={disabled}
+      >
+        <GullSideTrip
+          uiLocale={uiLocale}
+          instructionLocale={instructionLocale}
+          onHome={() => {
+            setOnSideTrip(false);
+            requestAnimationFrame(() =>
+              sectionRef.current
+                ?.querySelector<HTMLElement>('[data-gulls-play]')
+                ?.focus(),
+            );
+          }}
+        />
+      </div>
+    );
   return (
     <section
       ref={sectionRef}
@@ -343,7 +381,7 @@ export function InfinityGalaxy({
           <span aria-hidden="true">←</span> {ui.exit}
         </button>
       </header>
-      {!expedition && !tideglass && (
+      {!expedition && !chapter && (
         <CampaignRoute
           mission={mission}
           voyage={voyage}
@@ -353,7 +391,41 @@ export function InfinityGalaxy({
           disabled={disabled}
         />
       )}
-      {tideglass && !lighthouse.atGate ? (
+      {gulls ? (
+        <div inert={disabled}>
+          <GullCrossing
+            key={chapterRestore}
+            state={gulls}
+            uiLocale={uiLocale}
+            instructionLocale={instructionLocale}
+            onExplore={() => {
+              if (disabled || !gulls.landed) return;
+              setExpedition(
+                beginExpedition(gulls.difficulty, (gulls.chart + 1) % 3),
+              );
+              setChapter(null);
+              setAtlasOpen(false);
+              sound('launch');
+              requestAnimationFrame(() =>
+                sectionRef.current
+                  ?.querySelector<HTMLElement>('[data-expedition-heading]')
+                  ?.focus(),
+              );
+            }}
+            onChange={(nextState) => {
+              if (disabled || nextState === gulls) return;
+              setChapter({ kind: 'gulls', gulls: nextState });
+              sound(
+                nextState.landed
+                  ? 'finish'
+                  : nextState.buoys > gulls.buoys
+                    ? 'pickup'
+                    : 'step',
+              );
+            }}
+          />
+        </div>
+      ) : tideglass && !lighthouse.atGate ? (
         <div inert={disabled}>
           <TideglassLighthouse
             key={chapterRestore}
@@ -362,7 +434,7 @@ export function InfinityGalaxy({
             instructionLocale={instructionLocale}
             onChange={(nextState) => {
               if (disabled || nextState === tideglass) return;
-              setLighthouse({ kind: 'tideglass', tideglass: nextState });
+              setChapter({ kind: 'tideglass', tideglass: nextState });
               sound(
                 nextState.stage === 'home'
                   ? 'finish'
@@ -370,6 +442,15 @@ export function InfinityGalaxy({
                     ? 'pickup'
                     : 'step',
               );
+            }}
+            onFollowGulls={() => {
+              if (disabled || tideglass.stage !== 'home') return;
+              setChapter({
+                kind: 'gulls',
+                gulls: beginGullCrossing(tideglass.difficulty, tideglass.chart),
+              });
+              setAtlasOpen(false);
+              sound('launch');
             }}
             onReturn={() => {
               if (disabled || tideglass.stage !== 'home') return;
@@ -380,7 +461,7 @@ export function InfinityGalaxy({
                     tideglass.chart,
                   ),
               );
-              setLighthouse({ kind: 'tideglass', tideglass, atGate: true });
+              setChapter({ kind: 'tideglass', tideglass, atGate: true });
               setAtlasOpen(false);
               sound('launch');
             }}
@@ -394,9 +475,12 @@ export function InfinityGalaxy({
           disabled={disabled}
           motionOn={motionOn}
           lighthouseHome={Boolean(lighthouse?.atGate)}
+          onPlayGulls={() => {
+            if (!disabled) setOnSideTrip(true);
+          }}
           onFollowSignal={() => {
             if (disabled || expedition.place !== 'ending') return;
-            setLighthouse({
+            setChapter({
               kind: 'tideglass',
               tideglass:
                 tideglass ??
@@ -414,7 +498,7 @@ export function InfinityGalaxy({
             if (disabled) return;
             const changed = actInExpedition(expedition, action);
             if (changed === expedition) return;
-            setLighthouse(null);
+            setChapter(null);
             setExpedition(changed);
             if (changed.place === 'ending') sound('finish');
             else if (changed.beacons !== expedition.beacons) sound('pickup');

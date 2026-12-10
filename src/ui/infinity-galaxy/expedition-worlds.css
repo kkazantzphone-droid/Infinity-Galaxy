@@ -150,6 +150,27 @@
 .exp-planet[data-lit='true'] .exp-planet-copy span {
   color: var(--xp-accent);
 }
+.exp-star-map[data-remaining-world] [data-lit='true'] .exp-card-art {
+  filter: saturate(0.55) brightness(0.82);
+}
+.exp-star-map .exp-planet[data-expedition-next] {
+  border: 3px solid #94eed3;
+}
+.exp-next-sign {
+  position: absolute;
+  inset-block-start: 0.5rem;
+  inset-inline-start: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  max-inline-size: calc(100% - 4.4em);
+  padding: 0.3em 0.65em;
+  border-radius: 1em;
+  background: #a4f6da;
+  color: #123b37;
+  font-weight: 750;
+  line-height: 1.2;
+}
 .exp-card-icon {
   position: absolute;
   inset: 0.6em 0.6em auto auto;

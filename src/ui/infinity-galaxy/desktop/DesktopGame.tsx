@@ -17,6 +17,8 @@ import {
   type PrototypeLocale,
 } from '../../../presentation/localisation/locales';
 import { InfinityGalaxy } from '../InfinityGalaxy';
+import { GullInvitation } from '../GullInvitation';
+import { GullSideTrip } from '../GullSideTrip';
 import scoutArt from '../art/scout-ship.webp';
 import { DesktopSound } from './DesktopSound';
 import { desktopCopy } from './copy';
@@ -127,6 +129,7 @@ export function DesktopGame() {
   const [replaceRaw, setReplaceRaw] = useState<string | null>(null);
   const [notice, setNotice] = useState<MenuNotice>(null);
   const [opening, setOpening] = useState(false);
+  const [onSideTrip, setOnSideTrip] = useState(false);
   const [current, setCurrent] = useState<Pick<Flight, 'id' | 'initial'> | null>(
     null,
   );
@@ -397,7 +400,23 @@ export function DesktopGame() {
           </label>
         </div>
       </header>
-      {playing && current ? (
+      {onSideTrip ? (
+        <div className="desktop-play">
+          <GullSideTrip
+            uiLocale={locale}
+            instructionLocale={locale}
+            onHome={() => {
+              setOnSideTrip(false);
+              requestAnimationFrame(() =>
+                heroHeading.current
+                  ?.closest('[data-desktop-menu]')
+                  ?.querySelector<HTMLElement>('[data-gulls-play]')
+                  ?.focus(),
+              );
+            }}
+          />
+        </div>
+      ) : playing && current ? (
         <div className="desktop-play">
           <div
             className="desktop-slot-status"
@@ -503,6 +522,13 @@ export function DesktopGame() {
               <p>{copy.premise}</p>
             </div>
           </header>
+          <div className="desktop-gulls-invitation">
+            <GullInvitation
+              uiLocale={locale}
+              disabled={opening}
+              onPlay={() => setOnSideTrip(true)}
+            />
+          </div>
           <section className="desktop-hangar" aria-labelledby="desktop-choose">
             <h2 id="desktop-choose">{copy.choose}</h2>
             <p>{copy.slotHint}</p>

@@ -1,0 +1,571 @@
+.gull-crossing {
+  margin-block: 0.8rem 1.2rem;
+  padding: clamp(0.8rem, 3vw, 1.6rem);
+  color: #eef6f6;
+  background: linear-gradient(135deg, #173b46, #102536);
+  border: 1px solid #769699;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.gull-crossing p,
+.gull-crossing h2,
+.gull-crossing fieldset {
+  margin: 0;
+}
+
+.gull-log h2 {
+  color: #ffe3a3;
+  line-height: 1.15;
+}
+
+.gull-log p {
+  max-inline-size: 64ch;
+  margin-block-start: 0.45rem;
+  line-height: 1.5;
+}
+
+.gull-deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-block-start: 1rem;
+}
+
+.gull-chart {
+  inline-size: 100%;
+  table-layout: fixed;
+  border-spacing: 3px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.gull-chart caption {
+  padding-block-end: 0.25rem;
+  color: #fff2cc;
+  text-align: start;
+  font-weight: 700;
+}
+
+.gull-chart caption span {
+  display: inline-block;
+  margin-inline-start: 0.45em;
+  color: #b6e4da;
+  font-size: 0.85em;
+  font-weight: 550;
+}
+
+.gull-chart th {
+  color: #b6e4da;
+}
+
+.gull-chart thead td {
+  inline-size: 1.1em;
+}
+
+.gull-square {
+  height: 4.5rem;
+  padding: 0.18rem;
+  border: 1px solid #68959c;
+  border-radius: 0.4rem;
+  background: linear-gradient(150deg, #235a66, #173d4a);
+  line-height: 1.12;
+  font-size: 0.93em;
+  font-weight: 650;
+  vertical-align: middle;
+}
+
+.gull-square[data-landmark='island'] {
+  color: #ffe4a3;
+  background: radial-gradient(ellipse at 50% 20%, #5f6447, #23454b 75%);
+}
+
+.gull-square[aria-current='location'] {
+  outline: 2px solid #ffdc88;
+  outline-offset: -2px;
+  background: #315a5b;
+}
+
+.gull-square img {
+  display: block;
+  inline-size: min(4.5rem, 85%);
+  height: 2.25rem;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.gull-symbol {
+  min-height: 1.45em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b6ddd6;
+  font-size: 1.35em;
+}
+
+[data-landmark='island'] .gull-symbol {
+  color: #ffdf90;
+}
+
+.gull-bird {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  inline-size: 1.2em;
+}
+
+.gull-bird::before,
+.gull-bird::after {
+  content: '';
+  width: 0.55em;
+  height: 0.38em;
+  border-top: 0.12em solid #fff3cc;
+  border-radius: 50%;
+}
+
+.gull-bird::before {
+  transform: rotate(25deg);
+}
+
+.gull-bird::after {
+  transform: rotate(-25deg);
+}
+
+.gull-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.gull-status {
+  margin-block-end: 0.8rem;
+  line-height: 1.45;
+}
+
+.gull-status > p + p {
+  margin-block-start: 0.4em;
+}
+
+.gull-clue {
+  color: #b9f4e4;
+  font-weight: 650;
+}
+
+.gull-notice {
+  padding-inline-start: 0.65em;
+  border-inline-start: 2px solid #ffdc88;
+  color: #ffe3a3;
+}
+
+.gull-pilot fieldset {
+  min-inline-size: 0;
+  padding: 0.7rem;
+  border: 1px solid #658790;
+  border-radius: 0.65rem;
+}
+
+.gull-pilot legend {
+  padding-inline: 0.35em;
+  color: #ffe3a3;
+  font-weight: 650;
+}
+
+.gull-pilot fieldset p {
+  line-height: 1.4;
+  font-size: 0.95em;
+}
+
+.gull-helm {
+  display: grid;
+  grid-template-areas: '. north .' 'west . east' '. south .';
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25em;
+  margin-block: 0.45rem 0.65rem;
+}
+
+.gull-helm [data-gulls-action='north'] {
+  grid-area: north;
+}
+.gull-helm [data-gulls-action='south'] {
+  grid-area: south;
+}
+.gull-helm [data-gulls-action='east'] {
+  grid-area: east;
+}
+.gull-helm [data-gulls-action='west'] {
+  grid-area: west;
+}
+
+.gull-crossing button {
+  min-height: 44px;
+  padding: 0.45em 0.25em;
+  border: 1px solid #a2cec7;
+  border-radius: 0.55rem;
+  color: #e8faf6;
+  background: #214853;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.gull-helm button span {
+  display: block;
+}
+
+.gull-crossing [data-gulls-action='dock'],
+.gull-crossing [data-gulls-explore] {
+  width: 100%;
+  background: #b9ecda;
+  color: #153335;
+}
+
+.gull-crossing :focus-visible {
+  outline: 3px solid #ffe3a3;
+  outline-offset: 3px;
+}
+
+@media (max-width: 46rem) {
+  .gull-deck {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 26rem) {
+  .gull-helm {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: 'north north' 'west east' 'south south';
+  }
+
+  .gull-helm [data-gulls-action='north'],
+  .gull-helm [data-gulls-action='south'] {
+    justify-self: center;
+    inline-size: calc(50% - 0.125em);
+  }
+}
+
+[data-gulls-side-trip] .gull-log {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.gull-crossing button.gull-home {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.65rem;
+  color: #fff3d4;
+  border-color: #9eab9a;
+  background: #19333c;
+}
+
+.gull-folded-map {
+  position: relative;
+  width: 2rem;
+  height: 1.65rem;
+  clip-path: polygon(
+    0 11%,
+    34% 0,
+    68% 15%,
+    100% 1%,
+    100% 87%,
+    66% 100%,
+    33% 85%,
+    0 100%
+  );
+  background: linear-gradient(90deg, #f7d998 32%, #93bda5 33% 66%, #f8e3b1 67%);
+}
+
+.gull-folded-map i {
+  position: absolute;
+  inset: 34% 14% 21% 15%;
+  border-top: 2px dashed #504937;
+  border-radius: 50%;
+  transform: rotate(-15deg);
+}
+
+.gull-folded-map i::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: 0.37rem;
+  height: 0.37rem;
+  border-radius: 50%;
+  background: #9f3c2b;
+}
+
+[data-gulls-side-trip] .gull-deck {
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.8fr);
+  align-items: center;
+}
+
+.gull-sea-map {
+  display: grid;
+  grid-template: repeat(3, minmax(0, 1fr)) / repeat(3, minmax(0, 1fr));
+  aspect-ratio: 1.48;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(0.3rem, 0.8vw, 0.5rem);
+  gap: 3px;
+  border: 2px solid #d5be8c;
+  border-radius: 0.75rem;
+  background:
+    radial-gradient(ellipse at 94% 0%, #96a994 -5%, transparent 36%),
+    radial-gradient(ellipse at 4% 92%, #376c6e, transparent 56%),
+    linear-gradient(150deg, #1d5e71, #163c55);
+}
+
+.gull-sea-square {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  border: 1px solid #c5f6f43b;
+  border-radius: 0.25rem;
+  background: linear-gradient(130deg, #96d9cf25, #2863770c);
+}
+
+.gull-sea-square::after {
+  content: '∿∿';
+  color: #bbf3ea60;
+  font:
+    1.3rem/1 Georgia,
+    serif;
+  letter-spacing: -0.15em;
+  transform: rotate(-7deg);
+}
+
+.gull-sea-square[data-boat]::after {
+  content: '';
+}
+
+.gull-map-scout {
+  position: absolute;
+  width: min(91%, 7.7rem);
+  height: 81%;
+  object-fit: contain;
+  filter: drop-shadow(0 0.22rem 0.14rem #071e2a99);
+}
+
+.gull-crossing button.gull-step {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 2px solid #ffe4a3;
+  border-radius: 0.4rem;
+  background: radial-gradient(ellipse at 50% 70%, #78b9ad, #4a8d91 86%);
+  box-shadow: inset 0 0 0 2px #36636d;
+}
+
+.gull-crossing button.gull-step:focus-visible {
+  outline: 3px solid white;
+  outline-offset: -5px;
+}
+
+.gull-course-arrow {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  display: grid;
+  place-items: center;
+  width: 1.25em;
+  height: 1.25em;
+  border-radius: 50%;
+  color: #273c42;
+  background: #ffda81;
+  font:
+    900 clamp(1.05rem, 2.7vw, 1.5rem)/1 system-ui,
+    sans-serif;
+}
+
+/* A chart symbol drawn at the same scale as the scout and the buoys. */
+.gull-guide {
+  position: relative;
+  width: min(72%, 5rem);
+  aspect-ratio: 1.8;
+  filter: drop-shadow(0 2px 1px #25495699);
+}
+
+.gull-body {
+  position: absolute;
+  inset: 49% 13% 17% 12%;
+  border-radius: 58% 47% 65% 85%;
+  background: linear-gradient(#fffdf4 46%, #b1c9cf);
+  transform: rotate(-8deg);
+}
+
+.gull-body::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 36%;
+  width: 32%;
+  height: 105%;
+  border-radius: 70% 65% 45% 45%;
+  background:
+    radial-gradient(circle at 72% 42%, #253941 0 8%, transparent 11%), #fffbef;
+}
+
+.gull-body::after {
+  content: '';
+  position: absolute;
+  left: 94%;
+  bottom: 57%;
+  width: 22%;
+  height: 35%;
+  clip-path: polygon(0 0, 100% 68%, 0 100%);
+  background: #ffbd52;
+}
+
+.gull-wing {
+  position: absolute;
+  z-index: 1;
+  inset: 2% 36% 24% 0;
+  clip-path: polygon(
+    0 0,
+    31% 15%,
+    58% 48%,
+    91% 68%,
+    100% 94%,
+    81% 100%,
+    45% 83%,
+    23% 55%
+  );
+  background: linear-gradient(47deg, #6d8b98 9%, #fffdf4 40% 66%, #416275 90%);
+}
+
+[data-gulls-cue='west'] .gull-guide {
+  scale: -1 1;
+}
+
+.gull-spar {
+  position: absolute;
+  bottom: 9%;
+  left: 35%;
+  width: min(26%, 1.65rem);
+  height: 32%;
+  border-radius: 60% 60% 35% 35%;
+  background: linear-gradient(
+    #f4d671 0 16%,
+    #d06651 17% 46%,
+    #fff4d9 47% 67%,
+    #bb5141 68%
+  );
+  box-shadow: 0 2px 0 #305d6b;
+}
+
+.gull-sea-square .gull-spar {
+  opacity: 0.85;
+  left: 18%;
+  width: 16%;
+}
+
+.gull-anchor {
+  color: #f7eed4;
+  text-shadow: 0 2px 1px #23545b;
+  font-size: clamp(1.7rem, 5vw, 3rem);
+}
+
+.gull-crossing .gull-step[data-island] {
+  background: linear-gradient(
+    -34deg,
+    #49878e 34%,
+    #d7bc7e 36% 47%,
+    #769379 49%
+  );
+}
+
+.gull-arrival {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #e6c783;
+  border-radius: 0.75rem;
+}
+
+.gull-arrival img {
+  display: block;
+  width: 100%;
+}
+
+.gull-arrival i {
+  position: absolute;
+  border-radius: 50%;
+  background: #fff5b233;
+  box-shadow: 0 0 0.5rem 0.12rem #ffd27b;
+}
+
+.gull-lantern-light {
+  left: 34.2%;
+  top: 41%;
+  width: 2.4%;
+  aspect-ratio: 0.8;
+}
+
+.gull-island-light {
+  left: 87.1%;
+  top: 27.1%;
+  width: 0.9%;
+  aspect-ratio: 1;
+}
+
+.gull-welcome {
+  color: #ffe3a3;
+  font-size: 1.15em;
+  line-height: 1.45;
+}
+
+[data-gulls-side-trip] .gull-pilot fieldset {
+  border: 0;
+  padding: 0;
+}
+
+[data-gulls-side-trip] .gull-helm {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: '. north .' 'west . east' '. south .';
+  gap: 0.28rem;
+  max-width: 17rem;
+  margin: 0 auto;
+}
+
+[data-gulls-side-trip] .gull-helm button {
+  justify-self: stretch;
+  width: 100%;
+  padding: 0.22rem;
+  border-radius: 0.8rem;
+  font-size: 1.65rem;
+}
+
+@media (max-width: 40rem) {
+  [data-gulls-side-trip] .gull-deck {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.65rem;
+    margin-block-start: 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion='on'] .gull-step .gull-guide {
+    animation: gull-lift 1.2s ease-in-out 2;
+  }
+}
+
+@keyframes gull-lift {
+  50% {
+    translate: 0 -12%;
+  }
+}

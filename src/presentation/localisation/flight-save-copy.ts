@@ -4,12 +4,17 @@ import { campaignCopy } from './galaxy-campaign-copy';
 import { galaxyCopy } from './infinity-galaxy-copy';
 import type { PrototypeLocale } from './locales';
 import { tideglassCopy } from './tideglass-copy';
+import { gullCrossingCopy } from './gull-crossing-copy';
 
 export function flightPositionLabel(
   position: GalaxyCheckpoint,
   locale: PrototypeLocale,
 ) {
   const map = expeditionCopy(locale);
+  if (position.kind === 'gulls') {
+    const crossing = gullCrossingCopy(locale);
+    return position.gulls.landed ? crossing.landingTitle : crossing.title;
+  }
   if (position.kind === 'tideglass')
     return position.atGate
       ? map.finale

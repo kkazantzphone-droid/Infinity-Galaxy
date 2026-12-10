@@ -7,6 +7,12 @@ import { join } from 'node:path';
 import test from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
+import {
+  assertIslandLanding,
+  dockAtIsland,
+  findFirstBuoy,
+  lighthouseHome,
+} from './gulls-route.mjs';
 
 const game = new URL(
   '../../.cache/galaxy-delivery/Infinity-Galaxy.html',
@@ -16,10 +22,13 @@ const game = new URL(
 test('offline portable play, save, reopen and flight import use the distributed HTML', async (t) => {
   const temp = await mkdtemp(join(tmpdir(), 'infinity-galaxy-portable-'));
   const saved = join(temp, 'synthetic-flight.html');
+  const buoySave = join(temp, 'first-buoy.html');
+  const dockedSave = join(temp, 'docked.html');
   t.after(async () => {
-    await unlink(saved).catch((error) => {
-      if (error.code !== 'ENOENT') throw error;
-    });
+    for (const file of [saved, buoySave, dockedSave])
+      await unlink(file).catch((error) => {
+        if (error.code !== 'ENOENT') throw error;
+      });
     await rmdir(temp);
   });
 
@@ -141,6 +150,41 @@ test('offline portable play, save, reopen and flight import use the distributed 
   assert.equal(
     await resumed.locator('[data-flight-code]').textContent(),
     savedCode,
+  );
+  await t.test(
+    'a lighthouse save reaches the island across two offline reopens',
+    async () => {
+      await resumed.locator('[data-flight-open]').setInputFiles({
+        name: 'lighthouse.txt',
+        mimeType: 'text/plain',
+        buffer: Buffer.from(lighthouseHome),
+      });
+      await resumed.locator('[data-tideglass-stage="home"]').waitFor();
+      await findFirstBuoy(resumed);
+
+      async function saveAndReopen(currentPage, destination) {
+        const code = await currentPage
+          .locator('[data-flight-code]')
+          .textContent();
+        const downloading = currentPage.waitForEvent('download');
+        await currentPage.locator('[data-flight-save]').click();
+        const save = await downloading;
+        assert.equal(save.suggestedFilename(), `Infinity-Galaxy-${code}.html`);
+        await save.saveAs(destination);
+        await currentPage.context().close();
+        const reopened = await offlinePage(pathToFileURL(destination).href);
+        assert.equal(
+          await reopened.locator('[data-flight-code]').textContent(),
+          code,
+        );
+        return reopened;
+      }
+
+      const atBuoy = await saveAndReopen(resumed, buoySave);
+      await dockAtIsland(atBuoy);
+      const atIsland = await saveAndReopen(atBuoy, dockedSave);
+      await assertIslandLanding(atIsland);
+    },
   );
   assert.deepEqual(remoteRequests, []);
   assert.deepEqual(pageErrors, []);

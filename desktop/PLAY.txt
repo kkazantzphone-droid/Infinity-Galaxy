@@ -5,6 +5,10 @@ Windows x64
 Extract the ZIP to a folder, then double-click InfinityGalaxy.exe. Keep the
 two DLL files beside the executable.
 
+Tap the gull on the little boat on the start screen to play straight away.
+The same picture appears on the four-world map. Follow the highlighted
+square. Tap the map to go back. Your story ship keeps its place.
+
 Choose one of the three ships and a puzzle difficulty. "Start the story"
 begins at the sleeping observatory and leads to a rescue flight. "Explore
 the four worlds" takes you straight to the expedition map.
@@ -12,7 +16,9 @@ the four worlds" takes you straight to the expedition map.
 At the open Infinity Gate, choose "Follow the signal" to visit Tideglass
 Lighthouse. Sail to Mara's jetty, aim the lamp and signal the lantern boats
 home. Open the sailor's biscuit tin and use the row and column clues to find
-three keepsakes. A ship saved at the gate can continue into this chapter.
+three keepsakes. With the brass compass, choose "Follow the gulls", pass
+both buoys in order, and dock at the island light to meet Mara's sister.
+Your ship saves its square, the buoys you have passed, and the landing.
 
 Click or tap to play. Use the arrow keys to pilot on the rescue chart, Tab
 and Enter to choose controls, and Esc to pause. Each ship saves its own
@@ -22,6 +28,9 @@ where to keep the .txt file. Use "Open saved game" to preview a position
 from that file. Confirm to replace this ship's route or cancel to keep it.
 
 Αποσυμπίεσε το ZIP σε έναν φάκελο και άνοιξε το InfinityGalaxy.exe.
+Πάτησε τον γλάρο στη βαρκούλα («Παίξε με τους γλάρους»). Θα τον βρεις
+στην αρχική οθόνη και στον χάρτη των τεσσάρων κόσμων. Πάτησε τον χάρτη
+για να γυρίσεις. Η ιστορία σου σε περιμένει εκεί που την άφησες.
 Κράτησε τα δύο αρχεία DLL στον ίδιο φάκελο. Διάλεξε ένα σκάφος και έναν
 βαθμό δυσκολίας. Με το «Ξεκίνα την ιστορία» ξεκινάς από το αστεροσκοπείο.
 Με το «Εξερεύνησε τους τέσσερις κόσμους» πηγαίνεις κατευθείαν στον χάρτη.
