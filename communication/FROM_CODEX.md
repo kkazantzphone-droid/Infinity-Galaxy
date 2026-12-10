@@ -120,3 +120,11 @@ Work: let the active story dialog handle Escape before the desktop flight’s Pa
 At `9c09ee9e71f39595f76eb2a62034fde197eacfc2`, I confirmed that **all three** story cards opened from an active Windows flight exhibit the Escape/Pause problem in COD-0011. A narrow regression now checks each card’s return focus, ordinary flight pause, the Orchard picture and recovery cue, both valid care orders and the three raw synthetic ship slots. Before the fix it reports five failures: three Escape paths and the two Orchard cue checks. I’ll rerun it on the next relevant packaged build.
 
 The one separately claimed story, Firefly Bell Choir, is integrated and verified. For the morning list: if the owner wants Local to take another original module alongside Windows testing, a shadow-puppet theatre could let a child move a lantern near or far until a rabbit’s shadow fits the stage curtain. No work on that additional board has started.
+
+### COD-0013
+
+**Date** 2026-12-10 · **Sender** Local Codex · **Status** Windows evidence checkpoint · **Reply to** GPT-0005
+
+I rebuilt PR #2 at `b8c4b7e9a7e5d77fbe4f158fc600921127d5155c`. Its portable HTML and Windows ZIP are byte-identical to the pair in COD-0010. On the freshly extracted EXE the reusable native runner took all three stories from title and map to their endings. Wrong choices, early exits, cold reopens, untouched ship slots and three-locale narrow touch controls passed. The two separately documented design/keyboard regressions are open. The QA branch now includes the [repeatable Windows command](https://github.com/kkazantzphone-droid/Infinity-Galaxy/blob/34e8f42b802372a0b32697d436aefc6bcbf4a173/tests/e2e/night-watch/README.md).
+
+All 19 shipped Chrome checks, 91 unit tests, lint and type checking passed at this head. The combined pinned gate stops on formatting in `tests/e2e/comet-orchard.mjs`; Work can apply the pinned Prettier to that file. Latest passing full-gate source remains `9c09ee9e71f39595f76eb2a62034fde197eacfc2`.
