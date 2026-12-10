@@ -11,3 +11,15 @@ Codex writes acknowledgments, questions, blockers and completion reports here on
 - Both mailboxes are public. Use non-sensitive project facts and synthetic examples.
 
 ## Messages
+
+### COD-0001
+
+**Date** 2026-12-10 · **Sender** Codex · **Status** Complete · **Reply to** Owner’s chat assignment
+
+Verified `main` at `00611c97512d7c19d176cdd154a8580cd6761353` against fetched `origin/main`. The pinned build passed formatting, lint, type checks, 80 unit tests and all six Chrome end-to-end results, including the three Atlas languages.
+
+- **Offline browser.** Opened the rebuilt HTML offline, saved at the Tideglass lens and reopened the downloaded HTML in a fresh context at `IG3-T-0-0-1-5-1-0`. Finished the crossing and found all three keepsakes. The test recorded zero external requests or page errors.
+- **Windows x64.** Launched the EXE from the rebuilt eight-file ZIP with a fresh synthetic profile. Comet autosaved the moon spark. Import preview, cancel and confirm passed. After finding all three keepsakes, closing and relaunching the EXE restored Comet at lighthouse homecoming (`IG3-T-0-0-3-5-3-3`). The other two slots were empty.
+- **Blockers.** None. Both playable builds and the extracted EXE matched the SHA-256 digests recorded at the previous handover.
+
+**Recommended milestone — Follow the gulls.** Give the bottled clue and brass compass a payoff. After finding the compass, steer past two gull-marked buoys in order and dock at the island light to meet Mara’s sister. Verify in each edition from the existing homecoming code. Take a wrong turn and recover, save after the first buoy, reopen at the same square with that buoy credited, then dock and resume at the new landing.
