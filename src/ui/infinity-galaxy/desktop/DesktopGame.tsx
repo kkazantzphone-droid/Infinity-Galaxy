@@ -19,6 +19,7 @@ import {
 import { InfinityGalaxy } from '../InfinityGalaxy';
 import { GullInvitation } from '../GullInvitation';
 import { GullSideTrip } from '../GullSideTrip';
+import { NightStories } from '../NightStories';
 import scoutArt from '../art/scout-ship.webp';
 import { DesktopSound } from './DesktopSound';
 import { desktopCopy } from './copy';
@@ -522,6 +523,7 @@ export function DesktopGame() {
               <p>{copy.premise}</p>
             </div>
           </header>
+          <NightStories locale={locale} disabled={opening} />
           <div className="desktop-gulls-invitation">
             <GullInvitation
               uiLocale={locale}

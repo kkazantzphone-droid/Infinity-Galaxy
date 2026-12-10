@@ -1,0 +1,247 @@
+.cloudwhale-post {
+  --cw-unit: clamp(1.05rem, 3.8vw, 1.5rem);
+  margin: 0.8rem 0 1.2rem;
+  padding: clamp(0.65rem, 2.4vw, 1.4rem);
+  color: #fff3da;
+  background: #222442;
+  border: 1px solid #9396bf;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+.cloudwhale-post h2,
+.cloudwhale-post h3,
+.cloudwhale-post p {
+  margin: 0;
+}
+.cw-header,
+.cw-actions,
+.cw-address,
+.cw-pieces {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.cw-header {
+  justify-content: space-between;
+  margin-bottom: 0.65rem;
+}
+.cw-header h2 {
+  color: #fff2c3;
+  line-height: 1.15;
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+}
+.cloudwhale-post button {
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+  border: 2px solid #534363;
+  border-radius: 0.65rem;
+  padding: 0.38rem 0.55rem;
+  font: inherit;
+  font-weight: 700;
+}
+.cloudwhale-post button:focus-visible {
+  outline: 3px solid #08557a;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #fff3be;
+}
+.cw-header button,
+.cw-finale button {
+  background: #f7e4b7;
+  color: #262240;
+}
+.cw-home {
+  font-size: 1.6rem !important;
+}
+.cw-desk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 0.65rem;
+}
+.cw-postcard {
+  position: relative;
+  overflow: hidden;
+  min-height: 9.5rem;
+  border-radius: 0.7rem;
+}
+.cw-postcard .cw-painting {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  object-position: 55% 40%;
+}
+.cw-route {
+  position: absolute;
+  bottom: 0.45rem;
+  left: 0.45rem;
+  display: flex;
+  gap: 0.25rem;
+}
+.cw-route span {
+  display: grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  background: #1d2947;
+  color: #fff2cd;
+  border: 1px solid #c9cbe1;
+  border-radius: 50%;
+  font-weight: bold;
+}
+.cw-route [data-current] {
+  outline: 2px solid #ffdc80;
+}
+.cw-route [data-delivered] {
+  background: #29584a;
+}
+.cw-letter {
+  display: grid;
+  gap: 0.8rem;
+  padding: clamp(0.75rem, 2vw, 1.3rem);
+  color: #31233d;
+  background: linear-gradient(145deg, #fff1ce, #eecc9a);
+  border-radius: 0.7rem;
+  align-content: start;
+}
+.cw-address h3 {
+  font:
+    bold clamp(1rem, 2.5vw, 1.35rem)/1.15 Georgia,
+    serif;
+}
+.cw-portrait {
+  flex: none;
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 50%;
+  border: 2px solid #765781;
+  background-size: 530% auto;
+}
+.cw-portrait[data-recipient='0'] {
+  background-position: 49% 23%;
+}
+.cw-portrait[data-recipient='1'] {
+  background-position: 78% 24%;
+}
+.cw-portrait[data-recipient='2'] {
+  background-position: 74% 44%;
+}
+.cw-strip {
+  display: inline-flex;
+  justify-self: start;
+  align-items: stretch;
+  border: 2px solid #785c83;
+  background: #fdf4d5;
+  border-radius: 0.18rem;
+  padding: 0.2rem;
+}
+.cw-cells,
+.cw-applied {
+  display: inline-flex;
+  vertical-align: middle;
+}
+.cw-cells i {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: var(--cw-unit);
+  height: var(--cw-unit);
+  background: #356078;
+  border: 1px dashed #d9e3da;
+  color: #fff0ab;
+  font:
+    bold calc(var(--cw-unit) * 0.67)/1 Georgia,
+    serif;
+}
+.cw-cells[data-empty] i {
+  border: 1px dashed #795c75;
+  background: linear-gradient(145deg, #fff8e4, #eadab7);
+}
+.cw-applied[data-ink='1'] i {
+  background: #75546f;
+}
+.cw-pieces {
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.cloudwhale-post button.cw-stamp {
+  display: grid;
+  place-items: center;
+  background: #fdf6e3;
+  border-color: #967a8b;
+  padding: 0.25rem;
+}
+.cloudwhale-post button.cw-stamp[data-guided] {
+  outline: 3px solid #205f76;
+  outline-offset: 1px;
+  box-shadow: 0 0 0 5px #ffe192;
+}
+.cloudwhale-post button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.cw-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  min-height: 1.3em;
+}
+.cw-compare {
+  display: grid;
+  justify-items: start;
+  border-left: 2px solid #7d354e;
+  padding-left: 0.2rem;
+}
+.cw-compare .cw-cells i {
+  width: calc(var(--cw-unit) * 0.65);
+  height: calc(var(--cw-unit) * 0.65);
+  font-size: 0.55rem;
+}
+.cw-actions {
+  justify-content: space-between;
+}
+.cw-undo,
+.cw-send {
+  background: #fff6e3;
+  color: #402d50;
+}
+.cw-undo {
+  font-size: 1.5rem !important;
+}
+.cloudwhale-post .cw-send {
+  background: #265966;
+  color: #fff8df;
+  border-color: #1d404b;
+}
+.cw-finale {
+  text-align: center;
+}
+.cw-finale img {
+  width: 100%;
+  max-height: 55vh;
+  object-fit: contain;
+  border-radius: 0.7rem;
+}
+.cw-finale p {
+  padding: 0.65rem 0;
+  font-size: 1.1rem;
+}
+@media (max-width: 43rem) {
+  .cw-desk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cw-postcard {
+    min-height: 0;
+    aspect-ratio: 3.4;
+  }
+  .cw-postcard .cw-painting {
+    object-position: 43% 66%;
+  }
+  .cw-letter {
+    gap: 0.6rem;
+  }
+}
