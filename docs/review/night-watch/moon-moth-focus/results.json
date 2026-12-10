@@ -1,0 +1,153 @@
+{
+  "exeSHA256": "cb86d84756fd461b3a090c870b6a22a961ef255bf919706ccc96da3ff84ccab3",
+  "cases": [
+    {
+      "surface": "title",
+      "opening": {
+        "focus": 2,
+        "picture": "★",
+        "drawn": [
+          2
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "0"
+      },
+      "afterStar": {
+        "focus": 3,
+        "picture": "·",
+        "drawn": [],
+        "ring": true,
+        "onScreen": true,
+        "placed": "1"
+      },
+      "afterCrescent": {
+        "focus": 4,
+        "picture": "·",
+        "drawn": [],
+        "ring": true,
+        "onScreen": true,
+        "placed": "2"
+      },
+      "repeatedKeyWrong": {
+        "focus": 4,
+        "picture": "·",
+        "drawn": [
+          7
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "2"
+      },
+      "tabsToFinish": 3,
+      "ending": {
+        "focus": "Replay",
+        "drawn": [],
+        "ring": true,
+        "onScreen": true,
+        "placed": "3"
+      },
+      "replay": {
+        "focus": 2,
+        "picture": "★",
+        "drawn": [
+          2
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "0"
+      },
+      "returned": "moon-moth"
+    },
+    {
+      "surface": "map",
+      "opening": {
+        "focus": 2,
+        "picture": "★",
+        "drawn": [
+          2
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "0"
+      },
+      "openingWrong": {
+        "focus": 0,
+        "picture": "·",
+        "drawn": [
+          2
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "0"
+      },
+      "afterStar": {
+        "focus": 3,
+        "picture": "·",
+        "drawn": [],
+        "ring": true,
+        "onScreen": true,
+        "placed": "1"
+      },
+      "afterCrescent": {
+        "focus": 4,
+        "picture": "·",
+        "drawn": [],
+        "ring": true,
+        "onScreen": true,
+        "placed": "2"
+      },
+      "repeatedKeyWrong": {
+        "focus": 4,
+        "picture": "·",
+        "drawn": [
+          7
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "2"
+      },
+      "tabsToFinish": 3,
+      "ending": {
+        "focus": "Replay",
+        "drawn": [],
+        "ring": true,
+        "onScreen": true,
+        "placed": "3"
+      },
+      "replay": {
+        "focus": 2,
+        "picture": "★",
+        "drawn": [
+          2
+        ],
+        "ring": true,
+        "onScreen": true,
+        "placed": "0"
+      },
+      "returned": "moon-moth",
+      "ordinaryPauseAndResume": true
+    }
+  ],
+  "webview": "158.0.4370.61",
+  "pointer": {
+    "correct": {
+      "focus": "BODY",
+      "drawn": [],
+      "ring": false,
+      "onScreen": false,
+      "placed": "1"
+    },
+    "wrong": {
+      "focus": 1,
+      "picture": "·",
+      "drawn": [
+        3
+      ],
+      "ring": false,
+      "onScreen": true,
+      "placed": "1"
+    }
+  },
+  "rawSlotsUnchanged": true
+}

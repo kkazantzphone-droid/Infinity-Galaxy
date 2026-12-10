@@ -1,0 +1,49 @@
+diff --git a/src/ui/infinity-galaxy/MoonMoth.tsx b/src/ui/infinity-galaxy/MoonMoth.tsx
+--- a/src/ui/infinity-galaxy/MoonMoth.tsx
++++ b/src/ui/infinity-galaxy/MoonMoth.tsx
+@@ -1,4 +1,4 @@
+-import { useState } from 'react';
++import { useState, type MouseEvent } from 'react';
+ import {
+   moonMothMarks,
+   placeWingMark,
+@@ -28,8 +28,19 @@ export function MoonMoth({
+   const solved = placed === moonMothMarks.length;
+   const completed = moonMothMarks.slice(0, placed);
+
+-  function choose(square: number) {
++  function choose(square: number, event: MouseEvent<HTMLButtonElement>) {
+     const next = placeWingMark(placed, square);
++    if (event.detail === 0 && next > placed && next < moonMothMarks.length) {
++      // Move before this square becomes disabled. Board order keeps the mirror answer hidden.
++      const buttons = Array.from(
++        event.currentTarget.parentElement?.querySelectorAll<HTMLButtonElement>(
++          'button:enabled',
++        ) ?? [],
++      );
++      const neighbor =
++        buttons[buttons.indexOf(event.currentTarget) + 1] ?? buttons[0];
++      neighbor?.focus();
++    }
+     setMiss(next === placed ? square : null);
+     setPlaced(next);
+   }
+@@ -117,8 +128,9 @@ export function MoonMoth({
+                     data-guide={guide}
+                     data-miss={miss === square}
+                     aria-label={label}
++                    autoFocus={placed === 0 && guide}
+                     disabled={Boolean(existing)}
+-                    onClick={() => choose(square)}
++                    onClick={(event) => choose(square, event)}
+                   >
+                     <span aria-hidden="true">
+                       {existing
+@@ -139,6 +151,7 @@ export function MoonMoth({
+           <button
+             type="button"
+             className="night-home"
++            autoFocus
+             onClick={() => {
+               setPlaced(0);
+               setMiss(null);

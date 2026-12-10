@@ -1,0 +1,144 @@
+{
+  "mode": "before",
+  "sha256": "0dc2418d0613d6131cb4004319c7f398d9f51b007939f6d50fee8ce9c480b285",
+  "cases": [
+    {
+      "surface": "title",
+      "opening": {
+        "target": "DIALOG",
+        "keyboardRing": true,
+        "outline": "auto 1px",
+        "onScreen": true
+      },
+      "moves": [
+        {
+          "placed": 1,
+          "key": "Space",
+          "focus": {
+            "target": "square 2",
+            "keyboardRing": true,
+            "outline": "solid 3px",
+            "onScreen": true
+          },
+          "settled": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          }
+        },
+        {
+          "placed": 2,
+          "key": "Enter",
+          "focus": {
+            "target": "square 3",
+            "keyboardRing": true,
+            "outline": "solid 3px",
+            "onScreen": true
+          },
+          "settled": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          }
+        },
+        {
+          "placed": 3,
+          "key": "Space",
+          "focus": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          },
+          "settled": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          }
+        }
+      ],
+      "replay": {
+        "target": "BODY",
+        "keyboardRing": false,
+        "outline": "none 3px",
+        "onScreen": false
+      },
+      "returned": {
+        "target": "moon-moth",
+        "keyboardRing": true,
+        "outline": "solid 3px",
+        "onScreen": true
+      }
+    },
+    {
+      "surface": "map",
+      "opening": {
+        "target": "DIALOG",
+        "keyboardRing": true,
+        "outline": "auto 1px",
+        "onScreen": true
+      },
+      "moves": [
+        {
+          "placed": 1,
+          "key": "Space",
+          "focus": {
+            "target": "square 2",
+            "keyboardRing": true,
+            "outline": "solid 3px",
+            "onScreen": true
+          },
+          "settled": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          }
+        },
+        {
+          "placed": 2,
+          "key": "Enter",
+          "focus": {
+            "target": "square 3",
+            "keyboardRing": true,
+            "outline": "solid 3px",
+            "onScreen": true
+          },
+          "settled": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          }
+        },
+        {
+          "placed": 3,
+          "key": "Enter",
+          "focus": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          },
+          "settled": {
+            "target": "BODY",
+            "keyboardRing": false,
+            "outline": "none 3px",
+            "onScreen": false
+          }
+        }
+      ],
+      "returned": {
+        "target": "moon-moth",
+        "keyboardRing": true,
+        "outline": "solid 3px",
+        "onScreen": true
+      }
+    }
+  ],
+  "webview": "158.0.4370.61",
+  "rawSlotsUnchanged": true
+}
