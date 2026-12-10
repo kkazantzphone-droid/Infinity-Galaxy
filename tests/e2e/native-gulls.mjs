@@ -13,6 +13,14 @@ import {
   findFirstBuoy,
   lighthouseHome,
 } from './gulls-route.mjs';
+import {
+  finishedMap,
+  followCue,
+  playFromThreeBeacons,
+  returnHome,
+  startSideTrip,
+  threeBeaconMap,
+} from './gulls-side-trip.mjs';
 
 if (process.platform !== 'win32' || process.argv.length !== 3)
   throw new Error(
@@ -139,6 +147,79 @@ async function reopenShip(page) {
   return reopened;
 }
 
+async function checkOptionalTrip(landed) {
+  await landed.locator('[data-galaxy-exit]').click();
+  await landed.locator('[data-desktop-menu]').waitFor();
+  const keys = ['comet', 'moon', 'sun'].map(
+    (ship) => 'math-adventure.desktop.flight.v1.' + ship,
+  );
+  const initialSlots = [
+    JSON.stringify({
+      version: 1,
+      code: threeBeaconMap,
+      difficulty: 'explorer',
+    }),
+    JSON.stringify({ version: 1, code: 'IG1-H-2-D', difficulty: 'captain' }),
+    null,
+  ];
+  // Seed the already-isolated, disposable test profile before cold launch.
+  await landed.evaluate(
+    ({ keys, initialSlots }) => {
+      keys.forEach((key, index) => {
+        if (initialSlots[index] !== null)
+          window.localStorage.setItem(key, initialSlots[index]);
+      });
+      window.localStorage.setItem(
+        'math-adventure.desktop.language.v1',
+        'el-GR',
+      );
+    },
+    { keys, initialSlots },
+  );
+  const readSlots = (page) =>
+    page.evaluate(
+      (keys) => keys.map((key) => window.localStorage.getItem(key)),
+      keys,
+    );
+  async function assertSaved(page) {
+    assert.deepEqual(await readSlots(page), initialSlots);
+    assert.equal(
+      await page.locator('[data-desktop-sound]').getAttribute('aria-pressed'),
+      'false',
+    );
+  }
+  async function openComet(menu) {
+    await assertSaved(menu);
+    await menu
+      .locator('[data-desktop-slot="comet"][data-slot-kind="ready"]')
+      .click();
+    await menu.locator('[data-desktop-continue]').click();
+    return menu;
+  }
+  await closeGame();
+  const menu = await openGame();
+  await assertSaved(menu);
+  // The start-screen picture also works without selecting, replacing or starting a ship.
+  await startSideTrip(menu);
+  await followCue(menu, 'north');
+  await returnHome(menu);
+  await menu.locator('[data-desktop-menu]').waitFor();
+  await assertSaved(menu);
+  const map = await openComet(menu);
+  const finished = await playFromThreeBeacons(map, {
+    touch: false,
+    assertSaved,
+    reopenMap: async () => {
+      await closeGame();
+      return openComet(await openGame());
+    },
+  });
+  const [comet, moon, sun] = await readSlots(finished);
+  assert.equal(JSON.parse(comet).code, finishedMap);
+  assert.equal(moon, initialSlots[1]);
+  assert.equal(sun, initialSlots[2]);
+}
+
 try {
   const page = await openGame();
   const version = browser.version();
@@ -161,13 +242,22 @@ try {
   const landed = await reopenShip(resumed);
   await assertIslandLanding(landed);
   const island = await landed.locator('[data-flight-code]').textContent();
+  await checkOptionalTrip(landed);
   console.log(
     JSON.stringify({
       executable,
       webview: version,
       firstBuoy,
       island,
-      relaunches: 2,
+      storyRelaunches: 2,
+      sideTrip: {
+        originalMap: threeBeaconMap,
+        coldRelaunchesMidTrip: 1,
+        slotsPreservedOnEarlyReturn: true,
+        slotsPreservedOnColdResume: true,
+        slotsPreservedOnDockAndReturn: true,
+        completedNumeria: finishedMap,
+      },
     }),
   );
 } finally {

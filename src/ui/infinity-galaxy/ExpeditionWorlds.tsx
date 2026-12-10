@@ -14,7 +14,9 @@ import type {
 import type { Direction } from '../../domain/infinity-galaxy/voyage';
 import type { PrototypeLocale } from '../../presentation/localisation/locales';
 import { expeditionCopy } from '../../presentation/localisation/expedition-copy';
+import { gullInvitationCopy } from '../../presentation/localisation/gull-invitation-copy';
 import { tideglassCopy } from '../../presentation/localisation/tideglass-copy';
+import { GullInvitation } from './GullInvitation';
 import scout from './art/scout-ship.webp';
 import ferry from './art/rescue-ferry.webp';
 import './expedition-worlds.css';
@@ -25,6 +27,7 @@ type Props = {
   state: ExpeditionState;
   onAction: (action: ExpeditionAction) => void;
   onFollowSignal: () => void;
+  onPlayGulls: () => void;
   lighthouseHome: boolean;
   uiLocale: PrototypeLocale;
   instructionLocale: PrototypeLocale;
@@ -99,12 +102,14 @@ function PlanetCard({
   world,
   state,
   ui,
+  continueLabel,
   disabled,
   onClick,
 }: {
   world: World;
   state: ExpeditionState;
   ui: Copy;
+  continueLabel: string | undefined;
   disabled: boolean;
   onClick: () => void;
 }) {
@@ -116,10 +121,16 @@ function PlanetCard({
       disabled={disabled}
       data-world-art={world}
       data-expedition-visit={world}
+      data-expedition-next={continueLabel ? true : undefined}
       data-lit={lit}
       onClick={onClick}
     >
       <span className="exp-card-art" aria-hidden="true" />
+      {continueLabel && (
+        <span className="exp-next-sign">
+          <span aria-hidden="true">➜</span> {continueLabel}
+        </span>
+      )}
       <span className="exp-planet-copy">
         <strong>{ui.worlds[world]}</strong>
         <span>{lit ? '✓ ' + ui.lit : ui.work[world]}</span>
@@ -441,6 +452,7 @@ function ExpeditionScene({
   state,
   onAction,
   onFollowSignal,
+  onPlayGulls,
   lighthouseHome,
   uiLocale,
   instructionLocale,
@@ -450,6 +462,13 @@ function ExpeditionScene({
   const ui = expeditionCopy(uiLocale),
     story = expeditionCopy(instructionLocale);
   const model = expeditionView(state);
+  const remainingWorld =
+    state.place === 'hub' && model.beaconCount === worlds.length - 1
+      ? worlds.find((w) => !hasBeacon(state, w))
+      : undefined;
+  const chartWorlds = remainingWorld
+    ? [remainingWorld, ...worlds.filter((w) => w !== remainingWorld)]
+    : worlds;
   const world: World | null =
     state.place === 'hub' || state.place === 'ending' ? null : state.place;
   const lit = world !== null && hasBeacon(state, world);
@@ -565,13 +584,27 @@ function ExpeditionScene({
       </header>
       {state.place === 'hub' && (
         <>
-          <div className="exp-star-map" lang={uiLocale}>
-            {worlds.map((w) => (
+          <GullInvitation
+            uiLocale={uiLocale}
+            disabled={disabled}
+            onPlay={onPlayGulls}
+          />
+          <div
+            className="exp-star-map"
+            lang={uiLocale}
+            data-remaining-world={remainingWorld}
+          >
+            {chartWorlds.map((w) => (
               <PlanetCard
                 key={w}
                 world={w}
                 state={state}
                 ui={ui}
+                continueLabel={
+                  w === remainingWorld
+                    ? gullInvitationCopy(uiLocale).continueHere
+                    : undefined
+                }
                 disabled={disabled}
                 onClick={() => act({ type: 'visit', world: w })}
               />

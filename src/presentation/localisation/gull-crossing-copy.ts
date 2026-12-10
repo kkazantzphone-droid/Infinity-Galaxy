@@ -20,6 +20,10 @@ const en = {
   pilot: 'Steer one square',
   keyboard: 'Choose a direction or use the arrow keys.',
   dock: 'Dock at the island',
+  map: 'Map',
+  home: 'Back to the four-world map',
+  welcome: 'Mara’s sister lights a second lantern to welcome you ashore.',
+  follow: (direction: string) => `Follow the gull: ${direction}.`,
   clues: [
     'Find the buoy with one gull in row 2, column 1.',
     'Now pass the buoy with two gulls in row 2, column 2.',
@@ -60,6 +64,11 @@ const el: typeof en = {
   pilot: 'Προχώρησε ένα τετράγωνο',
   keyboard: 'Διάλεξε κατεύθυνση ή χρησιμοποίησε τα βελάκια.',
   dock: 'Δέσε στο νησί',
+  map: 'Χάρτης',
+  home: 'Πίσω στον χάρτη των τεσσάρων κόσμων',
+  welcome:
+    'Η αδερφή της Μάρας ανάβει ένα δεύτερο φαναράκι και σε καλωσορίζει στο νησί.',
+  follow: (direction) => `Ακολούθησε τον γλάρο: ${direction}.`,
   clues: [
     'Βρες τη σημαδούρα με τον έναν γλάρο στη σειρά 2, στήλη 1.',
     'Τώρα πέρασε από τη σημαδούρα με τους δύο γλάρους στη σειρά 2, στήλη 2.',
@@ -101,6 +110,11 @@ const de: typeof en = {
   pilot: 'Ein Feld fahren',
   keyboard: 'Wähle eine Richtung oder benutze die Pfeiltasten.',
   dock: 'An der Insel anlegen',
+  map: 'Karte',
+  home: 'Zurück zur Karte der vier Welten',
+  welcome:
+    'Maras Schwester zündet eine zweite Laterne an und winkt dir vom Steg.',
+  follow: (direction) => `Folge der Möwe nach ${direction}.`,
   clues: [
     'Finde die Boje mit einer Möwe in Zeile 2, Spalte 1.',
     'Fahre jetzt zur Boje mit zwei Möwen in Zeile 2, Spalte 2.',

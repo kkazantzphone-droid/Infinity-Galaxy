@@ -4,6 +4,8 @@ Pilot a scout from Star Harbour, rescue a stranded ferry and explore four puzzle
 
 ## Play
 
+On the Windows start screen or the four-world map in either edition, tap the gull on the boat (**Παίξε με τους γλάρους** / **Play with the gulls**). Follow the pictured cue to sail. The map button takes you back, and your story stays where you left it.
+
 | Edition     | Open                                                                                                                                                                                                       | Continue a flight                                                                                                                                                                                   |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Browser     | Open `Infinity-Galaxy.html` directly in a modern desktop browser. It contains the game, artwork and notices in one file and works offline.                                                                 | **Save game** creates a playable HTML copy. Open it later, import a saved flight or enter its code.                                                                                                 |
@@ -36,12 +38,12 @@ The script packages the x64 host, its embedded game, Microsoft WebView2 redistri
 With Google Chrome installed and the portable game built, run:
 
 ```sh
-node --test tests/e2e/portable-flight.mjs tests/e2e/galaxy-atlas.mjs tests/e2e/desktop-flight-import.mjs
+node --test tests/e2e/portable-flight.mjs tests/e2e/galaxy-atlas.mjs tests/e2e/desktop-flight-import.mjs tests/e2e/portable-gulls-trip.mjs
 ```
 
 These tests use synthetic flights to exercise portable saves, Tideglass and the island crossing, the three-language atlas and the Windows interface's import flow in Chrome.
 
-To check the Windows host, extract the ZIP, close any running copy of Infinity Galaxy, and run `node tests/e2e/native-gulls.mjs "<path to extracted InfinityGalaxy.exe>"`. The check uses a fresh test profile and relaunches the game at the first buoy and again at the island landing.
+To check the Windows host, extract the ZIP, close any running copy of Infinity Galaxy, and run `node tests/e2e/native-gulls.mjs "<path to extracted InfinityGalaxy.exe>"`. It uses a fresh test profile to check the compass voyage's saved positions and that a side trip preserves an unfinished story.
 
 ## Source and notices
 

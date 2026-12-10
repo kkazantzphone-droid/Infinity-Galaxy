@@ -140,6 +140,9 @@ body:has(.desktop-game) {
 .desktop-hangar {
   padding: clamp(1.1rem, 3vw, 2.2rem) 0.2rem;
 }
+.desktop-gulls-invitation {
+  margin-block-start: 1rem;
+}
 .desktop-hangar h2 {
   margin: 0;
   font-size: clamp(1.4rem, 2.7vw, 2rem);
@@ -279,6 +282,11 @@ body:has(.desktop-game) {
 }
 .desktop-pause {
   margin-inline-start: auto;
+}
+.desktop-play:has([data-gulls-side-trip])
+  .desktop-slot-status[data-desktop-save-state='saved']
+  > :not(.desktop-pause) {
+  display: none;
 }
 .desktop-pause-dialog {
   max-width: min(34rem, calc(100% - 1.5rem));

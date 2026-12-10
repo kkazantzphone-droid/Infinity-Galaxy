@@ -47,6 +47,7 @@ import { RescueVoyage } from './RescueVoyage';
 import { ExpeditionWorlds } from './ExpeditionWorlds';
 import { TideglassLighthouse } from './TideglassLighthouse';
 import { GullCrossing } from './GullCrossing';
+import { GullSideTrip } from './GullSideTrip';
 import harbourArt from './art/lantern-harbour.webp';
 import shipArt from './art/scout-ship.webp';
 import './infinity-galaxy.css';
@@ -137,6 +138,7 @@ export function InfinityGalaxy({
   const tideglass = lighthouse?.tideglass;
   const gulls = chapter?.kind === 'gulls' ? chapter.gulls : null;
   const [chapterRestore, setChapterRestore] = useState(0);
+  const [onSideTrip, setOnSideTrip] = useState(false);
   const [flight, setFlight] = useState<{
     location: Landmark;
     facing: 'left' | 'right' | null;
@@ -315,6 +317,27 @@ export function InfinityGalaxy({
 
   const count =
     location === 'dock' ? stock.dockLights : stock.observatoryLanterns;
+  if (onSideTrip)
+    return (
+      <div
+        className="infinity-galaxy"
+        data-motion={motionOn ? 'on' : 'off'}
+        inert={disabled}
+      >
+        <GullSideTrip
+          uiLocale={uiLocale}
+          instructionLocale={instructionLocale}
+          onHome={() => {
+            setOnSideTrip(false);
+            requestAnimationFrame(() =>
+              sectionRef.current
+                ?.querySelector<HTMLElement>('[data-gulls-play]')
+                ?.focus(),
+            );
+          }}
+        />
+      </div>
+    );
   return (
     <section
       ref={sectionRef}
@@ -452,6 +475,9 @@ export function InfinityGalaxy({
           disabled={disabled}
           motionOn={motionOn}
           lighthouseHome={Boolean(lighthouse?.atGate)}
+          onPlayGulls={() => {
+            if (!disabled) setOnSideTrip(true);
+          }}
           onFollowSignal={() => {
             if (disabled || expedition.place !== 'ending') return;
             setChapter({
