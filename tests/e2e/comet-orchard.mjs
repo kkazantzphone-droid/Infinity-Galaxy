@@ -53,7 +53,7 @@ test('Comet Orchard plays and rewinds offline in all three languages and preserv
           );
           return paint.getAttribute('src');
         };
-        const checkpoint = await page.locator('[data-flight-code]').innerText();
+        const checkpoint = await page.locator('[data-flight-code]').textContent();
         await click(enter);
         assert.ok(
           await page
@@ -90,7 +90,7 @@ test('Comet Orchard plays and rewinds offline in all three languages and preserv
         await click(page.locator('[data-orchard-stage] [data-night-home]'));
         assert.ok(await enter.isVisible());
         assert.equal(
-          await page.locator('[data-flight-code]').innerText(),
+          await page.locator('[data-flight-code]').textContent(),
           checkpoint,
         );
         await click(enter);
@@ -98,7 +98,7 @@ test('Comet Orchard plays and rewinds offline in all three languages and preserv
         await page.keyboard.press('Escape');
         await page.locator('dialog[open]').waitFor({ state: 'hidden' });
         assert.equal(
-          await page.locator('[data-flight-code]').innerText(),
+          await page.locator('[data-flight-code]').textContent(),
           checkpoint,
         );
         assert.deepEqual(errors, []);
