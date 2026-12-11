@@ -319,7 +319,17 @@ import { LeapfrogPicnic } from './leapfrog-picnic/LeapfrogPicnic';
 import { leapCopy } from './leapfrog-picnic/copy';
 import leapCopyInvitation from './leapfrog-picnic/invitation.webp';
 
+import { BottleDivers } from './bottle-divers/BottleDivers';
+import { diversCopy } from './bottle-divers/copy';
+import diversCopyInvitation from './bottle-divers/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'bottle-divers',
+    Board: BottleDivers,
+    copy: diversCopy,
+    image: diversCopyInvitation,
+  },
   {
     id: 'leapfrog-picnic',
     Board: LeapfrogPicnic,

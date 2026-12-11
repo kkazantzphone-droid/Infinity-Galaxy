@@ -109,6 +109,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Momo the squirrel rolling a printed strip on a wooden dowel            | Pick a strip and turn the crank. Roll it back to see the paper again. Seal your bead when you like its shape, then look closely at both beads on Momo’s parade cord.                          |
 | Lotte the vole reaching for a flowering vine at her window             | Slide the sun and let a leaf grow. Take back a leaf to find a way around the shelf. When the tip finds its hoop, pick a flower and put both plants in your cottage window.                    |
 | Gus the flower-crowned frog jumping over a friend on a lily pad        | Hop over one friend onto the empty pad beyond. The friend underneath swims to the picnic. Take back a hop to try a different path, then watch the frogs from both ponds in your picture book. |
+| Kalle holding a clear bottle with a little toy diver                   | Squeeze the bottle to send its diver down. Pick up the shell when the hook meets it. Ease your grip to bring it back, then watch both dives again at the cabinet.                             |
 
 ## Night Watch stories
 
