@@ -1,0 +1,402 @@
+{
+  "sourceRevision": "365083bc8b5ad5d839ce96fac34f041b4b3efabf",
+  "executableSHA256": "e05707b558f4f2d67c56804ff4150e651e42584af071b543428cb86e2859b6bf",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "title": "Dellas Taugarten",
+      "states": [
+        {
+          "label": "initial",
+          "values": [
+            5,
+            0,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            5,
+            0,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "direct-reservoir-rejected",
+          "values": [
+            5,
+            0,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            5,
+            0,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "three-in-jug",
+          "values": [
+            2,
+            3,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            2.0262632978723403,
+            2.9720982142857144,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "three-rejected-for-one",
+          "values": [
+            2,
+            3,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            1.9996675531914891,
+            3,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "one-and-two",
+          "values": [
+            2,
+            1,
+            2
+          ],
+          "mask": 0,
+          "fills": [
+            1.9996675531914891,
+            1.0178571428571428,
+            1.9807692307692308
+          ],
+          "flowers": []
+        },
+        {
+          "label": "left-flower",
+          "values": [
+            2,
+            0,
+            2
+          ],
+          "mask": 1,
+          "fills": [
+            1.9996675531914891,
+            0.0390625,
+            2
+          ],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "left-and-right",
+          "values": [
+            2,
+            0,
+            0
+          ],
+          "mask": 5,
+          "fills": [
+            1.9996675531914891,
+            0,
+            0.016826923076923076
+          ],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            },
+            {
+              "bed": 2,
+              "crop": "inset(0px 0px 0px 81%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "last-two-in-jug",
+          "values": [
+            0,
+            2,
+            0
+          ],
+          "mask": 5,
+          "fills": [
+            0.016622340425531915,
+            1.9810267857142856,
+            0
+          ],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            },
+            {
+              "bed": 2,
+              "crop": "inset(0px 0px 0px 81%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "all-flowers",
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "mask": 7,
+          "fills": [],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            },
+            {
+              "bed": 1,
+              "crop": "inset(0px 19% 0px 68%)",
+              "drawn": true
+            },
+            {
+              "bed": 2,
+              "crop": "inset(0px 0px 0px 81%)",
+              "drawn": true
+            }
+          ]
+        }
+      ],
+      "afterReplay": {
+        "active": true,
+        "visible": true
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "title": "Ο δροσερός κήπος της Ντέλας",
+      "states": [
+        {
+          "label": "initial",
+          "values": [
+            5,
+            0,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            5,
+            0,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "direct-reservoir-rejected",
+          "values": [
+            5,
+            0,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            5,
+            0,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "three-in-jug",
+          "values": [
+            2,
+            3,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            1.9996675531914891,
+            3,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "three-rejected-for-one",
+          "values": [
+            2,
+            3,
+            0
+          ],
+          "mask": 0,
+          "fills": [
+            1.9996675531914891,
+            3,
+            0
+          ],
+          "flowers": []
+        },
+        {
+          "label": "one-and-two",
+          "values": [
+            2,
+            1,
+            2
+          ],
+          "mask": 0,
+          "fills": [
+            1.9996675531914891,
+            1,
+            2
+          ],
+          "flowers": []
+        },
+        {
+          "label": "middle-flower",
+          "values": [
+            2,
+            1,
+            0
+          ],
+          "mask": 2,
+          "fills": [
+            1.9996675531914891,
+            1,
+            0
+          ],
+          "flowers": [
+            {
+              "bed": 1,
+              "crop": "inset(0px 19% 0px 68%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "first-flower-kept-after-miss",
+          "values": [
+            2,
+            1,
+            0
+          ],
+          "mask": 2,
+          "fills": [
+            1.9996675531914891,
+            1,
+            0
+          ],
+          "flowers": [
+            {
+              "bed": 1,
+              "crop": "inset(0px 19% 0px 68%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "left-and-middle",
+          "values": [
+            2,
+            0,
+            0
+          ],
+          "mask": 3,
+          "fills": [
+            1.9996675531914891,
+            0,
+            0
+          ],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            },
+            {
+              "bed": 1,
+              "crop": "inset(0px 19% 0px 68%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "last-two-in-jug",
+          "values": [
+            0,
+            2,
+            0
+          ],
+          "mask": 3,
+          "fills": [
+            0,
+            2,
+            0
+          ],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            },
+            {
+              "bed": 1,
+              "crop": "inset(0px 19% 0px 68%)",
+              "drawn": true
+            }
+          ]
+        },
+        {
+          "label": "all-flowers",
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "mask": 7,
+          "fills": [],
+          "flowers": [
+            {
+              "bed": 0,
+              "crop": "inset(0px 32% 0px 54%)",
+              "drawn": true
+            },
+            {
+              "bed": 1,
+              "crop": "inset(0px 19% 0px 68%)",
+              "drawn": true
+            },
+            {
+              "bed": 2,
+              "crop": "inset(0px 0px 0px 81%)",
+              "drawn": true
+            }
+          ]
+        }
+      ],
+      "afterReplay": {
+        "active": true,
+        "visible": false
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

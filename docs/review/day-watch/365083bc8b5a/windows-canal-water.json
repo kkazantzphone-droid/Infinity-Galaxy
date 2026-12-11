@@ -1,0 +1,330 @@
+{
+  "sourceRevision": "365083bc8b5ad5d839ce96fac34f041b4b3efabf",
+  "executableSHA256": "e05707b558f4f2d67c56804ff4150e651e42584af071b543428cb86e2859b6bf",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "germanSail": {
+        "label": "Fahren",
+        "viewport": 320,
+        "lines": [
+          {
+            "x": 134.21875,
+            "y": 538.375,
+            "w": 36.53125,
+            "h": 15
+          }
+        ],
+        "inside": true
+      },
+      "title": "Igels schwimmende Buchhandlung",
+      "states": [
+        {
+          "label": "initial",
+          "boat": [
+            75.00000000000001,
+            148
+          ],
+          "water": 124,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "gate-kept-boat",
+          "boat": [
+            75.00000000000001,
+            148
+          ],
+          "water": 124,
+          "leaves": {
+            "low": -5.684341886080802e-14,
+            "high": -5.684341886080802e-14
+          },
+          "book": false
+        },
+        {
+          "label": "unequal-water-kept-gate",
+          "boat": [
+            75.00000000000001,
+            148
+          ],
+          "water": 124,
+          "leaves": {
+            "low": -5.684341886080802e-14,
+            "high": -5.684341886080802e-14
+          },
+          "book": false
+        },
+        {
+          "label": "matched-low",
+          "boat": [
+            75.00000000000001,
+            148
+          ],
+          "water": 150.50344848632812,
+          "leaves": {
+            "low": 5.684341886080802e-14,
+            "high": 5.684341886080802e-14
+          },
+          "book": false
+        },
+        {
+          "label": "low-gate-lifted",
+          "boat": [
+            75.00000000000001,
+            148
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 27.178541183471737,
+            "high": 5.684341886080802e-14
+          },
+          "book": false
+        },
+        {
+          "label": "boat-at-low-water",
+          "boat": [
+            254.74160766601562,
+            148
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 108,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "open-gate-held-water",
+          "boat": [
+            255,
+            148
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 107.99999999999989,
+            "high": -5.684341886080802e-14
+          },
+          "book": false
+        },
+        {
+          "label": "middle-water",
+          "boat": [
+            255,
+            121.50247192382824
+          ],
+          "water": 124.50247192382812,
+          "leaves": {
+            "low": 0.15318991243839264,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "high-water",
+          "boat": [
+            255,
+            94.04258728027344
+          ],
+          "water": 97.51811981201172,
+          "leaves": {
+            "low": 5.684341886080802e-14,
+            "high": 5.684341886080802e-14
+          },
+          "book": false
+        },
+        {
+          "label": "high-gate-lifted",
+          "boat": [
+            255,
+            94
+          ],
+          "water": 97,
+          "leaves": {
+            "low": 5.684341886080802e-14,
+            "high": 27.310556411743164
+          },
+          "book": false
+        },
+        {
+          "label": "village-book",
+          "boat": [
+            438.7241516113281,
+            93.99999999999989
+          ],
+          "water": 97,
+          "leaves": {
+            "low": -1.1368683772161603e-13,
+            "high": 107.99999999999989
+          },
+          "book": true
+        }
+      ],
+      "afterReplay": {
+        "active": true,
+        "visible": true
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "title": "Το πλωτό βιβλιοπωλείο του Σκαντζόχοιρου",
+      "states": [
+        {
+          "label": "initial",
+          "boat": [
+            74.99999999999999,
+            147.99999999999994
+          ],
+          "water": 124,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "gate-kept-boat",
+          "boat": [
+            74.99999999999999,
+            147.99999999999994
+          ],
+          "water": 124,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "unequal-water-kept-gate",
+          "boat": [
+            74.99999999999999,
+            147.99999999999994
+          ],
+          "water": 124,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "matched-low",
+          "boat": [
+            74.99999999999999,
+            147.99999999999994
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "low-gate-lifted",
+          "boat": [
+            74.99999999999999,
+            147.99999999999994
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 108.00000000000006,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "boat-at-low-water",
+          "boat": [
+            254.99999999999997,
+            147.99999999999994
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 108.00000000000006,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "open-gate-held-water",
+          "boat": [
+            254.99999999999997,
+            147.99999999999994
+          ],
+          "water": 151,
+          "leaves": {
+            "low": 108.00000000000006,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "middle-water",
+          "boat": [
+            254.99999999999997,
+            121.00000000000006
+          ],
+          "water": 124,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "high-water",
+          "boat": [
+            254.99999999999997,
+            94.00000000000006
+          ],
+          "water": 97,
+          "leaves": {
+            "low": 0,
+            "high": 0
+          },
+          "book": false
+        },
+        {
+          "label": "high-gate-lifted",
+          "boat": [
+            254.99999999999997,
+            94.00000000000006
+          ],
+          "water": 97,
+          "leaves": {
+            "low": 0,
+            "high": 108.00000000000006
+          },
+          "book": false
+        },
+        {
+          "label": "village-book",
+          "boat": [
+            439,
+            94.00000000000011
+          ],
+          "water": 97,
+          "leaves": {
+            "low": 0,
+            "high": 108.00000000000011
+          },
+          "book": true
+        }
+      ],
+      "afterReplay": {
+        "active": true,
+        "visible": false
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

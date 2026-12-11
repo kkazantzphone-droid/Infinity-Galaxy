@@ -1,0 +1,16 @@
+{
+  "revision": "365083bc8b5ad5d839ce96fac34f041b4b3efabf",
+  "htmlSha256": "54b908b0541492ea138f75926479bc4107bc7a553868beda72c8f4e42864a05c",
+  "zipSha256": "8ca15c9d26449d56f798c6fa34ceae7ca95e23fd533885fe2b0e91e3d102e69e",
+  "executableSha256": "e05707b558f4f2d67c56804ff4150e651e42584af071b543428cb86e2859b6bf",
+  "stories": [
+    "ribbon-loom",
+    "wind-post",
+    "lantern-cavern",
+    "flipbook-cinema",
+    "snowplough",
+    "picnic-railway",
+    "canal-bookshop",
+    "dew-garden"
+  ]
+}

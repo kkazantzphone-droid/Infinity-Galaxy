@@ -1,0 +1,134 @@
+{
+  "revision": "365083bc8b5ad5d839ce96fac34f041b4b3efabf",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 24,
+      "fullyVisibleAtOpening": [
+        "dew-garden",
+        "canal-bookshop",
+        "picnic-railway",
+        "snowplough",
+        "flipbook-cinema"
+      ],
+      "firstCard": "dew-garden",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 24,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "dew-garden",
+      "firstCardTopRelativeToViewportPx": -1583,
+      "scrollUpPxToSeeFirstCard": 1583
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 24,
+      "fullyVisibleAtOpening": [
+        "dew-garden",
+        "canal-bookshop",
+        "picnic-railway",
+        "snowplough",
+        "flipbook-cinema",
+        "lantern-cavern"
+      ],
+      "firstCard": "dew-garden",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 24,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "dew-garden",
+      "firstCardTopRelativeToViewportPx": -1553,
+      "scrollUpPxToSeeFirstCard": 1553
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 24,
+      "fullyVisibleAtOpening": [
+        "dew-garden",
+        "canal-bookshop",
+        "picnic-railway",
+        "snowplough",
+        "flipbook-cinema",
+        "lantern-cavern",
+        "wind-post",
+        "ribbon-loom",
+        "pottery-wheel",
+        "paper-fox",
+        "pinecone-alley",
+        "sail-loft",
+        "harbour-chimes",
+        "beaver-ferry",
+        "picnic-baskets",
+        "fossil-beach",
+        "woodland-camera",
+        "rainwheel"
+      ],
+      "firstCard": "dew-garden",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 24,
+      "fullyVisibleAtOpening": [
+        "woodland-camera",
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "dew-garden",
+      "firstCardTopRelativeToViewportPx": -517,
+      "scrollUpPxToSeeFirstCard": 518
+    }
+  ]
+}
