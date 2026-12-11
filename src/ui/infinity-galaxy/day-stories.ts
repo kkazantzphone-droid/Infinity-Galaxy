@@ -195,7 +195,17 @@ import { PatchworkQuilt } from './patchwork-quilt/PatchworkQuilt';
 import { quiltCopy } from './patchwork-quilt/copy';
 import quiltCopyInvitation from './patchwork-quilt/workshop.webp';
 
+import { GlowingPostcards } from './glowing-postcards/GlowingPostcards';
+import { postcardCopy } from './glowing-postcards/copy';
+import postcardCopyInvitation from './glowing-postcards/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'glowing-postcards',
+    Board: GlowingPostcards,
+    copy: postcardCopy,
+    image: postcardCopyInvitation,
+  },
   {
     id: 'patchwork-quilt',
     Board: PatchworkQuilt,

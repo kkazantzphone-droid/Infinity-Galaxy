@@ -78,6 +78,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Mira the mole with a bicycle tube and a water basin        | Pump the tube and turn it through the water. Chalk the bubbles, dry the rubber and press on a patch. Test the whole tube, then ride to the picnic on the wheels you mended.           |
 | Pippa and a pony with a two-wheeled orchard wagon          | Lead the pony around the gates and give the wagon room to turn. Collect both crates and watch your wheel tracks lead all the way to the picnic.                                       |
 | Ivy with a basket of colourful patchwork cloth             | Turn the cloth pieces and lay them on each little quilt. Lift a piece to try a different fit. Tuck both cradles in with the patterns you stitched.                                    |
+| Kiko the red panda holding a glowing paper window          | Lay copper ribbon between the shiny dots. Turn the lamp and press the folded corner to light the window. Try both finished cards in the shop.                                         |
 
 ## Night Watch stories
 
