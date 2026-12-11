@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { fossilBeach } from './fossil-beach.mjs';
 import { kites } from './kite-meadow.mjs';
 import { rainwheel } from './rainwheel.mjs';
 import { theatre } from './theatre.mjs';
@@ -16,6 +17,7 @@ const choir = (page, round, matched) =>
   );
 
 export const boards = {
+  'fossil-beach': fossilBeach,
   'woodland-camera': woodlandCamera,
   rainwheel,
   'kite-meadow': kites,
