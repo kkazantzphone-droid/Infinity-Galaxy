@@ -1,0 +1,222 @@
+.wax-story {
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4d6;
+}
+.wax-story header,
+.wax-controls > div {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+.wax-story header {
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+.wax-story h2 {
+  margin: 0;
+  text-align: start;
+  color: #ffe0a2;
+  font:
+    700 clamp(1.2rem, 4vw, 2rem)/1.1 Georgia,
+    serif;
+}
+.wax-scene {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 69vh);
+  aspect-ratio: 250/149;
+  margin: auto;
+  border: 1px solid #d5bd98;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+.wax-working,
+.wax-quay .wax-flag {
+  position: absolute;
+  isolation: isolate;
+  aspect-ratio: 144/80;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.wax-working {
+  left: 8%;
+  top: 12%;
+  width: 84%;
+  cursor: crosshair;
+}
+.wax-working:focus-visible {
+  outline: 2px solid #86592b;
+  outline-offset: 3px;
+  border-radius: 0.7rem;
+}
+.wax-paper-img,
+.wax-paint,
+.wax-working svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.wax-paper-img {
+  object-fit: fill;
+  filter: drop-shadow(0 1px 1.5px #71552a65);
+}
+.wax-paint {
+  mix-blend-mode: multiply;
+}
+.wax-quay {
+  background-size: 100% 100%;
+}
+.wax-controls {
+  display: grid;
+  align-content: center;
+  min-height: 96px;
+}
+.wax-controls > div {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.1rem 0;
+}
+.wax-story button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.18rem 0.3rem;
+  background: #3c554b;
+  border: 1.75px solid #dfcf9e;
+  color: #fff5da;
+  border-radius: 0.55rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.wax-controls button img,
+.wax-controls button svg,
+.wax-story header svg {
+  width: 27px;
+  height: 27px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.wax-controls button img {
+  width: 34px;
+}
+.wax-controls button:has(img) > svg {
+  width: 20px;
+}
+.wax-pan {
+  display: block;
+  width: 30px;
+  height: 25px;
+  border: 3px solid #ead3aa;
+  border-radius: 48%;
+  box-shadow: inset 1px 2px 3px #33444e70;
+  position: relative;
+}
+.wax-pan::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 4px;
+  width: 9px;
+  height: 3px;
+  background: #fff2b7aa;
+  border-radius: 50%;
+  transform: rotate(-18deg);
+}
+.wax-pan-blue {
+  border-radius: 33% 48% 40% 42%;
+}
+.wax-pan-teal {
+  border-radius: 30% 56% 30% 56%;
+}
+.wax-story button[aria-pressed='true'],
+.wax-story [data-wax-cue='true'] {
+  box-shadow: inset 0 -3px #ffd17a;
+  border-color: #ffe58a;
+}
+.wax-story button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 2px;
+}
+.wax-quay .wax-flag {
+  --grip-x: 44%;
+  --grip-y: 4%;
+  --lift: -4%;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  width: 46%;
+  top: 13.6%;
+  transform-origin: var(--grip-x) var(--grip-y);
+  align-items: initial;
+  min-height: 0;
+  cursor: zoom-in;
+}
+.wax-pin {
+  position: absolute;
+  width: clamp(4px, 0.65vw, 7px);
+  height: clamp(12px, 1.8vw, 21px);
+  top: var(--grip-y);
+  left: var(--grip-x);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  border-radius: 2px;
+  border: 1px solid #6f512c;
+  background: linear-gradient(
+    to bottom,
+    #e1bb79 40%,
+    #76634f 41% 52%,
+    #d2a460 53%
+  );
+  z-index: 2;
+}
+.wax-quay .wax-flag-0 {
+  left: 1%;
+  transform: translateY(var(--lift)) rotate(-4deg);
+}
+.wax-quay .wax-flag-1 {
+  left: 49.4%;
+  --grip-x: 66%;
+  --grip-y: 7%;
+  --lift: -7%;
+  transform: translateY(var(--lift)) rotate(5deg);
+}
+.wax-quay .wax-flag.wax-large {
+  width: 83%;
+  left: 8.5%;
+  top: 14.5%;
+  right: auto;
+  transform: translateY(var(--lift));
+}
+.wax-hint {
+  display: grid;
+  line-height: 1.25;
+  max-width: 48ch;
+  margin: 0.32rem auto;
+}
+.wax-hint p {
+  grid-area: 1/1;
+  align-self: start;
+  margin: 0;
+}
+.wax-hint [aria-hidden='true'] {
+  visibility: hidden;
+}
+@media (max-width: 380px) {
+  .wax-controls > div {
+    gap: 0.15rem;
+  }
+}
