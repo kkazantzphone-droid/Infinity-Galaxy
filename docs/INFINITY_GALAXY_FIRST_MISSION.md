@@ -93,6 +93,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Pipkin with long colourful toy balloons                    | Pinch the balloon into bubbles, bring the free ends to the join and turn to lock the ears or wings. Take both balloon puppets to the theatre and make them bow.                       |
 | Una the field mouse by a sundial and a picnic rug          | Move the sun and follow the peg’s shadow. Leave the rabbit’s and robin’s stones where their shadows fall, then run the day again to ring both picnic bells.                           |
 | Iris the harvest mouse holding an autumn leaf              | Slip a leaf under the paper and rub with a wax crayon. Lift a corner to see where the veins are hiding. Keep your maple and beech rubbings, then open either page of your field book. |
+| Bibi with a glass of water and two coloured paper ribbons  | Mark the paper above the waterline and dip its end. Watch each dye travel a different distance, then lift the strip. Hang both personal ribbons at the gate.                          |
 
 ## Night Watch stories
 

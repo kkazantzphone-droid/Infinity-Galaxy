@@ -255,7 +255,17 @@ import { LeafRubbings } from './leaf-rubbings/LeafRubbings';
 import { leafCopy } from './leaf-rubbings/copy';
 import leafCopyInvitation from './leaf-rubbings/invitation.webp';
 
+import { WalkingColours } from './walking-colours/WalkingColours';
+import { walkingCopy } from './walking-colours/copy';
+import walkingCopyInvitation from './walking-colours/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'walking-colours',
+    Board: WalkingColours,
+    copy: walkingCopy,
+    image: walkingCopyInvitation,
+  },
   {
     id: 'leaf-rubbings',
     Board: LeafRubbings,

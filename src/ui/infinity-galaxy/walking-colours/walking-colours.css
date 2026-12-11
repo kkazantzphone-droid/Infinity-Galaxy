@@ -1,0 +1,174 @@
+.walking-colours {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d8;
+  font-family: inherit;
+}
+.walking-colours header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.walking-colours header h2 {
+  margin: 0;
+  line-height: 1.04;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+.walking-colours [data-walk-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #48615d;
+  touch-action: pan-y;
+  user-select: none;
+}
+.walking-colours .walk-hit {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: none;
+}
+.walking-colours [data-walk-display] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.walking-colours .walk-note {
+  margin: 0.35rem 0;
+  min-height: 2.4em;
+  font-size: clamp(0.9rem, 2.5vw, 1.08rem);
+  line-height: 1.18;
+}
+.walking-colours .walk-tools {
+  display: grid;
+  grid-template-rows: repeat(4, 46px);
+  gap: 5px;
+  margin: 5px 0;
+}
+.walking-colours .walk-tools > div {
+  min-height: 0;
+  margin: 0;
+}
+.walking-colours .walk-pair,
+.walking-colours .walk-trio,
+.walking-colours .walk-single,
+.walking-colours .walk-blend {
+  display: grid;
+  gap: 6px;
+  margin: 5px 0;
+}
+.walking-colours .walk-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.walking-colours .walk-trio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.walking-colours .walk-single {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+.walking-colours .walk-blend {
+  grid-template-columns: 47px minmax(0, 1fr) 47px;
+  align-items: center;
+}
+.walking-colours .walk-blend label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.86rem;
+}
+.walking-colours .walk-blend input {
+  min-width: 0;
+  width: 45%;
+  height: 44px;
+  accent-color: #edc980;
+}
+.walking-colours .walk-blend i {
+  background: var(--walk-pigment);
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  border: 1px solid #554f45;
+  border-radius: 50%;
+}
+.walking-colours .walk-pair button,
+.walking-colours .walk-trio button,
+.walking-colours .walk-single button,
+.walking-colours .walk-blend button,
+.walking-colours header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 5px;
+  border: 1px solid #b0bc8d;
+  border-radius: 9px;
+  color: #292e24;
+  background: #e6dcb3;
+  padding: 4px 7px;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  cursor: pointer;
+}
+.walking-colours .walk-single button {
+  min-width: 64%;
+}
+.walking-colours .walk-trio button.lit,
+.walking-colours .walk-single button.lit,
+.walking-colours .walk-pair button[aria-pressed='true'] {
+  background: #ffdf89;
+  box-shadow: inset 0 0 0 2px #a37e44;
+}
+.walking-colours button:disabled {
+  opacity: 0.62;
+  cursor: default;
+}
+.walking-colours button svg {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+.walking-colours :focus-visible {
+  outline: 3px solid #ffe9aa;
+  outline-offset: 2px;
+}
+@media (max-width: 540px) {
+  .walking-colours .walk-tools {
+    grid-template-rows: repeat(4, 56px);
+  }
+  .walking-colours .walk-note {
+    min-height: 3.54em;
+  }
+  .walking-colours .walk-trio button,
+  .walking-colours .walk-pair button,
+  .walking-colours .walk-single button {
+    padding: 3px;
+    font-size: 0.84rem;
+    gap: 3px;
+  }
+  .walking-colours .walk-trio button {
+    flex-direction: column;
+  }
+  .walking-colours button svg {
+    width: 23px;
+    height: 23px;
+  }
+  .walking-colours .walk-blend label {
+    flex-direction: column;
+    gap: 0;
+  }
+  .walking-colours .walk-blend input {
+    height: 24px;
+    width: 90%;
+  }
+}
