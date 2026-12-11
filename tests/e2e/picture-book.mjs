@@ -251,6 +251,49 @@ test('picture book opens from the new Windows title without creating a ship', as
   );
   await exitBook(page, opener);
   assert.deepEqual(await slots(), before);
+  for (const locale of ['el-GR', 'de-DE']) {
+    const zoom = await browser.newContext({
+      offline: true,
+      hasTouch: true,
+      viewport: { width: 160, height: 340 },
+      deviceScaleFactor: 2,
+    });
+    try {
+      const title = await zoom.newPage();
+      await title.goto(pathToFileURL(desktop).href);
+      await title.locator('[data-desktop-locale]').selectOption(locale);
+      await title.reload();
+      const gulls = title.locator('[data-gulls-play]:visible');
+      const point = await gulls.evaluate(async (button) => {
+        await button.querySelector('img').decode();
+        const r = button.getBoundingClientRect();
+        const x = r.x + r.width / 2,
+          y = r.y + r.height / 2;
+        return {
+          x,
+          y,
+          visible:
+            r.top >= 0 &&
+            r.bottom <= innerHeight &&
+            button.contains(document.elementFromPoint(x, y)),
+          scroll: scrollY,
+        };
+      });
+      assert.equal(point.scroll, 0);
+      assert.equal(point.visible, true);
+      await title.touchscreen.tap(point.x, point.y);
+      await title.locator('[data-gulls-home]').tap();
+      await focused(gulls);
+      assert.equal(
+        await title
+          .locator('[data-desktop-slot][data-slot-kind="empty"]')
+          .count(),
+        3,
+      );
+    } finally {
+      await zoom.close();
+    }
+  }
 });
 
 for (const { locale, width, height, input, label } of profiles) {
