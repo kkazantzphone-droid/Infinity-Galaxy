@@ -1,3 +1,6 @@
+import { WindPost } from './wind-post/WindPost';
+import { windCopy } from './wind-post/copy';
+import windArt from './wind-post/invitation.webp';
 import { PotteryWheel } from './pottery-wheel/PotteryWheel';
 import { potteryCopy } from './pottery-wheel/copy';
 import potteryArt from './pottery-wheel/invitation.webp';
@@ -59,6 +62,7 @@ export function NightStories({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
+    | 'wind-post'
     | 'cloudwhale-post'
     | 'comet-orchard'
     | 'firefly-choir'
@@ -95,6 +99,12 @@ export function NightStories({
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
   const stories = [
+    {
+      id: 'wind-post',
+      title: windCopy(locale).title,
+      invitation: windCopy(locale).title,
+      image: windArt,
+    },
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -219,6 +229,7 @@ export function NightStories({
           close();
         }}
       >
+        {active === 'wind-post' && <WindPost locale={locale} onHome={close} />}
         {active === 'cloudwhale-post' && (
           <CloudwhalePostOffice locale={locale} onHome={close} />
         )}
