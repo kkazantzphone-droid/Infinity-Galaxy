@@ -1,0 +1,88 @@
+.acorn-run {
+  width: min(45rem, 100%);
+  box-sizing: border-box;
+  margin: auto;
+  padding: clamp(0.5rem, 2vw, 1rem);
+  color: #fff3dc;
+  background: #384a3a;
+  border: 1px solid #d2b37d;
+  border-radius: 1rem;
+}
+.acorn-run header,
+.acorn-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.acorn-run header {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.acorn-run h2 {
+  margin: 0;
+  font-size: clamp(1.05rem, 3.8vw, 1.8rem);
+  line-height: 1.15;
+}
+.acorn-art {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.65rem;
+  background: #b58653;
+}
+.acorn-art img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+}
+.acorn-art > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.acorn-art [data-acorn-table] {
+  touch-action: none;
+  cursor: grab;
+}
+.acorn-art [data-acorn-table]:active {
+  cursor: grabbing;
+}
+.acorn-caption {
+  display: grid;
+}
+.acorn-caption > p {
+  grid-area: 1/1;
+  margin: 0.55rem 0;
+  line-height: 1.35;
+}
+.acorn-caption > [aria-hidden] {
+  visibility: hidden;
+}
+.acorn-buttons {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.acorn-run button {
+  min-width: 45px;
+  min-height: 45px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem;
+  color: #fff4d8;
+  background: #486043;
+  border: 2px solid #d5c092;
+  border-radius: 0.65rem;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.acorn-run [data-acorn-action='next'] {
+  color: #393d2d;
+  background: #ffe4a0;
+}
+.acorn-run button:focus-visible {
+  outline: 3px solid #fff3a7;
+  outline-offset: 2px;
+}
