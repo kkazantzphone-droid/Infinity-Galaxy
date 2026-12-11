@@ -93,6 +93,7 @@ test('Flipbook Cinema is playable from the harbour and the saved map', async (t)
   const titles = new Set();
   for (const [locale, input] of [
     ['el-GR', 'touch'],
+    ['de-DE', 'touch'],
     ['de-DE', 'keyboard'],
     ['en-GB', 'mouse'],
   ]) {

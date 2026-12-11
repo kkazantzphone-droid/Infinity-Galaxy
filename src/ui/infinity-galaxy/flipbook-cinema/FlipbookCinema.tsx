@@ -694,9 +694,17 @@ export function FlipbookCinema({
           </div>
         </div>
       )}
-      <p className="cinema-note" aria-live="polite">
-        {note}
-      </p>
+      <div className="cinema-note">
+        {editing &&
+          [...copy.directions, copy.wrong, copy.wrongLegs].map(
+            (instruction) => (
+              <span key={instruction} aria-hidden="true">
+                {instruction}
+              </span>
+            ),
+          )}
+        <p aria-live="polite">{note}</p>
+      </div>
       <div className="cinema-actions">
         {editing && (
           <Press
