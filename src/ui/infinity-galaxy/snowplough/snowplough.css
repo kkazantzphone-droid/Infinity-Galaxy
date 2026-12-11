@@ -1,0 +1,168 @@
+.snowplough {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(0.65rem, 2.4vw, 1.12rem);
+  color: #fff6e3;
+  background: linear-gradient(145deg, #425b61, #2d464b);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+}
+.snow-head,
+.snow-controls,
+.snow-blades {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.snow-head {
+  justify-content: space-between;
+  margin-block-end: 0.55rem;
+}
+.snow-head h2 {
+  min-width: 0;
+  margin: 0;
+  color: #ffe4a3;
+  font:
+    700 clamp(1.33rem, 3.8vw, 2.05rem)/1.07 Georgia,
+    serif;
+}
+.snow-head h2:focus {
+  outline: 0;
+}
+.snowplough button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #9db9b7;
+  border-radius: 0.65rem;
+  background: #3c5a5d;
+  color: #fff4db;
+  padding: 0.32rem 0.62rem;
+  font:
+    650 0.96rem/1.12 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.snowplough button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.snowplough button:focus-visible {
+  position: relative;
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 2;
+}
+.snow-home {
+  flex: none;
+  max-width: 42%;
+}
+.snowplough button svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+}
+.snow-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #bdc5b4;
+  border-radius: 0.76rem;
+  overflow: hidden;
+}
+.snow-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.snow-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.snowplough .snow-touch,
+.snowplough .snow-touch:focus-visible {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  padding: 0;
+  touch-action: none;
+  cursor: grab;
+}
+.snowplough .snow-touch:focus-visible {
+  outline-offset: -4px;
+}
+.snowplough .snow-touch:active {
+  cursor: grabbing;
+}
+.snow-note {
+  display: grid;
+  align-items: start;
+  margin: 0.47rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.05rem)/1.28 system-ui,
+    sans-serif;
+}
+.snow-note > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.snow-note > [aria-hidden] {
+  visibility: hidden;
+}
+.snow-controls {
+  flex-wrap: wrap;
+}
+.snow-blades {
+  gap: 0.24rem;
+  padding: 0.13rem;
+  border: 2px solid transparent;
+  border-radius: 0.78rem;
+}
+.snow-blades[data-snow-cue='true'] {
+  border-color: #f1ce7b;
+}
+.snow-blades button[aria-pressed='true'] {
+  border-color: #efdca8;
+  background: #526c64;
+  box-shadow: inset 0 0 0 1px #e6d3a6;
+}
+.snow-controls button[data-snow-cue='true'] {
+  color: #352f25;
+  background: #f0d195;
+  border-color: #ffe9b6;
+}
+.snow-controls button[data-snow-route] {
+  background: #d7e0cf;
+  color: #29474a;
+  border: 2px solid #91a8a2;
+}
+@media (max-width: 480px) {
+  .snow-head .snow-home {
+    max-width: none;
+    padding: 0.25rem;
+  }
+  .snow-home span,
+  .snow-blades span {
+    display: none;
+  }
+  .snow-controls,
+  .snow-blades {
+    gap: 0.23rem;
+  }
+  .snowplough .snow-blades button {
+    padding: 0.2rem;
+  }
+}

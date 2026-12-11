@@ -11,7 +11,17 @@ import { FlipbookCinema } from './flipbook-cinema/FlipbookCinema';
 import { cinemaCopy } from './flipbook-cinema/copy';
 import flipbookCinema from './flipbook-cinema/invitation.webp';
 
+import { Snowplough } from './snowplough/Snowplough';
+import { snowCopy } from './snowplough/copy';
+import snowCopyInvitation from './snowplough/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'snowplough',
+    Board: Snowplough,
+    copy: snowCopy,
+    image: snowCopyInvitation,
+  },
   {
     id: 'flipbook-cinema',
     Board: FlipbookCinema,
