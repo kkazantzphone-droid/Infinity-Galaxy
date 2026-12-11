@@ -1,0 +1,3 @@
+# Independent replay of Vera’s Birdwatching Perch
+
+Work downloaded the 80-story HTML and Windows ZIP from 4167816af03a842e16d5ad9ac1ab2d0a7d2bd193, extracted the EXE and matched all three SHA-256 values to the playable-files manifest for integration source 17f4c1e8d5fa28be25282dce542fdc6c97cf8064. On that exact HTML, the source revision’s parallax-perch.mjs passed all six ordinary routes. Both entrances reached both finished views in Greek by touch, German by keyboard and British English by mouse. The screenshot is from that replay. Local’s native windows-results.json records parallax-perch passing against the same executable SHA-256. Work checked Local’s records and the downloaded binary; Local performed native gameplay.

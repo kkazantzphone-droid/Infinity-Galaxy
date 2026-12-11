@@ -1,0 +1,16 @@
+▶ the two stage puppets take a bow offline from the title and saved map
+  ✔ harbour · el-GR · touch (3967.09514ms)
+  ✔ saved map · el-GR · touch (3996.743232ms)
+  ✔ harbour · de-DE · keyboard (1853.786778ms)
+  ✔ saved map · de-DE · keyboard (2037.233959ms)
+  ✔ harbour · en-GB · mouse (2647.560578ms)
+  ✔ saved map · en-GB · mouse (3052.076199ms)
+✔ the two stage puppets take a bow offline from the title and saved map (18348.803681ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18582.557602
