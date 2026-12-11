@@ -106,6 +106,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Ravi guiding a bright comet through a ribbon of sleeping stars         | Move the moon and send the comet past it. Try a different curve, or rewind your flight. Wake both star ribbons and watch your own trails dance again.                                 |
 | Vera the wren standing by the viewing bench in the woodland hide       | Slide sideways to look between the trees. Find the rabbit or fox and its little flag together, then set down the stool. Look through your two woodland windows again.                 |
 | Leni the jerboa holding two wooden treasures beside a stitched satchel | Slip a wooden treasure into each pocket. Pull the brass ring, backing up to free a caught fold. Open either pocket under the stars and find your treasure where you put it.           |
+| Momo the squirrel rolling a printed strip on a wooden dowel            | Pick a strip and turn the crank. Roll it back to see the paper again. Seal your bead when you like its shape, then look closely at both beads on Momo’s parade cord.                  |
 
 ## Night Watch stories
 

@@ -307,7 +307,17 @@ import { StarPockets } from './star-pockets/StarPockets';
 import { pocketsCopy } from './star-pockets/copy';
 import pocketsCopyInvitation from './star-pockets/invitation.webp';
 
+import { PaperBeads } from './paper-beads/PaperBeads';
+import { beadsCopy } from './paper-beads/copy';
+import beadsCopyInvitation from './paper-beads/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'paper-beads',
+    Board: PaperBeads,
+    copy: beadsCopy,
+    image: beadsCopyInvitation,
+  },
   {
     id: 'star-pockets',
     Board: StarPockets,
