@@ -66,6 +66,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Cleo the hermit crab beside two beach sieves            | Pick a handful of beach treasures. Shake the two meshes to catch shells above sea glass and let the sand through. Decorate both castle turrets with your finds.                       |
 | Effie the bat with three patterned wax bowls            | Lower the wick into a bowl, lift it and fan the coat. Dip to different depths to build stripes. Light both birthday windows with your candles.                                        |
 | Nix with a letter beside a blue star mailbox            | Pull a letter’s arrow and let go. Watch the moon bend its path, deliver post to the star and the flower, then open your album to replay both flights.                                 |
+| Moss in a canoe beside two ducklings                    | Paddle on either side to turn, or paddle on both sides to go straight. Visit both coves and bring the ducklings home along the wake you made.                                         |
 
 ## Night Watch stories
 

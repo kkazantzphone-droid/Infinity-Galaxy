@@ -147,7 +147,17 @@ import { MoonlightMail } from './moonlight-mail/MoonlightMail';
 import { mailCopy } from './moonlight-mail/copy';
 import mailCopyInvitation from './moonlight-mail/invitation.webp';
 
+import { DucklingCanoe } from './duckling-canoe/DucklingCanoe';
+import { canoeCopy } from './duckling-canoe/copy';
+import canoeCopyInvitation from './duckling-canoe/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'duckling-canoe',
+    Board: DucklingCanoe,
+    copy: canoeCopy,
+    image: canoeCopyInvitation,
+  },
   {
     id: 'moonlight-mail',
     Board: MoonlightMail,
