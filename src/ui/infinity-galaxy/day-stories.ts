@@ -251,7 +251,17 @@ import { SundialPicnic } from './sundial-picnic/SundialPicnic';
 import { picnicCopy } from './sundial-picnic/copy';
 import picnicCopyInvitation from './sundial-picnic/picnic.webp';
 
+import { LeafRubbings } from './leaf-rubbings/LeafRubbings';
+import { leafCopy } from './leaf-rubbings/copy';
+import leafCopyInvitation from './leaf-rubbings/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'leaf-rubbings',
+    Board: LeafRubbings,
+    copy: leafCopy,
+    image: leafCopyInvitation,
+  },
   {
     id: 'sundial-picnic',
     Board: SundialPicnic,
