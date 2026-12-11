@@ -103,6 +103,7 @@ for (const id of [
   'picture-cubes',
   'drawing-arm',
   'pin-pictures',
+  'tangram-parade',
 ])
   topicsByStory.set(id, 'craft');
 for (const id of [
@@ -141,6 +142,7 @@ for (const id of [
   'harbour-chimes',
   'shadow-theatre',
   'puddle-band',
+  'string-puppets',
 ])
   topicsByStory.set(id, 'music');
 for (const id of [

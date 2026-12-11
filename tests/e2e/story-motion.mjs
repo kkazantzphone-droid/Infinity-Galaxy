@@ -32,7 +32,7 @@ const boards = [
   },
 ];
 
-test('three story actions respect the saved flight and device motion settings', async (t) => {
+test('story actions respect the saved flight and device motion settings', async (t) => {
   const browser = await chromium.launch({
     channel: 'chrome',
     args: ['--mute-audio'],
@@ -117,6 +117,42 @@ test('three story actions respect the saved flight and device motion settings', 
           ).split(' ').length,
           23,
         );
+        await page.keyboard.press('Escape');
+        await page
+          .locator('[data-night-story="string-puppets"]:visible')
+          .click();
+        const puppet = (action) =>
+          page.locator('[data-puppet-action="' + action + '"]');
+        for (let scene = 0; scene < 2; scene++) {
+          for (const action of ['near', 'pull', 'release', 'keep'])
+            await puppet(action).click();
+        }
+        await puppet('play').click();
+        const stage = page.locator('[data-puppet-root]');
+        if (mode === 'on') {
+          await page.locator('[data-puppet-playing="true"]').waitFor();
+          await page.locator('[data-puppet-playing="false"]').waitFor();
+        } else {
+          assert.equal(
+            await stage.getAttribute('data-puppet-playing'),
+            'false',
+          );
+          const raised = page.locator(
+            '[data-puppet-kept="0"] [data-puppet-doll]',
+          );
+          assert.equal(await raised.getAttribute('data-puppet-pull'), '26');
+          await stage.evaluate(
+            () =>
+              new Promise((resolve) =>
+                window.requestAnimationFrame(() =>
+                  window.requestAnimationFrame(resolve),
+                ),
+              ),
+          );
+          assert.equal(await raised.getAttribute('data-puppet-pull'), '26');
+          await puppet('play').click();
+          assert.equal(await raised.getAttribute('data-puppet-pull'), '0');
+        }
         await page.keyboard.press('Escape');
         await assertThreeBeacons(page);
         assert.equal(
