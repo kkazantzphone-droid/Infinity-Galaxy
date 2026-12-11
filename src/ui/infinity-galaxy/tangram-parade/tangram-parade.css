@@ -1,0 +1,157 @@
+.tangram-parade {
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4d8;
+  line-height: 1.13;
+}
+.tangram-parade header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 8px;
+}
+.tangram-parade h2 {
+  color: #ffdc95;
+  margin: 0;
+  text-align: left;
+  line-height: 1.1;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+}
+.tangram-parade header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.45rem;
+  padding: 0;
+}
+.tangram-parade > p {
+  display: grid;
+  align-content: center;
+  min-height: 3.3em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.1;
+}
+.tangram-parade .tan-stage {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: auto;
+  max-height: min(46vh, 415px);
+  border: 1px solid #d5ba82;
+  border-radius: 12px;
+  background: #d3ad79;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.tan-stage [data-tan-tool] {
+  cursor: grab;
+}
+.tan-stage:active [data-tan-tool] {
+  cursor: grabbing;
+}
+.tan-stage:focus-visible,
+.tangram-parade button:focus-visible {
+  outline: 3px solid #ffe085;
+  outline-offset: 1px;
+}
+.tan-tools {
+  display: grid;
+  gap: 4px;
+  margin: 5px auto 0;
+}
+.tan-tools > div {
+  display: grid;
+  gap: 4px;
+}
+.tan-pair,
+.tan-manipulate,
+.tan-move {
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.tan-palette {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.tangram-parade .tan-tools button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 3px 4px;
+  border: 1px solid #9ab09b;
+  background: #28474a;
+  color: #fff4dc;
+  line-height: 1.02;
+  font-weight: 650;
+  font-size: 0.88rem;
+  white-space: normal;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.tangram-parade .tan-tools button[aria-pressed='true'] {
+  background: #765232;
+  border-color: #ffc264;
+}
+.tangram-parade .tan-tools button:disabled {
+  opacity: 0.5;
+}
+.tan-tools i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffdda0;
+  font-size: 1.34rem;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  line-height: 1;
+}
+.tan-palette button > svg {
+  display: block;
+  width: 32px;
+  height: 29px;
+  overflow: hidden;
+}
+@media (max-width: 540px) {
+  .tangram-parade .tan-stage {
+    max-height: none;
+  }
+  .tangram-parade .tan-tools button {
+    padding: 2px 1px;
+    font-size: 0.75rem;
+    gap: 1px;
+  }
+  .tan-manipulate button {
+    flex-direction: column;
+  }
+  .tan-tools i {
+    font-size: 1.12rem;
+  }
+  .tan-pair button {
+    gap: 4px !important;
+  }
+  .tan-tools .tan-palette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+  }
+  .tangram-parade .tan-palette button {
+    flex: 1 1 44px;
+    min-width: 44px;
+    max-width: 80px;
+  }
+}
+@media (max-width: 340px) {
+  .tan-tools .tan-palette {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .tangram-parade .tan-palette button {
+    max-width: none;
+  }
+}
