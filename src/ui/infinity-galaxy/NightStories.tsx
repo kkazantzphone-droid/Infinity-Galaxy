@@ -1,3 +1,6 @@
+import { WoodlandCamera } from './woodland-camera/WoodlandCamera';
+import { cameraCopy } from './woodland-camera/copy';
+import portrait from './woodland-camera/portrait.webp';
 import { Rainwheel } from './rainwheel/Rainwheel';
 import { rainwheelCopy } from './rainwheel/copy';
 import pond from './rainwheel/pond.webp';
@@ -36,6 +39,7 @@ export function NightStories({
     | 'comet-orchard'
     | 'firefly-choir'
     | 'moon-moth'
+    | 'woodland-camera'
     | 'rainwheel'
     | 'kite-meadow'
     | 'shadow-theatre'
@@ -49,7 +53,14 @@ export function NightStories({
   const theatre = theatreCopy(locale);
   const kite = kiteCopy(locale);
   const rain = rainwheelCopy(locale);
+  const camera = cameraCopy(locale);
   const stories = [
+    {
+      id: 'woodland-camera',
+      invitation: camera.title,
+      title: camera.title,
+      image: portrait,
+    },
     {
       id: 'rainwheel',
       invitation: rain.title,
@@ -136,6 +147,9 @@ export function NightStories({
         )}
         {active === 'moon-moth' && <MoonMoth locale={locale} onHome={close} />}
         {active === 'rainwheel' && <Rainwheel locale={locale} onHome={close} />}
+        {active === 'woodland-camera' && (
+          <WoodlandCamera locale={locale} onHome={close} />
+        )}
         {active === 'kite-meadow' && (
           <KiteMeadow locale={locale} onHome={close} />
         )}
