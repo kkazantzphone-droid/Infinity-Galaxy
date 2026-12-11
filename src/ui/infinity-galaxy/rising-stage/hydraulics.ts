@@ -1,6 +1,10 @@
 /** Ideal sealed water circuit. Heights are measured from the bottom stops.
  * The input piston has unit face area and six units of travel. */
 export type Barrel = 1 | 2 | 3;
+export const windows = [
+  [2.5, 3],
+  [1.5, 2],
+] as const;
 export interface StageLift {
   area: Barrel;
   stroke: number;
