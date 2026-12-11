@@ -1,0 +1,817 @@
+{
+  "sourceRevision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "executableSHA256": "b610fb8728a432806d145b29f0123da7c6ab99c74ea2be00bc8b341f5ce5cc28",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "miss": [
+        {
+          "state": "out",
+          "point": [
+            115,
+            210
+          ],
+          "cargo": null
+        },
+        {
+          "state": "out",
+          "point": [
+            188.32733154296875,
+            219.09414672851562
+          ],
+          "cargo": null
+        },
+        {
+          "state": "out",
+          "point": [
+            247.8362579345703,
+            277.1153564453125
+          ],
+          "cargo": null
+        },
+        {
+          "state": "out",
+          "point": [
+            309.1906433105469,
+            328.4763488769531
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            272.78436279296875,
+            299.1164245605469
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            218.68223571777344,
+            248.690185546875
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            160.3531036376953,
+            210
+          ],
+          "cargo": null
+        }
+      ],
+      "trips": {
+        "berry": {
+          "edges": [
+            "home",
+            "north",
+            "north-meeting",
+            "berry"
+          ],
+          "poses": [
+            {
+              "state": "out",
+              "point": [
+                115,
+                210
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                183.99928283691406,
+                205.06321716308594
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                236.66604614257812,
+                153.05477905273438
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                293.9800109863281,
+                155.45504760742188
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                354.6570739746094,
+                197.8752899169922
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                415.6736145019531,
+                180.07550048828125
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                476.71942138671875,
+                138.247802734375
+              ],
+              "cargo": null
+            },
+            {
+              "state": "return",
+              "point": [
+                414.7039489746094,
+                180.73988342285156
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                338.8832092285156,
+                186.84754943847656
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                265.76422119140625,
+                135.72897338867188
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                205.6497039794922,
+                183.68341064453125
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                136.43455505371094,
+                210
+              ],
+              "cargo": "berry"
+            }
+          ],
+          "choices": [
+            {
+              "at": "gate",
+              "picked": "north",
+              "scores": [
+                {
+                  "edge": "south",
+                  "strength": 0.15953395900998185
+                },
+                {
+                  "edge": "north",
+                  "strength": 1.097411073161009
+                }
+              ]
+            },
+            {
+              "at": "north",
+              "picked": "north-meeting",
+              "scores": [
+                {
+                  "edge": "north-stone",
+                  "strength": 0.20774848032597681
+                },
+                {
+                  "edge": "north-meeting",
+                  "strength": 1.3044384668607343
+                }
+              ]
+            },
+            {
+              "at": "meeting",
+              "picked": "berry",
+              "scores": [
+                {
+                  "edge": "berry",
+                  "strength": 1.204967878994136
+                },
+                {
+                  "edge": "oat",
+                  "strength": 0.03363659229195394
+                }
+              ]
+            }
+          ],
+          "distalBefore": [
+            0.035931681951940464,
+            1.4344394207000732
+          ],
+          "distalAfter": [
+            0.5070627008430744,
+            2.541597366333008
+          ]
+        },
+        "oat": {
+          "edges": [
+            "home",
+            "south",
+            "south-meeting",
+            "oat"
+          ],
+          "poses": [
+            {
+              "state": "out",
+              "point": [
+                115,
+                210
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                186.19723510742188,
+                217.01730346679688
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                239.23065185546875,
+                268.7248840332031
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                299.7383728027344,
+                259.87969970703125
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                365.9000549316406,
+                214.21058654785156
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                432.114501953125,
+                245.6431121826172
+              ],
+              "cargo": null
+            },
+            {
+              "state": "return",
+              "point": [
+                474.1298522949219,
+                270.55487060546875
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                407.72747802734375,
+                231.1835479736328
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                345.25360107421875,
+                228.4621124267578
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                281.8341064453125,
+                272.2384033203125
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                225.83250427246094,
+                255.6616973876953
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                170.22052001953125,
+                210
+              ],
+              "cargo": "oat"
+            }
+          ],
+          "choices": [
+            {
+              "at": "gate",
+              "picked": "south",
+              "scores": [
+                {
+                  "edge": "south",
+                  "strength": 1.187668512049259
+                },
+                {
+                  "edge": "north",
+                  "strength": 0
+                }
+              ]
+            },
+            {
+              "at": "south",
+              "picked": "south-meeting",
+              "scores": [
+                {
+                  "edge": "south-leaf",
+                  "strength": 0
+                },
+                {
+                  "edge": "south-meeting",
+                  "strength": 1.2934688430584802
+                }
+              ]
+            },
+            {
+              "at": "meeting",
+              "picked": "oat",
+              "scores": [
+                {
+                  "edge": "berry",
+                  "strength": 0
+                },
+                {
+                  "edge": "oat",
+                  "strength": 1.2035769254499995
+                }
+              ]
+            }
+          ],
+          "distalBefore": [
+            0.029803425121163053,
+            1.4200379848480225
+          ],
+          "distalAfter": [
+            0.5030012896468754,
+            2.532052993774414
+          ]
+        }
+      },
+      "kept": {
+        "berry": "M115 210 L179 210 L259 131 L372 210 L480 136",
+        "oat": "M115 210 L179 210 L259 288 L372 210 L485 277"
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "miss": [
+        {
+          "state": "out",
+          "point": [
+            115,
+            210
+          ],
+          "cargo": null
+        },
+        {
+          "state": "out",
+          "point": [
+            181.86399841308594,
+            212.7924041748047
+          ],
+          "cargo": null
+        },
+        {
+          "state": "out",
+          "point": [
+            230.55201721191406,
+            260.2632141113281
+          ],
+          "cargo": null
+        },
+        {
+          "state": "out",
+          "point": [
+            281.00433349609375,
+            305.74542236328125
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            308.0635986328125,
+            327.5674133300781
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            255.44168090820312,
+            284.5306396484375
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            206.75367736816406,
+            237.05982971191406
+          ],
+          "cargo": null
+        },
+        {
+          "state": "return",
+          "point": [
+            149.76210021972656,
+            210
+          ],
+          "cargo": null
+        }
+      ],
+      "trips": {
+        "oat": {
+          "edges": [
+            "home",
+            "south",
+            "south-meeting",
+            "oat"
+          ],
+          "poses": [
+            {
+              "state": "out",
+              "point": [
+                115,
+                210
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                181.86399841308594,
+                212.7924041748047
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                230.55201721191406,
+                260.2632141113281
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                282.26409912109375,
+                271.94158935546875
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                338.2265930175781,
+                233.3126220703125
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                395.1918029785156,
+                223.75088500976562
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                453.6832275390625,
+                258.431640625
+              ],
+              "cargo": null
+            },
+            {
+              "state": "return",
+              "point": [
+                457.82537841796875,
+                260.8876037597656
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                399.3339538574219,
+                226.2068634033203
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                342.18963623046875,
+                230.57705688476562
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                286.2271423339844,
+                269.2060241699219
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                233.9999237060547,
+                263.6249084472656
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                185.31190490722656,
+                216.15411376953125
+              ],
+              "cargo": "oat"
+            },
+            {
+              "state": "return",
+              "point": [
+                119.81551361083984,
+                210
+              ],
+              "cargo": "oat"
+            }
+          ],
+          "choices": [
+            {
+              "at": "gate",
+              "picked": "south",
+              "scores": [
+                {
+                  "edge": "south",
+                  "strength": 1.2148772564892074
+                },
+                {
+                  "edge": "north",
+                  "strength": 0.035451990891107094
+                }
+              ]
+            },
+            {
+              "at": "south",
+              "picked": "south-meeting",
+              "scores": [
+                {
+                  "edge": "south-leaf",
+                  "strength": 0
+                },
+                {
+                  "edge": "south-meeting",
+                  "strength": 1.2993743115808314
+                }
+              ]
+            },
+            {
+              "at": "meeting",
+              "picked": "oat",
+              "scores": [
+                {
+                  "edge": "berry",
+                  "strength": 0.03364557079340445
+                },
+                {
+                  "edge": "oat",
+                  "strength": 1.209315545362438
+                }
+              ]
+            }
+          ],
+          "distalBefore": [
+            0.0359316819519405,
+            1.4344394207000732
+          ],
+          "distalAfter": [
+            0.5087544141612138,
+            2.5455727577209473
+          ]
+        },
+        "berry": {
+          "edges": [
+            "home",
+            "north",
+            "north-meeting",
+            "berry"
+          ],
+          "poses": [
+            {
+              "state": "out",
+              "point": [
+                115,
+                210
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                181.84616088867188,
+                207.18942260742188
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                230.2308807373047,
+                159.40951538085938
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                281.59381103515625,
+                146.79566955566406
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                337.3247375488281,
+                185.7580108642578
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                393.193359375,
+                195.47862243652344
+              ],
+              "cargo": null
+            },
+            {
+              "state": "out",
+              "point": [
+                449.2887878417969,
+                157.04287719726562
+              ],
+              "cargo": null
+            },
+            {
+              "state": "return",
+              "point": [
+                454.6158142089844,
+                153.39285278320312
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                398.5204162597656,
+                191.82859802246094
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                342.6171875,
+                189.45802307128906
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                286.8862609863281,
+                150.49569702148438
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                234.82568359375,
+                154.87213134765625
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                186.44097900390625,
+                202.65203857421875
+              ],
+              "cargo": "berry"
+            },
+            {
+              "state": "return",
+              "point": [
+                121.45756530761719,
+                210
+              ],
+              "cargo": "berry"
+            }
+          ],
+          "choices": [
+            {
+              "at": "gate",
+              "picked": "north",
+              "scores": [
+                {
+                  "edge": "south",
+                  "strength": 0
+                },
+                {
+                  "edge": "north",
+                  "strength": 1.091374537186859
+                }
+              ]
+            },
+            {
+              "at": "north",
+              "picked": "north-meeting",
+              "scores": [
+                {
+                  "edge": "north-stone",
+                  "strength": 0.17237578001136802
+                },
+                {
+                  "edge": "north-meeting",
+                  "strength": 1.2985424749377765
+                }
+              ]
+            },
+            {
+              "at": "meeting",
+              "picked": "berry",
+              "scores": [
+                {
+                  "edge": "berry",
+                  "strength": 1.1992405264362183
+                },
+                {
+                  "edge": "oat",
+                  "strength": 0
+                }
+              ]
+            }
+          ],
+          "distalBefore": [
+            0.029813704022612145,
+            1.4200621843338013
+          ],
+          "distalAfter": [
+            0.5017600682384026,
+            2.5291361808776855
+          ]
+        }
+      },
+      "kept": {
+        "oat": "M115 210 L179 210 L259 288 L372 210 L485 277",
+        "berry": "M115 210 L179 210 L259 131 L372 210 L480 136"
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

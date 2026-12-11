@@ -1,0 +1,134 @@
+{
+  "revision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 76,
+      "fullyVisibleAtOpening": [
+        "crumb-trail",
+        "foil-boat-pond",
+        "pulley-loft",
+        "grain-mill",
+        "snowshoe-trail"
+      ],
+      "firstCard": "crumb-trail",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 76,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "crumb-trail",
+      "firstCardTopRelativeToViewportPx": -5699,
+      "scrollUpPxToSeeFirstCard": 5700
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 76,
+      "fullyVisibleAtOpening": [
+        "crumb-trail",
+        "foil-boat-pond",
+        "pulley-loft",
+        "grain-mill",
+        "snowshoe-trail",
+        "confetti-parade"
+      ],
+      "firstCard": "crumb-trail",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 76,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "crumb-trail",
+      "firstCardTopRelativeToViewportPx": -5649,
+      "scrollUpPxToSeeFirstCard": 5649
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 76,
+      "fullyVisibleAtOpening": [
+        "crumb-trail",
+        "foil-boat-pond",
+        "pulley-loft",
+        "grain-mill",
+        "snowshoe-trail",
+        "confetti-parade",
+        "pollen-garden",
+        "parcel-parachutes",
+        "lily-fountain",
+        "glowing-postcards",
+        "patchwork-quilt",
+        "pumpkin-wagon",
+        "bubble-patch",
+        "treetop-telephone",
+        "wool-spindle",
+        "rainbow-wings",
+        "keystone-crossing"
+      ],
+      "firstCard": "crumb-trail",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 76,
+      "fullyVisibleAtOpening": [
+        "fossil-beach",
+        "woodland-camera",
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "crumb-trail",
+      "firstCardTopRelativeToViewportPx": -2409,
+      "scrollUpPxToSeeFirstCard": 2410
+    }
+  ]
+}

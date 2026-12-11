@@ -1,0 +1,177 @@
+{
+  "sourceRevision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "executableSHA256": "b610fb8728a432806d145b29f0123da7c6ab99c74ea2be00bc8b341f5ce5cc28",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "flooded": {
+        "empty": 6.693594928947277,
+        "draft": 13.725273960153572,
+        "shown": 16.762996538142357,
+        "side": "right"
+      },
+      "boats": {
+        "reeds": {
+          "points": [
+            [
+              -96.05511474609375,
+              -60.45598602294922
+            ],
+            [
+              -50,
+              0
+            ],
+            [
+              50,
+              0
+            ],
+            [
+              80.7907485961914,
+              -69.48330688476562
+            ]
+          ],
+          "depths": [
+            8.013152095372789,
+            18.776059363153763,
+            30.71591666957829
+          ],
+          "guests": [
+            {
+              "id": "duck",
+              "picture": "x8ALLb5loSbBGTemQ72elKMMZsnVYfFGdgo+EH3AnghxRyuqWnGAmLGg7AuACi2QkF3C3+7eWMb/17PBuj7aqeQFNMgDWIAAAAA="
+            },
+            {
+              "id": "frog",
+              "picture": "dRgfo48kUIcEgg0j7m5IX0+42xrFGjYpHUaV/fIGWmq3vg1bfXAYBPfnzbLj6CK3hugHdyNHcDCkdP7R2QLMdNWT0obQBcAAAA=="
+            }
+          ],
+          "freeboard": 29.740069344216458
+        },
+        "willow": {
+          "points": [
+            [
+              -73.3591079711914,
+              -72.32117462158203
+            ],
+            [
+              -50,
+              0
+            ],
+            [
+              50,
+              0
+            ],
+            [
+              98.1369400024414,
+              -58.81186294555664
+            ]
+          ],
+          "depths": [
+            8.031814845162444,
+            27.56374099117238,
+            41.54777322837617
+          ],
+          "guests": [
+            {
+              "id": "turtle",
+              "picture": "t8xVaSaC7sJhueEZ0zOW/mhSXo/FUDDCzIcmV85vcrtAt1WCfzZGYMzVRiwN1+9fBaArAWES5uYXdmDAKSe8hVqiQWexIorsgAAA"
+            },
+            {
+              "id": "cat",
+              "picture": "+iXhQog1xZUVNfLyVw+TjS1xrLxg5/pvRrkEYxIcl/8XDqqdAZl4yaE5jkOXvBZPIrN9rNNudy7vPwLJksJ48AgGScKxATApAAAA"
+            }
+          ],
+          "freeboard": 17.264089165652337
+        }
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "flooded": {
+        "empty": 6.572892735130154,
+        "draft": 13.355982906068675,
+        "shown": 15.251706695765828,
+        "side": "left"
+      },
+      "boats": {
+        "reeds": {
+          "points": [
+            [
+              -82.95809173583984,
+              -68.48184967041016
+            ],
+            [
+              -50,
+              0
+            ],
+            [
+              50,
+              0
+            ],
+            [
+              94.88603210449219,
+              -61.328983306884766
+            ]
+          ],
+          "depths": [
+            8.010746139916591,
+            21.17915279523004,
+            38.43794917629566
+          ],
+          "guests": [
+            {
+              "id": "frog",
+              "picture": "dRgfo48kUIcEgg0j7m5IX0+42xrFGjYpHUaV/fIGWmq3vg1bfXAYBPfnzbLj6CK3hugHdyNHcDCkdP7R2QLMdNWT0obQBcAAAA=="
+            },
+            {
+              "id": "turtle",
+              "picture": "t8xVaSaC7sJhueEZ0zOW/mhSXo/FUDDCzIcmV85vcrtAt1WCfzZGYMzVRiwN1+9fBaArAWES5uYXdmDAKSe8hVqiQWexIorsgAAA"
+            }
+          ],
+          "freeboard": 22.89103325229449
+        },
+        "willow": {
+          "points": [
+            [
+              -95.94953155517578,
+              -60.53627395629883
+            ],
+            [
+              -50,
+              0
+            ],
+            [
+              50,
+              0
+            ],
+            [
+              72.9801254272461,
+              -72.44248962402344
+            ]
+          ],
+          "depths": [
+            8.05117632553447,
+            24.634350874111988,
+            34.131136917858385
+          ],
+          "guests": [
+            {
+              "id": "cat",
+              "picture": "+iXhQog1xZUVNfLyVw+TjS1xrLxg5/pvRrkEYxIcl/8XDqqdAZl4yaE5jkOXvBZPIrN9rNNudy7vPwLJksJ48AgGScKxATApAAAA"
+            },
+            {
+              "id": "duck",
+              "picture": "x8ALLb5loSbBGTemQ72elKMMZsnVYfFGdgo+EH3AnghxRyuqWnGAmLGg7AuACi2QkF3C3+7eWMb/17PBuj7aqeQFNMgDWIAAAAA="
+            }
+          ],
+          "freeboard": 26.405136247797685
+        }
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

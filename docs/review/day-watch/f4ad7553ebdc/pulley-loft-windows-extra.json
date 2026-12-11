@@ -1,0 +1,73 @@
+{
+  "sourceRevision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "executableSHA256": "b610fb8728a432806d145b29f0123da7c6ab99c74ea2be00bc8b341f5ce5cc28",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "earned": [
+        {
+          "line": 4,
+          "n": 2,
+          "low": 96,
+          "coil": 4,
+          "d": "M86 16V96a8 8 0 0 0 16 0V24a8 8 0 0 1 16 0V115",
+          "dash": -40,
+          "knot": [
+            118,
+            115
+          ],
+          "lit": false
+        },
+        {
+          "line": 12,
+          "n": 4,
+          "low": 66,
+          "coil": 12,
+          "d": "M62 16V66a8 8 0 0 0 16 0V24a8 8 0 0 1 16 0V66a8 8 0 0 0 16 0V24a8 8 0 0 1 16 0V115",
+          "dash": -120,
+          "knot": [
+            126,
+            115
+          ],
+          "lit": false
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "earned": [
+        {
+          "line": 8,
+          "n": 4,
+          "low": 96,
+          "coil": 8,
+          "d": "M62 16V96a8 8 0 0 0 16 0V24a8 8 0 0 1 16 0V96a8 8 0 0 0 16 0V24a8 8 0 0 1 16 0V115",
+          "dash": -80,
+          "knot": [
+            126,
+            115
+          ],
+          "lit": false
+        },
+        {
+          "line": 6,
+          "n": 2,
+          "low": 66,
+          "coil": 6,
+          "d": "M86 16V66a8 8 0 0 0 16 0V24a8 8 0 0 1 16 0V115",
+          "dash": -60,
+          "knot": [
+            118,
+            115
+          ],
+          "lit": false
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

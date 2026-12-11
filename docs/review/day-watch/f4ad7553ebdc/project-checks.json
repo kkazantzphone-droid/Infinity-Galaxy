@@ -1,0 +1,16 @@
+{
+  "revision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "runStartUTC": "20261211T172754148Z",
+  "formatLintTypecheckBuild": "passed",
+  "unit": {
+    "passed": 343,
+    "files": 83
+  },
+  "shippedChrome": {
+    "total": 395,
+    "passed": 395,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0
+  }
+}

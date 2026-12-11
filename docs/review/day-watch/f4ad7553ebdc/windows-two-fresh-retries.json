@@ -1,0 +1,165 @@
+{
+  "sourceRevision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "executableSHA256": "b610fb8728a432806d145b29f0123da7c6ab99c74ea2be00bc8b341f5ce5cc28",
+  "boards": [
+    {
+      "name": "crumb-trail",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "crumb-trail-desktop-start.png",
+        "crumb-trail-ending.png",
+        "crumb-trail-narrow-start.png"
+      ],
+      "testFixture": "corrected-entry-routes/crumb-trail-route.mjs",
+      "startedAt": "2026-12-11T18:16:07.017Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2174,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 554
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 3187,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 397
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2795,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 540
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 83,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "crumb-trail"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 51.3
+    },
+    {
+      "name": "grain-mill",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "grain-mill-desktop-start.png",
+        "grain-mill-ending.png",
+        "grain-mill-narrow-start.png"
+      ],
+      "testFixture": "corrected-entry-routes/grain-mill-route.mjs",
+      "startedAt": "2026-12-11T18:16:58.346Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2542,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 325
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2965,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1207
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2740,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 724
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 83,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "crumb-trail",
+          "foil-boat-pond",
+          "pulley-loft",
+          "grain-mill"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 27.2
+    }
+  ]
+}

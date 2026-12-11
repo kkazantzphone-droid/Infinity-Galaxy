@@ -1,0 +1,43 @@
+{
+  "revision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "run": "support-20261211T181606737Z",
+  "exe": "b610fb8728a432806d145b29f0123da7c6ab99c74ea2be00bc8b341f5ce5cc28",
+  "extra": [
+    {
+      "name": "snowshoe-trail",
+      "file": "snowshoe-trail-windows-extra.json"
+    },
+    {
+      "name": "grain-mill",
+      "file": "grain-mill-windows-extra.json"
+    },
+    {
+      "name": "pulley-loft",
+      "file": "pulley-loft-windows-extra.json"
+    },
+    {
+      "name": "foil-boat-pond",
+      "file": "foil-boat-pond-windows-extra.json"
+    },
+    {
+      "name": "crumb-trail",
+      "file": "crumb-trail-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}
