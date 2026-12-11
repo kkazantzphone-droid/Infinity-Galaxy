@@ -1,0 +1,121 @@
+.iris-leaves {
+  width: min(100%, 44rem);
+  color: #fff3d4;
+  text-align: center;
+  margin: auto;
+}
+.iris-leaves header,
+.leaf-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.iris-leaves header {
+  margin-bottom: 0.35rem;
+}
+.iris-leaves h2 {
+  color: #ffe0a2;
+  text-align: start;
+  margin: 0;
+  font:
+    700 clamp(1.15rem, 4vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.leaf-stage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 3/2;
+  overflow: hidden;
+  border: 1px solid #c2a780;
+  border-radius: 0.9rem;
+}
+.leaf-stage > img,
+.leaf-stage > svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.leaf-stage > img {
+  object-fit: fill;
+  pointer-events: none;
+}
+.leaf-stage > svg {
+  touch-action: none;
+}
+.leaf-controls {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.35rem 0;
+}
+.iris-leaves button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.28rem 0.58rem;
+  color: #fff4d8;
+  background: #324e48;
+  border: 1.75px solid #c0aa8a;
+  border-radius: 0.7rem;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.iris-leaves button.leaf-lead {
+  background: #ffdf9c;
+  color: #39352a;
+}
+.iris-leaves button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 2px;
+}
+.iris-leaves button[aria-pressed='true'] {
+  background: #4d6251;
+  border-color: #ffe19d;
+  box-shadow: inset 0 -3px #ffe19d;
+}
+.iris-leaves button svg,
+.iris-leaves button img {
+  width: 31px;
+  height: 29px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.leaf-wax-symbol {
+  font-size: 0.75rem;
+}
+.leaf-hint {
+  display: grid;
+  max-width: 51ch;
+  margin: 0.4rem auto;
+  line-height: 1.25;
+}
+.leaf-hint p {
+  grid-area: 1/1;
+  align-self: start;
+  margin: 0;
+}
+.leaf-hint [aria-hidden] {
+  visibility: hidden;
+}
+@media (max-width: 420px) {
+  .leaf-controls {
+    gap: 0.24rem;
+  }
+  .iris-leaves button {
+    padding: 0.2rem 0.38rem;
+  }
+  .iris-leaves button img,
+  .iris-leaves button svg {
+    width: 26px;
+  }
+}
