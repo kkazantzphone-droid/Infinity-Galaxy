@@ -133,7 +133,7 @@ export function CometRibbons({
     last.current = phase;
     if (first) {
       heading.current?.focus({ preventScroll: true });
-    } else if (!document.activeElement?.hasAttribute('data-comet-scrub'))
+    } else if (!document.activeElement?.matches('[data-comet-scrub]:enabled'))
       section.current
         ?.querySelector<HTMLButtonElement>(
           '[data-comet-action="' + focus + '"]',
@@ -290,6 +290,13 @@ export function CometRibbons({
       data-moon-y={moon.y}
       data-result={run ? result : ''}
       data-order={lit.join(',')}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          event.stopPropagation();
+          onHome();
+        }
+      }}
     >
       <header>
         <h2 ref={heading} tabIndex={-1}>

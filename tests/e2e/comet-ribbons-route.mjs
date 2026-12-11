@@ -200,6 +200,12 @@ async function make(p, f, star, alt) {
   ours[star] = result;
   earned.set(p, ours);
   await hit(p, f, 'keep');
+  const next = (await val(p, 'phase')) === 'ready' ? 'show' : 'launch';
+  assert.ok(
+    await p
+      .locator(action(next))
+      .evaluate((el) => document.activeElement === el),
+  );
 }
 async function first(p, f) {
   const lang = await p.locator(root).evaluate((n) => n.closest('[lang]')?.lang);

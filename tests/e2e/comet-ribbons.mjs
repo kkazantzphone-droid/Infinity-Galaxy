@@ -5,6 +5,6 @@ test('Ravi bends the same comet past two ribbon stars', (t) =>
   playStoryEntrances(
     t,
     'comet-ribbons',
-    cometRibbon,
+    { ...cometRibbon, earlyExit: (page) => page.keyboard.press('Escape') },
     process.env.INFINITY_GALAXY_COMET_HTML,
   ));
