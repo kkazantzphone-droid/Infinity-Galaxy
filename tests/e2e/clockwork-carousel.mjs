@@ -154,7 +154,7 @@ test('Clockwork Carousel is playable from the harbour and the saved map', async 
       try {
         await page.locator('.portable-language select').selectOption('de-DE');
         await enter(page, press);
-      await press(page.locator('button[data-carousel-pair="slow"]'));
+        await press(page.locator('button[data-carousel-pair="slow"]'));
         await press(page.locator('button[data-carousel-rider="dolphin"]'));
         await press(page.locator('button[data-carousel-action="turn"]'));
         const board = page.locator('button[data-carousel-action="board"]');
