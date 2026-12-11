@@ -49,6 +49,7 @@ import { CometOrchard } from './CometOrchard';
 import orchardFruit from './art/comet-orchard-fruit.webp';
 import { CloudwhalePostOffice } from './CloudwhalePostOffice';
 import cloudwhalePost from './art/cloudwhale-post.webp';
+import { dayStories, type DayStoryId } from './day-stories';
 
 export function NightStories({
   locale,
@@ -59,6 +60,7 @@ export function NightStories({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
+    | DayStoryId
     | 'cloudwhale-post'
     | 'comet-orchard'
     | 'firefly-choir'
@@ -94,7 +96,12 @@ export function NightStories({
   const pinecone = pineconeCopy(locale);
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
+  const ActiveDayStory = dayStories.find((story) => story.id === active)?.Board;
   const stories = [
+    ...dayStories.map(({ id, copy, image }) => {
+      const { title } = copy(locale);
+      return { id, title, invitation: title, image };
+    }),
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -219,6 +226,7 @@ export function NightStories({
           close();
         }}
       >
+        {ActiveDayStory && <ActiveDayStory locale={locale} onHome={close} />}
         {active === 'cloudwhale-post' && (
           <CloudwhalePostOffice locale={locale} onHome={close} />
         )}
