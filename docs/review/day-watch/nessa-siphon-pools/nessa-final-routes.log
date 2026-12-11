@@ -1,0 +1,16 @@
+▶ the paper boats float offline from the title and saved map
+  ✔ harbour · el-GR · touch (7203.910663ms)
+  ✔ saved map · el-GR · touch (6514.642152ms)
+  ✔ harbour · de-DE · keyboard (4153.579402ms)
+  ✔ saved map · de-DE · keyboard (3670.465271ms)
+  ✔ harbour · en-GB · mouse (6092.174211ms)
+  ✔ saved map · en-GB · mouse (5568.731995ms)
+✔ the paper boats float offline from the title and saved map (34166.249933ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34498.758884

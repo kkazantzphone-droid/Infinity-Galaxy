@@ -1,0 +1,16 @@
+▶ the baskets rise offline from the title and saved map
+  ✔ harbour · el-GR · touch (4919.70578ms)
+  ✔ saved map · el-GR · touch (4783.214631ms)
+  ✔ harbour · de-DE · keyboard (3092.028868ms)
+  ✔ saved map · de-DE · keyboard (3486.977772ms)
+  ✔ harbour · en-GB · mouse (3902.179844ms)
+  ✔ saved map · en-GB · mouse (4026.564743ms)
+✔ the baskets rise offline from the title and saved map (27674.60908ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28104.803175
