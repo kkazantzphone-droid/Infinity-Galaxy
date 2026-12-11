@@ -83,7 +83,17 @@ import { BellTower } from './bell-tower/BellTower';
 import { bellCopy } from './bell-tower/copy';
 import bellCopyInvitation from './bell-tower/festival.webp';
 
+import { ClockworkCarousel } from './clockwork-carousel/ClockworkCarousel';
+import { carouselCopy } from './clockwork-carousel/copy';
+import carouselCopyInvitation from './clockwork-carousel/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'clockwork-carousel',
+    Board: ClockworkCarousel,
+    copy: carouselCopy,
+    image: carouselCopyInvitation,
+  },
   {
     id: 'bell-tower',
     Board: BellTower,
