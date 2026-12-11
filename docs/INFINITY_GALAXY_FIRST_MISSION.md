@@ -48,6 +48,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Nell the jerboa with a paper glider         | Slide the paper clip or bend the tail flap, then let the glider go. Try both ribbon heights. The air show follows your own two flights.                                    |
 | Nima the alpaca at the button stalls        | Lay your craft pieces on a cloth to see the swap. Take them back or accept. Pick a button and ribbon for your friend to wear.                                              |
 | Beto and the paper animals in a pop-up book | Pin one end of the paper strip to the tab and the other to the wing or paw. Pull the tab to try it. Keep the two moving pages and play with your finished book.            |
+| Oona the octopus with two shell wheels      | Turn the wheels to draw sideways and up or down. Draw through both coral arches. When they glow, let the two baby seahorses swim along your line.                          |
 
 ## Night Watch stories
 

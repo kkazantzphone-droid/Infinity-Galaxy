@@ -1,0 +1,98 @@
+.reef-sketcher {
+  width: min(45rem, 100%);
+  box-sizing: border-box;
+  margin: auto;
+  padding: clamp(0.5rem, 2vw, 1rem);
+  color: #fff3dc;
+  background: #213a4b;
+  border: 1px solid #b5c29f;
+  border-radius: 1rem;
+}
+.reef-sketcher header,
+.sketch-tools,
+.sketch-tools [role='group'] {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.reef-sketcher header {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.reef-sketcher h2 {
+  margin: 0;
+  font-size: clamp(1.05rem, 3.8vw, 1.8rem);
+  line-height: 1.15;
+}
+.sketch-picture {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.65rem;
+}
+.sketch-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+}
+.sketch-picture > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.sketch-picture [data-sketch-machine] {
+  touch-action: none;
+}
+.sketch-hint {
+  display: grid;
+}
+.sketch-hint > p {
+  grid-area: 1/1;
+  margin: 0.55rem 0;
+  line-height: 1.35;
+}
+.sketch-hint > [aria-hidden] {
+  visibility: hidden;
+}
+.sketch-tools {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.reef-sketcher button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.2rem;
+  border: 2px solid #d5ca9f;
+  border-radius: 0.65rem;
+  background: #3a515f;
+  color: #fff4ce;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.sketch-tools [role='group']:nth-child(1) button {
+  border-color: #e4ac79;
+}
+.sketch-tools [role='group']:nth-child(2) button {
+  border-color: #8cd6d8;
+}
+.sketch-tools button:disabled {
+  opacity: 0.5;
+}
+.sketch-tools [data-sketch-action='swim']:enabled {
+  color: #273945;
+  background: #ffe396;
+}
+.reef-sketcher button:focus-visible {
+  outline: 3px solid #fff3a7;
+  outline-offset: 2px;
+}
+@media (max-width: 390px) {
+  .sketch-tools,
+  .sketch-tools [role='group'] {
+    gap: 0.15rem;
+  }
+}

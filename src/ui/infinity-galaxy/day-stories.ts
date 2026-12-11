@@ -75,7 +75,17 @@ import { PopupBook } from './popup-book/PopupBook';
 import { popupCopy } from './popup-book/copy';
 import popupCopyInvitation from './popup-book/invitation.webp';
 
+import { ReefSketcher } from './reef-sketcher/ReefSketcher';
+import { sketchCopy } from './reef-sketcher/copy';
+import sketchCopyInvitation from './reef-sketcher/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'reef-sketcher',
+    Board: ReefSketcher,
+    copy: sketchCopy,
+    image: sketchCopyInvitation,
+  },
   {
     id: 'popup-book',
     Board: PopupBook,
