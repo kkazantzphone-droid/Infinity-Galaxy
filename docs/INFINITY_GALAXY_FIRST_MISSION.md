@@ -74,6 +74,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Marnie the mountain goat beside a wooden arch support      | Fit wedge stones around the wooden support and slide a keystone into the gap. Lower the support and open both arches for the duck family and the heron.                               |
 | Asha the fennec holding a strip of paper above a water jar | Dot the paper, wet its tip and watch the colours climb. Lift the paper and open your butterflies to see the bands you made on both wings.                                             |
 | Tula and a wooden drop spindle with coloured wool          | Pull a pinch of wool and turn the spindle to twist two strands. Ply them back together and bring the tassels you spun to the wool fair.                                               |
+| Pax the squirrel holding a blue tin-can telephone          | Tap the blue cup to send a knock. Wind the slack string and move the green cup clear of the twig. Call both woodland neighbours on the lines you built.                               |
 
 ## Night Watch stories
 

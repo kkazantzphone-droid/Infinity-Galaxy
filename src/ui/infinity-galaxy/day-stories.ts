@@ -179,7 +179,17 @@ import { WoolSpindle } from './wool-spindle/WoolSpindle';
 import { woolCopy } from './wool-spindle/copy';
 import woolCopyInvitation from './wool-spindle/invitation.webp';
 
+import { TreetopTelephone } from './treetop-telephone/TreetopTelephone';
+import { phoneCopy } from './treetop-telephone/copy';
+import phoneCopyInvitation from './treetop-telephone/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'treetop-telephone',
+    Board: TreetopTelephone,
+    copy: phoneCopy,
+    image: phoneCopyInvitation,
+  },
   {
     id: 'wool-spindle',
     Board: WoolSpindle,

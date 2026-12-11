@@ -1,0 +1,111 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Pax’s Treetop Telephone',
+  ending: 'Two lines through the wood',
+  home: 'Back to the map',
+  robin: 'Robin’s treehouse',
+  mouse: 'Dormouse’s burrow',
+  start: 'Tap the blue cup. Can your knock reach the other cup?',
+  slack:
+    'The wiggle faded in the loose string. Turn the wooden reel to pull it snug.',
+  twigUp: 'The twig caught your knock! Drag the green cup up past the leaves.',
+  twigDown:
+    'The twig caught your knock! Drag the green cup down below the leaves.',
+  moving: 'Follow your knock along the string.',
+  ready: 'Tap the blue cup to try your line.',
+  heard: 'Your neighbour heard your greeting!',
+  village: 'Tap either pair of cups to send your greeting again.',
+  left: 'Move left',
+  right: 'Move right',
+  up: 'Lift the green cup',
+  down: 'Lower the green cup',
+  wind: 'Wind in',
+  unwind: 'Let out',
+  one: 'One knock',
+  two: 'Two knocks',
+  three: 'Three knocks',
+  send: 'Tap the blue cup',
+  step: 'Follow the knock',
+  next: 'Visit Dormouse',
+  show: 'See both lines',
+  replay: 'Build new lines',
+  scene:
+    'Drag the green cup. Turn the wooden reel and tap the blue cup. The arrow keys move the green cup. Enter sends a knock.',
+  playRobin: 'Call Robin',
+  playMouse: 'Call Dormouse',
+};
+const el: typeof en = {
+  title: 'Το τηλέφωνο του Παξ στα δέντρα',
+  ending: 'Δυο γραμμές στο δάσος',
+  home: 'Πίσω στον χάρτη',
+  robin: 'Το δεντρόσπιτο του κοκκινολαίμη',
+  mouse: 'Η φωλιά του μυωξού',
+  start: 'Χτύπα το μπλε ποτηράκι. Θα φτάσει το χτύπημα ως το άλλο;',
+  slack:
+    'Το χτύπημα χάθηκε στο χαλαρό σπάγκο. Γύρισε το καρούλι για να τον τεντώσεις.',
+  twigUp:
+    'Το κλαδάκι σταμάτησε το χτύπημα! Σύρε το πράσινο ποτηράκι πάνω από τα φύλλα.',
+  twigDown:
+    'Το κλαδάκι σταμάτησε το χτύπημα! Σύρε το πράσινο ποτηράκι κάτω από τα φύλλα.',
+  moving: 'Ακολούθησε το χτύπημα πάνω στον σπάγκο.',
+  ready: 'Χτύπα το μπλε ποτηράκι για να δοκιμάσεις.',
+  heard: 'Ο φίλος σου άκουσε τον χαιρετισμό!',
+  village:
+    'Πάτησε δυο ενωμένα ποτηράκια για να στείλεις πάλι τον χαιρετισμό σου.',
+  left: 'Προς τα αριστερά',
+  right: 'Προς τα δεξιά',
+  up: 'Σήκωσε το πράσινο ποτηράκι',
+  down: 'Χαμήλωσε το πράσινο ποτηράκι',
+  wind: 'Τύλιξε',
+  unwind: 'Ξετύλιξε',
+  one: 'Ένα χτύπημα',
+  two: 'Δυο χτυπήματα',
+  three: 'Τρία χτυπήματα',
+  send: 'Χτύπα το μπλε ποτηράκι',
+  step: 'Ακολούθησε το χτύπημα',
+  next: 'Πάμε στον μυωξό',
+  show: 'Δες τις δυο γραμμές',
+  replay: 'Φτιάξε νέες γραμμές',
+  scene:
+    'Σύρε το πράσινο ποτηράκι, γύρισε το καρούλι και χτύπα το μπλε ποτηράκι. Με τα βελάκια μετακινείς το πράσινο ποτηράκι. Με το Enter το χτυπάς.',
+  playRobin: 'Κάλεσε τον κοκκινολαίμη',
+  playMouse: 'Κάλεσε τον μυωξό',
+};
+const de: typeof en = {
+  title: 'Pax’ Baumtelefon',
+  ending: 'Zwei Leitungen durch den Wald',
+  home: 'Zurück zur Karte',
+  robin: 'Rotkehlchens Baumhaus',
+  mouse: 'Haselmaus’ Höhle',
+  start: 'Klopf an den blauen Becher. Kommt dein Klopfen drüben an?',
+  slack:
+    'Das Klopfen ist in der lockeren Schnur verschwunden. Dreh an der Spule und zieh sie straff.',
+  twigUp:
+    'Der Zweig hat dein Klopfen aufgehalten! Zieh den grünen Becher über die Blätter.',
+  twigDown:
+    'Der Zweig hat dein Klopfen aufgehalten! Zieh den grünen Becher unter die Blätter.',
+  moving: 'Folge deinem Klopfen an der Schnur entlang.',
+  ready: 'Klopf an den blauen Becher und probier es aus.',
+  heard: 'Dein Gruß ist angekommen!',
+  village: 'Tippe auf ein Becherpaar und schick deinen Gruß noch einmal.',
+  left: 'Nach links',
+  right: 'Nach rechts',
+  up: 'Grünen Becher heben',
+  down: 'Grünen Becher senken',
+  wind: 'Aufwickeln',
+  unwind: 'Abwickeln',
+  one: 'Einmal klopfen',
+  two: 'Zweimal klopfen',
+  three: 'Dreimal klopfen',
+  send: 'An den blauen Becher klopfen',
+  step: 'Dem Klopfen folgen',
+  next: 'Zur Haselmaus',
+  show: 'Beide Leitungen ansehen',
+  replay: 'Neue Leitungen bauen',
+  scene:
+    'Zieh den grünen Becher, dreh die Spule und klopf an den blauen Becher. Die Pfeiltasten bewegen den grünen Becher. Mit Enter klopfst du.',
+  playRobin: 'Rotkehlchen rufen',
+  playMouse: 'Haselmaus rufen',
+};
+export const phoneCopy = (locale: PrototypeLocale) =>
+  locale === 'el-GR' ? el : locale === 'de-DE' ? de : en;
