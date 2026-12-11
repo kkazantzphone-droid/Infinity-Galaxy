@@ -1,0 +1,80 @@
+.luma {
+  background-color: #244946;
+  background-position: center;
+  background-size: cover;
+  color: #fff4cd;
+  text-align: center;
+  padding: clamp(0.45rem, 2vw, 1.3rem);
+  border-radius: 1rem;
+}
+.luma header,
+.luma p,
+.luma-controls {
+  background: #183636ee;
+  border-radius: 0.8rem;
+  padding: 0.45rem;
+}
+.luma header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.luma h2,
+.luma p {
+  margin: 0.35rem 0;
+}
+.luma button {
+  min-height: 44px;
+  min-width: 44px;
+  border: 2px solid #ba8f56;
+  background: #fcdf9f;
+  color: #39250e;
+  border-radius: 0.6rem;
+  font-weight: bold;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+.luma button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 1px;
+}
+.luma-controls button[aria-pressed='true'] {
+  background: #325965;
+  color: white;
+  border: 3px solid #ffd783;
+}
+.luma-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.luma-controls > div {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.luma-stage,
+.luma-ending {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  min-height: 10rem;
+  padding-top: 1rem;
+}
+.luma-beam {
+  width: 78%;
+  max-width: 28rem;
+  filter: drop-shadow(0 2px 3px #162b26);
+}
+.luma-ending .luma-beam {
+  width: 50%;
+}
+
+.luma-stage [data-charm] {
+  cursor: grab;
+}
+.luma-stage svg {
+  touch-action: none;
+}
