@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useId, useLayoutEffect, useRef, useState } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 import { blank, punch, unfolded, type Paper, type Cut } from './paper';
 import { snowCopy } from './copy';
@@ -69,6 +69,17 @@ export function SnowflakeStudio({
     [stage, setStage] = useState<'folded' | 'open' | 'hung'>('folded'),
     [hint, setHint] = useState(false);
   const [shape, setShape] = useState<Cut['shape']>('circle');
+  const firstPunch = useRef<HTMLButtonElement>(null);
+  const refold = useRef<HTMLButtonElement>(null);
+  const replay = useRef<HTMLButtonElement>(null);
+  const previousStage = useRef(stage);
+
+  useLayoutEffect(() => {
+    if (previousStage.current === stage) return;
+    previousStage.current = stage;
+    const next = { folded: firstPunch, open: refold, hung: replay }[stage];
+    next.current?.focus({ preventScroll: true });
+  }, [stage]);
   return (
     <section
       className="wren"
@@ -87,11 +98,7 @@ export function SnowflakeStudio({
         <div className="wren-work">
           <div className="wren-packet">
             {[80, 55, 30].map((radius, row) => (
-              <div
-                key={radius}
-                className="wren-row"
-                style={{ width: 98 - 22 * row + '%' }}
-              >
+              <div key={radius} className="wren-row">
                 {[0, 15, 30].map((angle, col) => {
                   const hole = paper.find(
                     (p) => p.radius === radius && p.angle === angle,
@@ -99,6 +106,7 @@ export function SnowflakeStudio({
                   return (
                     <button
                       key={angle}
+                      ref={row === 0 && col === 0 ? firstPunch : undefined}
                       data-punch={radius + '-' + angle}
                       aria-label={c.cut + ' ' + (row * 3 + col + 1)}
                       aria-pressed={!!hole}
@@ -107,7 +115,16 @@ export function SnowflakeStudio({
                         setHint(false);
                       }}
                     >
-                      {hole ? (hole.shape === 'diamond' ? '◆' : '●') : '◌'}
+                      <span
+                        aria-hidden="true"
+                        className="wren-punch-mark"
+                        data-shape={hole?.shape}
+                        data-guide={
+                          !paper.length && radius === 55 && angle === 0
+                            ? ''
+                            : undefined
+                        }
+                      />
                     </button>
                   );
                 })}
@@ -166,6 +183,7 @@ export function SnowflakeStudio({
         ) : stage === 'open' ? (
           <>
             <button
+              ref={refold}
               data-refold=""
               aria-label={c.fold}
               onClick={() => setStage('folded')}
@@ -182,6 +200,7 @@ export function SnowflakeStudio({
           </>
         ) : (
           <button
+            ref={replay}
             aria-label={c.again}
             data-wren-replay=""
             onClick={() => {

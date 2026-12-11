@@ -14,6 +14,7 @@ import {
   replaySnow,
 } from './snowflake-studio-route.mjs';
 import { assertThreeBeacons, threeBeaconMap } from './gulls-side-trip.mjs';
+import { keyboardPress as tabEnter } from './story-keyboard.mjs';
 
 const game = process.env.INFINITY_GALAXY_SNOW_HTML
   ? pathToFileURL(resolve(process.env.INFINITY_GALAXY_SNOW_HTML))
@@ -34,6 +35,42 @@ async function keyboardPress(control) {
     await page.keyboard.press('Tab');
   }
   assert.fail('Tab could not reach ' + control);
+}
+
+async function checkStageFocus(page) {
+  const first = page.locator('[data-punch="80-0"]');
+  const second = page.locator('[data-punch="80-15"]');
+  const unfold = page.locator('[data-unfold]');
+  const refold = page.locator('[data-refold]');
+  const hang = page.locator('[data-hang]');
+  const replay = page.locator('[data-wren-replay]');
+  const focused = async (control) =>
+    assert.ok(
+      await control.evaluate((el) => el === el.ownerDocument.activeElement),
+    );
+
+  await tabEnter(first);
+  await tabEnter(unfold);
+  await focused(refold);
+  await page.keyboard.press('Tab');
+  await focused(hang);
+  await page.keyboard.press('Shift+Tab');
+  await page.keyboard.press('Enter');
+  await focused(first);
+  await page.keyboard.press('Tab');
+  await focused(second);
+  await tabEnter(unfold);
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  await focused(replay);
+  await page.keyboard.press('Shift+Tab');
+  await focused(page.locator('[data-wren-home]'));
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  await focused(first);
+  await page.keyboard.press('Tab');
+  await focused(second);
+  assert.equal(await first.getAttribute('aria-pressed'), 'false');
 }
 
 test('the snowflakes unfold offline from the title and saved map', async (t) => {
@@ -118,6 +155,7 @@ test('the snowflakes unfold offline from the title and saved map', async (t) => 
         }
         try {
           await enter();
+          if (input === 'keyboard') await checkStageFocus(page);
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
             await page
               .locator('[data-snowflake-studio]')
