@@ -274,9 +274,9 @@ test('picture book opens from the new Windows title without creating a ship', as
           y,
           visible:
             r.top >= 0 &&
-              r.bottom <= window.innerHeight &&
+            r.bottom <= window.innerHeight &&
             button.contains(document.elementFromPoint(x, y)),
-            scroll: window.scrollY,
+          scroll: window.scrollY,
         };
       });
       assert.equal(point.scroll, 0);
