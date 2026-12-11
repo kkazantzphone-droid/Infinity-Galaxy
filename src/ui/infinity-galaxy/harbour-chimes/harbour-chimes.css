@@ -1,0 +1,218 @@
+.harbour-chimes {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  padding: clamp(0.65rem, 2.8vw, 1.15rem);
+  color: #fff3da;
+  background: linear-gradient(145deg, #334b4b, #223d44 78%);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.chime-head,
+.chime-controls,
+.chime-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+}
+.chime-head {
+  margin-block-end: 0.65rem;
+}
+.chime-head h2 {
+  min-inline-size: 0;
+  margin: 0;
+  color: #ffe8ac;
+  font:
+    700 clamp(1.34rem, 3.8vw, 2.05rem)/1.08 Georgia,
+    serif;
+}
+.chime-head h2:focus {
+  outline: none;
+}
+.harbour-chimes button {
+  box-sizing: border-box;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #b5b39a;
+  border-radius: 0.65rem;
+  background: #35504b;
+  color: #fff4d8;
+  font:
+    650 0.96rem/1.16 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.harbour-chimes button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+  z-index: 1;
+}
+.chime-home,
+.chime-controls button,
+.chime-foot button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+}
+.chime-home {
+  flex: 0 0 auto;
+  max-inline-size: 42%;
+}
+.chime-home svg,
+.chime-controls svg,
+.chime-foot button svg {
+  width: 1.85rem;
+  height: 1.7rem;
+  flex-shrink: 0;
+}
+.chime-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #bba67c;
+  border-radius: 0.8rem;
+  background: #69979c;
+}
+.chime-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: inherit;
+  user-select: none;
+}
+.harbour-chimes .chime-scene {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  background: transparent;
+  line-height: 0;
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.chime-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  border-radius: inherit;
+}
+.chime-controls {
+  margin-block-start: 0.55rem;
+  padding: 0.32rem 0.42rem;
+  background: #263c3c;
+  border: 1px solid #87978a;
+  border-radius: 0.72rem;
+}
+.chime-arrows {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.24rem, 1vw, 0.65rem);
+}
+.harbour-chimes .chime-arrows button {
+  padding: 0.25rem;
+  width: clamp(44px, 7vw, 3.4rem);
+}
+.chime-controls button[aria-disabled='true'] {
+  opacity: 0.72;
+  cursor: default;
+}
+.harbour-chimes [data-chime-action='magnet'] {
+  border: 2px solid #bca77d;
+  background: #4f4f3e;
+  border-radius: 1.45rem;
+}
+.harbour-chimes button[data-chime-cue='true'] {
+  border: 2px solid #fff0b0;
+  background: #f7d384;
+  color: #44351f;
+  box-shadow: 0 0 0 1px #926b35;
+}
+.chime-foot {
+  margin-block-start: 0.55rem;
+  flex-wrap: wrap;
+}
+.chime-foot p {
+  flex: 1 1 14rem;
+  margin: 0;
+  min-block-size: 2.6em;
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+.chime-spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .chime-sway {
+    animation: harbour-chime-sway 2.95s ease-in-out infinite alternate;
+  }
+  .chime-sway-1 {
+    animation-direction: alternate-reverse;
+    animation-duration: 3.3s;
+  }
+  .chime-sway-2 {
+    animation-duration: 2.65s;
+    animation-delay: -0.8s;
+  }
+}
+@keyframes harbour-chime-sway {
+  from {
+    transform: rotate(-8deg);
+  }
+  to {
+    transform: rotate(7deg);
+  }
+}
+[data-motion='off'] .chime-sway {
+  animation: none;
+}
+@media (max-width: 30rem) {
+  .chime-head,
+  .chime-controls,
+  .chime-foot {
+    gap: 0.4rem;
+  }
+  .chime-foot p {
+    min-block-size: 3.9em;
+  }
+}
+@media (max-width: 24rem) {
+  .harbour-chimes .chime-home {
+    width: 44px;
+    padding: 0;
+  }
+  .chime-home span {
+    display: none;
+  }
+  .harbour-chimes [data-chime-action='magnet'] {
+    min-inline-size: 3.4rem;
+    gap: 0.22rem;
+    padding: 0.24rem 0.45rem;
+    font:
+      650 0.88rem/1.1 system-ui,
+      sans-serif;
+  }
+}
+@media (forced-colors: active) {
+  .chime-overlay {
+    forced-color-adjust: none;
+  }
+  .harbour-chimes [data-chime-cue='true'] {
+    outline: 3px solid Highlight;
+  }
+}
