@@ -53,4 +53,42 @@ export async function finishTrailer(p, press, alternate = false) {
     [poses, angle],
     [poses, -angle],
   ]);
+  const views = root(p).locator('.elva-views svg');
+  const traceGeometry = () =>
+    views.evaluateAll((nodes) =>
+      nodes.map((el) => ({
+        flower: el
+          .querySelector('[data-elva-planted]')
+          ?.getAttribute('data-elva-planted'),
+        paths: [...el.querySelectorAll('[data-elva-track]')].map((line) =>
+          line.getAttribute('points'),
+        ),
+        hitch: el.querySelector('[data-elva-hitch]')?.getAttribute('d'),
+      })),
+    );
+  const before = await traceGeometry();
+  assert.deepEqual(
+    before.map((b) => b.flower),
+    ['hibiscus', 'violets'],
+  );
+  for (const view of before) {
+    assert.equal(view.paths.length, 2);
+    assert.notEqual(view.paths[0], view.paths[1]);
+  }
+  await press(p.locator('[data-elva-traces]'));
+  assert.equal(
+    await views.first().getAttribute('data-elva-tracks-shown'),
+    'true',
+  );
+  assert.ok(
+    Number(
+      await views.first().locator('[data-elva-cart]').getAttribute('opacity'),
+    ) < 0.2,
+  );
+  assert.deepEqual(await traceGeometry(), before);
+  await press(p.locator('[data-elva-traces]'));
+  assert.equal(
+    await views.last().locator('[data-elva-cart]').getAttribute('opacity'),
+    '1',
+  );
 }

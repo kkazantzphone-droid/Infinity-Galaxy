@@ -16,6 +16,8 @@ const words = {
     reset: 'Try the lane again',
     home: 'Back to the map',
     again: 'Deliver again',
+    showTracks: 'See the wheel tracks',
+    showCart: 'See Elva again',
   },
   'el-GR': {
     title: 'Το τρέιλερ της Έλβας',
@@ -33,6 +35,8 @@ const words = {
     reset: 'Ξεκίνα τη διαδρομή ξανά',
     home: 'Πίσω στον χάρτη',
     again: 'Κάνε νέες παραδόσεις',
+    showTracks: 'Δες τις ροδιές',
+    showCart: 'Δες ξανά την Έλβα',
   },
   'de-DE': {
     title: 'Elvas Blumenanhänger',
@@ -50,6 +54,8 @@ const words = {
     reset: 'Weg neu beginnen',
     home: 'Zurück zur Karte',
     again: 'Noch einmal liefern',
+    showTracks: 'Radspuren ansehen',
+    showCart: 'Elva wiedersehen',
   },
 };
 export const trailerCopy = (locale: PrototypeLocale) => words[locale];
