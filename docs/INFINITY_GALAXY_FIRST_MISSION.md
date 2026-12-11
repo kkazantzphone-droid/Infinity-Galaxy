@@ -121,6 +121,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Jia folding a printed paper bridge for a little strawberry cart        | Press a dot down to fold the paper and roll your cart over the brook. Lift a cart that gets wet and deepen a fold. Take both bridges to the garden and look underneath.                       |
 | Cora crossing three ribbons to hang two small swings                   | Lift an outside ribbon over the middle, then reach from the other side. You can loosen a crossing. Braid a swing for each friend and visit them both.                                         |
 | Elva the donkey steering a little cart with a flower trailer           | Turn the wheels and pedal backwards to bring a pot to each flower bed. If the trailer folds too tightly, pedal forward and steer again. Look at the two sets of wheel tracks you left.        |
+| Kiki the raccoon standing on two painted tin cans                      | Lean onto one can and lift the other by its string. Put it on a stepping stone or bring it back. Follow the prints you made to the bandstand and flower arch.                                 |
 
 ## Night Watch stories
 

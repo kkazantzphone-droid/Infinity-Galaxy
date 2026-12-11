@@ -367,7 +367,17 @@ import { FlowerTrailer } from './flower-trailer/FlowerTrailer';
 import { trailerCopy } from './flower-trailer/copy';
 import trailerCopyInvitation from './flower-trailer/lane.webp';
 
+import { TinCanWalk } from './tin-can-walk/TinCanWalk';
+import { tinCanCopy } from './tin-can-walk/copy';
+import tinCanCopyInvitation from './tin-can-walk/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'tin-can-walk',
+    Board: TinCanWalk,
+    copy: tinCanCopy,
+    image: tinCanCopyInvitation,
+  },
   {
     id: 'flower-trailer',
     Board: FlowerTrailer,
