@@ -239,7 +239,17 @@ import { PuddleBand } from './puddle-band/PuddleBand';
 import { bandCopy } from './puddle-band/copy';
 import bandCopyInvitation from './puddle-band/invitation.webp';
 
+import { DaisyWheels } from './daisy-wheels/DaisyWheels';
+import { daisyCopy } from './daisy-wheels/copy';
+import daisyCopyInvitation from './daisy-wheels/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'daisy-wheels',
+    Board: DaisyWheels,
+    copy: daisyCopy,
+    image: daisyCopyInvitation,
+  },
   {
     id: 'puddle-band',
     Board: PuddleBand,
