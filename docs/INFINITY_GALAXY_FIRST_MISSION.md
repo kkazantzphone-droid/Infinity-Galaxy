@@ -26,23 +26,24 @@ The Windows app saves each move on this Windows account. Close the game and choo
 
 ## Day Watch stories
 
-| Picture to find                           | What you can do                                                                                                                                                            |
-| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Juniper the mouse at a loom               | Choose a ribbon and a pedal, slide the shuttle across and press the wooden bar. Switch pedals for the next stripe. Your flag flies above the fair.                         |
-| A puffin in a balloon above the cliffs    | Fly higher for wind that blows right or lower for wind that blows left. Lower a pennant at its matching cliff and watch your flags fly.                                    |
-| Sola the gecko with a lantern             | Turn the mirrors until their light reaches the moth or fern. Choose a piece of glass for each picture, then open your glowing gallery.                                     |
-| Tiko the cricket with a paper frog        | Move the frog and bend its legs to make four pictures of a hop. Retake a picture if you like. Turn the projector handle and watch your own film on the rooftop.            |
-| Edda the stoat in a snowplough            | Tip the blade and push the snow. Back up if a snowbank covers a door. Choose the bag or the books, then follow your sled to the clinic or library.                         |
-| Ivo the badger with the picnic train      | Choose a siding, back up until the hitches meet, then hook on the wagon. You can unhook it again. Bring the berries and the teapot to the meadow in your chosen order.     |
-| A hedgehog in a floating bookshop         | Lower the chamber water to match the boat. Open the low gate, sail in and shut it. Raise the water to the village, open its gate and sail through with the books.          |
-| Della the dormouse with glass jugs        | Pour water between the jugs and cup. The drops by each flower show how much it needs. Give it that amount and watch its pot bloom.                                         |
-| Fia the fennec with a feather and bubbles | Slide bubbles together to join them. Sweep the feather across one to divide it. Choose a seed-light for each bubble and send both up into the willow.                      |
-| Rumi the honeybee at the hive             | Draw a run on the wax to show the other bees which way to fly. A longer run sends them farther. If they reach the grass, change your dance and try again.                  |
-| Alba the snowy owl at the oven            | Bake a little at a time and turn the tray to warm both sides. Take each golden biscuit out for the shop window. A dark biscuit makes crumb stars and you can bake another. |
-| Linn the pangolin with a harp             | Turn a peg, pluck its string and match the pictured vibrations. Pick four notes in your own order and play your lullaby for the sleepy fox cub.                            |
-| Sorrel the squirrel with a painted window | Slide a pane next to the empty space. Fit the picture back together, then choose the colour of the lantern that lights the cottage.                                        |
-| Tess the tapir with roller skates         | Cross the laces, tuck an end underneath and make two loops. Pull one loop through and draw them apart. Tess rolls out with your bows on the skates.                        |
-| Rhea beside two frogs on lily pads        | Drop an acorn beside a leaf. The ripple pushes it away from the splash. Bring the two frogs near one another to hear their duet.                                           |
+| Picture to find                             | What you can do                                                                                                                                                            |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Juniper the mouse at a loom                 | Choose a ribbon and a pedal, slide the shuttle across and press the wooden bar. Switch pedals for the next stripe. Your flag flies above the fair.                         |
+| A puffin in a balloon above the cliffs      | Fly higher for wind that blows right or lower for wind that blows left. Lower a pennant at its matching cliff and watch your flags fly.                                    |
+| Sola the gecko with a lantern               | Turn the mirrors until their light reaches the moth or fern. Choose a piece of glass for each picture, then open your glowing gallery.                                     |
+| Tiko the cricket with a paper frog          | Move the frog and bend its legs to make four pictures of a hop. Retake a picture if you like. Turn the projector handle and watch your own film on the rooftop.            |
+| Edda the stoat in a snowplough              | Tip the blade and push the snow. Back up if a snowbank covers a door. Choose the bag or the books, then follow your sled to the clinic or library.                         |
+| Ivo the badger with the picnic train        | Choose a siding, back up until the hitches meet, then hook on the wagon. You can unhook it again. Bring the berries and the teapot to the meadow in your chosen order.     |
+| A hedgehog in a floating bookshop           | Lower the chamber water to match the boat. Open the low gate, sail in and shut it. Raise the water to the village, open its gate and sail through with the books.          |
+| Della the dormouse with glass jugs          | Pour water between the jugs and cup. The drops by each flower show how much it needs. Give it that amount and watch its pot bloom.                                         |
+| Fia the fennec with a feather and bubbles   | Slide bubbles together to join them. Sweep the feather across one to divide it. Choose a seed-light for each bubble and send both up into the willow.                      |
+| Rumi the honeybee at the hive               | Draw a run on the wax to show the other bees which way to fly. A longer run sends them farther. If they reach the grass, change your dance and try again.                  |
+| Alba the snowy owl at the oven              | Bake a little at a time and turn the tray to warm both sides. Take each golden biscuit out for the shop window. A dark biscuit makes crumb stars and you can bake another. |
+| Linn the pangolin with a harp               | Turn a peg, pluck its string and match the pictured vibrations. Pick four notes in your own order and play your lullaby for the sleepy fox cub.                            |
+| Sorrel the squirrel with a painted window   | Slide a pane next to the empty space. Fit the picture back together, then choose the colour of the lantern that lights the cottage.                                        |
+| Tess the tapir with roller skates           | Cross the laces, tuck an end underneath and make two loops. Pull one loop through and draw them apart. Tess rolls out with your bows on the skates.                        |
+| Rhea beside two frogs on lily pads          | Drop an acorn beside a leaf. The ripple pushes it away from the splash. Bring the two frogs near one another to hear their duet.                                           |
+| Vela the flying squirrel with a little Moon | Move the model Moon around Earth. Find the shapes the owlets are looking for, then choose your favourite for the sky above the trees.                                      |
 
 ## Night Watch stories
 

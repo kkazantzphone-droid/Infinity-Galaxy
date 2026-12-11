@@ -55,7 +55,17 @@ import { RipplePond } from './ripple-pond/RipplePond';
 import { rippleCopy } from './ripple-pond/copy';
 import rippleCopyInvitation from './ripple-pond/invitation.webp';
 
+import { PocketPlanetarium } from './pocket-planetarium/PocketPlanetarium';
+import { planetariumCopy } from './pocket-planetarium/copy';
+import planetariumCopyInvitation from './pocket-planetarium/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'pocket-planetarium',
+    Board: PocketPlanetarium,
+    copy: planetariumCopy,
+    image: planetariumCopyInvitation,
+  },
   {
     id: 'ripple-pond',
     Board: RipplePond,
