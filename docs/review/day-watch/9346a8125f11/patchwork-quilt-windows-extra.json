@@ -1,0 +1,225 @@
+{
+  "sourceRevision": "9346a8125f1115c351f64e6e1097534385cbf401",
+  "executableSHA256": "b88e2ebf52bcf94b8a336c1e25baf4f8f67d366bd48033b418044c344c145fad",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "boards": [
+        {
+          "pieces": [
+            "leaf",
+            "leaf",
+            "berry",
+            "leaf",
+            "berry",
+            "berry"
+          ],
+          "paint": [
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            }
+          ]
+        },
+        {
+          "pieces": [
+            "ray",
+            "leaf",
+            "leaf",
+            "berry",
+            "ray",
+            "leaf",
+            "berry",
+            "berry",
+            "ray",
+            "rain",
+            "rain",
+            "rain"
+          ],
+          "paint": [
+            {
+              "mark": "☀",
+              "colour": "rgb(199, 141, 54)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "☀",
+              "colour": "rgb(199, 141, 54)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "☀",
+              "colour": "rgb(199, 141, 54)"
+            },
+            {
+              "mark": "♦",
+              "colour": "rgb(65, 110, 133)"
+            },
+            {
+              "mark": "♦",
+              "colour": "rgb(65, 110, 133)"
+            },
+            {
+              "mark": "♦",
+              "colour": "rgb(65, 110, 133)"
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "boards": [
+        {
+          "pieces": [
+            "berry",
+            "berry",
+            "leaf",
+            "berry",
+            "leaf",
+            "leaf"
+          ],
+          "paint": [
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            }
+          ]
+        },
+        {
+          "pieces": [
+            "rain",
+            "leaf",
+            "leaf",
+            "berry",
+            "rain",
+            "leaf",
+            "berry",
+            "berry",
+            "rain",
+            "ray",
+            "ray",
+            "ray"
+          ],
+          "paint": [
+            {
+              "mark": "♦",
+              "colour": "rgb(65, 110, 133)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "♦",
+              "colour": "rgb(65, 110, 133)"
+            },
+            {
+              "mark": "❧",
+              "colour": "rgb(98, 119, 72)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "✿",
+              "colour": "rgb(164, 76, 73)"
+            },
+            {
+              "mark": "♦",
+              "colour": "rgb(65, 110, 133)"
+            },
+            {
+              "mark": "☀",
+              "colour": "rgb(199, 141, 54)"
+            },
+            {
+              "mark": "☀",
+              "colour": "rgb(199, 141, 54)"
+            },
+            {
+              "mark": "☀",
+              "colour": "rgb(199, 141, 54)"
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

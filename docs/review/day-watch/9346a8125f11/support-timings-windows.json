@@ -1,0 +1,86 @@
+[
+  {
+    "test": "day-matrix",
+    "exitCode": 0,
+    "seconds": 40.3,
+    "start": "2026-12-11T17:24:37.8583269Z",
+    "finish": "2026-12-11T17:25:18.1368296Z"
+  },
+  {
+    "test": "quilt-pieces",
+    "exitCode": 0,
+    "seconds": 19.3,
+    "start": "2026-12-11T17:25:18.2341758Z",
+    "finish": "2026-12-11T17:25:37.5411850Z"
+  },
+  {
+    "test": "postcard-copper",
+    "exitCode": 0,
+    "seconds": 17.0,
+    "start": "2026-12-11T17:25:37.5448672Z",
+    "finish": "2026-12-11T17:25:54.5324441Z"
+  },
+  {
+    "test": "fountain-stream",
+    "exitCode": 0,
+    "seconds": 29.1,
+    "start": "2026-12-11T17:25:54.5354868Z",
+    "finish": "2026-12-11T17:26:23.6486567Z"
+  },
+  {
+    "test": "parcel-descent",
+    "exitCode": 0,
+    "seconds": 24.7,
+    "start": "2026-12-11T17:26:23.6556822Z",
+    "finish": "2026-12-11T17:26:48.3828255Z"
+  },
+  {
+    "test": "pollen-contact",
+    "exitCode": 0,
+    "seconds": 13.6,
+    "start": "2026-12-11T17:26:48.3845607Z",
+    "finish": "2026-12-11T17:27:01.9729839Z"
+  },
+  {
+    "test": "confetti-charge",
+    "exitCode": 0,
+    "seconds": 27.9,
+    "start": "2026-12-11T17:27:01.9774671Z",
+    "finish": "2026-12-11T17:27:29.8784825Z"
+  },
+  {
+    "test": "picture-story-shortcut",
+    "exitCode": 0,
+    "seconds": 24.2,
+    "start": "2026-12-11T17:27:29.8814700Z",
+    "finish": "2026-12-11T17:27:54.0924893Z"
+  },
+  {
+    "test": "window-rapid-return",
+    "exitCode": 0,
+    "seconds": 15.7,
+    "start": "2026-12-11T17:27:54.0956285Z",
+    "finish": "2026-12-11T17:28:09.7923900Z"
+  },
+  {
+    "test": "title-and-gulls",
+    "exitCode": 0,
+    "seconds": 14.6,
+    "start": "2026-12-11T17:28:09.7966867Z",
+    "finish": "2026-12-11T17:28:24.3584612Z"
+  },
+  {
+    "test": "old-flights",
+    "exitCode": 0,
+    "seconds": 49.3,
+    "start": "2026-12-11T17:28:24.3625938Z",
+    "finish": "2026-12-11T17:29:13.6727320Z"
+  },
+  {
+    "test": "owner-map",
+    "exitCode": 0,
+    "seconds": 37.5,
+    "start": "2026-12-11T17:29:13.6791750Z",
+    "finish": "2026-12-11T17:29:51.1827444Z"
+  }
+]

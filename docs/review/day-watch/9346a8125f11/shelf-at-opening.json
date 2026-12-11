@@ -1,0 +1,131 @@
+{
+  "revision": "9346a8125f1115c351f64e6e1097534385cbf401",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 71,
+      "fullyVisibleAtOpening": [
+        "confetti-parade",
+        "pollen-garden",
+        "parcel-parachutes",
+        "lily-fountain",
+        "glowing-postcards"
+      ],
+      "firstCard": "confetti-parade",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 71,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "confetti-parade",
+      "firstCardTopRelativeToViewportPx": -5306,
+      "scrollUpPxToSeeFirstCard": 5307
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 71,
+      "fullyVisibleAtOpening": [
+        "confetti-parade",
+        "pollen-garden",
+        "parcel-parachutes",
+        "lily-fountain",
+        "glowing-postcards",
+        "patchwork-quilt"
+      ],
+      "firstCard": "confetti-parade",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 71,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "confetti-parade",
+      "firstCardTopRelativeToViewportPx": -5256,
+      "scrollUpPxToSeeFirstCard": 5256
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 71,
+      "fullyVisibleAtOpening": [
+        "confetti-parade",
+        "pollen-garden",
+        "parcel-parachutes",
+        "lily-fountain",
+        "glowing-postcards",
+        "patchwork-quilt",
+        "pumpkin-wagon",
+        "bubble-patch",
+        "treetop-telephone",
+        "wool-spindle",
+        "rainbow-wings",
+        "keystone-crossing",
+        "pebble-spring",
+        "magic-lantern",
+        "music-box",
+        "tumbling-tiles"
+      ],
+      "firstCard": "confetti-parade",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 71,
+      "fullyVisibleAtOpening": [
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "confetti-parade",
+      "firstCardTopRelativeToViewportPx": -2329,
+      "scrollUpPxToSeeFirstCard": 2330
+    }
+  ]
+}

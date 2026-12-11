@@ -1,0 +1,47 @@
+{
+  "revision": "9346a8125f1115c351f64e6e1097534385cbf401",
+  "run": "support-20261211T172437824Z",
+  "exe": "b88e2ebf52bcf94b8a336c1e25baf4f8f67d366bd48033b418044c344c145fad",
+  "extra": [
+    {
+      "name": "patchwork-quilt",
+      "file": "patchwork-quilt-windows-extra.json"
+    },
+    {
+      "name": "glowing-postcards",
+      "file": "glowing-postcards-windows-extra.json"
+    },
+    {
+      "name": "lily-fountain",
+      "file": "lily-fountain-windows-extra.json"
+    },
+    {
+      "name": "parcel-parachutes",
+      "file": "parcel-parachutes-windows-extra.json"
+    },
+    {
+      "name": "pollen-garden",
+      "file": "pollen-garden-windows-extra.json"
+    },
+    {
+      "name": "confetti-parade",
+      "file": "confetti-parade-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "exeSHA256": "b88e2ebf52bcf94b8a336c1e25baf4f8f67d366bd48033b418044c344c145fad",
+  "cases": [
+    {
+      "locale": "el-GR",
+      "width": 360,
+      "height": 740,
+      "input": "touch",
+      "gulls": {
+        "x": 13,
+        "top": 383,
+        "bottom": 459,
+        "right": 332,
+        "width": 320,
+        "onScreen": true
+      },
+      "shortcut": {
+        "x": 13,
+        "top": 469,
+        "bottom": 534,
+        "right": 332,
+        "width": 320,
+        "onScreen": true
+      },
+      "firstStory": {
+        "x": 13,
+        "top": 549,
+        "bottom": 614,
+        "right": 306,
+        "width": 293,
+        "onScreen": true
+      },
+      "savedCometBefore": {
+        "x": 16,
+        "top": 5862,
+        "bottom": 5931,
+        "right": 329,
+        "width": 313,
+        "onScreen": false
+      },
+      "returnFromLandingFocusedGulls": true,
+      "headingAfterJump": {
+        "x": 16,
+        "top": 353,
+        "bottom": 387,
+        "right": 329,
+        "width": 313,
+        "onScreen": true
+      },
+      "savedCometAfterJump": {
+        "x": 16,
+        "top": 454,
+        "bottom": 523,
+        "right": 329,
+        "width": 313,
+        "onScreen": true
+      },
+      "tabToCometWithoutSelecting": true
+    },
+    {
+      "locale": "de-DE",
+      "width": 320,
+      "height": 640,
+      "input": "keyboard",
+      "gulls": {
+        "x": 11,
+        "top": 397,
+        "bottom": 473,
+        "right": 294,
+        "width": 283,
+        "onScreen": true
+      },
+      "shortcut": {
+        "x": 11,
+        "top": 482,
+        "bottom": 548,
+        "right": 294,
+        "width": 283,
+        "onScreen": true
+      },
+      "firstStory": {
+        "x": 11,
+        "top": 562,
+        "bottom": 628,
+        "right": 294,
+        "width": 283,
+        "onScreen": true
+      },
+      "savedCometBefore": {
+        "x": 14,
+        "top": 6039,
+        "bottom": 6108,
+        "right": 291,
+        "width": 276,
+        "onScreen": false
+      },
+      "returnFromLandingFocusedGulls": true,
+      "headingAfterJump": {
+        "x": 14,
+        "top": 304,
+        "bottom": 337,
+        "right": 291,
+        "width": 276,
+        "onScreen": true
+      },
+      "savedCometAfterJump": {
+        "x": 14,
+        "top": 404,
+        "bottom": 473,
+        "right": 291,
+        "width": 276,
+        "onScreen": true
+      },
+      "tabToCometWithoutSelecting": true
+    }
+  ],
+  "errors": [],
+  "webview": "158.0.4370.61",
+  "rawSlotsUnchanged": true
+}

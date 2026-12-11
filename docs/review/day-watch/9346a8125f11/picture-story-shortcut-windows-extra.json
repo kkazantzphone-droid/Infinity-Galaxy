@@ -1,0 +1,82 @@
+{
+  "sourceRevision": "9346a8125f1115c351f64e6e1097534385cbf401",
+  "executableSHA256": "b88e2ebf52bcf94b8a336c1e25baf4f8f67d366bd48033b418044c344c145fad",
+  "surfaces": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "language": "el-GR",
+      "input": "mouse",
+      "images": [
+        "1920-mouse-cold-map.png",
+        "1920-mouse-shelf-with-return.png",
+        "1920-mouse-map-returned.png"
+      ],
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "w": 1124,
+      "h": 811,
+      "language": "en-GB",
+      "input": "mouse",
+      "images": [
+        "1124-mouse-cold-map.png",
+        "1124-mouse-shelf-with-return.png",
+        "1124-mouse-map-returned.png"
+      ],
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "language": "el-GR",
+      "input": "touch",
+      "images": [
+        "360-touch-cold-map.png",
+        "360-touch-shelf-with-return.png",
+        "360-touch-map-returned.png"
+      ],
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "w": 320,
+      "h": 640,
+      "language": "de-DE",
+      "input": "keys",
+      "images": [
+        "320-keys-cold-map.png",
+        "320-keys-shelf-with-return.png",
+        "320-keys-map-returned.png"
+      ],
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    }
+  ]
+}

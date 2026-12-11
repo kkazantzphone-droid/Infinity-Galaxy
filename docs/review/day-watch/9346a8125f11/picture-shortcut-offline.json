@@ -1,0 +1,15 @@
+{
+  "sha256": "33e37f10c8dded4a2c321d16ac13d1f50077a8933670536738ecd4cf2c4bdce3",
+  "screenshots": [
+    "de-DE-cold-map.png",
+    "de-DE-map-returned.png",
+    "de-DE-shelf-with-return.png",
+    "el-GR-cold-map.png",
+    "el-GR-map-returned.png",
+    "el-GR-shelf-with-return.png",
+    "en-GB-cold-map.png",
+    "en-GB-map-returned.png",
+    "en-GB-shelf-with-return.png"
+  ],
+  "passed": true
+}
