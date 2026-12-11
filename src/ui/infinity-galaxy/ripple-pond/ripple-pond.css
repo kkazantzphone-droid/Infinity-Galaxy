@@ -1,0 +1,125 @@
+.ripple-pond {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(0.65rem, 2vw, 1.08rem);
+  background: linear-gradient(145deg, #274d50, #35445b);
+  color: #fff4db;
+  text-align: start;
+  font-family: system-ui, sans-serif;
+}
+.ripple-head,
+.ripple-controls,
+.ripple-arrows {
+  display: flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+.ripple-head {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.ripple-head h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: #ffe8b1;
+  font:
+    700 clamp(1.35rem, 3.8vw, 2.1rem)/1.07 Georgia,
+    serif;
+}
+.ripple-head h2:focus {
+  outline: 0;
+}
+.ripple-pond button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #b2b7a4;
+  border-radius: 0.72rem;
+  padding: 0.3rem 0.66rem;
+  background: #3a525c;
+  color: #fff4d8;
+  font:
+    650 0.96rem/1.12 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.ripple-pond button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.ripple-pond :is(button, svg):focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 1;
+}
+.ripple-pond button.ripple-primary {
+  color: #302839;
+  background: #f4d492;
+  border-color: #ffe7bd;
+}
+.ripple-pond button svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+}
+.ripple-picture {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #b7ad88;
+  border-radius: 0.78rem;
+}
+.ripple-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.ripple-picture > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+.ripple-pond .ripple-picture > svg:focus-visible {
+  outline-offset: -4px;
+}
+.ripple-message {
+  display: grid;
+  align-items: start;
+  margin: 0.47rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.05rem)/1.22 system-ui,
+    sans-serif;
+}
+.ripple-message p {
+  grid-area: 1/1;
+  margin: 0;
+}
+.ripple-message [aria-hidden='true'] {
+  visibility: hidden;
+}
+.ripple-controls {
+  flex-wrap: wrap;
+}
+.ripple-arrows {
+  margin-inline-end: 0.18rem;
+}
+@media (max-width: 480px) {
+  .ripple-pond button {
+    padding: 0.25rem 0.4rem;
+    font-size: 0.89rem;
+  }
+  .ripple-controls,
+  .ripple-arrows {
+    gap: 0.23rem;
+  }
+}
