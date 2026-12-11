@@ -1,3 +1,4 @@
+import { StoryButton } from '../StoryButton';
 import {
   useEffect,
   useLayoutEffect,
@@ -6,7 +7,7 @@ import {
   useState,
   useSyncExternalStore,
 } from 'react';
-import type { ButtonHTMLAttributes, KeyboardEvent, PointerEvent } from 'react';
+import type { KeyboardEvent, PointerEvent } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 import { harpCopy } from './copy';
 import { HarpArt, Mark } from './HarpArt';
@@ -59,41 +60,6 @@ function Icon({ name }: { name: IconName }) {
         strokeLinejoin="round"
       />
     </svg>
-  );
-}
-function Button({
-  press,
-  ...props
-}: ButtonHTMLAttributes<HTMLButtonElement> & { press: () => void }) {
-  const finger = useRef<number | null>(null);
-  return (
-    <button
-      type="button"
-      {...props}
-      onTouchStart={(e) => {
-        finger.current =
-          e.touches.length === 1 ? (e.touches[0]?.identifier ?? null) : null;
-      }}
-      onTouchCancel={() => {
-        finger.current = null;
-      }}
-      onTouchEnd={(e) => {
-        const t = Array.from(e.changedTouches).find(
-          (p) => p.identifier === finger.current,
-        );
-        finger.current = null;
-        e.preventDefault();
-        if (
-          t &&
-          !e.touches.length &&
-          e.currentTarget.contains(
-            document.elementFromPoint(t.clientX, t.clientY),
-          )
-        )
-          press();
-      }}
-      onClick={press}
-    />
   );
 }
 const allowMotion = () =>
@@ -367,7 +333,7 @@ export function StarHarp({
         <h2 tabIndex={-1} ref={heading}>
           {concert ? ui.ending : ui.title}
         </h2>
-        <Button
+        <StoryButton
           data-harp-action="sound"
           aria-label={sound === 'on' ? ui.soundOff : ui.soundOn}
           aria-pressed={sound === 'on'}
@@ -375,15 +341,15 @@ export function StarHarp({
           press={() => void toggleSound()}
         >
           <Icon name={sound === 'on' ? 'sound' : 'mute'} />
-        </Button>
-        <Button
+        </StoryButton>
+        <StoryButton
           data-harp-action="home"
           aria-label={ui.home}
           title={ui.home}
           press={onHome}
         >
           <Icon name="home" />
-        </Button>
+        </StoryButton>
       </header>
       <div className="harp-stage">
         <img
@@ -504,7 +470,7 @@ export function StarHarp({
         <div className="harp-controls">
           <div className="harp-selection">
             {tones.map((t) => (
-              <Button
+              <StoryButton
                 key={t}
                 data-harp-select={t}
                 aria-label={ui[t] + (s.tuned[t] ? ' · ' + ui.tuned : '')}
@@ -515,12 +481,12 @@ export function StarHarp({
                   <Mark tone={t} />
                 </svg>
                 {s.tuned[t] && <small aria-hidden="true">✓</small>}
-              </Button>
+              </StoryButton>
             ))}
           </div>
           {!composing && (
             <div className="harp-adjust">
-              <Button
+              <StoryButton
                 data-harp-action="lower"
                 aria-label={ui.lower}
                 title={ui.lower}
@@ -528,8 +494,8 @@ export function StarHarp({
                 press={() => adjust(-1)}
               >
                 <Icon name="lower" />
-              </Button>
-              <Button
+              </StoryButton>
+              <StoryButton
                 data-harp-action="higher"
                 aria-label={ui.higher}
                 title={ui.higher}
@@ -537,10 +503,10 @@ export function StarHarp({
                 press={() => adjust(1)}
               >
                 <Icon name="higher" />
-              </Button>
+              </StoryButton>
             </div>
           )}
-          <Button
+          <StoryButton
             data-harp-action="pluck"
             className="harp-primary"
             disabled={ready}
@@ -548,9 +514,9 @@ export function StarHarp({
           >
             <Icon name="pluck" />
             <span>{ui.pluck}</span>
-          </Button>
+          </StoryButton>
           {composing && (
-            <Button
+            <StoryButton
               data-harp-action="undo"
               aria-label={ui.undo}
               title={ui.undo}
@@ -558,43 +524,43 @@ export function StarHarp({
               press={() => dispatch({ type: 'undo' })}
             >
               <Icon name="undo" />
-            </Button>
+            </StoryButton>
           )}
           {ready && (
-            <Button
+            <StoryButton
               className="harp-primary"
               data-harp-action="play"
               press={() => dispatch({ type: 'play' })}
             >
               <Icon name="play" />
               {ui.play}
-            </Button>
+            </StoryButton>
           )}
         </div>
       )}
       {concert && (
         <div className="harp-controls">
-          <Button
+          <StoryButton
             className="harp-primary"
             data-harp-action="next"
             press={() => dispatch({ type: 'next' })}
           >
             <Icon name="next" />
             {ui.next}
-          </Button>
-          <Button
+          </StoryButton>
+          <StoryButton
             data-harp-action="again"
             press={() => dispatch({ type: 'again' })}
           >
             <Icon name="again" />
             {ui.again}
-          </Button>
-          <Button
+          </StoryButton>
+          <StoryButton
             data-harp-action="replay"
             press={() => dispatch({ type: 'replay' })}
           >
             {ui.replay}
-          </Button>
+          </StoryButton>
         </div>
       )}
     </section>
