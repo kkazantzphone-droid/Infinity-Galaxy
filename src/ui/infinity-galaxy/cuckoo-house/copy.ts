@@ -1,0 +1,103 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Tansy’s Cuckoo House',
+  ending: 'Your little birds sing',
+  home: 'Back to the map',
+  gold: 'Golden bird',
+  blue: 'Blue bird',
+  sun: 'Sunflower window',
+  moon: 'Moonflower window',
+  roof: 'Notched roof rail',
+  fork: 'Forked branch',
+  perch: 'Bird perch',
+  left: 'Slide left',
+  right: 'Slide right',
+  up: 'Lift the branch',
+  down: 'Lower the branch',
+  sing: 'Let the bird sing',
+  show: 'Open the house',
+  replay: 'Build again',
+  listen: 'Sound on',
+  mute: 'Sound off',
+  field:
+    'Drag each wooden piece along its groove. Or choose a piece and use the two arrow buttons.',
+  start:
+    'Slide the roof until a notch is over the branch. How far can you lift it?',
+  adjust: 'Can the perch slide past a prong? Try either flower window.',
+  blocked: 'Wood is touching wood. Try the piece beside the glowing edge.',
+  early: 'The bird is still inside. Slide its perch to a flower window.',
+  next: 'One bird is on its perch! Now help its friend reach a window.',
+  ready: 'Both birds are ready. Open the house!',
+  house: 'Choose a bird to see its song.',
+  song: 'Look at the notes by your bird’s window.',
+};
+const el: typeof en = {
+  title: 'Το σπιτάκι του κούκου της Τάνσι',
+  ending: 'Τα πουλάκια σου τραγουδούν',
+  home: 'Πίσω στον χάρτη',
+  gold: 'Χρυσαφί πουλάκι',
+  blue: 'Γαλάζιο πουλάκι',
+  sun: 'Παράθυρο με ηλιοτρόπιο',
+  moon: 'Παράθυρο με φεγγαρολούλουδο',
+  roof: 'Ξύλο με εγκοπές',
+  fork: 'Διχαλωτό κλαδί',
+  perch: 'Ξυλάκι του πουλιού',
+  left: 'Σύρε αριστερά',
+  right: 'Σύρε δεξιά',
+  up: 'Σήκωσε το κλαδί',
+  down: 'Κατέβασε το κλαδί',
+  sing: 'Ας τραγουδήσει!',
+  show: 'Άνοιξε το σπιτάκι',
+  replay: 'Φτιάξε άλλο ένα',
+  listen: 'Άνοιξε τον ήχο',
+  mute: 'Κλείσε τον ήχο',
+  field:
+    'Σύρε κάθε ξύλο στο αυλάκι του. Μπορείς επίσης να το διαλέξεις και να πατήσεις τα βελάκια.',
+  start:
+    'Σύρε το πάνω ξύλο ώσπου να βρεθεί ένα κενό πάνω από το κλαδί. Πόσο ψηλά μπορείς να το σηκώσεις;',
+  adjust:
+    'Περνάει το ξυλάκι δίπλα από τη διχάλα; Δοκίμασε όποιο παράθυρο θέλεις.',
+  blocked: 'Τα ξύλα ακούμπησαν. Δοκίμασε το κομμάτι δίπλα στη φωτεινή άκρη.',
+  early: 'Το πουλάκι είναι ακόμα μέσα. Σύρε το ξυλάκι του ως ένα παράθυρο.',
+  next: 'Το ένα πουλάκι έφτασε! Βοήθησε τώρα το άλλο να βρει παράθυρο.',
+  ready: 'Τα πουλάκια είναι έτοιμα. Άνοιξε το σπιτάκι!',
+  house: 'Διάλεξε ένα πουλάκι για να δεις το τραγούδι του.',
+  song: 'Δες τις νότες στο παράθυρο του πουλιού σου.',
+};
+const de: typeof en = {
+  title: 'Tansys Kuckuckshaus',
+  ending: 'Deine Vögel singen',
+  home: 'Zurück zur Karte',
+  gold: 'Goldener Vogel',
+  blue: 'Blauer Vogel',
+  sun: 'Sonnenblumenfenster',
+  moon: 'Mondblumenfenster',
+  roof: 'Dachleiste mit Kerben',
+  fork: 'Astgabel',
+  perch: 'Vogelstange',
+  left: 'Nach links schieben',
+  right: 'Nach rechts schieben',
+  up: 'Ast anheben',
+  down: 'Ast senken',
+  sing: 'Vogel singen lassen',
+  show: 'Haus öffnen',
+  replay: 'Noch einmal bauen',
+  listen: 'Ton einschalten',
+  mute: 'Ton ausschalten',
+  field:
+    'Zieh jedes Holzstück in seiner Rille. Du kannst auch ein Stück wählen und die Pfeiltasten drücken.',
+  start:
+    'Schieb eine Kerbe im Dach über den Ast. Wie weit kannst du ihn anheben?',
+  adjust:
+    'Passt die Stange an der Astgabel vorbei? Probiere eines der Blumenfenster.',
+  blocked:
+    'Hier stößt Holz an Holz. Versuch das Stück an der leuchtenden Kante.',
+  early:
+    'Der Vogel ist noch drinnen. Schieb seine Stange zu einem Blumenfenster.',
+  next: 'Ein Vogel sitzt am Fenster! Hilf jetzt seinem Freund.',
+  ready: 'Beide Vögel sind bereit. Öffne das Haus!',
+  house: 'Wähle einen Vogel und schau dir sein Lied an.',
+  song: 'Schau auf die Noten am Fenster deines Vogels.',
+};
+export const cuckooCopy = (locale: PrototypeLocale) =>
+  locale === 'de-DE' ? de : locale === 'el-GR' ? el : en;
