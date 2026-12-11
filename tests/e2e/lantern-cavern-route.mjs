@@ -16,9 +16,7 @@ const vector = (a, b) => {
 };
 async function tabTo(b) {
   const p = b.page(),
-    count = await p
-      .locator('dialog[open] button, dialog[open] [tabindex]')
-      .count();
+    count = await p.locator('button, select, [tabindex]').count();
   for (let i = 0; i < count + 4; i++) {
     if (await b.evaluate((el) => el === el.ownerDocument.activeElement)) return;
     await p.keyboard.press('Tab');
