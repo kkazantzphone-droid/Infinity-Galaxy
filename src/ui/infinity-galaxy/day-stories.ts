@@ -283,7 +283,17 @@ import { SkippingPond } from './skipping-pond/SkippingPond';
 import { skippingCopy } from './skipping-pond/copy';
 import skippingCopyInvitation from './skipping-pond/invitation.webp';
 
+import { SnowHares } from './snow-hares/SnowHares';
+import { snowHareCopy } from './snow-hares/copy';
+import snowHareCopyInvitation from './snow-hares/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'snow-hares',
+    Board: SnowHares,
+    copy: snowHareCopy,
+    image: snowHareCopyInvitation,
+  },
   {
     id: 'skipping-pond',
     Board: SkippingPond,
