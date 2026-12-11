@@ -295,7 +295,17 @@ import { BlanketFort } from './blanket-fort/BlanketFort';
 import { fortCopy } from './blanket-fort/copy';
 import fortCopyInvitation from './blanket-fort/invitation.webp';
 
+import { CometRibbons } from './comet-ribbons/CometRibbons';
+import { cometCopy } from './comet-ribbons/copy';
+import cometCopyInvitation from './comet-ribbons/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'comet-ribbons',
+    Board: CometRibbons,
+    copy: cometCopy,
+    image: cometCopyInvitation,
+  },
   {
     id: 'blanket-fort',
     Board: BlanketFort,

@@ -1,0 +1,136 @@
+.comet-ribbons {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4db;
+  font-family: inherit;
+}
+.comet-ribbons header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.comet-ribbons h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  line-height: 1.04;
+  overflow-wrap: break-word;
+}
+.comet-ribbons [data-comet-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #142b36;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.comet-ribbons .comet-grip {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+  pointer-events: auto;
+}
+.comet-ribbons .comet-scene-button {
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  padding: 0;
+  cursor: pointer;
+}
+.comet-ribbons .comet-note {
+  height: 2.55em;
+  line-height: 1.17;
+  margin: 0.35rem 0;
+  font-size: clamp(0.88rem, 2.6vw, 1.05rem);
+}
+.comet-ribbons .comet-compass,
+.comet-ribbons .comet-main {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin: 5px 0;
+}
+.comet-ribbons .comet-main {
+  display: flex;
+}
+.comet-ribbons .comet-main button {
+  flex: 1;
+}
+.comet-ribbons header button,
+.comet-ribbons .comet-compass button,
+.comet-ribbons .comet-main button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 1px solid #bcb196;
+  border-radius: 9px;
+  color: #303d46;
+  background: #e6dfc9;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  cursor: pointer;
+}
+.comet-ribbons .comet-main .comet-bright {
+  background: #ffdf91;
+  box-shadow: inset 0 0 0 2px #a37a3f;
+}
+.comet-ribbons .comet-main svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+.comet-ribbons button:disabled,
+.comet-ribbons input:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.comet-ribbons :focus-visible {
+  outline: 3px solid #fff3a8;
+  outline-offset: 2px;
+}
+.comet-ribbons .comet-player label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: #f8e9ba;
+}
+.comet-ribbons .comet-player input {
+  width: 80%;
+  min-width: 0;
+  height: 44px;
+  accent-color: #f6cb74;
+  cursor: ew-resize;
+}
+@media (max-width: 540px) {
+  .comet-ribbons .comet-note {
+    height: 3.65em;
+  }
+  .comet-ribbons .comet-compass button,
+  .comet-ribbons .comet-main button {
+    padding: 3px;
+    font-size: 0.84rem;
+    line-height: 1.08;
+    gap: 3px;
+  }
+  .comet-ribbons .comet-compass button {
+    flex-direction: column;
+  }
+  .comet-ribbons .comet-main svg {
+    width: 25px;
+    height: 25px;
+  }
+}
