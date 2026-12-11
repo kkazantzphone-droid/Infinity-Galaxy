@@ -1,0 +1,170 @@
+.puddle-band {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d9;
+  font-family: inherit;
+}
+.puddle-band header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.puddle-band header h2 {
+  margin: 0;
+  line-height: 1.04;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+.puddle-band [data-band-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #62948b;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.puddle-band [data-band-field]:active {
+  cursor: grabbing;
+}
+.puddle-band .band-message {
+  margin: 0.25rem 0;
+  min-height: 2.4em;
+  font-size: clamp(0.85rem, 2.2vw, 1.05rem);
+  line-height: 1.15;
+}
+.puddle-band .band-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+  padding-top: 4px;
+}
+.puddle-band .band-slot {
+  min-height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  background: #e4d3a9;
+  color: #99875e;
+  border-radius: 5px;
+  border: 1px solid #aa956d;
+  position: relative;
+}
+.puddle-band .band-slot[data-lit='true'] {
+  background: #ffdf91;
+  box-shadow: inset 0 0 0 2px #c28945;
+}
+.puddle-band .band-slot b {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  width: 5px;
+  background: #78604b;
+  border-radius: 2px;
+}
+.puddle-band .band-slot i {
+  height: 2px;
+  background: #8b7b63;
+  border-radius: 2px;
+}
+.puddle-band .band-mark {
+  width: 32px;
+  height: 29px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.puddle-band .band-slot .band-ghost {
+  opacity: 0.42;
+  filter: grayscale(0.7);
+}
+.puddle-band .band-buttons,
+.puddle-band .band-foot {
+  display: grid;
+  gap: 5px;
+  margin: 4px 0;
+}
+.puddle-band .band-songs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.puddle-band .band-voices,
+.puddle-band .band-options,
+.puddle-band .band-strokes {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.puddle-band .band-foot {
+  display: flex;
+  justify-content: center;
+}
+.puddle-band .band-buttons button,
+.puddle-band .band-next,
+.puddle-band header button,
+.puddle-band .band-foot button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 4px;
+  padding: 4px 8px;
+  line-height: 1.1;
+  overflow-wrap: normal;
+  word-break: normal;
+  border: 1px solid #c7ac76;
+  border-radius: 8px;
+  color: #403322;
+  background: #f0d7a4;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.puddle-band .band-next {
+  margin: 4px auto;
+  min-width: 66%;
+  background: #ffe3a1;
+}
+.puddle-band .band-buttons button[aria-pressed='true'] {
+  background: #dce8ba;
+  box-shadow: inset 0 0 0 2px #80915f;
+}
+.puddle-band button:disabled,
+.puddle-band button[aria-disabled='true'] {
+  opacity: 0.64;
+}
+.puddle-band :focus-visible {
+  outline: 3px solid #fff4ab;
+  outline-offset: 2px;
+}
+@media (max-width: 540px) {
+  .puddle-band .band-buttons button,
+  .puddle-band .band-foot button,
+  .puddle-band .band-next {
+    font-size: 0.77rem;
+    line-height: 1.1;
+    padding: 3px;
+    gap: 3px;
+  }
+  .puddle-band .band-mark {
+    width: 25px;
+    height: 24px;
+  }
+  .puddle-band .band-message {
+    min-height: 3.45em;
+  }
+  .puddle-band .band-slot i {
+    max-width: 15px;
+  }
+  .puddle-band .band-slot {
+    min-height: 28px;
+  }
+  .puddle-band .band-slot .band-mark {
+    width: 23px;
+    height: 23px;
+  }
+  .puddle-band .band-slot b {
+    right: 1px;
+  }
+}
