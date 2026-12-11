@@ -99,6 +99,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Bram the sheepdog beside a flock of little lambs           | Move Bram around the flock to guide the lambs through the open gate. Visit the next meadow, then look back at the paths both flocks walked to supper.                                 |
 | Nessa with a hose and two paper boats at the rock pools    | Dunk the hose, keep its red end under the water and lower the blue end to fill a pool. Pinch the hose to pause. Float both boats to their docks.                                      |
 | Posy the squirrel lifting a teacup above two wooden bugs   | Hide a toy under a cup, then pull two ribbons to exchange the cups. Lift a cup to find your guest or watch the swaps again. Take both toys to tea.                                    |
+| Milly holding a smooth pebble beside a floating shell      | Tilt the pebble and draw back your sweep. Skim it across the pond to ring the two shell chimes. Watch the ripples from each of your throws again at dusk.                             |
 
 ## Night Watch stories
 

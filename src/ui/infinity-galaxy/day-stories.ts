@@ -279,7 +279,17 @@ import { PeekabooPicnic } from './peekaboo-picnic/PeekabooPicnic';
 import { peekabooCopy } from './peekaboo-picnic/copy';
 import peekabooCopyInvitation from './peekaboo-picnic/invitation.webp';
 
+import { SkippingPond } from './skipping-pond/SkippingPond';
+import { skippingCopy } from './skipping-pond/copy';
+import skippingCopyInvitation from './skipping-pond/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'skipping-pond',
+    Board: SkippingPond,
+    copy: skippingCopy,
+    image: skippingCopyInvitation,
+  },
   {
     id: 'peekaboo-picnic',
     Board: PeekabooPicnic,
