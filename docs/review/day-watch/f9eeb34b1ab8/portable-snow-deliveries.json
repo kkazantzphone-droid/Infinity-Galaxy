@@ -1,0 +1,193 @@
+{
+  "sha256": "cc9d15d30dae498affe11cd94362f1b14e694ea759c6f4a83b46c34b38e686af",
+  "savedSha256": "411651412881fa123dac0e3073cd126017c266a4500fc75967dd8030d6cc1c2a",
+  "profiles": [
+    {
+      "locale": "de-DE",
+      "width": 320,
+      "height": 680,
+      "route": "clinic",
+      "code": "IG1-H-0-D",
+      "delivery": {
+        "route": "clinic",
+        "sides": [
+          "left",
+          "left",
+          "right",
+          "right"
+        ],
+        "points": [
+          [
+            342,
+            345
+          ],
+          [
+            352,
+            267
+          ],
+          [
+            345,
+            198
+          ],
+          [
+            248,
+            156
+          ],
+          [
+            131,
+            107
+          ]
+        ],
+        "trueTracks": {
+          "tracks": [
+            "342,345 352,267",
+            "352,267 345,198",
+            "345,198 248,156",
+            "248,156 131,107"
+          ],
+          "banks": [
+            {
+              "side": "left",
+              "location": [
+                315.7597961425781,
+                298.0307312011719
+              ]
+            },
+            {
+              "side": "left",
+              "location": [
+                316.31341552734375,
+                232.27980041503906
+              ]
+            },
+            {
+              "side": "right",
+              "location": [
+                304.36492919921875,
+                145.5345458984375
+              ]
+            },
+            {
+              "side": "right",
+              "location": [
+                196.01141357421875,
+                99.53398132324219
+              ]
+            }
+          ]
+        },
+        "trackSamples": 5,
+        "maxSledOffset": 0,
+        "pixels": {
+          "treads": {
+            "mean": 56.69393939393938,
+            "changed": 0.9363636363636364,
+            "pixels": 330
+          },
+          "untouchedSnow": {
+            "mean": 0.2514619883040936,
+            "changed": 0,
+            "pixels": 285
+          }
+        }
+      },
+      "screenshot": "de-DE-clinic-parcel-at-door.png",
+      "screenshotSha256": "36529e2a9a3f5965c017e6469652c5538d6ad8e5201f40d44a121635a80bd22c"
+    },
+    {
+      "locale": "el-GR",
+      "width": 360,
+      "height": 740,
+      "route": "library",
+      "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+      "delivery": {
+        "route": "library",
+        "sides": [
+          "right",
+          "left",
+          "left",
+          "left"
+        ],
+        "points": [
+          [
+            342,
+            345
+          ],
+          [
+            352,
+            267
+          ],
+          [
+            345,
+            198
+          ],
+          [
+            433,
+            152
+          ],
+          [
+            523,
+            100
+          ]
+        ],
+        "trueTracks": {
+          "tracks": [
+            "342,345 352,267",
+            "352,267 345,198",
+            "345,198 433,152",
+            "433,152 523,100"
+          ],
+          "banks": [
+            {
+              "side": "right",
+              "location": [
+                379.2402038574219,
+                306.16925048828125
+              ]
+            },
+            {
+              "side": "left",
+              "location": [
+                316.31341552734375,
+                232.27980041503906
+              ]
+            },
+            {
+              "side": "left",
+              "location": [
+                378.57586669921875,
+                144.34078979492188
+              ]
+            },
+            {
+              "side": "left",
+              "location": [
+                466.4911193847656,
+                95.69231414794922
+              ]
+            }
+          ]
+        },
+        "trackSamples": 113,
+        "maxSledOffset": 0.000016299137180967314,
+        "pixels": {
+          "treads": {
+            "mean": 56.926262626262606,
+            "changed": 0.9666666666666667,
+            "pixels": 330
+          },
+          "untouchedSnow": {
+            "mean": 0.2339181286549709,
+            "changed": 0,
+            "pixels": 285
+          }
+        }
+      },
+      "screenshot": "el-GR-library-parcel-at-door.png",
+      "screenshotSha256": "20c06f14daa94207cceaf4d7f09b33702ba218c60615de20a55eba3584fe11ce"
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "passed": true
+}

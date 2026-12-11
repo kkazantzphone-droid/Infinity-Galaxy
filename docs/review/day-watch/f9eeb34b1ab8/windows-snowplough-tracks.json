@@ -1,0 +1,2767 @@
+{
+  "sourceRevision": "f9eeb34b1ab8bcfb2d1839eccdfb857be646443f",
+  "executableSHA256": "6462901693cb422c4e5ca1606439c4820a63067df6c9e8f5ebd925fe75426686",
+  "surfaces": [
+    {
+      "surface": "title",
+      "firstMove": [
+        {
+          "phase": "plough",
+          "plough": [
+            342,
+            345
+          ],
+          "front": null,
+          "sled": null,
+          "ms": 22
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            342,
+            345
+          ],
+          "front": [
+            342,
+            345
+          ],
+          "sled": null,
+          "ms": 303
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            342.4,
+            341.8
+          ],
+          "front": [
+            342.4,
+            341.8
+          ],
+          "sled": null,
+          "ms": 334
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            342.9,
+            338
+          ],
+          "front": [
+            342.9,
+            338
+          ],
+          "sled": null,
+          "ms": 365
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            343.4,
+            334.2
+          ],
+          "front": [
+            343.4,
+            334.2
+          ],
+          "sled": null,
+          "ms": 397
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            343.9,
+            330.4
+          ],
+          "front": [
+            343.9,
+            330.4
+          ],
+          "sled": null,
+          "ms": 428
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            344.4,
+            326.6
+          ],
+          "front": [
+            344.4,
+            326.6
+          ],
+          "sled": null,
+          "ms": 459
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            344.8,
+            322.8
+          ],
+          "front": [
+            345.1,
+            322.8
+          ],
+          "sled": null,
+          "ms": 491
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            345.3,
+            319
+          ],
+          "front": [
+            346,
+            319.1
+          ],
+          "sled": null,
+          "ms": 522
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            345.8,
+            315.1
+          ],
+          "front": [
+            347.2,
+            315.3
+          ],
+          "sled": null,
+          "ms": 553
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            346.3,
+            311.4
+          ],
+          "front": [
+            348.6,
+            311.7
+          ],
+          "sled": null,
+          "ms": 584
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            346.8,
+            307.5
+          ],
+          "front": [
+            350.3,
+            308
+          ],
+          "sled": null,
+          "ms": 616
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            347.3,
+            303.7
+          ],
+          "front": [
+            352.3,
+            304.3
+          ],
+          "sled": null,
+          "ms": 647
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            347.8,
+            299.9
+          ],
+          "front": [
+            354.2,
+            303
+          ],
+          "sled": null,
+          "ms": 678
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            348.3,
+            296.1
+          ],
+          "front": [
+            356.1,
+            303.2
+          ],
+          "sled": null,
+          "ms": 710
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            348.8,
+            292.3
+          ],
+          "front": [
+            358.3,
+            303.5
+          ],
+          "sled": null,
+          "ms": 741
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            349.2,
+            288.5
+          ],
+          "front": [
+            360.8,
+            303.8
+          ],
+          "sled": null,
+          "ms": 772
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            349.7,
+            284.7
+          ],
+          "front": [
+            363.4,
+            304.1
+          ],
+          "sled": null,
+          "ms": 803
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            350.2,
+            280.9
+          ],
+          "front": [
+            366.4,
+            304.5
+          ],
+          "sled": null,
+          "ms": 834
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            350.7,
+            277.1
+          ],
+          "front": [
+            369.6,
+            304.9
+          ],
+          "sled": null,
+          "ms": 865
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            351.2,
+            273.3
+          ],
+          "front": [
+            373,
+            305.4
+          ],
+          "sled": null,
+          "ms": 897
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            351.7,
+            269.4
+          ],
+          "front": [
+            376.7,
+            305.8
+          ],
+          "sled": null,
+          "ms": 928
+        },
+        {
+          "phase": "plough",
+          "plough": [
+            352,
+            267
+          ],
+          "front": null,
+          "sled": null,
+          "ms": 960
+        }
+      ],
+      "blocked": {
+        "plough": [
+          345,
+          198
+        ],
+        "sled": null,
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "right",
+            "centre": [
+              379.99,
+              225.82
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "blockedDestination": {
+        "plough": [
+          131,
+          107
+        ],
+        "sled": null,
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "samples": [
+              [
+                345,
+                198
+              ],
+              [
+                320.75,
+                187.5
+              ],
+              [
+                296.5,
+                177
+              ],
+              [
+                272.25,
+                166.5
+              ],
+              [
+                248,
+                156
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "samples": [
+              [
+                248,
+                156
+              ],
+              [
+                218.75,
+                143.75
+              ],
+              [
+                189.5,
+                131.5
+              ],
+              [
+                160.25,
+                119.25
+              ],
+              [
+                131,
+                107
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "left",
+            "centre": [
+              316.31,
+              232.28
+            ]
+          },
+          {
+            "id": 2,
+            "side": "right",
+            "centre": [
+              304.36,
+              145.53
+            ]
+          },
+          {
+            "id": 3,
+            "side": "left",
+            "centre": [
+              171.29,
+              158.57
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "route": {
+        "plough": [
+          131,
+          107
+        ],
+        "sled": null,
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "samples": [
+              [
+                345,
+                198
+              ],
+              [
+                320.75,
+                187.5
+              ],
+              [
+                296.5,
+                177
+              ],
+              [
+                272.25,
+                166.5
+              ],
+              [
+                248,
+                156
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "samples": [
+              [
+                248,
+                156
+              ],
+              [
+                218.75,
+                143.75
+              ],
+              [
+                189.5,
+                131.5
+              ],
+              [
+                160.25,
+                119.25
+              ],
+              [
+                131,
+                107
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "left",
+            "centre": [
+              316.31,
+              232.28
+            ]
+          },
+          {
+            "id": 2,
+            "side": "right",
+            "centre": [
+              304.36,
+              145.53
+            ]
+          },
+          {
+            "id": 3,
+            "side": "right",
+            "centre": [
+              196.01,
+              99.53
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "sledJourney": [
+        {
+          "phase": "ready",
+          "plough": [
+            131,
+            107
+          ],
+          "front": null,
+          "sled": null,
+          "ms": 16
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            342,
+            345
+          ],
+          "ms": 47
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            342.3,
+            342.7
+          ],
+          "ms": 78
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            342.7,
+            339.9
+          ],
+          "ms": 110
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            343,
+            337
+          ],
+          "ms": 141
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            343.4,
+            334.1
+          ],
+          "ms": 172
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            343.8,
+            331.2
+          ],
+          "ms": 204
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            344.1,
+            328.4
+          ],
+          "ms": 235
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            344.5,
+            325.5
+          ],
+          "ms": 266
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            344.9,
+            322.7
+          ],
+          "ms": 297
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345.2,
+            319.8
+          ],
+          "ms": 328
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345.6,
+            316.9
+          ],
+          "ms": 360
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346,
+            314
+          ],
+          "ms": 391
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346.3,
+            311.2
+          ],
+          "ms": 422
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346.7,
+            308.3
+          ],
+          "ms": 453
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.1,
+            305.4
+          ],
+          "ms": 485
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.4,
+            302.6
+          ],
+          "ms": 516
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.8,
+            299.7
+          ],
+          "ms": 547
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.2,
+            296.8
+          ],
+          "ms": 579
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.5,
+            294
+          ],
+          "ms": 610
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.9,
+            291.1
+          ],
+          "ms": 641
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            349.3,
+            288.2
+          ],
+          "ms": 672
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            349.6,
+            285.3
+          ],
+          "ms": 703
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350,
+            282.5
+          ],
+          "ms": 735
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350.4,
+            279.6
+          ],
+          "ms": 766
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350.7,
+            276.8
+          ],
+          "ms": 797
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351.1,
+            273.9
+          ],
+          "ms": 828
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351.5,
+            271
+          ],
+          "ms": 860
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351.9,
+            268.2
+          ],
+          "ms": 891
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            352,
+            267
+          ],
+          "ms": 922
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351.8,
+            264.6
+          ],
+          "ms": 953
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351.5,
+            262.1
+          ],
+          "ms": 985
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351.2,
+            259.5
+          ],
+          "ms": 1016
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            351,
+            257
+          ],
+          "ms": 1047
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350.7,
+            254.4
+          ],
+          "ms": 1078
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350.5,
+            251.9
+          ],
+          "ms": 1109
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350.2,
+            249.4
+          ],
+          "ms": 1141
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            350,
+            246.8
+          ],
+          "ms": 1172
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            349.7,
+            244.3
+          ],
+          "ms": 1204
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            349.4,
+            241.8
+          ],
+          "ms": 1234
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            349.2,
+            239.2
+          ],
+          "ms": 1266
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.9,
+            236.7
+          ],
+          "ms": 1297
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.7,
+            234.2
+          ],
+          "ms": 1328
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.4,
+            231.6
+          ],
+          "ms": 1360
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            348.2,
+            229.1
+          ],
+          "ms": 1391
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.9,
+            226.5
+          ],
+          "ms": 1422
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.6,
+            224
+          ],
+          "ms": 1453
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.4,
+            221.5
+          ],
+          "ms": 1485
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            347.1,
+            218.9
+          ],
+          "ms": 1516
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346.9,
+            216.4
+          ],
+          "ms": 1547
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346.6,
+            213.9
+          ],
+          "ms": 1578
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346.4,
+            211.3
+          ],
+          "ms": 1610
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            346.1,
+            208.8
+          ],
+          "ms": 1641
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345.8,
+            206.3
+          ],
+          "ms": 1672
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345.6,
+            203.7
+          ],
+          "ms": 1704
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345.3,
+            201.2
+          ],
+          "ms": 1735
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345.1,
+            198.6
+          ],
+          "ms": 1766
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345,
+            198
+          ],
+          "ms": 1798
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            341.6,
+            196.5
+          ],
+          "ms": 1828
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            338.1,
+            195
+          ],
+          "ms": 1860
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            334.5,
+            193.4
+          ],
+          "ms": 1891
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            330.9,
+            191.9
+          ],
+          "ms": 1922
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            327.3,
+            190.4
+          ],
+          "ms": 1953
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            323.8,
+            188.8
+          ],
+          "ms": 1984
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            320.2,
+            187.3
+          ],
+          "ms": 2016
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            316.7,
+            185.7
+          ],
+          "ms": 2047
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            313.1,
+            184.2
+          ],
+          "ms": 2078
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            309.5,
+            182.6
+          ],
+          "ms": 2110
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            306,
+            181.1
+          ],
+          "ms": 2141
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            302.4,
+            179.5
+          ],
+          "ms": 2173
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            298.8,
+            178
+          ],
+          "ms": 2203
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            295.3,
+            176.5
+          ],
+          "ms": 2235
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            291.7,
+            174.9
+          ],
+          "ms": 2266
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            288.1,
+            173.4
+          ],
+          "ms": 2297
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            284.6,
+            171.8
+          ],
+          "ms": 2328
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            281,
+            170.3
+          ],
+          "ms": 2360
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            277.4,
+            168.7
+          ],
+          "ms": 2391
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            273.9,
+            167.2
+          ],
+          "ms": 2422
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            270.3,
+            165.7
+          ],
+          "ms": 2453
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            266.8,
+            164.1
+          ],
+          "ms": 2485
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            263.1,
+            162.6
+          ],
+          "ms": 2516
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            259.6,
+            161
+          ],
+          "ms": 2547
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            256,
+            159.5
+          ],
+          "ms": 2578
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            252.5,
+            157.9
+          ],
+          "ms": 2609
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            248.9,
+            156.4
+          ],
+          "ms": 2641
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            248,
+            156
+          ],
+          "ms": 2672
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            243.9,
+            154.3
+          ],
+          "ms": 2703
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            239.6,
+            152.5
+          ],
+          "ms": 2735
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            235.3,
+            150.7
+          ],
+          "ms": 2766
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            231,
+            148.9
+          ],
+          "ms": 2797
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            226.7,
+            147.1
+          ],
+          "ms": 2828
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            222.4,
+            145.3
+          ],
+          "ms": 2860
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            218.1,
+            143.5
+          ],
+          "ms": 2891
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            213.8,
+            141.7
+          ],
+          "ms": 2922
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            209.5,
+            139.9
+          ],
+          "ms": 2954
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            205.2,
+            138.1
+          ],
+          "ms": 2985
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            200.9,
+            136.3
+          ],
+          "ms": 3016
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            196.6,
+            134.5
+          ],
+          "ms": 3047
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            192.3,
+            132.7
+          ],
+          "ms": 3078
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            188,
+            130.9
+          ],
+          "ms": 3110
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            183.7,
+            129.1
+          ],
+          "ms": 3141
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            179.4,
+            127.3
+          ],
+          "ms": 3172
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            175,
+            125.4
+          ],
+          "ms": 3203
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            170.8,
+            123.7
+          ],
+          "ms": 3235
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            166.5,
+            121.9
+          ],
+          "ms": 3266
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            162.2,
+            120.1
+          ],
+          "ms": 3297
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            157.9,
+            118.3
+          ],
+          "ms": 3328
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            153.6,
+            116.5
+          ],
+          "ms": 3359
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            149.3,
+            114.7
+          ],
+          "ms": 3391
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            145,
+            112.8
+          ],
+          "ms": 3422
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            140.7,
+            111
+          ],
+          "ms": 3453
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            136.4,
+            109.2
+          ],
+          "ms": 3485
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            132.1,
+            107.4
+          ],
+          "ms": 3516
+        },
+        {
+          "phase": "arrived",
+          "plough": null,
+          "front": null,
+          "sled": [
+            131,
+            107
+          ],
+          "ms": 3547
+        }
+      ],
+      "arrival": {
+        "plough": null,
+        "sled": [
+          131,
+          107
+        ],
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "samples": [
+              [
+                345,
+                198
+              ],
+              [
+                320.75,
+                187.5
+              ],
+              [
+                296.5,
+                177
+              ],
+              [
+                272.25,
+                166.5
+              ],
+              [
+                248,
+                156
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "samples": [
+              [
+                248,
+                156
+              ],
+              [
+                218.75,
+                143.75
+              ],
+              [
+                189.5,
+                131.5
+              ],
+              [
+                160.25,
+                119.25
+              ],
+              [
+                131,
+                107
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "left",
+            "centre": [
+              316.31,
+              232.28
+            ]
+          },
+          {
+            "id": 2,
+            "side": "right",
+            "centre": [
+              304.36,
+              145.53
+            ]
+          },
+          {
+            "id": 3,
+            "side": "right",
+            "centre": [
+              196.01,
+              99.53
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "firstMove": [
+        {
+          "phase": "plough",
+          "plough": [
+            342,
+            345
+          ],
+          "front": null,
+          "sled": null,
+          "ms": 24
+        },
+        {
+          "phase": "moving",
+          "plough": [
+            342,
+            345
+          ],
+          "front": [
+            342,
+            345
+          ],
+          "sled": null,
+          "ms": 431
+        },
+        {
+          "phase": "plough",
+          "plough": [
+            352,
+            267
+          ],
+          "front": null,
+          "sled": null,
+          "ms": 588
+        }
+      ],
+      "blocked": {
+        "plough": [
+          345,
+          198
+        ],
+        "sled": null,
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "right",
+            "centre": [
+              379.99,
+              225.82
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "blockedDestination": {
+        "plough": [
+          523,
+          100
+        ],
+        "sled": null,
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "samples": [
+              [
+                345,
+                198
+              ],
+              [
+                367,
+                186.5
+              ],
+              [
+                389,
+                175
+              ],
+              [
+                411,
+                163.5
+              ],
+              [
+                433,
+                152
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "samples": [
+              [
+                433,
+                152
+              ],
+              [
+                455.5,
+                139
+              ],
+              [
+                478,
+                126
+              ],
+              [
+                500.5,
+                113
+              ],
+              [
+                523,
+                100
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "left",
+            "centre": [
+              316.31,
+              232.28
+            ]
+          },
+          {
+            "id": 2,
+            "side": "right",
+            "centre": [
+              408.22,
+              201.06
+            ]
+          },
+          {
+            "id": 3,
+            "side": "right",
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "route": {
+        "plough": [
+          523,
+          100
+        ],
+        "sled": null,
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "samples": [
+              [
+                345,
+                198
+              ],
+              [
+                367,
+                186.5
+              ],
+              [
+                389,
+                175
+              ],
+              [
+                411,
+                163.5
+              ],
+              [
+                433,
+                152
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "samples": [
+              [
+                433,
+                152
+              ],
+              [
+                455.5,
+                139
+              ],
+              [
+                478,
+                126
+              ],
+              [
+                500.5,
+                113
+              ],
+              [
+                523,
+                100
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "left",
+            "centre": [
+              316.31,
+              232.28
+            ]
+          },
+          {
+            "id": 2,
+            "side": "right",
+            "centre": [
+              408.22,
+              201.06
+            ]
+          },
+          {
+            "id": 3,
+            "side": "left",
+            "centre": [
+              466.49,
+              95.69
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "stops": [
+        [
+          342,
+          345
+        ],
+        [
+          352,
+          267
+        ],
+        [
+          345,
+          198
+        ],
+        [
+          433,
+          152
+        ],
+        [
+          523,
+          100
+        ]
+      ],
+      "sledJourney": [
+        {
+          "phase": "ready",
+          "plough": [
+            523,
+            100
+          ],
+          "front": null,
+          "sled": null,
+          "ms": 12
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            342,
+            345
+          ],
+          "ms": 135
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            352,
+            267
+          ],
+          "ms": 261
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            345,
+            198
+          ],
+          "ms": 385
+        },
+        {
+          "phase": "delivery",
+          "plough": null,
+          "front": null,
+          "sled": [
+            433,
+            152
+          ],
+          "ms": 510
+        },
+        {
+          "phase": "arrived",
+          "plough": null,
+          "front": null,
+          "sled": [
+            523,
+            100
+          ],
+          "ms": 635
+        }
+      ],
+      "arrival": {
+        "plough": null,
+        "sled": [
+          523,
+          100
+        ],
+        "tracks": [
+          {
+            "id": 0,
+            "samples": [
+              [
+                342,
+                345
+              ],
+              [
+                344.5,
+                325.5
+              ],
+              [
+                347,
+                306
+              ],
+              [
+                349.5,
+                286.5
+              ],
+              [
+                352,
+                267
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "samples": [
+              [
+                352,
+                267
+              ],
+              [
+                350.25,
+                249.75
+              ],
+              [
+                348.5,
+                232.5
+              ],
+              [
+                346.75,
+                215.25
+              ],
+              [
+                345,
+                198
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "samples": [
+              [
+                345,
+                198
+              ],
+              [
+                367,
+                186.5
+              ],
+              [
+                389,
+                175
+              ],
+              [
+                411,
+                163.5
+              ],
+              [
+                433,
+                152
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "samples": [
+              [
+                433,
+                152
+              ],
+              [
+                455.5,
+                139
+              ],
+              [
+                478,
+                126
+              ],
+              [
+                500.5,
+                113
+              ],
+              [
+                523,
+                100
+              ]
+            ]
+          }
+        ],
+        "banks": [
+          {
+            "id": 0,
+            "side": "right",
+            "centre": [
+              379.24,
+              306.17
+            ]
+          },
+          {
+            "id": 1,
+            "side": "left",
+            "centre": [
+              316.31,
+              232.28
+            ]
+          },
+          {
+            "id": 2,
+            "side": "right",
+            "centre": [
+              408.22,
+              201.06
+            ]
+          },
+          {
+            "id": 3,
+            "side": "left",
+            "centre": [
+              466.49,
+              95.69
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "id": 1,
+            "centre": [
+              379.99,
+              225.82
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              171.29,
+              158.57
+            ]
+          },
+          {
+            "id": 3,
+            "centre": [
+              498.51,
+              151.11
+            ]
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}
