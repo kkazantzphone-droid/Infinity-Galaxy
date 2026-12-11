@@ -1,0 +1,88 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Pru’s Magic Lantern',
+  ending: 'Pru’s bedtime picture show',
+  home: 'Back to the map',
+  start: 'Slide the glass along the rail. Can you make the animal look clear?',
+  clear: 'A clear picture! Is the animal the right way up?',
+  blur: 'Still fuzzy! Move the glass until the lines on the screen meet.',
+  invert:
+    'The picture is clear but upside down. Tap the little slide to turn it over.',
+  litTurtle: 'Pru’s turtle can see where she is swimming!',
+  litSeahorse: 'The seahorse is standing tall!',
+  ready: 'Both pictures are ready. Open the nursery curtains!',
+  nursery: 'Tap a picture to shine it on the nursery wall.',
+  turtle: 'Turtle slide',
+  seahorse: 'Seahorse slide',
+  left: 'Glass to the left',
+  right: 'Glass to the right',
+  turn: 'Turn the slide',
+  light: 'Show my picture',
+  hint: 'Help me focus',
+  next: 'Next picture',
+  show: 'Open the curtains',
+  replay: 'Make a new show',
+  watchTurtle: 'Show the turtle',
+  watchSeahorse: 'Show the seahorse',
+  bench:
+    'Drag the glass sideways. Tap the painted slide to turn it. The left and right keys move the glass and Enter shows your picture.',
+};
+const el: typeof en = {
+  title: 'Το μαγικό φανάρι της Πρου',
+  ending: 'Οι εικόνες της Πρου πριν τον ύπνο',
+  home: 'Πίσω στον χάρτη',
+  start:
+    'Σύρε τον φακό πάνω στη ράγα. Μπορείς να κάνεις το ζωάκι να φαίνεται καθαρά;',
+  clear: 'Καθαρή εικόνα! Στέκεται όρθιο το ζωάκι;',
+  blur: 'Ακόμα θολό! Σύρε τον φακό ώσπου να συναντηθούν οι γραμμές στο πανί.',
+  invert:
+    'Καθαρή εικόνα, αλλά ανάποδα! Πάτησε το μικρό καρέ για να το γυρίσεις.',
+  litTurtle: 'Η χελώνα της Πρου βλέπει πού κολυμπάει!',
+  litSeahorse: 'Ο ιππόκαμπος στέκεται όρθιος!',
+  ready: 'Και οι δυο εικόνες είναι έτοιμες. Άνοιξε τις κουρτίνες!',
+  nursery: 'Πάτησε μια εικόνα για να φωτίσει τον τοίχο.',
+  turtle: 'Εικόνα χελώνας',
+  seahorse: 'Εικόνα ιππόκαμπου',
+  left: 'Φακός αριστερά',
+  right: 'Φακός δεξιά',
+  turn: 'Γύρισε το καρέ',
+  light: 'Πρόβαλε την εικόνα',
+  hint: 'Βοήθησέ με να εστιάσω',
+  next: 'Επόμενη εικόνα',
+  show: 'Άνοιξε τις κουρτίνες',
+  replay: 'Φτιάξε νέα παράσταση',
+  watchTurtle: 'Δείξε τη χελώνα',
+  watchSeahorse: 'Δείξε τον ιππόκαμπο',
+  bench:
+    'Σύρε τον φακό δεξιά ή αριστερά. Πάτησε το μικρό καρέ για να το γυρίσεις. Με τα βελάκια μετακινείς τον φακό και με Enter προβάλλεις την εικόνα.',
+};
+const de: typeof en = {
+  title: 'Prus Zauberlaterne',
+  ending: 'Prus Bilder zum Einschlafen',
+  home: 'Zurück zur Karte',
+  start: 'Schiebe das Glas auf der Schiene. Kannst du das Tier scharf sehen?',
+  clear: 'Ein scharfes Bild! Steht das Tier richtig herum?',
+  blur: 'Noch verschwommen! Schieb das Glas, bis die Linien auf der Leinwand zusammentreffen.',
+  invert:
+    'Scharf, aber auf dem Kopf! Tippe auf das kleine Bild im Rahmen und drehe es um.',
+  litTurtle: 'Prus Schildkröte sieht, wohin sie schwimmt!',
+  litSeahorse: 'Das Seepferdchen steht aufrecht!',
+  ready: 'Beide Bilder sind bereit. Öffne den Vorhang!',
+  nursery: 'Tippe auf ein Bild und lass es an die Wand leuchten.',
+  turtle: 'Schildkrötenbild',
+  seahorse: 'Seepferdchenbild',
+  left: 'Glas nach links',
+  right: 'Glas nach rechts',
+  turn: 'Bild umdrehen',
+  light: 'Mein Bild zeigen',
+  hint: 'Hilf mir beim Scharfstellen',
+  next: 'Nächstes Bild',
+  show: 'Vorhang öffnen',
+  replay: 'Neue Bilder zeigen',
+  watchTurtle: 'Schildkröte zeigen',
+  watchSeahorse: 'Seepferdchen zeigen',
+  bench:
+    'Schieb das Glas zur Seite. Tippe auf das kleine Bild, um es umzudrehen. Die Pfeiltasten bewegen das Glas. Enter zeigt dein Bild.',
+};
+export const lensCopy = (locale: PrototypeLocale) =>
+  locale === 'el-GR' ? el : locale === 'de-DE' ? de : en;
