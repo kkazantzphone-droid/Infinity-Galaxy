@@ -50,13 +50,17 @@ import orchardFruit from './art/comet-orchard-fruit.webp';
 import { CloudwhalePostOffice } from './CloudwhalePostOffice';
 import cloudwhalePost from './art/cloudwhale-post.webp';
 import { dayStories, type DayStoryId } from './day-stories';
+import { pictureStoriesCopy } from '../../presentation/localisation/picture-stories-copy';
+import { StoryButton } from './StoryButton';
 
 export function NightStories({
   locale,
   disabled = false,
+  onBackToMap,
 }: {
   readonly locale: PrototypeLocale;
   readonly disabled?: boolean;
+  readonly onBackToMap?: (() => void) | undefined;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
@@ -200,6 +204,17 @@ export function NightStories({
   }
   return (
     <div className="night-stories">
+      {onBackToMap && (
+        <div className="night-stories-map">
+          <StoryButton
+            data-stories-back=""
+            disabled={disabled}
+            press={onBackToMap}
+          >
+            <span aria-hidden="true">←</span> {pictureStoriesCopy(locale).map}
+          </StoryButton>
+        </div>
+      )}
       {stories.map((story) => (
         <button
           key={story.id}

@@ -72,7 +72,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 
 ## Night Watch stories
 
-The illustrated story buttons appear on the Windows start screen and in the adventure itself, including on the four-world map. A side story starts with a single press. The map button returns to the original flight. Opening, finishing or leaving a side story leaves the ship’s saved adventure in place.
+The illustrated story buttons appear on the Windows start screen and inside the adventure. From the four-world map, choose **Picture stories** to jump to the first picture. Choose a picture to play. When you leave a story, **Back to my map** takes you to the same chart. Your ship and beacons stay where you left them.
 
 - **Cloudwhale Post Office.** Fit a pair of different-sized stamps to each letter, then send it. Lift a stamp to change your choice. Delivering all three letters brings the cloudwhale family together.
 

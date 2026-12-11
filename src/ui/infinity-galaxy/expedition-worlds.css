@@ -49,6 +49,47 @@
   justify-content: flex-end;
   color: #dce8f4;
 }
+.infinity-galaxy .exp-picture-stories,
+.infinity-galaxy .night-stories-map button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  min-height: 44px;
+  padding: 0.25em 0.55em;
+  color: #fff1d2;
+  background: #254555;
+  border: 1px solid #b89c6f;
+  border-radius: 0.6em;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.exp-picture-stories svg {
+  width: 1.8em;
+  flex: none;
+}
+.night-stories-map {
+  flex-basis: 100%;
+}
+.night-stories:has(.night-stories-map) {
+  scroll-margin-block-start: 0.45rem;
+}
+@media (min-width: 39rem) {
+  .exp-overview:has(.exp-picture-stories:lang(el)) {
+    max-inline-size: 24rem;
+    row-gap: 0.12rem;
+  }
+}
+@media (max-width: 38rem) {
+  .exp-head:has(.exp-picture-stories) {
+    row-gap: 0.3rem;
+    margin-block-end: 0.3rem;
+  }
+  .exp-head:has(.exp-picture-stories) .exp-overview {
+    row-gap: 0.2rem;
+  }
+}
 .exp-beacons {
   padding: 0.38em 0.66em;
   color: #ffedc5;

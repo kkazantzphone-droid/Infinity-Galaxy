@@ -158,6 +158,7 @@ export function InfinityGalaxy({
   const [atlasOpen, setAtlasOpen] = useState(false);
   const [motionPaused, setMotionPaused] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
+  const mapScroll = useRef<number | null>(null);
   const systemReduced = useSyncExternalStore(
     subscribeToMotionPreference,
     systemReducesMotion,
@@ -382,7 +383,27 @@ export function InfinityGalaxy({
           <span aria-hidden="true">←</span> {ui.exit}
         </button>
       </header>
-      <NightStories locale={uiLocale} disabled={disabled} />
+      <NightStories
+        locale={uiLocale}
+        disabled={disabled}
+        onBackToMap={
+          expedition?.place === 'hub' &&
+          !gulls &&
+          (!tideglass || lighthouse?.atGate)
+            ? () => {
+                const shortcut =
+                  sectionRef.current?.querySelector<HTMLButtonElement>(
+                    '[data-picture-stories]',
+                  );
+                shortcut?.focus({ preventScroll: true });
+                if (mapScroll.current !== null)
+                  window.scrollTo(0, mapScroll.current);
+                shortcut?.scrollIntoView({ block: 'nearest' });
+                mapScroll.current = null;
+              }
+            : undefined
+        }
+      />
       {!expedition && !chapter && (
         <CampaignRoute
           mission={mission}
@@ -479,6 +500,17 @@ export function InfinityGalaxy({
           lighthouseHome={Boolean(lighthouse?.atGate)}
           onPlayGulls={() => {
             if (!disabled) setOnSideTrip(true);
+          }}
+          onPictureStories={() => {
+            const first =
+              sectionRef.current?.querySelector<HTMLButtonElement>(
+                '[data-night-story]',
+              );
+            mapScroll.current = window.scrollY;
+            first?.focus({ preventScroll: true });
+            first
+              ?.closest('.night-stories')
+              ?.scrollIntoView({ block: 'start' });
           }}
           onFollowSignal={() => {
             if (disabled || expedition.place !== 'ending') return;
