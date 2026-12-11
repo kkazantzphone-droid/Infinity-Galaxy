@@ -1,0 +1,16 @@
+▶ the two flower pots are delivered offline from the title and saved map
+  ✔ harbour · el-GR · touch (3604.654025ms)
+  ✔ saved map · el-GR · touch (3860.57979ms)
+  ✔ harbour · de-DE · keyboard (2029.042596ms)
+  ✔ saved map · de-DE · keyboard (2227.803455ms)
+  ✔ harbour · en-GB · mouse (2873.336648ms)
+  ✔ saved map · en-GB · mouse (3083.024536ms)
+✔ the two flower pots are delivered offline from the title and saved map (18701.537477ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18942.084683
