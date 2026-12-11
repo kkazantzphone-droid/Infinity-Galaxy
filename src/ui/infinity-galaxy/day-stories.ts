@@ -183,7 +183,17 @@ import { TreetopTelephone } from './treetop-telephone/TreetopTelephone';
 import { phoneCopy } from './treetop-telephone/copy';
 import phoneCopyInvitation from './treetop-telephone/invitation.webp';
 
+import { BubblePatch } from './bubble-patch/BubblePatch';
+import { patchCopy } from './bubble-patch/copy';
+import patchCopyInvitation from './bubble-patch/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'bubble-patch',
+    Board: BubblePatch,
+    copy: patchCopy,
+    image: patchCopyInvitation,
+  },
   {
     id: 'treetop-telephone',
     Board: TreetopTelephone,
