@@ -1,0 +1,65 @@
+{
+  "sourceRevision": "a220c8e6bd49f77a994da9355a94718e90f5486f",
+  "executableSHA256": "30d3f7d541bd67cd82e2209d0685328e86f5597456bf8588ef8fdd8a1b72d3b8",
+  "boards": [
+    {
+      "name": "picnic-baskets",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "picnic-baskets-desktop-start.png",
+        "picnic-baskets-ending.png",
+        "picnic-baskets-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1265,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1405,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1428,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 12,
+        "visibleControls": 24,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "ribbon-loom",
+          "pottery-wheel",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets"
+        ]
+      },
+      "status": "pass"
+    }
+  ]
+}

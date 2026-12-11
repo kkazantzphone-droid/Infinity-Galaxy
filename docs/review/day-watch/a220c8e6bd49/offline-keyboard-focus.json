@@ -1,0 +1,120 @@
+[
+  {
+    "phase": "pedal",
+    "tag": "H2",
+    "inside": true,
+    "label": "Junipers Bandwebstuh"
+  },
+  {
+    "phase": "open",
+    "tag": "BUTTON",
+    "inside": true,
+    "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+  },
+  {
+    "phase": "crossed",
+    "tag": "BUTTON",
+    "inside": true,
+    "action": "beat",
+    "label": "Reihe andrücken"
+  },
+  {
+    "phase": "pedal",
+    "tag": "BUTTON",
+    "inside": true,
+    "pedal": "sun",
+    "label": "Sonnenpedal"
+  },
+  {
+    "phase": "open",
+    "tag": "BUTTON",
+    "inside": true,
+    "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+  },
+  {
+    "phase": "loose",
+    "tag": "BUTTON",
+    "inside": true,
+    "action": "unpick",
+    "label": "Auftrennen"
+  },
+  {
+    "phase": "pedal",
+    "tag": "BUTTON",
+    "inside": true,
+    "pedal": "sun",
+    "label": "Sonnenpedal"
+  },
+  {
+    "phase": "open",
+    "tag": "BUTTON",
+    "inside": true,
+    "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+  },
+  {
+    "phase": "crossed",
+    "tag": "BUTTON",
+    "inside": true,
+    "action": "beat",
+    "label": "Reihe andrücken"
+  },
+  {
+    "phase": "pedal",
+    "tag": "BUTTON",
+    "inside": true,
+    "pedal": "sun",
+    "label": "Sonnenpedal"
+  },
+  {
+    "phase": "open",
+    "tag": "BUTTON",
+    "inside": true,
+    "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+  },
+  {
+    "phase": "crossed",
+    "tag": "BUTTON",
+    "inside": true,
+    "action": "beat",
+    "label": "Reihe andrücken"
+  },
+  {
+    "phase": "pedal",
+    "tag": "BUTTON",
+    "inside": true,
+    "pedal": "sun",
+    "label": "Sonnenpedal"
+  },
+  {
+    "phase": "open",
+    "tag": "BUTTON",
+    "inside": true,
+    "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+  },
+  {
+    "phase": "crossed",
+    "tag": "BUTTON",
+    "inside": true,
+    "action": "beat",
+    "label": "Reihe andrücken"
+  },
+  {
+    "phase": "ready",
+    "tag": "BUTTON",
+    "inside": true,
+    "action": "raise",
+    "label": "Fahne aufhängen"
+  },
+  {
+    "phase": "festival",
+    "tag": "H2",
+    "inside": true,
+    "label": "Eine Fahne fürs Wind"
+  },
+  {
+    "phase": "pedal",
+    "tag": "H2",
+    "inside": true,
+    "label": "Junipers Bandwebstuh"
+  }
+]

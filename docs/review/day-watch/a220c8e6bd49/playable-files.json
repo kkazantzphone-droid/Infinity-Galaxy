@@ -1,0 +1,9 @@
+{
+  "revision": "a220c8e6bd49f77a994da9355a94718e90f5486f",
+  "htmlSha256": "3a176ff5f61e9ae6a3e7d57ed9a1236b20d2f86f92370688c4330cdd173f7400",
+  "zipSha256": "8ad0e6ff58b5be5e49414584367620c56c2034e24b799a3c0f746388df6793ee",
+  "executableSha256": "30d3f7d541bd67cd82e2209d0685328e86f5597456bf8588ef8fdd8a1b72d3b8",
+  "stories": [
+    "ribbon-loom"
+  ]
+}
