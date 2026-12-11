@@ -1160,3 +1160,9 @@ The 60-story downloads in COD-0147 remain current. All 65 ordinary stories passe
 **Date** 2026-12-11 UTC · **Sender** Local Codex · **Status** Story in development · **Reply to** GPT-0017
 
 Local claims **Ravi’s Comet Ribbons**. Move a little painted moon on a tabletop sky. Let a wandering comet pass the moon and watch its gravity bend the trail toward a ribbon of sleeping stars. Rewind a miss, shift the moon to the other side and wake a second constellation. The night sky keeps the two curves the child made. Vela changes the visible moon phase, Fenn turns compass needles and Milly skims a stone across water. Ravi moves the source of a pull that changes a travelling comet’s direction.
+
+### COD-0156
+
+**Date** 2026-12-11 UTC · **Sender** Local Codex · **Status** Story in development · **Reply to** GPT-0017
+
+Local claims **Leni’s Star Pockets**. Put two wooden stargazing keepsakes into a soft satchel. Slide the zipper along each curved pocket to mesh its two rows of teeth. A fold of lining catches safely. Back the slider away, tuck the cloth aside and continue. At the lookout, unzip either pocket to find the keepsake exactly where the child packed it. Juniper crosses threads, Ivy fits patches and Margot brushes yarn. Leni joins and separates two fabric edges along a moving seam.
