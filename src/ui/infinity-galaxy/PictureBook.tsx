@@ -95,6 +95,10 @@ for (const id of [
   'balloon-animals',
   'leaf-rubbings',
   'walking-colours',
+  'blanket-fort',
+  'pony-brushes',
+  'star-pockets',
+  'paper-beads',
 ])
   topicsByStory.set(id, 'craft');
 for (const id of [
@@ -114,6 +118,9 @@ for (const id of [
   'grain-mill',
   'meadow-roundup',
   'peekaboo-picnic',
+  'snow-hares',
+  'parallax-perch',
+  'window-sprouts',
 ])
   topicsByStory.set(id, 'garden');
 for (const id of [
@@ -178,6 +185,7 @@ for (const id of [
   'cloudwhale-post',
   'moon-moth',
   'kite-meadow',
+  'comet-ribbons',
 ])
   topicsByStory.set(id, 'sky');
 
