@@ -1,0 +1,579 @@
+{
+  "executableSHA256": "7a321647389e9ff8e8dd9b406c9f508c6063a19376873ad111b457d7f7cc138e",
+  "cases": [
+    {
+      "surface": "title",
+      "locale": "el-GR",
+      "steps": [
+        {
+          "label": "empty right moves focus to move right",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι δεξιά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "empty left moves focus to move left",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι αριστερά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            0,
+            4
+          ]
+        },
+        {
+          "label": "second load focuses move left",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι αριστερά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            1,
+            5
+          ]
+        },
+        {
+          "label": "third load focuses move right",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι δεξιά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            6,
+            2
+          ]
+        },
+        {
+          "label": "final Cross focuses Replay immediately",
+          "focus": {
+            "name": "Παίξε ξανά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Replay focuses opening move right immediately",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι δεξιά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Map returns to original card",
+          "focus": {
+            "name": "Η σχεδία με τα φαναράκια▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Escape returns to original card",
+          "focus": {
+            "name": "Η σχεδία με τα φαναράκια▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        }
+      ],
+      "retry": "Ισορρόπησε πρώτα τη σχεδία",
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "steps": [
+        {
+          "label": "empty right moves focus to move right",
+          "focus": {
+            "name": "Eine Laterne nach rechts",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "empty left moves focus to move left",
+          "focus": {
+            "name": "Eine Laterne nach links",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            0,
+            4
+          ]
+        },
+        {
+          "label": "second load focuses move left",
+          "focus": {
+            "name": "Eine Laterne nach links",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            1,
+            5
+          ]
+        },
+        {
+          "label": "third load focuses move right",
+          "focus": {
+            "name": "Eine Laterne nach rechts",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            6,
+            2
+          ]
+        },
+        {
+          "label": "final Cross focuses Replay immediately",
+          "focus": {
+            "name": "Noch einmal spielen",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Replay focuses opening move right immediately",
+          "focus": {
+            "name": "Eine Laterne nach rechts",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Map returns to original card",
+          "focus": {
+            "name": "Die Laternenfähre▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Escape returns to original card",
+          "focus": {
+            "name": "Die Laternenfähre▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        }
+      ],
+      "retry": "Bring das Floß ins Gleichgewicht",
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "steps": [
+        {
+          "label": "empty right moves focus to move right",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι δεξιά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "empty left moves focus to move left",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι αριστερά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            0,
+            4
+          ]
+        },
+        {
+          "label": "second load focuses move left",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι αριστερά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            1,
+            5
+          ]
+        },
+        {
+          "label": "third load focuses move right",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι δεξιά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            6,
+            2
+          ]
+        },
+        {
+          "label": "final Cross focuses Replay immediately",
+          "focus": {
+            "name": "Παίξε ξανά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Replay focuses opening move right immediately",
+          "focus": {
+            "name": "Μετακίνησε ένα φαναράκι δεξιά",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Map returns to original card",
+          "focus": {
+            "name": "Η σχεδία με τα φαναράκια▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Escape returns to original card",
+          "focus": {
+            "name": "Η σχεδία με τα φαναράκια▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        }
+      ],
+      "retry": "Ισορρόπησε πρώτα τη σχεδία",
+      "rawSlotsUnchanged": true,
+      "ordinaryPause": true
+    },
+    {
+      "surface": "map",
+      "locale": "de-DE",
+      "steps": [
+        {
+          "label": "empty right moves focus to move right",
+          "focus": {
+            "name": "Eine Laterne nach rechts",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            4,
+            0
+          ]
+        },
+        {
+          "label": "empty left moves focus to move left",
+          "focus": {
+            "name": "Eine Laterne nach links",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            0,
+            4
+          ]
+        },
+        {
+          "label": "second load focuses move left",
+          "focus": {
+            "name": "Eine Laterne nach links",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            1,
+            5
+          ]
+        },
+        {
+          "label": "third load focuses move right",
+          "focus": {
+            "name": "Eine Laterne nach rechts",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            6,
+            2
+          ]
+        },
+        {
+          "label": "final Cross focuses Replay immediately",
+          "focus": {
+            "name": "Noch einmal spielen",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Replay focuses opening move right immediately",
+          "focus": {
+            "name": "Eine Laterne nach rechts",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": [
+            3,
+            1
+          ]
+        },
+        {
+          "label": "Map returns to original card",
+          "focus": {
+            "name": "Die Laternenfähre▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        },
+        {
+          "label": "Escape returns to original card",
+          "focus": {
+            "name": "Die Laternenfähre▶",
+            "active": true,
+            "visible": true,
+            "outline": [
+              "3px",
+              "solid"
+            ],
+            "enabled": true,
+            "inView": true
+          },
+          "load": []
+        }
+      ],
+      "retry": "Bring das Floß ins Gleichgewicht",
+      "rawSlotsUnchanged": true,
+      "ordinaryPause": true
+    }
+  ]
+}
