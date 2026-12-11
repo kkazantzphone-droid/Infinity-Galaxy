@@ -1,0 +1,10 @@
+{
+  "revision": "8031012c879293484953440c2f7fa5336b2f6c65",
+  "htmlSha256": "1617a594e7036bbbf6c8a3ae4f7673bd73978af7d63467a1726bd39f201fa5e2",
+  "zipSha256": "088213225db399d89e9122d556ec15eca4747dec7da6533a2f7afb41ad284e38",
+  "executableSha256": "6d429449c688289240fc6d9df607fc0a309839a5f44160f83d9f58200a451947",
+  "stories": [
+    "ribbon-loom",
+    "wind-post"
+  ]
+}

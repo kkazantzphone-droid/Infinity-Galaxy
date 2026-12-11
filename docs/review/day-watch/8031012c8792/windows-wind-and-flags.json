@@ -1,0 +1,956 @@
+{
+  "sourceRevision": "8031012c879293484953440c2f7fa5336b2f6c65",
+  "executableSHA256": "6d429449c688289240fc6d9df607fc0a309839a5f44160f83d9f58200a451947",
+  "surfaces": [
+    {
+      "surface": "title",
+      "opening": {
+        "column": 1,
+        "high": false,
+        "delivered": 0,
+        "cargo": {
+          "symbol": "★",
+          "pattern": 2,
+          "colour": "rgb(151, 83, 0)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.1365582191780822,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.4965753424657534,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8565657106164384,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι."
+      },
+      "moves": [
+        {
+          "from": 1,
+          "to": 0,
+          "high": false,
+          "frames": [
+            0.5,
+            0.4807095462328767,
+            0.4418878424657534,
+            0.3873073630136986,
+            0.3314158818493151,
+            0.2843000856164384,
+            0.2463880565068493,
+            0.21626177226027396,
+            0.1933058647260274,
+            0.1756207191780822,
+            0.1622163955479452,
+            0.1525577910958904,
+            0.14597602739726026,
+            0.14196275684931506
+          ],
+          "count": 0,
+          "flags": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "high": true,
+          "frames": [
+            0.13998287671232876,
+            0.15897902397260275,
+            0.1988709332191781,
+            0.2528627996575342,
+            0.3088880565068493,
+            0.3560841181506849,
+            0.3941031678082192,
+            0.4235338184931507,
+            0.4468642979452055,
+            0.4644959332191781,
+            0.4777664811643836,
+            0.4874518407534247,
+            0.4940336044520548,
+            0.4980736301369863
+          ],
+          "count": 0,
+          "flags": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "high": true,
+          "frames": [
+            0.4998394691780822,
+            0.51953125,
+            0.5590485873287672,
+            0.6136023116438356,
+            0.6688784246575342,
+            0.7163687928082192,
+            0.7542273116438356,
+            0.7838720034246576,
+            0.8072024828767124,
+            0.8245933219178082,
+            0.8378638698630136,
+            0.8474689640410958,
+            0.854050727739726,
+            0.8580907534246576
+          ],
+          "count": 0,
+          "flags": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "high": false,
+          "frames": [
+            0.859990368150685,
+            0.840726669520548,
+            0.8006207191780822,
+            0.7465753424657534,
+            0.6914330051369864,
+            0.6434877996575342,
+            0.6057630565068494,
+            0.576252140410959,
+            0.5529751712328768,
+            0.5353702910958904,
+            0.5222067636986302,
+            0.5125749143835616,
+            0.5059128852739726,
+            0.5018996147260274
+          ],
+          "count": 1,
+          "flags": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "from": 1,
+          "to": 0,
+          "high": false,
+          "frames": [
+            0.5,
+            0.481003852739726,
+            0.4417273116438356,
+            0.3873073630136986,
+            0.3319242294520548,
+            0.2841663099315068,
+            0.2463880565068493,
+            0.2166095890410959,
+            0.193091823630137,
+            0.1753799229452055,
+            0.1622431506849315,
+            0.1525845462328767,
+            0.14597602739726026,
+            0.14193600171232876
+          ],
+          "count": 1,
+          "flags": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "high": true,
+          "frames": [
+            0.13998287671232876,
+            0.15943386130136986,
+            0.19857662671232876,
+            0.2537724743150685,
+            0.3085402397260274,
+            0.3563516695205479,
+            0.3943172089041096,
+            0.4238013698630137,
+            0.446998073630137,
+            0.4644959332191781,
+            0.4776862157534247,
+            0.4874518407534247,
+            0.4941138698630137,
+            0.4980736301369863
+          ],
+          "count": 2,
+          "flags": [
+            true,
+            false,
+            true
+          ]
+        }
+      ],
+      "layout": {
+        "width": 620,
+        "scrollWidth": 620,
+        "buttons": [
+          {
+            "name": "home",
+            "w": 50.0625,
+            "h": 44
+          },
+          {
+            "name": "up",
+            "w": 80,
+            "h": 44
+          },
+          {
+            "name": "down",
+            "w": 80,
+            "h": 44
+          },
+          {
+            "name": "drift",
+            "w": 80,
+            "h": 44
+          },
+          {
+            "name": "drop",
+            "w": 80,
+            "h": 44
+          }
+        ]
+      },
+      "edge": {
+        "column": 0,
+        "high": false,
+        "delivered": 0,
+        "cargo": {
+          "symbol": "★",
+          "pattern": 2,
+          "colour": "rgb(151, 83, 0)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.1365582191780822,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.4965753424657534,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8565657106164384,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Εδώ σε προστατεύουν τα βράχια. Δοκίμασε τον άλλο άνεμο."
+      },
+      "first": {
+        "column": 2,
+        "high": true,
+        "delivered": 1,
+        "cargo": {
+          "symbol": "●",
+          "pattern": 0,
+          "colour": "rgb(177, 62, 40)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.1365582191780822,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.4965753424657534,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8565657106164384,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι."
+      },
+      "missAfterFlag": {
+        "column": 1,
+        "high": false,
+        "delivered": 1,
+        "cargo": {
+          "symbol": "●",
+          "pattern": 0,
+          "colour": "rgb(177, 62, 40)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.1365582191780822,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.4965753424657534,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8565657106164384,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Το σημαιάκι σου είναι ασφαλές. Βρες το όμοιό του στον βράχο."
+      },
+      "second": {
+        "column": 0,
+        "high": false,
+        "delivered": 2,
+        "cargo": {
+          "symbol": "◆",
+          "pattern": 1,
+          "colour": "rgb(19, 106, 96)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.1365582191780822,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          },
+          {
+            "left": 0.4965753424657534,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8565657106164384,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι."
+      },
+      "finished": {
+        "column": 1,
+        "high": true,
+        "delivered": 3,
+        "cargo": null,
+        "poles": [
+          {
+            "left": 0.1365582191780822,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          },
+          {
+            "left": 0.4965753424657534,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          },
+          {
+            "left": 0.8565657106164384,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Τα σημαιάκια σου κυματίζουν στις τρεις φωλιές!"
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "opening": {
+        "column": 1,
+        "high": false,
+        "delivered": 0,
+        "cargo": {
+          "symbol": "★",
+          "pattern": 2,
+          "colour": "rgb(151, 83, 0)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.13382523148148148,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.49382716049382713,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8537808641975309,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι."
+      },
+      "moves": [
+        {
+          "from": 1,
+          "to": 0,
+          "high": false,
+          "frames": [
+            0.5,
+            0.13999807098765432
+          ],
+          "count": 0,
+          "flags": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "high": true,
+          "frames": [
+            0.13999807098765432,
+            0.5
+          ],
+          "count": 0,
+          "flags": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "high": true,
+          "frames": [
+            0.5,
+            0.8599537037037037
+          ],
+          "count": 0,
+          "flags": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "high": false,
+          "frames": [
+            0.8599537037037037,
+            0.5
+          ],
+          "count": 1,
+          "flags": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "from": 1,
+          "to": 0,
+          "high": false,
+          "frames": [
+            0.5,
+            0.13999807098765432
+          ],
+          "count": 1,
+          "flags": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "high": true,
+          "frames": [
+            0.13999807098765432,
+            0.5
+          ],
+          "count": 2,
+          "flags": [
+            true,
+            false,
+            true
+          ]
+        }
+      ],
+      "layout": {
+        "width": 340,
+        "scrollWidth": 340,
+        "buttons": [
+          {
+            "name": "home",
+            "w": 61.484375,
+            "h": 46.390625
+          },
+          {
+            "name": "up",
+            "w": 46.796875,
+            "h": 46.390625
+          },
+          {
+            "name": "down",
+            "w": 46.796875,
+            "h": 46.390625
+          },
+          {
+            "name": "drift",
+            "w": 46.796875,
+            "h": 46.390625
+          },
+          {
+            "name": "drop",
+            "w": 46.796875,
+            "h": 71.1875
+          }
+        ]
+      },
+      "edge": {
+        "column": 0,
+        "high": false,
+        "delivered": 0,
+        "cargo": {
+          "symbol": "★",
+          "pattern": 2,
+          "colour": "rgb(151, 83, 0)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.13382523148148148,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.49382716049382713,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8537808641975309,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Εδώ σε προστατεύουν τα βράχια. Δοκίμασε τον άλλο άνεμο."
+      },
+      "first": {
+        "column": 2,
+        "high": true,
+        "delivered": 1,
+        "cargo": {
+          "symbol": "●",
+          "pattern": 0,
+          "colour": "rgb(177, 62, 40)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.13382523148148148,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.49382716049382713,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8537808641975309,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι."
+      },
+      "missAfterFlag": {
+        "column": 1,
+        "high": false,
+        "delivered": 1,
+        "cargo": {
+          "symbol": "●",
+          "pattern": 0,
+          "colour": "rgb(177, 62, 40)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.13382523148148148,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.49382716049382713,
+            "target": false,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8537808641975309,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Το σημαιάκι σου είναι ασφαλές. Βρες το όμοιό του στον βράχο."
+      },
+      "second": {
+        "column": 0,
+        "high": false,
+        "delivered": 2,
+        "cargo": {
+          "symbol": "◆",
+          "pattern": 1,
+          "colour": "rgb(19, 106, 96)",
+          "scale": 1,
+          "opacity": 1
+        },
+        "poles": [
+          {
+            "left": 0.13382523148148148,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          },
+          {
+            "left": 0.49382716049382713,
+            "target": true,
+            "flying": false,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 0.75,
+              "opacity": 0.7
+            }
+          },
+          {
+            "left": 0.8537808641975309,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι."
+      },
+      "finished": {
+        "column": 1,
+        "high": true,
+        "delivered": 3,
+        "cargo": null,
+        "poles": [
+          {
+            "left": 0.13382523148148148,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "●",
+              "pattern": 0,
+              "colour": "rgb(177, 62, 40)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          },
+          {
+            "left": 0.49382716049382713,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "◆",
+              "pattern": 1,
+              "colour": "rgb(19, 106, 96)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          },
+          {
+            "left": 0.8537808641975309,
+            "target": false,
+            "flying": true,
+            "flag": {
+              "symbol": "★",
+              "pattern": 2,
+              "colour": "rgb(151, 83, 0)",
+              "scale": 1.45,
+              "opacity": 1
+            }
+          }
+        ],
+        "paintedCliffs": true,
+        "paintedBalloon": true,
+        "status": "Τα σημαιάκια σου κυματίζουν στις τρεις φωλιές!"
+      },
+      "rawSlotsUnchanged": true
+    }
+  ]
+}

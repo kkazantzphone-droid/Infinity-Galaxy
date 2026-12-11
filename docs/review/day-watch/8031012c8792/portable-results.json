@@ -1,0 +1,72 @@
+{
+  "revision": "8031012c879293484953440c2f7fa5336b2f6c65",
+  "htmlSha256": "1617a594e7036bbbf6c8a3ae4f7673bd73978af7d63467a1726bd39f201fa5e2",
+  "completed": 12,
+  "saves": {
+    "legacySha256": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+    "wind-post": {
+      "threeBeaconHtmlSha256": "f47f36d32d51fdb3e89aeb898857585bad8c6c4a14d1303642698e7923bcb9e8",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "ribbon-loom": {
+      "threeBeaconHtmlSha256": "f47f36d32d51fdb3e89aeb898857585bad8c6c4a14d1303642698e7923bcb9e8",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    }
+  },
+  "matrix": [
+    {
+      "story": "ribbon-loom",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    }
+  ]
+}
