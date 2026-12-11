@@ -95,7 +95,17 @@ import { AcornRun } from './acorn-run/AcornRun';
 import { acornCopy } from './acorn-run/copy';
 import acornCopyInvitation from './acorn-run/invitation.webp';
 
+import { SandPendulum } from './sand-pendulum/SandPendulum';
+import { pendulumCopy } from './sand-pendulum/copy';
+import pendulumCopyInvitation from './sand-pendulum/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'sand-pendulum',
+    Board: SandPendulum,
+    copy: pendulumCopy,
+    image: pendulumCopyInvitation,
+  },
   {
     id: 'acorn-run',
     Board: AcornRun,

@@ -53,6 +53,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Zuri the seal with a golden handwheel                   | Fit a pair of gears, then turn the handwheel. Bring a carved rider alongside a friend on the pier. Try another gear to pick up the other friend, then run your two rides at the fair. |
 | Ida the sandpiper rolling ink onto a carved fish        | Roll colour across the fish and shell blocks. Turn each over, slide it onto the paper and press. Hang up the postcard you printed.                                                    |
 | Otis the chipmunk tipping a wooden tray with two acorns | Tip the tray to roll around the little fence to a friend. If an acorn settles in the soft moss, tilt back to free it. Send the second acorn to the other friend and visit both homes. |
+| Tavi the jerboa with a hanging sand cup                 | Choose a cord setting, pull the cup aside and let it swing. Open the spout where you want sand to fall. Light two lanterns with your own patterns.                                    |
 
 ## Night Watch stories
 
