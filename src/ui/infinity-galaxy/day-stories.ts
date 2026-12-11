@@ -399,7 +399,17 @@ import { TwoVoiceBottles } from './two-voice-bottles/TwoVoiceBottles';
 import { bottleCopy } from './two-voice-bottles/copy';
 import bottleCopyInvitation from './two-voice-bottles/invitation.webp';
 
+import { PaintedRollers } from './painted-rollers/PaintedRollers';
+import { rollerCopy } from './painted-rollers/copy';
+import rollerCopyInvitation from './painted-rollers/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'painted-rollers',
+    Board: PaintedRollers,
+    copy: rollerCopy,
+    image: rollerCopyInvitation,
+  },
   {
     id: 'two-voice-bottles',
     Board: TwoVoiceBottles,

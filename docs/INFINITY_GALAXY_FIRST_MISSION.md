@@ -129,6 +129,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Aster with two paper fish by the pier                                  | Draw on a paper fish with wax, then brush watercolour over it. The wax keeps the colour underneath. Paint the second fish and hang both pictures on the line. Touch either fish to see your brush marks up close.             |
 | Pico with a wooden beetle on a drum                                    | Slide the beetle away from the quiet middle and give it a buzz. The loose seeds hop towards a still line. Try the second drum, then open both pictures at the evening fair to see exactly where your seeds danced.            |
 | Saffron’s bottle beside the kingfisher and the frog                    | Puff across the neck to play for the bird, or tap the glass for the frog. Slide the water level and watch one voice rise while the other falls. Keep the two pond duets, then touch the animals to play your own notes again. |
+| Neri with two colourful rims on a wooden roller                        | Push the roller across each garden. Equal rims print straight tracks. Fit a larger rim on one side and the paths curve. Flip it, roll back or change the ink. Open both postcards to see the marks you really made.           |
 
 ## Night Watch stories
 
