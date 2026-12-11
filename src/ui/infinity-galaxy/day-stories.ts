@@ -211,7 +211,17 @@ import { PollenGarden } from './pollen-garden/PollenGarden';
 import { pollenCopy } from './pollen-garden/copy';
 import pollenCopyInvitation from './pollen-garden/invitation.webp';
 
+import { ConfettiParade } from './confetti-parade/ConfettiParade';
+import { confettiCopy } from './confetti-parade/copy';
+import confettiCopyInvitation from './confetti-parade/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'confetti-parade',
+    Board: ConfettiParade,
+    copy: confettiCopy,
+    image: confettiCopyInvitation,
+  },
   {
     id: 'pollen-garden',
     Board: PollenGarden,
