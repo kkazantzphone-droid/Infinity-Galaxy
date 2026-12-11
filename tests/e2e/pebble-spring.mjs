@@ -12,6 +12,7 @@ import {
   firstStone,
   finishSpring,
   replaySpring,
+  collectSpringPictures,
 } from './pebble-spring-route.mjs';
 import { assertThreeBeacons, threeBeaconMap } from './gulls-side-trip.mjs';
 
@@ -148,6 +149,10 @@ test('the flowers float offline from the title and saved map', async (t) => {
             });
           }
           await replaySpring(page, press);
+          if (input !== 'keyboard') {
+            await collectSpringPictures(page, press, input === 'touch');
+            await replaySpring(page, press);
+          }
           await leaveSpring(page, press);
           if (route === 'saved map') await assertThreeBeacons(page);
           assert.equal(
