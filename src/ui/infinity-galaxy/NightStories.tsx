@@ -1,3 +1,6 @@
+import { SnowflakeStudio } from './snowflake-studio/SnowflakeStudio';
+import { snowCopy } from './snowflake-studio/copy';
+import studioArt from './snowflake-studio/studio.webp';
 import { PotteryWheel } from './pottery-wheel/PotteryWheel';
 import { potteryCopy } from './pottery-wheel/copy';
 import potteryArt from './pottery-wheel/invitation.webp';
@@ -70,6 +73,7 @@ export function NightStories({
     | 'sail-loft'
     | 'pinecone-alley'
     | 'paper-fox'
+    | 'snowflake-studio'
     | 'pottery-wheel'
     | 'woodland-camera'
     | 'rainwheel'
@@ -95,6 +99,12 @@ export function NightStories({
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
   const stories = [
+    {
+      id: 'snowflake-studio',
+      title: snowCopy(locale).title,
+      invitation: snowCopy(locale).title,
+      image: studioArt,
+    },
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -250,6 +260,9 @@ export function NightStories({
           <PineconeAlley locale={locale} onHome={close} />
         )}
         {active === 'paper-fox' && <PaperFox locale={locale} onHome={close} />}
+        {active === 'snowflake-studio' && (
+          <SnowflakeStudio locale={locale} onHome={close} />
+        )}
         {active === 'pottery-wheel' && (
           <PotteryWheel locale={locale} onHome={close} />
         )}
