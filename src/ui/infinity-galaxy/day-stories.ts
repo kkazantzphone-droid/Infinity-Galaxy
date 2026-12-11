@@ -159,7 +159,17 @@ import { MusicBox } from './music-box/MusicBox';
 import { musicBoxCopy } from './music-box/copy';
 import musicBoxCopyInvitation from './music-box/invitation.webp';
 
+import { MagicLantern } from './magic-lantern/MagicLantern';
+import { lensCopy } from './magic-lantern/copy';
+import lensCopyInvitation from './magic-lantern/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'magic-lantern',
+    Board: MagicLantern,
+    copy: lensCopy,
+    image: lensCopyInvitation,
+  },
   {
     id: 'music-box',
     Board: MusicBox,
