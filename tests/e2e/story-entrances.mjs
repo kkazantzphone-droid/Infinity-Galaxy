@@ -23,8 +23,9 @@ export async function playStoryEntrances(t, story, board, override) {
     await press(card(page));
     await board.start(page);
   }
-  async function returnHome(page, press) {
-    await press(page.locator(board.home));
+  async function returnHome(page, press, earlyExit) {
+    if (earlyExit) await earlyExit(page);
+    else await press(page.locator(board.home));
     await page.locator('dialog[open]').waitFor({ state: 'hidden' });
     assert.ok(await card(page).evaluate((el) => el === document.activeElement));
   }
@@ -122,7 +123,7 @@ export async function playStoryEntrances(t, story, board, override) {
       try {
         await fromMap();
         await board.first(page, press);
-        await returnHome(page, press);
+        await returnHome(page, press, board.earlyExit);
         await fromMap();
         await board.first(page, press);
         await page.context().close();
