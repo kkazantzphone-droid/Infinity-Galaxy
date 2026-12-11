@@ -1,0 +1,400 @@
+{
+  "method": "320 CSS pixels at 100%; 160 CSS pixels at device scale factor 2 represents a 320-pixel-wide desktop viewport at full-page 200% zoom. Both use literal touch coordinates; no programmatic scrolling.",
+  "records": 16,
+  "rows": [
+    {
+      "edition": 72,
+      "locale": "de-DE",
+      "effectiveWidth": 320,
+      "effectiveHeight": 680,
+      "portableSavedHtml": "412c2985f7a21c2f1cd63d58344182f968dfd9981872e4764888b90384da3c38",
+      "desktopTitleHtml": "df76600f6319a1e154014e019069227a659a3f0ff77b3a79ede7181a7e7ea33f",
+      "book": {
+        "reachShelf": 0,
+        "findFromMusic": 1,
+        "home": 0,
+        "restoredScroll": 252,
+        "restoredPageScroll": 223,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          162.796875,
+          493.546875,
+          134.40625,
+          150.71875
+        ],
+        "restoredArt": [
+          163.796875,
+          494.546875,
+          132.40625,
+          69.6875
+        ],
+        "clip": [
+          18.796875,
+          133.578125,
+          301.203125,
+          647.203125
+        ],
+        "firstTouch": [
+          230,
+          529.390625
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-72-de-de-320-book.png"
+      },
+      "gulls": {
+        "invitation": 0,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 0,
+        "recovery": 0,
+        "secondHome": 0,
+        "returnPicture": "navigation-72-de-de-320-gulls.png"
+      }
+    },
+    {
+      "edition": 72,
+      "locale": "de-DE",
+      "effectiveWidth": 160,
+      "effectiveHeight": 340,
+      "portableSavedHtml": "412c2985f7a21c2f1cd63d58344182f968dfd9981872e4764888b90384da3c38",
+      "desktopTitleHtml": "df76600f6319a1e154014e019069227a659a3f0ff77b3a79ede7181a7e7ea33f",
+      "book": {
+        "reachShelf": 3,
+        "findFromMusic": 6,
+        "home": 0,
+        "restoredScroll": 455,
+        "restoredPageScroll": 369,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          82.796875,
+          297.4375,
+          54.40625,
+          160.6875
+        ],
+        "restoredArt": [
+          83.796875,
+          298.4375,
+          52.40625,
+          27.578125
+        ],
+        "clip": [
+          18.796875,
+          142.703125,
+          141.203125,
+          317.40625
+        ],
+        "firstTouch": [
+          110,
+          307.921875
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-72-de-de-160-book.png"
+      },
+      "gulls": {
+        "invitation": 3,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 1,
+        "recovery": 0,
+        "secondHome": 0,
+        "returnPicture": "navigation-72-de-de-160-gulls.png"
+      }
+    },
+    {
+      "edition": 72,
+      "locale": "el-GR",
+      "effectiveWidth": 320,
+      "effectiveHeight": 680,
+      "portableSavedHtml": "412c2985f7a21c2f1cd63d58344182f968dfd9981872e4764888b90384da3c38",
+      "desktopTitleHtml": "df76600f6319a1e154014e019069227a659a3f0ff77b3a79ede7181a7e7ea33f",
+      "book": {
+        "reachShelf": 0,
+        "findFromMusic": 1,
+        "home": 0,
+        "restoredScroll": 252,
+        "restoredPageScroll": 223,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          162.796875,
+          510.90625,
+          134.40625,
+          133.359375
+        ],
+        "restoredArt": [
+          163.796875,
+          511.90625,
+          132.40625,
+          69.6875
+        ],
+        "clip": [
+          18.796875,
+          133.578125,
+          301.203125,
+          647.203125
+        ],
+        "firstTouch": [
+          230,
+          546.75
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-72-el-gr-320-book.png"
+      },
+      "gulls": {
+        "invitation": 0,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 0,
+        "recovery": 0,
+        "secondHome": 0,
+        "returnPicture": "navigation-72-el-gr-320-gulls.png"
+      }
+    },
+    {
+      "edition": 72,
+      "locale": "el-GR",
+      "effectiveWidth": 160,
+      "effectiveHeight": 340,
+      "portableSavedHtml": "412c2985f7a21c2f1cd63d58344182f968dfd9981872e4764888b90384da3c38",
+      "desktopTitleHtml": "df76600f6319a1e154014e019069227a659a3f0ff77b3a79ede7181a7e7ea33f",
+      "book": {
+        "reachShelf": 3,
+        "findFromMusic": 8,
+        "home": 0,
+        "restoredScroll": 607,
+        "restoredPageScroll": 390,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          82.796875,
+          284.3125,
+          54.40625,
+          160.6875
+        ],
+        "restoredArt": [
+          83.796875,
+          285.3125,
+          52.40625,
+          27.578125
+        ],
+        "clip": [
+          18.796875,
+          142.703125,
+          141.203125,
+          317.40625
+        ],
+        "firstTouch": [
+          110,
+          299.1015625
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-72-el-gr-160-book.png"
+      },
+      "gulls": {
+        "invitation": 4,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 3,
+        "recovery": 0,
+        "secondHome": 2,
+        "returnPicture": "navigation-72-el-gr-160-gulls.png"
+      }
+    },
+    {
+      "edition": 80,
+      "locale": "de-DE",
+      "effectiveWidth": 320,
+      "effectiveHeight": 680,
+      "portableSavedHtml": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "desktopTitleHtml": "4e9db44ce6e972c5b9f162f07b1776aee3efe2b964a4ea0c5df1199082ba0b8a",
+      "book": {
+        "reachShelf": 0,
+        "findFromMusic": 1,
+        "home": 0,
+        "restoredScroll": 252,
+        "restoredPageScroll": 223,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          162.796875,
+          493.546875,
+          134.40625,
+          150.71875
+        ],
+        "restoredArt": [
+          163.796875,
+          494.546875,
+          132.40625,
+          69.6875
+        ],
+        "clip": [
+          18.796875,
+          133.578125,
+          301.203125,
+          647.203125
+        ],
+        "firstTouch": [
+          230,
+          529.390625
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-80-de-de-320-book.png"
+      },
+      "gulls": {
+        "invitation": 0,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 0,
+        "recovery": 0,
+        "secondHome": 0,
+        "returnPicture": "navigation-80-de-de-320-gulls.png"
+      }
+    },
+    {
+      "edition": 80,
+      "locale": "de-DE",
+      "effectiveWidth": 160,
+      "effectiveHeight": 340,
+      "portableSavedHtml": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "desktopTitleHtml": "4e9db44ce6e972c5b9f162f07b1776aee3efe2b964a4ea0c5df1199082ba0b8a",
+      "book": {
+        "reachShelf": 3,
+        "findFromMusic": 6,
+        "home": 0,
+        "restoredScroll": 455,
+        "restoredPageScroll": 369,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          82.796875,
+          297.4375,
+          54.40625,
+          160.6875
+        ],
+        "restoredArt": [
+          83.796875,
+          298.4375,
+          52.40625,
+          27.578125
+        ],
+        "clip": [
+          18.796875,
+          142.703125,
+          141.203125,
+          317.40625
+        ],
+        "firstTouch": [
+          110,
+          307.921875
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-80-de-de-160-book.png"
+      },
+      "gulls": {
+        "invitation": 3,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 1,
+        "recovery": 0,
+        "secondHome": 0,
+        "returnPicture": "navigation-80-de-de-160-gulls.png"
+      }
+    },
+    {
+      "edition": 80,
+      "locale": "el-GR",
+      "effectiveWidth": 320,
+      "effectiveHeight": 680,
+      "portableSavedHtml": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "desktopTitleHtml": "4e9db44ce6e972c5b9f162f07b1776aee3efe2b964a4ea0c5df1199082ba0b8a",
+      "book": {
+        "reachShelf": 0,
+        "findFromMusic": 1,
+        "home": 0,
+        "restoredScroll": 252,
+        "restoredPageScroll": 223,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          162.796875,
+          510.90625,
+          134.40625,
+          133.359375
+        ],
+        "restoredArt": [
+          163.796875,
+          511.90625,
+          132.40625,
+          69.6875
+        ],
+        "clip": [
+          18.796875,
+          133.578125,
+          301.203125,
+          647.203125
+        ],
+        "firstTouch": [
+          230,
+          546.75
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-80-el-gr-320-book.png"
+      },
+      "gulls": {
+        "invitation": 0,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 0,
+        "recovery": 0,
+        "secondHome": 0,
+        "returnPicture": "navigation-80-el-gr-320-gulls.png"
+      }
+    },
+    {
+      "edition": 80,
+      "locale": "el-GR",
+      "effectiveWidth": 160,
+      "effectiveHeight": 340,
+      "portableSavedHtml": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "desktopTitleHtml": "4e9db44ce6e972c5b9f162f07b1776aee3efe2b964a4ea0c5df1199082ba0b8a",
+      "book": {
+        "reachShelf": 3,
+        "findFromMusic": 8,
+        "home": 0,
+        "restoredScroll": 607,
+        "restoredPageScroll": 390,
+        "restoredFocus": "firefly-choir",
+        "restoredCard": [
+          82.796875,
+          284.3125,
+          54.40625,
+          160.6875
+        ],
+        "restoredArt": [
+          83.796875,
+          285.3125,
+          52.40625,
+          27.578125
+        ],
+        "clip": [
+          18.796875,
+          142.703125,
+          141.203125,
+          317.40625
+        ],
+        "firstTouch": [
+          110,
+          299.1015625
+        ],
+        "reentrySwipes": 0,
+        "returnPicture": "navigation-80-el-gr-160-book.png"
+      },
+      "gulls": {
+        "invitation": 4,
+        "firstHome": 0,
+        "reentry": 0,
+        "wrongTurn": 3,
+        "recovery": 0,
+        "secondHome": 2,
+        "returnPicture": "navigation-80-el-gr-160-gulls.png"
+      }
+    }
+  ],
+  "bookSurface": "Actual exported three-beacon portable HTML",
+  "gullsSurface": "Packaged Windows desktop title renderer loaded in an isolated offline Chrome context"
+}

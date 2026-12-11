@@ -1,0 +1,2796 @@
+{
+  "original": {
+    "revision": "dfb29c17e275c1f7a6ce3f0944e798076acb6e82",
+    "html": "4914b24a54d1f27f1698998a7ab34e9c3464f174b5ca5548625eb0960d3c0874",
+    "sixRepeated": {
+      "input": "9f93b8d34b6467c1ca739eb1d328cd090cc380bd90d98bf19fc789267c67464c",
+      "rows": [
+        {
+          "before": {
+            "t": 9048.5,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "immediate": {
+            "t": 9052,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "hidden": {
+            "t": 9913.400000095367,
+            "open": true,
+            "tag": "BODY"
+          },
+          "next": {
+            "t": 10120.10000038147,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort"
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9050.200000286102,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9050.800000190735,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10007.10000038147,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 10007.200000286102,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10010.10000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 10011.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10012.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10116.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10117,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10118.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            }
+          ]
+        },
+        {
+          "before": {
+            "t": 8867.400000095367,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "immediate": {
+            "t": 8882.300000190735,
+            "open": true,
+            "tag": "BODY"
+          },
+          "hidden": {
+            "t": 9745.5,
+            "open": true,
+            "tag": "BODY"
+          },
+          "next": {
+            "t": 9950.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort"
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8871.900000095367,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8876.900000095367,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9837.900000095367,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 9838,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9841.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 9842.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9843.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9946.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9947.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9949.10000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            }
+          ]
+        },
+        {
+          "before": {
+            "t": 9482.800000190735,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "immediate": {
+            "t": 9486.400000095367,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "hidden": {
+            "t": 10339.599999904633,
+            "open": true,
+            "tag": "BODY"
+          },
+          "next": {
+            "t": 10529.200000286102,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort"
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9484.5,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9485.099999904633,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10416.400000095367,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 10416.400000095367,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10419.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 10420.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10422.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10525.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10526.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10528.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            }
+          ]
+        },
+        {
+          "before": {
+            "t": 9506.799999713898,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "immediate": {
+            "t": 9510.199999809265,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "hidden": {
+            "t": 10373.699999809265,
+            "open": true,
+            "tag": "BODY"
+          },
+          "next": {
+            "t": 10578.400000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort"
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9508.400000095367,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9509.099999904633,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10455.599999904633,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 10455.699999809265,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10459.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10461,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 10469.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10574.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10574.799999713898,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10577.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            }
+          ]
+        },
+        {
+          "before": {
+            "t": 9400.099999904633,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "immediate": {
+            "t": 9403.900000095367,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "hidden": {
+            "t": 10269.699999809265,
+            "open": true,
+            "tag": "BODY"
+          },
+          "next": {
+            "t": 10461.199999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort"
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9401.5,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9402.300000190735,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10341.800000190735,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 10341.900000095367,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10344.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 10346,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10347.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10456.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10457.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10459.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            }
+          ]
+        },
+        {
+          "before": {
+            "t": 8957.300000190735,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "immediate": {
+            "t": 8960.5,
+            "open": true,
+            "tag": "INPUT"
+          },
+          "hidden": {
+            "t": 9816.599999904633,
+            "open": true,
+            "tag": "BODY"
+          },
+          "next": {
+            "t": 10019.599999904633,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort"
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8958.699999809265,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8959.300000190735,
+              "open": true,
+              "tag": "INPUT"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9900.400000095367,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 9900.5,
+              "open": true,
+              "tag": "BODY"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9904.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 9906,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9907.599999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 10016.199999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 10016.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 10018.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort"
+            }
+          ]
+        }
+      ]
+    },
+    "comparison": {
+      "input": "9f93b8d34b6467c1ca739eb1d328cd090cc380bd90d98bf19fc789267c67464c",
+      "rows": [
+        {
+          "input": "touch-scrub",
+          "before": {
+            "t": 5281.5,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 5293.199999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 5297.39999961853,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 5302.39999961853,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 5284.299999713898,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 5284.5,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 5287.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 5289.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 5291.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 5299.199999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 5300,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 5301,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "touch-no-scrub",
+          "before": {
+            "t": 4756.900000095367,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 4767.800000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 4772.300000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 4776.10000038147,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4758.60000038147,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 4758.800000190735,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4762,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4763.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 4764.60000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4773.60000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4774.10000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4774.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "keyboard",
+          "before": {
+            "t": 3659,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 3665.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 3668.199999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 3671.699999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3660.2999997138977,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 3660.5,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3663.0999999046326,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3664.3999996185303,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 3666.8999996185303,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3669,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3669.3999996185303,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3670.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "touch-scrub-delay",
+          "before": {
+            "t": 4837.300000190735,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 4842.900000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 4844.800000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 4846.900000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4838.400000095367,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 4838.5,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4840.599999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 4841.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4842.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4845.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4845.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4846.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mouse-scrub",
+          "before": {
+            "t": 3728.699999809265,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 3735.2999997138977,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 3740,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 3743.699999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3730,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 3730.0999999046326,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3733,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3734.199999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 3738.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3741,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3741.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3742.3999996185303,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 8439.299999713898,
+            "open": true,
+            "tag": "INPUT",
+            "disabled": true,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 8444.099999904633,
+            "open": true,
+            "tag": "INPUT",
+            "disabled": true,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "hidden": {
+            "t": 9306.5,
+            "open": true,
+            "tag": "BODY",
+            "phase": "aim",
+            "order": "ice"
+          },
+          "next": {
+            "t": 9514.099999904633,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8441.199999809265,
+              "open": true,
+              "tag": "INPUT",
+              "disabled": true,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8442.39999961853,
+              "open": true,
+              "tag": "INPUT",
+              "disabled": true,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9388,
+              "open": true,
+              "tag": "BODY",
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "cancel",
+              "trusted": true,
+              "t": 9388.099999904633,
+              "open": true,
+              "tag": "BODY",
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9392,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9393.299999713898,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 9402.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9510.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9510.799999713898,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9512.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "corrected": {
+    "revision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+    "html": "18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f",
+    "sixRepeated": {
+      "input": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "rows": [
+        {
+          "input": "mixed",
+          "before": {
+            "t": 8697.300000190735,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 8706.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 8709.800000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 8715.900000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8699.300000190735,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8703.10000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8705,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8711.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8712,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 8712.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8714.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 8591.299999713898,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 8600,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 8603.199999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 8607.199999809265,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8593.400000095367,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8596.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8598.599999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8604.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8605.299999713898,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8606.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 8621.800000190735,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 8632.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 8635.60000038147,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 8639,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8625.10000038147,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8628.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8630.60000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8636.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8637.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8638.10000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 9611.299999713898,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 9628.599999904633,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 9638.099999904633,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 9653.799999713898,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9616.199999809265,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9621.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 9622.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9624.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9642.799999713898,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9643.799999713898,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9649.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 8988.800000190735,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 8998.099999904633,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 9001.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 9007.400000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8990.599999904633,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8994.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8996.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9002.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9003.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9004.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 9004.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 9002.60000038147,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 9011.900000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 9017.900000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 9023.10000038147,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9004.200000286102,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9008.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9010.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 9012.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 9019.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 9020.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 9021.60000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        }
+      ]
+    },
+    "comparison": {
+      "input": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "rows": [
+        {
+          "input": "touch-scrub",
+          "before": {
+            "t": 4327.800000190735,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 4336.300000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 4340.800000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 4396.200000286102,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4329.900000095367,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4333.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4335.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 4338.900000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4392.200000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4392.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4393.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "touch-no-scrub",
+          "before": {
+            "t": 4096.200000286102,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 4103.300000190735,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 4106.200000286102,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 4163.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4097.60000038147,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4100.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4102.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 4106.800000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 4160.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 4161,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 4161.60000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "keyboard",
+          "before": {
+            "t": 3265.5,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 3273.7999997138977,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 3276.9000000953674,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 3330.7999997138977,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3267,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3270.5999999046326,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3272.5999999046326,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 3279.4000000953674,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3328.0999999046326,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3328.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3329.5,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "touch-scrub-delay",
+          "before": {
+            "t": 5314.200000286102,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 5326.200000286102,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 5335.900000095367,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 5395,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 5316.5,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 5320.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 5322.099999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 5324.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 5392,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 5392.700000286102,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 5393.599999904633,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mouse-scrub",
+          "before": {
+            "t": 3559.3999996185303,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "immediate": {
+            "t": 3565.8999996185303,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 3568.0999999046326,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 3616.3999996185303,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3560.5,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3563,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "gold"
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3564.8999996185303,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 3568.8999996185303,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 3614.5999999046326,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 3615,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 3615.699999809265,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "input": "mixed",
+          "before": {
+            "t": 8462.400000095367,
+            "open": true,
+            "tag": "BUTTON",
+            "action": "launch",
+            "disabled": false,
+            "phase": "aim",
+            "order": "ice"
+          },
+          "immediate": {
+            "t": 8471.5,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "hidden": {
+            "t": 8474.700000286102,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "comet-ribbons",
+            "disabled": false
+          },
+          "next": {
+            "t": 8520.700000286102,
+            "open": false,
+            "tag": "BUTTON",
+            "card": "blanket-fort",
+            "disabled": false
+          },
+          "events": [
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8463.800000190735,
+              "open": true,
+              "tag": "BUTTON",
+              "action": "launch",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8467.400000095367,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false,
+              "phase": "aim",
+              "order": "ice"
+            },
+            {
+              "kind": "close",
+              "trusted": true,
+              "t": 8468.300000190735,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8470,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "keydown",
+              "trusted": true,
+              "t": 8518.10000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "comet-ribbons",
+              "disabled": false
+            },
+            {
+              "kind": "focusin",
+              "trusted": true,
+              "t": 8519,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            },
+            {
+              "kind": "keyup",
+              "trusted": true,
+              "t": 8519.60000038147,
+              "open": false,
+              "tag": "BUTTON",
+              "card": "blanket-fort",
+              "disabled": false
+            }
+          ]
+        }
+      ]
+    },
+    "firstKeep": {
+      "input": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "rows": [
+        {
+          "trial": 0,
+          "keep": 1,
+          "tabs": 3,
+          "before": {
+            "at": 4258.099999904633,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": ""
+          },
+          "immediate": {
+            "at": 4314.699999809265,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "firstEscape": true,
+          "next": "blanket-fort"
+        },
+        {
+          "trial": 1,
+          "keep": 1,
+          "tabs": 3,
+          "before": {
+            "at": 3602.7999997138977,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": ""
+          },
+          "immediate": {
+            "at": 3664.4000000953674,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "firstEscape": true,
+          "next": "blanket-fort"
+        },
+        {
+          "trial": 2,
+          "keep": 1,
+          "tabs": 3,
+          "before": {
+            "at": 3607.9000000953674,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": ""
+          },
+          "immediate": {
+            "at": 3668.300000190735,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "firstEscape": true,
+          "next": "blanket-fort"
+        }
+      ]
+    },
+    "secondKeep": {
+      "input": "934d1ccd42211ab866985c355a70634a79633a3367ff5e2404ccbb1ac2d68cb8",
+      "rows": [
+        {
+          "trial": 0,
+          "keep": 1,
+          "tabs": 3,
+          "before": {
+            "at": 3425.5999999046326,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": ""
+          },
+          "immediate": {
+            "at": 3487.699999809265,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "painted": {
+            "at": 3516.699999809265,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          }
+        },
+        {
+          "trial": 0,
+          "keep": 2,
+          "tabs": 3,
+          "before": {
+            "at": 4583.599999904633,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": "gold"
+          },
+          "immediate": {
+            "at": 4648,
+            "tag": "BUTTON",
+            "action": "show",
+            "range": false,
+            "disabled": false,
+            "phase": "ready",
+            "order": "gold,ice"
+          },
+          "firstEscape": true,
+          "next": "blanket-fort"
+        },
+        {
+          "trial": 1,
+          "keep": 1,
+          "tabs": 3,
+          "before": {
+            "at": 3621.4000000953674,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": ""
+          },
+          "immediate": {
+            "at": 3682,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "painted": {
+            "at": 3712.300000190735,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          }
+        },
+        {
+          "trial": 1,
+          "keep": 2,
+          "tabs": 3,
+          "before": {
+            "at": 4721.700000286102,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": "gold"
+          },
+          "immediate": {
+            "at": 4779.700000286102,
+            "tag": "BUTTON",
+            "action": "show",
+            "range": false,
+            "disabled": false,
+            "phase": "ready",
+            "order": "gold,ice"
+          },
+          "firstEscape": true,
+          "next": "blanket-fort"
+        },
+        {
+          "trial": 2,
+          "keep": 1,
+          "tabs": 3,
+          "before": {
+            "at": 3634.5,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": ""
+          },
+          "immediate": {
+            "at": 3856.5999999046326,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          },
+          "painted": {
+            "at": 3889.199999809265,
+            "tag": "BUTTON",
+            "action": "launch",
+            "range": false,
+            "disabled": false,
+            "phase": "aim",
+            "order": "gold"
+          }
+        },
+        {
+          "trial": 2,
+          "keep": 2,
+          "tabs": 3,
+          "before": {
+            "at": 5048,
+            "tag": "INPUT",
+            "range": true,
+            "disabled": false,
+            "phase": "hit",
+            "order": "gold"
+          },
+          "immediate": {
+            "at": 5159.099999904633,
+            "tag": "BUTTON",
+            "action": "show",
+            "range": false,
+            "disabled": false,
+            "phase": "ready",
+            "order": "gold,ice"
+          },
+          "firstEscape": true,
+          "next": "blanket-fort"
+        }
+      ]
+    }
+  },
+  "pictures": {
+    "original": [
+      "ravi-original-first-escape.png"
+    ],
+    "corrected": {
+      "touch-scrub": "ravi-corrected-touch-scrub.png",
+      "touch-no-scrub": "ravi-corrected-touch-no-scrub.png",
+      "keyboard": "ravi-corrected-keyboard.png",
+      "touch-scrub-delay": "ravi-corrected-touch-scrub-delay.png",
+      "mouse-scrub": "ravi-corrected-mouse-scrub.png",
+      "mixed": "ravi-corrected-mixed.png"
+    }
+  }
+}

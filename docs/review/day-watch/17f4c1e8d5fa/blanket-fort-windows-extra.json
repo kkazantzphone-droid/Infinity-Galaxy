@@ -1,0 +1,125 @@
+{
+  "sourceRevision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+  "executableSHA256": "53ab97e3908c98d08c499bf00266af3e5b480dbe0236f7b97ba4ba0b25bf195c",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "forts": [
+        {
+          "i": 0,
+          "curveLength": 339.0008544921875,
+          "looseSag": 136.10000000000002,
+          "raisedSag": 67.05000000000001,
+          "obstructedAt": 224.39999389648438,
+          "lastClearMargin": 2.3318279196999185,
+          "clearanceAlongApproach": 11.526505830631237,
+          "at": [
+            259.0500183105469,
+            303
+          ],
+          "seat": [
+            259.0500183105469,
+            302
+          ],
+          "door": "scale(1 1)",
+          "finalCushion": [
+            259.0500183105469,
+            302
+          ],
+          "resize": {
+            "normal": 0.6500000357627869,
+            "magnification": 1.25
+          }
+        },
+        {
+          "i": 1,
+          "curveLength": 346.9999694824219,
+          "looseSag": 135,
+          "raisedSag": 45.099999999999994,
+          "obstructedAt": 367.6960144042969,
+          "lastClearMargin": 2.433664512634323,
+          "clearanceAlongApproach": 14.134528660808883,
+          "at": [
+            409.9099426269531,
+            303
+          ],
+          "seat": [
+            409.9099426269531,
+            302
+          ],
+          "door": "scale(-1 1)",
+          "finalCushion": [
+            409.9099426269531,
+            302
+          ],
+          "resize": {
+            "normal": 0.6500000357627869,
+            "magnification": 1.25
+          }
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "forts": [
+        {
+          "i": 0,
+          "curveLength": 339.0008850097656,
+          "looseSag": 136.10000000000002,
+          "raisedSag": 46.120000000000005,
+          "obstructedAt": 354.1734924316406,
+          "lastClearMargin": 1.4943238414417692,
+          "clearanceAlongApproach": 32.25182090038092,
+          "at": [
+            329.81500244140625,
+            303
+          ],
+          "seat": [
+            329.81500244140625,
+            302
+          ],
+          "door": "scale(-1 1)",
+          "finalCushion": [
+            329.81500244140625,
+            302
+          ],
+          "resize": {
+            "normal": 0.6500000357627869,
+            "magnification": 1.25
+          }
+        },
+        {
+          "i": 1,
+          "curveLength": 347.0003967285156,
+          "looseSag": 135,
+          "raisedSag": 43.639999999999986,
+          "obstructedAt": 225.45057678222656,
+          "lastClearMargin": 3.0145562998453954,
+          "clearanceAlongApproach": 7.914753021866062,
+          "at": [
+            201.4149932861328,
+            303
+          ],
+          "seat": [
+            201.4149932861328,
+            302
+          ],
+          "door": "scale(1 1)",
+          "finalCushion": [
+            201.4149932861328,
+            302
+          ],
+          "resize": {
+            "normal": 0.6500000357627869,
+            "magnification": 1.25
+          }
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

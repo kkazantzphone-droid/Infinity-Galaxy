@@ -1,0 +1,199 @@
+{
+  "sourceRevision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+  "executableSHA256": "53ab97e3908c98d08c499bf00266af3e5b480dbe0236f7b97ba4ba0b25bf195c",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "material": {
+        "stock": 904.7786842338603,
+        "samples": [
+          {
+            "cut": 0,
+            "loose": 904.7786842338603,
+            "panels": 32,
+            "wound": 0,
+            "turns": 0,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "false",
+            "edge": "true",
+            "stamp": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "cut": 52.77875958619544,
+            "loose": 851.9999246476649,
+            "panels": 48,
+            "wound": 17,
+            "turns": 0.6000000341715543,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "false",
+            "edge": "true",
+            "stamp": "f84274aa6db3a2c53587570a4388d7a944af020998fcdc5bff261a2313c95ebc"
+          },
+          {
+            "cut": 0,
+            "loose": 904.7786842338603,
+            "panels": 32,
+            "wound": 0,
+            "turns": 0,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "cut": 52.77875958619544,
+            "loose": 851.9999246476649,
+            "panels": 48,
+            "wound": 17,
+            "turns": 0.6000000341715543,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "1b9e39346340f2826514b3bd3f12f4a21d74fa52d808cc27f97c8c0bf3676902"
+          },
+          {
+            "cut": 904.7786842338603,
+            "loose": 0,
+            "panels": 173,
+            "wound": 173,
+            "turns": 6,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "a6a0805bc1d6c02b919b15361efa79983363c2eb6960c055e08197b489e719ed"
+          }
+        ],
+        "kept": [
+          {
+            "cut": 398.1026276087912,
+            "loose": 506.6760566250691,
+            "panels": 119,
+            "wound": 101,
+            "turns": 3.3600000400696604,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "false",
+            "edge": "true",
+            "stamp": "69c75002792275cfe196f86069a060a794fd6305830e1457c3c04c5803b794f9"
+          },
+          {
+            "cut": 797.9645340118074,
+            "loose": 106.81415022205294,
+            "panels": 162,
+            "wound": 158,
+            "turns": 5.5,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "25ea3fb3d745ae44a134eefabbd69fb5c784b90c3d5ed09744f1af40253389bf"
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "material": {
+        "stock": 904.7786842338603,
+        "samples": [
+          {
+            "cut": 0,
+            "loose": 904.7786842338603,
+            "panels": 32,
+            "wound": 0,
+            "turns": 0,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "true",
+            "stamp": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "cut": 52.77875513800201,
+            "loose": 851.9999290958583,
+            "panels": 48,
+            "wound": 17,
+            "turns": 0.5999999836035563,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "true",
+            "stamp": "270738766b1ea4b69620c7ed19168f3ce7f5fed400899a9509b2c34fdd68326c"
+          },
+          {
+            "cut": 0,
+            "loose": 904.7786842338603,
+            "panels": 32,
+            "wound": 0,
+            "turns": 0,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          },
+          {
+            "cut": 52.77875513800201,
+            "loose": 851.9999290958583,
+            "panels": 48,
+            "wound": 17,
+            "turns": 0.5999999836035563,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "28495f44523fa01be0ab3c36f26582ba5fa4f00cbd5bb912a5d4f6c62c12be90"
+          },
+          {
+            "cut": 904.7786842338603,
+            "loose": 0,
+            "panels": 173,
+            "wound": 173,
+            "turns": 6,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "e13fe169801d785a6d5126fb6c3f25e39f254d05a714773b2b1fb8024b5ed8cf"
+          }
+        ],
+        "kept": [
+          {
+            "cut": 458.5468681393329,
+            "loose": 446.2318160945274,
+            "panels": 128,
+            "wound": 112,
+            "turns": 3.7300000270647065,
+            "colour": "river",
+            "shape": "side",
+            "flip": "true",
+            "edge": "true",
+            "stamp": "daa0eb74da0c9362530cbd520bf74b2edc12d8e19fff73bd41d37547fc9e9700"
+          },
+          {
+            "cut": 904.7786842338603,
+            "loose": 0,
+            "panels": 173,
+            "wound": 173,
+            "turns": 6,
+            "colour": "berry",
+            "shape": "point",
+            "flip": "true",
+            "edge": "false",
+            "stamp": "e13fe169801d785a6d5126fb6c3f25e39f254d05a714773b2b1fb8024b5ed8cf"
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

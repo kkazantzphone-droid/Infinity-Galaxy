@@ -1,0 +1,106 @@
+{
+  "sourceRevision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+  "executableSHA256": "53ab97e3908c98d08c499bf00266af3e5b480dbe0236f7b97ba4ba0b25bf195c",
+  "surfaces": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "language": "el-GR",
+      "input": "mouse",
+      "images": [
+        "1920-mouse-first-direct-title.png",
+        "1920-mouse-cold-map.png",
+        "1920-mouse-shelf-with-return.png",
+        "1920-mouse-map-returned.png"
+      ],
+      "directTitle": {
+        "name": "window-sprouts",
+        "returnedFocus": true,
+        "singleTapOrActivation": true
+      },
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "w": 1124,
+      "h": 811,
+      "language": "en-GB",
+      "input": "mouse",
+      "images": [
+        "1124-mouse-first-direct-title.png",
+        "1124-mouse-cold-map.png",
+        "1124-mouse-shelf-with-return.png",
+        "1124-mouse-map-returned.png"
+      ],
+      "directTitle": {
+        "name": "window-sprouts",
+        "returnedFocus": true,
+        "singleTapOrActivation": true
+      },
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "language": "el-GR",
+      "input": "touch",
+      "images": [
+        "360-touch-first-direct-title.png",
+        "360-touch-cold-map.png",
+        "360-touch-shelf-with-return.png",
+        "360-touch-map-returned.png"
+      ],
+      "directTitle": {
+        "name": "window-sprouts",
+        "returnedFocus": true,
+        "singleTapOrActivation": true
+      },
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "w": 320,
+      "h": 640,
+      "language": "de-DE",
+      "input": "keys",
+      "images": [
+        "320-keys-first-direct-title.png",
+        "320-keys-cold-map.png",
+        "320-keys-shelf-with-return.png",
+        "320-keys-map-returned.png"
+      ],
+      "directTitle": {
+        "name": "window-sprouts",
+        "returnedFocus": true,
+        "singleTapOrActivation": true
+      },
+      "rawSlotsUnchanged": true,
+      "sequence": [
+        "4",
+        "5",
+        "?",
+        "7",
+        "8"
+      ]
+    }
+  ]
+}

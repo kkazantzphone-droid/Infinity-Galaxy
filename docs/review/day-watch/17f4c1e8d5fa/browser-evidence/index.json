@@ -1,0 +1,251 @@
+{
+  "revision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+  "htmlSha256": "18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f",
+  "ordinaryReceiptSha256": "f20494cde6fb486e5a2493826d93d44b129615f0fee7226e949f4127bc85d8fe",
+  "files": {
+    "first-action-centres.json": {
+      "bytes": 119159,
+      "sha256": "e0deffa64e286aeb6eb738a8c27ffd61e3aa5f4f1265fc48c2960f51875b2b17"
+    },
+    "picture-book.json": {
+      "bytes": 137985,
+      "sha256": "fc786586e15f348810f594bb3cd1e7d6c9e4b23a79fc741fe121741534715528"
+    },
+    "book-320-book-sections.png": {
+      "bytes": 190897,
+      "sha256": "60d2d62786cb7d55bb66b1d0ff806b08c31dceb0df26bc5924ec15475ba7a4bd"
+    },
+    "book-320-last-target.png": {
+      "bytes": 201166,
+      "sha256": "6c29e4c0a1a3003caa376590dc02bf5da068e11d09b7e1666cbe15c258a456f9"
+    },
+    "book-320-longest-target.png": {
+      "bytes": 200207,
+      "sha256": "2228cf97714f2fc8601ad8946e1bc0e7bb5b05eb6dcb770992d2170dfae21cd4"
+    },
+    "book-360-book-sections.png": {
+      "bytes": 248601,
+      "sha256": "0baa1039dd6c95fffcb85507607e94eb75e79db5bbbb341b56625d39cef31190"
+    },
+    "book-360-last-target.png": {
+      "bytes": 286299,
+      "sha256": "3b02fc3fae1e1d49a0b17f1c8cbbeab3392fbebb00bbe4ab570fd2aac3ba5e82"
+    },
+    "book-360-longest-target.png": {
+      "bytes": 290410,
+      "sha256": "a93ab6113560da7054ec2c481c5f3169070d8bb4244d2da90398411cd3506644"
+    },
+    "book-1280-book-sections.png": {
+      "bytes": 366140,
+      "sha256": "17fb45013218d0de4e06784d3c39e0780772a03fcb4981e838ec95c9ceb9a6a4"
+    },
+    "book-1280-last-target.png": {
+      "bytes": 535106,
+      "sha256": "13891b591374276cc55780b446271513b271a348d3846e42f256f5c593f18e80"
+    },
+    "book-1280-longest-target.png": {
+      "bytes": 760957,
+      "sha256": "89b7eaaf372ce74a479d9b6d45791e0a65b68707d1301a9547a611814a8ace4c"
+    },
+    "picture-book-tracked.json": {
+      "bytes": 574,
+      "sha256": "e66718a0620ed44b0ce87f32688f6e10f67327308e77c151c098344a475ea4e2"
+    },
+    "tracked-de-de-sections.png": {
+      "bytes": 193205,
+      "sha256": "524e3430ac1c53f005ff50d17dec78fec4e8b87fc1a190728d7bd9e3ff7640a1"
+    },
+    "tracked-el-gr-last-craft.png": {
+      "bytes": 200207,
+      "sha256": "2228cf97714f2fc8601ad8946e1bc0e7bb5b05eb6dcb770992d2170dfae21cd4"
+    },
+    "tracked-en-gb-journey.png": {
+      "bytes": 512270,
+      "sha256": "58d339efbaa8f839fe87fa250caae891de33c68df8ee99f40004caa962c91a8a"
+    },
+    "flight-60-explorer.png": {
+      "bytes": 300893,
+      "sha256": "b78e7a2da24e6385c37ce98492d36c082b52576a56a232d4986cd27cb33075dc"
+    },
+    "flight-60-navigator.png": {
+      "bytes": 637608,
+      "sha256": "49e5745ddad5623839862d4022f4317e476c297170e6ba622b08a514f3e452a8"
+    },
+    "flight-60-captain.png": {
+      "bytes": 143898,
+      "sha256": "e3d2a982eca6779a0ea2d9877dbf19e0d0a7a0a1eaec6d8588ddfeba6b941fdb"
+    },
+    "flights-60-to-80.json": {
+      "bytes": 4760,
+      "sha256": "2135bab18d56e96fb8d4de66d7e8981fb0b9717416e2d634ff093a1e280ebdd0"
+    },
+    "flight-72-explorer.png": {
+      "bytes": 300893,
+      "sha256": "b78e7a2da24e6385c37ce98492d36c082b52576a56a232d4986cd27cb33075dc"
+    },
+    "flight-72-navigator.png": {
+      "bytes": 637608,
+      "sha256": "49e5745ddad5623839862d4022f4317e476c297170e6ba622b08a514f3e452a8"
+    },
+    "flight-72-captain.png": {
+      "bytes": 143898,
+      "sha256": "e3d2a982eca6779a0ea2d9877dbf19e0d0a7a0a1eaec6d8588ddfeba6b941fdb"
+    },
+    "flights-72-to-80.json": {
+      "bytes": 4760,
+      "sha256": "cfc43eb20e68d0ed9f5ed92eccd20e6ca70e6e50ccf317d2287768846362477c"
+    },
+    "vera-320-original-first.png": {
+      "bytes": 84540,
+      "sha256": "2915a2857a7a561083ccda59de552e908c2db5c3e8ecd04634afab39c9e2988f"
+    },
+    "vera-320-original-ending.png": {
+      "bytes": 60886,
+      "sha256": "ebe0525bd0705a90f0474f2e79da5a51c35b733911234c3c3f2403120ea7adb4"
+    },
+    "vera-320-corrected-first.png": {
+      "bytes": 84719,
+      "sha256": "900d1ba9fffc678e2c996779986728150c6866b50573fe1870d1a6082560f6ce"
+    },
+    "vera-320-corrected-ending.png": {
+      "bytes": 168436,
+      "sha256": "0fca7fcb573d022563979bfbea93b6f2c4798eeae602afcbafaf56681dcfbcb9"
+    },
+    "vera-360-original-first.png": {
+      "bytes": 100876,
+      "sha256": "aa95490eea6da2bbdf8ec38c23514d20983886d5d1653adb49174479856d1b6d"
+    },
+    "vera-360-original-ending.png": {
+      "bytes": 76061,
+      "sha256": "94c0eaad97f6f5670152ab2b556b23de38acca4942c2664c4da6455eaabe3cb7"
+    },
+    "vera-360-corrected-first.png": {
+      "bytes": 100846,
+      "sha256": "fa1614ee3f5c6a7599f2ba8967cace0757d0d1201cb47c8e36925d58f3a8cee9"
+    },
+    "vera-360-corrected-ending.png": {
+      "bytes": 209005,
+      "sha256": "005bf1258d73c20f70d4f47630337206983cf9fbd3108e43c6c97bb1e721d4ba"
+    },
+    "vera-1280-original-first.png": {
+      "bytes": 236264,
+      "sha256": "5ea092406aeb2db3274676b7e27119f4d5c8295f239d91fcbb79751e805ae4a7"
+    },
+    "vera-1280-original-ending.png": {
+      "bytes": 198939,
+      "sha256": "533c3e38c2e2d9bf4343d4dfbbbb36a9ff3023fccbe025abc1a64c875343a902"
+    },
+    "vera-1280-corrected-first.png": {
+      "bytes": 236285,
+      "sha256": "d54f3de1a00d56ccdd34da9a5ebb034d5422bffc31e7a3a97aa962d2e276391c"
+    },
+    "vera-1280-corrected-ending.png": {
+      "bytes": 198896,
+      "sha256": "e89eed12a9a67b1611ac2afde5f39057dda138df451c202f6ae4f5eb41708f99"
+    },
+    "vera-pictures.json": {
+      "bytes": 12075,
+      "sha256": "e115f30d921a720e220ab0c4c261ec57e03c742a619a6795164787d091c33497"
+    },
+    "ravi-original-first-escape.png": {
+      "bytes": 177972,
+      "sha256": "4d742bdc4b17a997e2dacef3b2d7f558b0d0f0e9c0eedb1033f3ac6d04b8362f"
+    },
+    "ravi-corrected-touch-scrub.png": {
+      "bytes": 132672,
+      "sha256": "c220faa365e537734e08757e8dfe34bb2b7b9e2e56caece9bf72ebbfebaf2c80"
+    },
+    "ravi-corrected-touch-no-scrub.png": {
+      "bytes": 132672,
+      "sha256": "c220faa365e537734e08757e8dfe34bb2b7b9e2e56caece9bf72ebbfebaf2c80"
+    },
+    "ravi-corrected-keyboard.png": {
+      "bytes": 96302,
+      "sha256": "2ba749a4d67294effcab11e2210d7ffd3baf20da471d1db22e3fd0540c5ccc40"
+    },
+    "ravi-corrected-touch-scrub-delay.png": {
+      "bytes": 132672,
+      "sha256": "c220faa365e537734e08757e8dfe34bb2b7b9e2e56caece9bf72ebbfebaf2c80"
+    },
+    "ravi-corrected-mouse-scrub.png": {
+      "bytes": 132672,
+      "sha256": "c220faa365e537734e08757e8dfe34bb2b7b9e2e56caece9bf72ebbfebaf2c80"
+    },
+    "ravi-corrected-mixed.png": {
+      "bytes": 132672,
+      "sha256": "c220faa365e537734e08757e8dfe34bb2b7b9e2e56caece9bf72ebbfebaf2c80"
+    },
+    "ravi-escape.json": {
+      "bytes": 76193,
+      "sha256": "b0a7f99b269657c396096825e5828a48d95070e4df3222f9bb5e3a8cbe79c8c4"
+    },
+    "navigation-72-de-de-320-book.png": {
+      "bytes": 200730,
+      "sha256": "92f36dc0dddfd348c5539223566c809ce3ccd50dfccfb4a26ffe47aa2ea39695"
+    },
+    "navigation-72-de-de-320-gulls.png": {
+      "bytes": 149067,
+      "sha256": "43117ced7931b2da032aef6003a0dd19a10c7de7db89e745ccda57cdc5c02c60"
+    },
+    "navigation-72-de-de-160-book.png": {
+      "bytes": 85475,
+      "sha256": "10803eede6baaa49cbd75f040db14132deb0813436c91507ee32f9565a3c1f0b"
+    },
+    "navigation-72-de-de-160-gulls.png": {
+      "bytes": 174112,
+      "sha256": "f5521264e7afe02ebaf707dddbf850e9630076914062634456160918eaacda7c"
+    },
+    "navigation-72-el-gr-320-book.png": {
+      "bytes": 216611,
+      "sha256": "797b1410350e12d6da56f863f262dcf9e9f8dbf252d17fb811bf1e64f002c53d"
+    },
+    "navigation-72-el-gr-320-gulls.png": {
+      "bytes": 146497,
+      "sha256": "28aae5b2a387bddb33da67b106d3c8c8db626a8be01823096e48899bdf1229f3"
+    },
+    "navigation-72-el-gr-160-book.png": {
+      "bytes": 93144,
+      "sha256": "5c18f2473c8620deab2faee05fb249cc296d9dd1ffd658b828ff12bc199b097d"
+    },
+    "navigation-72-el-gr-160-gulls.png": {
+      "bytes": 175966,
+      "sha256": "c46c2247856561dea67d1742d9eb1d8ce7c45b164bf906c456cd9dada167bd24"
+    },
+    "navigation-80-de-de-320-book.png": {
+      "bytes": 200631,
+      "sha256": "f54ff33f0cc9284c919c9ac3b3c4315025e3146d46b618298514bc8ba86c3822"
+    },
+    "navigation-80-de-de-320-gulls.png": {
+      "bytes": 147696,
+      "sha256": "0965541bb1e2f311096fba2b717af22465c92caf068c90ff402cc6683108eb2c"
+    },
+    "navigation-80-de-de-160-book.png": {
+      "bytes": 85460,
+      "sha256": "688e199b69d1a6f6b2d4a54ef5ce7c7b8bda64153ecdfbd29f4140163ce8af45"
+    },
+    "navigation-80-de-de-160-gulls.png": {
+      "bytes": 171150,
+      "sha256": "d066e8fac170343ff1e2eedb0b6c7ae17e3d8facf6d08b6ad0ffaa83912d1fce"
+    },
+    "navigation-80-el-gr-320-book.png": {
+      "bytes": 217174,
+      "sha256": "74dbca27a1f55764326a4cd14c68d9236b798cde64c4f5542672504f96743678"
+    },
+    "navigation-80-el-gr-320-gulls.png": {
+      "bytes": 145287,
+      "sha256": "d36e04615e4ea280e79130b8d8ff75c93dcee85c248f66f579ee0ef93e6d18b4"
+    },
+    "navigation-80-el-gr-160-book.png": {
+      "bytes": 93083,
+      "sha256": "6bfd1bc9d8030a511d7b3fd9194ab14d1bf237023f047e3a1f2feb581706b1ac"
+    },
+    "navigation-80-el-gr-160-gulls.png": {
+      "bytes": 176297,
+      "sha256": "e674fc830b9128080c76dc8b960d21a5dfd7ccbf53821eb9b8ecba1b1480ac14"
+    },
+    "navigation-zoom.json": {
+      "bytes": 10424,
+      "sha256": "d09fb7820c62432140ae9f145beed030e2dc6696774c726f2ba5533046bb3a75"
+    }
+  }
+}

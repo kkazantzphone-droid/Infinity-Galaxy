@@ -1,0 +1,55 @@
+{
+  "revision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+  "run": "support-20261211T214712320Z",
+  "exe": "53ab97e3908c98d08c499bf00266af3e5b480dbe0236f7b97ba4ba0b25bf195c",
+  "extra": [
+    {
+      "name": "snow-hares",
+      "file": "snow-hares-windows-extra.json"
+    },
+    {
+      "name": "pony-brushes",
+      "file": "pony-brushes-windows-extra.json"
+    },
+    {
+      "name": "blanket-fort",
+      "file": "blanket-fort-windows-extra.json"
+    },
+    {
+      "name": "comet-ribbons",
+      "file": "comet-ribbons-windows-extra.json"
+    },
+    {
+      "name": "parallax-perch",
+      "file": "parallax-perch-windows-extra.json"
+    },
+    {
+      "name": "star-pockets",
+      "file": "star-pockets-windows-extra.json"
+    },
+    {
+      "name": "paper-beads",
+      "file": "paper-beads-windows-extra.json"
+    },
+    {
+      "name": "window-sprouts",
+      "file": "window-sprouts-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}

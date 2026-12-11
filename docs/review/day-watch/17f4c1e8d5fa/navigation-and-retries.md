@@ -1,0 +1,13 @@
+# Picture navigation, returning flights and retries
+
+The 80-story build passed all 480 harbour and saved-map routes. Its six Picture Book sections contain 96 pictures including the original 16. At widths of 320, 360 and 1280 pixels, all 80 Day stories had at least one pictured first action whose centre received input. [Book routes](browser-evidence/picture-book.json) · [240 first-action checks](browser-evidence/first-action-centres.json) · [Four tracked navigation tests](browser-evidence/picture-book-tracked.json)
+
+On both the 72- and 80-story builds, Home returned to the Choir picture at the same scroll position. A single tap on the visible illustration reopened it in all eight saved-map trials. Finding it for the first time in Music took one swipe at the ordinary 320-pixel width. At an effective 160 CSS pixels, equivalent to doubling zoom on that screen, it took six swipes in German and eight in Greek. Eight separate Gulls trials used the packaged Windows title renderer in offline Chrome. Its first Home and immediate pictured reentry needed zero swipes at either width. [Paired measurements and screenshots](browser-evidence/navigation-zoom.json)
+
+Explorer, Navigator and Captain each exported an actual flight from the 60- and 72-story games. The 80-story game opened all six, returned from a picture story with their progress intact, and exported files that reopened at the same checkpoint. The records contain the exact changed bytes and SHA-256 values for the original and returning copies. [60 to 80](browser-evidence/flights-60-to-80.json) · [72 to 80](browser-evidence/flights-72-to-80.json)
+
+Vera’s two saved sightings now occupy the working picture width on phones. At 320 pixels the earlier preview gave each picture 136 pixels, and the 80-story build gives each 278. The desktop pictures still sit side by side. [Original and improved views at three widths](browser-evidence/vera-pictures.json)
+
+On the withdrawn 80-story candidate, the first Escape after keeping Ravi’s ribbon left the scene open in six repeated mixed-input trials. On the corrected build it returned to Ravi’s card on the first press in all six repetitions and after either Keep. Separate touch, mouse and keyboard comparisons are recorded individually. [Original and corrected input traces and screenshots](browser-evidence/ravi-escape.json)
+
+The independently built HTML has SHA-256 `18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f`. The original 480-route receipt has SHA-256 `f20494cde6fb486e5a2493826d93d44b129615f0fee7226e949f4127bc85d8fe`. [Evidence file hashes](browser-evidence/index.json)

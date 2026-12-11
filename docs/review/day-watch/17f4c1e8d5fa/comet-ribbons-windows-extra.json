@@ -1,0 +1,167 @@
+{
+  "sourceRevision": "17f4c1e8d5fa28be25282dce542fdc6c97cf8064",
+  "executableSHA256": "53ab97e3908c98d08c499bf00266af3e5b480dbe0236f7b97ba4ba0b25bf195c",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "flights": [
+        {
+          "star": "gold",
+          "moon": [
+            300.5,
+            140.40000915527344
+          ],
+          "frames": 230,
+          "firstStarFrame": 183,
+          "last": [
+            565,
+            102.72079342207381,
+            83.90203095783878,
+            -32.6826400941262,
+            4.761897107081632
+          ],
+          "maximumPositionError": 0.007957670130244726
+        },
+        {
+          "star": "ice",
+          "moon": [
+            300.20001220703125,
+            259.70001220703125
+          ],
+          "frames": 230,
+          "firstStarFrame": 183,
+          "last": [
+            565,
+            297.2962679900705,
+            83.89800020180495,
+            32.653505818287364,
+            4.762640569225839
+          ],
+          "maximumPositionError": 0.007302598452039641
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "touchAreas": [
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "ice",
+          "screen": 320,
+          "width": 46.99937438964844,
+          "height": 46.9993896484375
+        },
+        {
+          "id": "gold",
+          "screen": 320,
+          "width": 46.99818420410156,
+          "height": 46.998199462890625
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        },
+        {
+          "id": "launch",
+          "screen": 320,
+          "width": 47,
+          "height": 47
+        }
+      ],
+      "flights": [
+        {
+          "star": "ice",
+          "moon": [
+            324.29998779296875,
+            260.5
+          ],
+          "frames": 227,
+          "firstStarFrame": 186,
+          "last": [
+            565,
+            287.36046344233506,
+            85.24223253102515,
+            32.6366518164662,
+            4.703895629488457
+          ],
+          "maximumPositionError": 0.007340464278117453
+        },
+        {
+          "star": "gold",
+          "moon": [
+            276.3999938964844,
+            136.20001220703125
+          ],
+          "frames": 233,
+          "firstStarFrame": 184,
+          "last": [
+            565,
+            98.23670072996276,
+            83.09158620214048,
+            -31.268289614233336,
+            4.828868098186696
+          ],
+          "maximumPositionError": 0.007536401171893778
+        }
+      ],
+      "touchKeepFocus": [
+        {
+          "tag": "BUTTON",
+          "action": "launch"
+        },
+        {
+          "tag": "BUTTON",
+          "action": "show"
+        }
+      ],
+      "focusAfterMixedKeep": {
+        "tag": "BUTTON",
+        "action": "launch"
+      },
+      "openAfterFirstEscape": 0,
+      "openAfterTwoKeepsAndEscape": 0,
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}
