@@ -47,7 +47,17 @@ import { StarlightWindow } from './starlight-window/StarlightWindow';
 import { windowCopy } from './starlight-window/copy';
 import windowCopyInvitation from './starlight-window/window.webp';
 
+import { SkateBows } from './skate-bows/SkateBows';
+import { skateCopy } from './skate-bows/copy';
+import skateCopyInvitation from './skate-bows/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'skate-bows',
+    Board: SkateBows,
+    copy: skateCopy,
+    image: skateCopyInvitation,
+  },
   {
     id: 'starlight-window',
     Board: StarlightWindow,

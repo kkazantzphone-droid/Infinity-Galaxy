@@ -41,6 +41,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Alba the snowy owl at the oven            | Bake a little at a time and turn the tray to warm both sides. Take each golden biscuit out for the shop window. A dark biscuit makes crumb stars and you can bake another. |
 | Linn the pangolin with a harp             | Turn a peg, pluck its string and match the pictured vibrations. Pick four notes in your own order and play your lullaby for the sleepy fox cub.                            |
 | Sorrel the squirrel with a painted window | Slide a pane next to the empty space. Fit the picture back together, then choose the colour of the lantern that lights the cottage.                                        |
+| Tess the tapir with roller skates         | Cross the laces, tuck an end underneath and make two loops. Pull one loop through and draw them apart. Tess rolls out with your bows on the skates.                        |
 
 ## Night Watch stories
 
