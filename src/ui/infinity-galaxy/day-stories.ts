@@ -143,7 +143,17 @@ import { CandleCottage } from './candle-cottage/CandleCottage';
 import { candleCopy } from './candle-cottage/copy';
 import candleCopyInvitation from './candle-cottage/invitation.webp';
 
+import { MoonlightMail } from './moonlight-mail/MoonlightMail';
+import { mailCopy } from './moonlight-mail/copy';
+import mailCopyInvitation from './moonlight-mail/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'moonlight-mail',
+    Board: MoonlightMail,
+    copy: mailCopy,
+    image: mailCopyInvitation,
+  },
   {
     id: 'candle-cottage',
     Board: CandleCottage,

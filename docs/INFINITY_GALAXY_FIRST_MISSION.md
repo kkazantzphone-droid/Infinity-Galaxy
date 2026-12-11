@@ -65,6 +65,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Wren beside a window with a folded paper packet         | Punch a crease or a spot inside the folded paper. Unfold it to see the openings. Hang the snowflake you made in the window.                                                           |
 | Cleo the hermit crab beside two beach sieves            | Pick a handful of beach treasures. Shake the two meshes to catch shells above sea glass and let the sand through. Decorate both castle turrets with your finds.                       |
 | Effie the bat with three patterned wax bowls            | Lower the wick into a bowl, lift it and fan the coat. Dip to different depths to build stripes. Light both birthday windows with your candles.                                        |
+| Nix with a letter beside a blue star mailbox            | Pull a letter’s arrow and let go. Watch the moon bend its path, deliver post to the star and the flower, then open your album to replay both flights.                                 |
 
 ## Night Watch stories
 
