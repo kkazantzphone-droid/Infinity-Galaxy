@@ -10,7 +10,7 @@ On Windows x64, extract **Infinity-Galaxy-Windows-x64.zip** and open **InfinityG
 
 On the four-world chart, tap the picture of the gull on its boat for a side trip. On Windows you can also tap the same picture on the start screen before choosing a ship. Tap the highlighted square to move, use the steering arrows, or press an arrow key. The map button takes you back at any time. The side trip starts fresh on each visit and your story keeps its place. With three beacons lit, the arrow on the remaining world shows where to continue the story.
 
-Other painted pictures open short stories in the same way. Pick a picture to play. The map picture inside each story takes you home with your saved adventure intact.
+Other painted pictures open short stories in the same way. If you have reopened a saved flight, scroll up from the four worlds to see the story pictures. The newest pictures are at the top. Pick one to play. The map picture inside each story takes you home with your saved adventure intact.
 
 Visit the four destinations in any order. Each solved puzzle lights a beacon on the chart. Lighting all four opens the Infinity Gate and unlocks the next chart. Three chart arrangements are available at each difficulty. Explorer uses short counts and directly visible targets. Navigator introduces descending sequences and larger constructions. Captain adds alternating intervals, factory dimensions hidden in an order and bridge gears that turn their neighbours. A player chooses the difficulty without an age or time gate.
 
@@ -26,12 +26,18 @@ The Windows app saves each move on this Windows account. Close the game and choo
 
 ## Day Watch stories
 
-| Picture to find                        | What you can do                                                                                                                                                 |
-| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Juniper the mouse at a loom            | Choose a ribbon and a pedal, slide the shuttle across and press the wooden bar. Switch pedals for the next stripe. Your flag flies above the fair.              |
-| A puffin in a balloon above the cliffs | Fly higher for wind that blows right or lower for wind that blows left. Lower a pennant at its matching cliff and watch your flags fly.                         |
-| Sola the gecko with a lantern          | Turn the mirrors until their light reaches the moth or fern. Choose a piece of glass for each picture, then open your glowing gallery.                          |
-| Tiko the cricket with a paper frog     | Move the frog and bend its legs to make four pictures of a hop. Retake a picture if you like. Turn the projector handle and watch your own film on the rooftop. |
+| Picture to find                           | What you can do                                                                                                                                                        |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Juniper the mouse at a loom               | Choose a ribbon and a pedal, slide the shuttle across and press the wooden bar. Switch pedals for the next stripe. Your flag flies above the fair.                     |
+| A puffin in a balloon above the cliffs    | Fly higher for wind that blows right or lower for wind that blows left. Lower a pennant at its matching cliff and watch your flags fly.                                |
+| Sola the gecko with a lantern             | Turn the mirrors until their light reaches the moth or fern. Choose a piece of glass for each picture, then open your glowing gallery.                                 |
+| Tiko the cricket with a paper frog        | Move the frog and bend its legs to make four pictures of a hop. Retake a picture if you like. Turn the projector handle and watch your own film on the rooftop.        |
+| Edda the stoat in a snowplough            | Tip the blade and push the snow. Back up if a snowbank covers a door. Choose the bag or the books, then follow your sled to the clinic or library.                     |
+| Ivo the badger with the picnic train      | Choose a siding, back up until the hitches meet, then hook on the wagon. You can unhook it again. Bring the berries and the teapot to the meadow in your chosen order. |
+| A hedgehog in a floating bookshop         | Lower the chamber water to match the boat. Open the low gate, sail in and shut it. Raise the water to the village, open its gate and sail through with the books.      |
+| Della the dormouse with glass jugs        | Pour water between the jugs and cup. The drops by each flower show how much it needs. Give it that amount and watch its pot bloom.                                     |
+| Fia the fennec with a feather and bubbles | Slide bubbles together to join them. Sweep the feather across one to divide it. Choose a seed-light for each bubble and send both up into the willow.                  |
+| Rumi the honeybee at the hive             | Draw a run on the wax to show the other bees which way to fly. A longer run sends them farther. If they reach the grass, change your dance and try again.              |
 
 ## Night Watch stories
 

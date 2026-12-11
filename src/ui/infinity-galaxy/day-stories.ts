@@ -31,7 +31,17 @@ import { BubbleGarden } from './bubble-garden/BubbleGarden';
 import { bubbleCopy } from './bubble-garden/copy';
 import bubbleCopyInvitation from './bubble-garden/invitation.webp';
 
+import { WaggleDance } from './waggle-dance/WaggleDance';
+import { waggleCopy } from './waggle-dance/copy';
+import waggleCopyInvitation from './waggle-dance/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'waggle-dance',
+    Board: WaggleDance,
+    copy: waggleCopy,
+    image: waggleCopyInvitation,
+  },
   {
     id: 'bubble-garden',
     Board: BubbleGarden,
