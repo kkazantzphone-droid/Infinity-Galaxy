@@ -1,0 +1,114 @@
+.scope-story {
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4d6;
+}
+.scope-story header,
+.scope-controls > div {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+.scope-story header {
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+.scope-story h2 {
+  margin: 0;
+  text-align: start;
+  color: #ffe0a2;
+  font:
+    700 clamp(1.2rem, 4vw, 2rem)/1.1 Georgia,
+    serif;
+}
+.scope-stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 53vh;
+  background: #cca569;
+  border: 1px solid #d5bd98;
+  border-radius: 0.75rem;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.scope-stage [data-scope-grip],
+.scope-stage [data-scope-collar],
+.scope-stage [data-scope-window] {
+  cursor: grab;
+}
+.scope-controls {
+  display: grid;
+  align-content: center;
+  min-height: 100px;
+}
+.scope-controls > div {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.1rem 0;
+}
+.scope-story button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.18rem 0.3rem;
+  background: #3e534c;
+  border: 1.75px solid #dfcf9e;
+  color: #fff5da;
+  border-radius: 0.55rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.scope-story button img,
+.scope-story button svg {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.scope-story button img {
+  width: 32px;
+}
+.scope-story button[aria-pressed='true'] {
+  background: #695d41;
+  box-shadow: inset 0 -3px #ffd17a;
+}
+.scope-story [data-scope-cue='true'] {
+  border-color: #ffe58a;
+  box-shadow: inset 0 -3px #ffd17a;
+}
+.scope-story button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 2px;
+}
+.scope-hint {
+  display: grid;
+  line-height: 1.25;
+  max-width: 48ch;
+  margin: 0.32rem auto;
+}
+.scope-hint p {
+  grid-area: 1/1;
+  align-self: start;
+  margin: 0;
+}
+.scope-hint [aria-hidden='true'] {
+  visibility: hidden;
+}
+@media (min-width: 700px) {
+  .scope-stage {
+    max-height: 48vh;
+  }
+}
+@media (max-width: 380px) {
+  .scope-controls > div {
+    gap: 0.15rem;
+  }
+}

@@ -375,7 +375,17 @@ import { WobblyTables } from './wobbly-tables/WobblyTables';
 import { tablesCopy } from './wobbly-tables/copy';
 import tablesCopyInvitation from './wobbly-tables/invitation.webp';
 
+import { GlassKaleidoscope } from './glass-kaleidoscope/GlassKaleidoscope';
+import { scopeCopy } from './glass-kaleidoscope/copy';
+import scopeCopyInvitation from './glass-kaleidoscope/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'glass-kaleidoscope',
+    Board: GlassKaleidoscope,
+    copy: scopeCopy,
+    image: scopeCopyInvitation,
+  },
   {
     id: 'wobbly-tables',
     Board: WobblyTables,
