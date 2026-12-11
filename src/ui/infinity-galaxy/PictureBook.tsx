@@ -104,6 +104,8 @@ for (const id of [
   'drawing-arm',
   'pin-pictures',
   'tangram-parade',
+  'paper-bridges',
+  'ribbon-swings',
 ])
   topicsByStory.set(id, 'craft');
 for (const id of [
@@ -127,6 +129,7 @@ for (const id of [
   'parallax-perch',
   'window-sprouts',
   'leapfrog-picnic',
+  'flower-trailer',
 ])
   topicsByStory.set(id, 'garden');
 for (const id of [
@@ -178,6 +181,7 @@ for (const id of [
   'pinecone-alley',
   'balancing-stones',
   'marble-hills',
+  'tin-can-walk',
 ])
   topicsByStory.set(id, 'journey');
 for (const id of [
@@ -223,8 +227,14 @@ export function PictureBook<T extends string>({
   const lastTopic = useRef<Topic | null>(null);
   const words = bookWords[locale];
   const current = topics.find((t) => t.id === topic);
-  const forTopic = (id: Topic) =>
-    stories.filter((s) => (topicsByStory.get(s.id) ?? 'new') === id);
+  const forTopic = (id: Topic) => {
+    const members = stories.filter(
+      (s) => (topicsByStory.get(s.id) ?? 'new') === id,
+    );
+    const coverId = topics.find((t) => t.id === id)?.cover;
+    const cover = members.find((s) => s.id === coverId);
+    return cover ? [cover, ...members.filter((s) => s !== cover)] : members;
+  };
   useLayoutEffect(() => {
     if (!opened) return;
     const box = book.current;
@@ -334,9 +344,7 @@ export function PictureBook<T extends string>({
             <div className="picture-book-pages">
               {topic === null
                 ? topics.map((t) => {
-                    const within = forTopic(t.id);
-                    const cover =
-                      within.find((s) => s.id === t.cover) ?? within[0];
+                    const cover = forTopic(t.id)[0];
                     return (
                       cover && (
                         <button

@@ -118,9 +118,19 @@ async function checkCatalogue(page, press) {
   await inspectCards(topics);
   for (const id of topicIds) {
     const topic = book.locator('[data-book-topic="' + id + '"]');
+    const coverPicture = await topic.locator('img').getAttribute('src');
     await press(topic);
     const stories = book.locator('[data-book-story]');
     await stories.first().waitFor();
+    assert.ok(
+      (await stories.first().locator('img').getAttribute('src')) ===
+        coverPicture,
+      'Opening a book shows the picture the child touched first',
+    );
+    assert.equal(
+      await book.locator('.picture-book-pages').evaluate((n) => n.scrollTop),
+      0,
+    );
     await inspectCards(stories);
     indexed.push(
       ...(await stories.evaluateAll((ns) =>

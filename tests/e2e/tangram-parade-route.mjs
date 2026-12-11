@@ -235,9 +235,7 @@ async function finish(p, f) {
         painting[id],
       );
     if (f === keyboardPress) await call(p, f, figname);
-    else if (await p.evaluate(() => navigator.maxTouchPoints > 0))
-      await picture.locator(':scope > rect').tap();
-    else await picture.locator(':scope > rect').click();
+    else await f(picture.locator(':scope > rect'));
     for (const id of ids)
       assert.deepEqual(
         await capture(

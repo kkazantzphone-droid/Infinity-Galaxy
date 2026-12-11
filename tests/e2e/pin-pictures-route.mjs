@@ -216,8 +216,7 @@ async function finish(p, f) {
     if (f === keyboardPress) await act(p, f, item.shape);
     else {
       const box = p.locator('[data-pin-tool="' + item.shape + '"]');
-      if (await p.evaluate(() => navigator.maxTouchPoints > 0)) await box.tap();
-      else await box.click();
+      await f(box);
     }
     assert.deepEqual(await read(p, 'zoom'), item);
     await act(p, f, 'both');

@@ -127,7 +127,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 
 The illustrated story buttons appear on the Windows start screen and inside the adventure. From the four-world map, choose **Picture stories** to jump to the first picture. Choose a picture to play. When you leave a story, **Back to my map** takes you to the same chart. Your ship and beacons stay where you left them.
 
-To find a story by its artwork, open **Choose by picture** (**Διάλεξε με εικόνες** in Greek). Tap a picture for music, water, gardens, crafts, journeys or sky, then tap a story. When you return, the book stays open at the picture you chose. **All pictures** takes you back to the six subjects.
+To find a story by its artwork, open **Choose by picture** (**Διάλεξε με εικόνες** in Greek). Tap a picture for music, water, gardens, crafts, journeys or sky. The first story has the picture you just touched. Tap it to play, or choose another picture in the book. When you return, the book stays open at the picture you chose. **All pictures** takes you back to the six subjects.
 
 - **Cloudwhale Post Office.** Fit a pair of different-sized stamps to each letter, then send it. Lift a stamp to change your choice. Delivering all three letters brings the cloudwhale family together.
 
