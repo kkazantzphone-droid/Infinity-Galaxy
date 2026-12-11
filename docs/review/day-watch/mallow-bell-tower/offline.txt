@@ -1,0 +1,16 @@
+▶ the festival bells ring offline from the title and saved map
+  ✔ harbour · el-GR · touch (3254.381941ms)
+  ✔ saved map · el-GR · touch (3352.881359ms)
+  ✔ harbour · de-DE · keyboard (1860.359647ms)
+  ✔ saved map · de-DE · keyboard (2139.343975ms)
+  ✔ harbour · en-GB · mouse (2464.121027ms)
+  ✔ saved map · en-GB · mouse (2563.692319ms)
+✔ the festival bells ring offline from the title and saved map (16500.078773ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16738.169001
