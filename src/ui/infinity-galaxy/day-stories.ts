@@ -263,7 +263,17 @@ import { SandcastleBeach } from './sandcastle-beach/SandcastleBeach';
 import { castleCopy } from './sandcastle-beach/copy';
 import castleCopyInvitation from './sandcastle-beach/invitation.webp';
 
+import { BalancingStones } from './balancing-stones/BalancingStones';
+import { stonesCopy } from './balancing-stones/copy';
+import stonesCopyInvitation from './balancing-stones/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'balancing-stones',
+    Board: BalancingStones,
+    copy: stonesCopy,
+    image: stonesCopyInvitation,
+  },
   {
     id: 'sandcastle-beach',
     Board: SandcastleBeach,

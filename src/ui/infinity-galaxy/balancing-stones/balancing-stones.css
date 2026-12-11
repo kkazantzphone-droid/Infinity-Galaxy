@@ -1,0 +1,139 @@
+.balancing-stones {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d8;
+  font-family: inherit;
+}
+.balancing-stones header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.balancing-stones header h2 {
+  margin: 0;
+  line-height: 1.04;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+.balancing-stones [data-stones-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #a5bdb4;
+  touch-action: pan-y;
+  user-select: none;
+}
+.balancing-stones .stones-hit {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 42%;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+}
+.balancing-stones [data-stones-display] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.balancing-stones .stones-note {
+  margin: 0.35rem 0;
+  min-height: 2.4em;
+  font-size: clamp(0.9rem, 2.5vw, 1.08rem);
+  line-height: 1.18;
+}
+.balancing-stones .stones-controls {
+  display: grid;
+  grid-template-rows: repeat(3, 48px);
+  gap: 5px;
+  margin: 5px 0;
+}
+.balancing-stones .stones-pair,
+.balancing-stones .stones-trio,
+.balancing-stones .stones-single {
+  display: grid;
+  gap: 6px;
+  margin: 5px 0;
+}
+.balancing-stones .stones-controls > div {
+  min-height: 0;
+  margin: 0;
+}
+.balancing-stones .stones-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.balancing-stones .stones-trio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.balancing-stones .stones-single {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+.balancing-stones .stones-pair button,
+.balancing-stones .stones-trio button,
+.balancing-stones .stones-single button,
+.balancing-stones header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 5px;
+  border: 1px solid #baaf90;
+  border-radius: 9px;
+  color: #332c26;
+  background: #e8d8ae;
+  padding: 4px 7px;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  cursor: pointer;
+}
+.balancing-stones .stones-single button {
+  min-width: 61%;
+}
+.balancing-stones button.lit,
+.balancing-stones .stones-pair button[aria-pressed='true'] {
+  background: #ffdf89;
+  box-shadow: inset 0 0 0 2px #a37e44;
+}
+.balancing-stones button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.balancing-stones button svg {
+  width: 32px;
+  height: 29px;
+  flex-shrink: 0;
+}
+.balancing-stones :focus-visible {
+  outline: 3px solid #ffe9aa;
+  outline-offset: 2px;
+}
+@media (max-width: 540px) {
+  .balancing-stones .stones-controls {
+    grid-template-rows: repeat(3, 58px);
+  }
+  .balancing-stones .stones-note {
+    min-height: 3.54em;
+  }
+  .balancing-stones .stones-trio button,
+  .balancing-stones .stones-pair button,
+  .balancing-stones .stones-single button {
+    padding: 3px;
+    font-size: 0.84rem;
+    gap: 3px;
+  }
+  .balancing-stones .stones-trio button {
+    flex-direction: column;
+  }
+  .balancing-stones button svg {
+    width: 27px;
+    height: 23px;
+  }
+}
