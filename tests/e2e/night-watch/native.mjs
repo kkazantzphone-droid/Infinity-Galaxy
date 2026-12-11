@@ -113,6 +113,7 @@ async function tabTo(page, control) {
 }
 
 async function checkBoard(name, game, result) {
+  result.hostLaunches = game.launches;
   const board = boards[name];
   const card = (page) => page.locator(`[data-night-story="${name}"]:visible`);
   const errors = [];

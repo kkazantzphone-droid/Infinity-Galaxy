@@ -1,0 +1,2378 @@
+[
+  {
+    "name": "fresh-a",
+    "delay": 0,
+    "first": {
+      "beforeTime": 2915.6000003814697,
+      "before": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "phase": "shore"
+    },
+    "after": "shore",
+    "events": [
+      {
+        "type": "click",
+        "stamp": 1233.3000001907349,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1286.4000000953674,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1286.4000000953674,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1286.4000000953674,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 1286.4000000953674,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1341.4000000953674,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1555.1000003814697,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1555.1000003814697,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1631.9000000953674,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1827.7000002861023,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1827.7000002861023,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1883.8000001907349,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2079.4000000953674,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2079.4000000953674,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2136.9000000953674,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2331.4000000953674,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2331.4000000953674,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2944.2000002861023,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2944.2000002861023,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2944.2000002861023,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 2944.2000002861023,
+        "target": "shore",
+        "x": 119,
+        "y": 551,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      }
+    ],
+    "brushUpToShoreDown": 612.8000001907349
+  },
+  {
+    "name": "saved-a",
+    "delay": 0,
+    "first": {
+      "beforeTime": 3495.7999997138977,
+      "before": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "phase": "shore"
+    },
+    "after": "shore",
+    "events": [
+      {
+        "type": "touchend",
+        "stamp": 1227.6999998092651,
+        "target": "brush",
+        "x": 246.19593811035156,
+        "y": 328.7415771484375,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 1227.6999998092651,
+        "target": "brush",
+        "x": 246,
+        "y": 329,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1282,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1478.7999997138977,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1478.7999997138977,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1535.8999996185303,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1730.8999996185303,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1730.8999996185303,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190185546875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1787.5999999046326,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2003.1999998092651,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2003.1999998092651,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2411.3999996185303,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2615.0999999046326,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2615.0999999046326,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 295.1190185546875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2671.5,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2885.2999997138977,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2885.2999997138977,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 3524.699999809265,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 3524.7999997138977,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 3524.7999997138977,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 3524.7999997138977,
+        "target": "shore",
+        "x": 119,
+        "y": 551,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      }
+    ],
+    "brushUpToShoreDown": 639.4000000953674
+  },
+  {
+    "name": "fresh-b",
+    "delay": 0,
+    "first": {
+      "beforeTime": 2647.9000000953674,
+      "before": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "phase": "ready"
+    },
+    "after": "shore",
+    "events": [
+      {
+        "type": "touchend",
+        "stamp": 1473,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 1473,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1526.5999999046326,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1740.2999997138977,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1740.2999997138977,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1797.9000000953674,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1992.0999999046326,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1992.0999999046326,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2048.2999997138977,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2242.5999999046326,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2242.5999999046326,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2299.699999809265,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2494,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2494,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2675.2999997138977,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2675.2999997138977,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2675.2999997138977,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 3462.7999997138977,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 3462.9000000953674,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 3462.9000000953674,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 3462.9000000953674,
+        "target": "shore",
+        "x": 119,
+        "y": 551,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      }
+    ],
+    "brushUpToShoreDown": 181.2999997138977
+  },
+  {
+    "name": "saved-delayed",
+    "delay": 650,
+    "first": {
+      "beforeTime": 3305.5,
+      "before": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "phase": "shore"
+    },
+    "after": "shore",
+    "events": [
+      {
+        "type": "touchend",
+        "stamp": 1158.2000002861023,
+        "target": "brush",
+        "x": 246.19593811035156,
+        "y": 328.7415771484375,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 1158.2000002861023,
+        "target": "brush",
+        "x": 246,
+        "y": 329,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1213.3000001907349,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1409,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1409,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1466.4000000953674,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1661.8000001907349,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1661.8000001907349,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190185546875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1718.9000000953674,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1933.0999999046326,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1933.0999999046326,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1991.3000001907349,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2206.0999999046326,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2206.0999999046326,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 295.1190185546875,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2264.9000000953674,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2479.9000000953674,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2479.9000000953674,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 3327.4000000953674,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 3327.4000000953674,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 3327.4000000953674,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 3327.4000000953674,
+        "target": "shore",
+        "x": 119,
+        "y": 551,
+        "atPoint": "shore",
+        "scrollY": 273,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      }
+    ],
+    "brushUpToShoreDown": 847.5
+  },
+  {
+    "name": "fresh-delayed",
+    "delay": 650,
+    "first": {
+      "beforeTime": 3122.5999999046326,
+      "before": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "phase": "shore"
+    },
+    "after": "shore",
+    "events": [
+      {
+        "type": "click",
+        "stamp": 1170.5,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1225.4000000953674,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1225.5,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1225.5,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 1225.5,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1278.5,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1492.8000001907349,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1492.8000001907349,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1567.5999999046326,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1762,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1762,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1822.9000000953674,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2018.7000002861023,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2018.7000002861023,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2079,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2273.2000002861023,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2273.2000002861023,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 3156.2000002861023,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 3156.2000002861023,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 3156.2000002861023,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 3156.2000002861023,
+        "target": "shore",
+        "x": 119,
+        "y": 551,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      }
+    ],
+    "brushUpToShoreDown": 883
+  },
+  {
+    "name": "fresh-c",
+    "delay": 0,
+    "first": {
+      "beforeTime": 2882.7999997138977,
+      "before": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "phase": "shore"
+    },
+    "after": "shore",
+    "events": [
+      {
+        "type": "click",
+        "stamp": 1101.5,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1156.8999996185303,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1156.8999996185303,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1156.8999996185303,
+        "target": "brush",
+        "x": 94.89093780517578,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 1156.8999996185303,
+        "target": "brush",
+        "x": 95,
+        "y": 312,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1210.3999996185303,
+        "target": "brush",
+        "x": 75.97781372070312,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "miss",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1423.2999997138977,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1423.2999997138977,
+        "target": "brush",
+        "x": 132.71719360351562,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 1791.5,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "found",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 1983.5999999046326,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 1983.5999999046326,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 278.30780029296875,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2039.6999998092651,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2235.5999999046326,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2235.5999999046326,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 295.1190490722656,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2291.199999809265,
+        "target": "brush",
+        "x": 208.36968994140625,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "brush",
+        "phase": "brushing",
+        "rect": {
+          "x": 22.390625,
+          "y": 215.265625,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2488.7999997138977,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2488.7999997138977,
+        "target": "brush",
+        "x": 284.0221862792969,
+        "y": 311.9302978515625,
+        "atPoint": "brush",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 22.390625,
+          "y": 223.53125,
+          "w": 315.21875,
+          "h": 210.140625
+        }
+      },
+      {
+        "type": "pointerdown",
+        "stamp": 2918.3999996185303,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "pointerup",
+        "stamp": 2918.5,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "touchend",
+        "stamp": 2918.5,
+        "target": "shore",
+        "x": 118.66999816894531,
+        "y": 550.72998046875,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      },
+      {
+        "type": "click",
+        "stamp": 2918.5,
+        "target": "shore",
+        "x": 119,
+        "y": 551,
+        "atPoint": "shore",
+        "scrollY": 0,
+        "dialogY": 0,
+        "focus": "shore",
+        "phase": "ready",
+        "rect": {
+          "x": 20.390625,
+          "y": 526.34375,
+          "w": 196.5625,
+          "h": 48.78125
+        }
+      }
+    ],
+    "brushUpToShoreDown": 429.59999990463257
+  }
+]

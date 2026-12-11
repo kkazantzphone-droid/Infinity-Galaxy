@@ -39,6 +39,8 @@ export async function withWindowsGame(executable, run) {
   const profile = await mkdtemp(join(temp, 'ig-night-watch-'));
   let host;
   let browser;
+  let previousEndpoint;
+  const launches = [];
 
   async function open() {
     assert.ok(!host, 'Close the previous test window before restarting.');
@@ -53,42 +55,64 @@ export async function withWindowsGame(executable, run) {
       },
     });
     await once(host, 'spawn');
-    const deadline = Date.now() + 30000;
+    const started = Date.now();
+    const deadline = started + 30000;
+    const launch = {
+      inheritedEndpointSeen: false,
+      inheritedEndpointConnected: false,
+      connections: 0,
+    };
+    launches.push(launch);
+    let connectedEndpoint;
+    let pageCount = 0;
     while (Date.now() < deadline) {
       if (host.exitCode !== null || host.signalCode)
         throw new Error('The extracted game exited before its menu appeared.');
-      if (!browser) {
-        try {
-          const endpoint = await readFile(
-            join(profile, 'EBWebView', 'DevToolsActivePort'),
-            'utf8',
+      try {
+        const endpoint = await readFile(
+          join(profile, 'EBWebView', 'DevToolsActivePort'),
+          'utf8',
+        );
+        const [port, path] = endpoint.trim().split(/\r?\n/);
+        if (endpoint === previousEndpoint) launch.inheritedEndpointSeen = true;
+        if (
+          /^\d{1,5}$/.test(port) &&
+          /^\/devtools\/browser\/[a-f0-9-]+$/i.test(path) &&
+          (!browser?.isConnected() || endpoint !== connectedEndpoint)
+        ) {
+          // A cold reopen can publish its new endpoint after the old one accepted a connection.
+          if (browser?.isConnected()) await browser.close();
+          browser = undefined;
+          browser = await chromium.connectOverCDP(
+            `ws://127.0.0.1:${port}${path}`,
+            { timeout: 1000 },
           );
-          const [port, path] = endpoint.trim().split(/\r?\n/);
-          if (
-            /^\d{1,5}$/.test(port) &&
-            /^\/devtools\/browser\/[a-f0-9-]+$/i.test(path)
-          ) {
-            browser = await chromium.connectOverCDP(
-              `ws://127.0.0.1:${port}${path}`,
-              { timeout: 1000 },
-            );
-          }
-        } catch {
-          /* The private endpoint can be absent or stale during startup. */
+          connectedEndpoint = endpoint;
+          launch.connections++;
+          if (endpoint === previousEndpoint)
+            launch.inheritedEndpointConnected = true;
         }
+      } catch {
+        /* The private endpoint can be absent or stale during startup. */
       }
-      const page = browser
-        ?.contexts()
-        .flatMap((context) => context.pages())
-        .find((tab) => tab.url() === origin);
+      const pages = browser?.isConnected()
+        ? browser.contexts().flatMap((context) => context.pages())
+        : [];
+      pageCount = pages.length;
+      const page = pages.find((tab) => !tab.isClosed() && tab.url() === origin);
       if (page) {
         page.setDefaultTimeout(10000);
         await page.locator('[data-desktop-menu]').waitFor();
+        launch.menuMs = Date.now() - started;
+        launch.menuOnInheritedEndpoint = connectedEndpoint === previousEndpoint;
+        previousEndpoint = connectedEndpoint;
         return page;
       }
       await sleep(200);
     }
-    throw new Error('No game document appeared in the test WebView2 profile.');
+    throw new Error(
+      `No game document appeared in the test WebView2 profile (${launch.connections} connections, ${pageCount} current pages).`,
+    );
   }
 
   async function close() {
@@ -108,12 +132,18 @@ export async function withWindowsGame(executable, run) {
         throw new Error('The test window did not close normally.');
       }
     }
+    if (host && launches.length) launches.at(-1).hostExit = host.exitCode;
     await browser?.close();
     host = undefined;
     browser = undefined;
   }
   try {
-    return await run({ open, close, version: () => browser.version() });
+    return await run({
+      open,
+      close,
+      launches,
+      version: () => browser.version(),
+    });
   } finally {
     try {
       await close();

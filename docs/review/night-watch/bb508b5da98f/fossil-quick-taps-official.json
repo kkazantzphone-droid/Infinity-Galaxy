@@ -1,0 +1,52 @@
+{
+  "role": "official control",
+  "htmlSha256": "fb6865dec56c2fca05235886f36388e0cba225c1ec9173a3f0caab61cc20fec5",
+  "inputChecks": [
+    {
+      "type": "quick",
+      "entry": "harbour",
+      "gapMs": 29.5,
+      "phase": "ready",
+      "click": false
+    },
+    {
+      "type": "quick",
+      "entry": "saved map",
+      "gapMs": 25.59999990463257,
+      "phase": "ready",
+      "click": false
+    },
+    {
+      "type": "quick",
+      "entry": "harbour",
+      "gapMs": 26.09999990463257,
+      "phase": "ready",
+      "click": false
+    },
+    {
+      "type": "slow",
+      "entry": "saved map",
+      "gapMs": 689,
+      "phase": "shore",
+      "click": true
+    },
+    {
+      "type": "cancel",
+      "entry": "saved map",
+      "gapMs": 24.90000009536743,
+      "phase": "ready",
+      "click": false
+    },
+    {
+      "type": "outside",
+      "entry": "harbour",
+      "gapMs": 23.699999809265137,
+      "phase": "ready",
+      "click": false
+    }
+  ],
+  "keyboard": true,
+  "mouse": null,
+  "pageErrors": [],
+  "externalRequests": []
+}

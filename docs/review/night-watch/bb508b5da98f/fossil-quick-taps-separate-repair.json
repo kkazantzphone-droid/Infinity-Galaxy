@@ -1,0 +1,59 @@
+{
+  "role": "isolated repair candidate",
+  "htmlSha256": "da11bbfced554c6a5fe8ade63c9820dd2f18a114e05a36b5776e6b1f9b160dd2",
+  "inputChecks": [
+    {
+      "type": "quick",
+      "entry": "harbour",
+      "gapMs": 25.799999713897705,
+      "phase": "shore",
+      "click": false
+    },
+    {
+      "type": "quick",
+      "entry": "saved map",
+      "gapMs": 24.90000009536743,
+      "phase": "shore",
+      "click": false
+    },
+    {
+      "type": "quick",
+      "entry": "harbour",
+      "gapMs": 30.399999618530273,
+      "phase": "shore",
+      "click": false
+    },
+    {
+      "type": "slow",
+      "entry": "saved map",
+      "gapMs": 681,
+      "phase": "shore",
+      "click": false
+    },
+    {
+      "type": "slow",
+      "entry": "harbour",
+      "gapMs": 694.0999999046326,
+      "phase": "shore",
+      "click": false
+    },
+    {
+      "type": "cancel",
+      "entry": "saved map",
+      "gapMs": 25.100000381469727,
+      "phase": "ready",
+      "click": false
+    },
+    {
+      "type": "outside",
+      "entry": "harbour",
+      "gapMs": 24.299999713897705,
+      "phase": "ready",
+      "click": false
+    }
+  ],
+  "keyboard": true,
+  "mouse": true,
+  "pageErrors": [],
+  "externalRequests": []
+}

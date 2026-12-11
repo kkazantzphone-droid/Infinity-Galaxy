@@ -1,0 +1,11 @@
+# Fourteen-story candidate
+
+The tested source was `bb508b5da98f6d036a7d0528b069c1663b2617b8`. All 84 offline routes reached their endings across the harbour, saved map and three input/language profiles. Rowan’s lane registered genuine single and double hits. A later gutter ball left the previously fallen pinecones down. All 122 pinned unit tests and 58 shipped Chrome results passed.
+
+An additional first-tap test found a defect in Bramble’s Fossil Beach. Brush both fossils and promptly tap Shore. In a Greek touch run, the control received the release 181 ms after the final brushstroke but the expected click never arrived. A second tap opened the ancient shore. Three faster repeats between 26 and 30 ms reproduced the loss. This also reproduced in the previously accepted thirteen-story HTML, on both the harbour and the old map.
+
+A separate two-file repair on `codex/fossil-shore-touch` at `f1a52f54d4406afbffcd22d46dc75fcabc03df60` handles a completed touch directly and prevents the same touch from clicking Replay. On the repaired HTML, all three fast taps and both deliberate taps opened Shore and left the painting on screen. Canceled touches and releases outside the button left both finds on display. The existing keyboard and mouse controls and saved flight passed. The focused regression failed against the original HTML and passed on the repair. All 58 shipped Chrome results also passed on the repair.
+
+The official extracted game also missed four of four first taps 58–59 ms after brushing, from both the title and the saved map. A second tap worked each time. All fourteen Windows stories reached their endings in a complete rerun, and all sixteen earlier focused regressions passed. The first general run recorded thirteen complete stories and one cold-start timeout before the test connection could see Rowan’s title. The complete rerun used the same executable and all 42 test game launches exited normally.
+
+The fourteen-story candidate HTML has SHA-256 `fb6865dec56c2fca05235886f36388e0cba225c1ec9173a3f0caab61cc20fec5`. The ZIP has SHA-256 `aa33b960188eba5c793decd281c3cfd2bd0e8b10b2e19f8feb118cea7d353605`. The separate repair HTML has SHA-256 `da11bbfced554c6a5fe8ade63c9820dd2f18a114e05a36b5776e6b1f9b160dd2`.
