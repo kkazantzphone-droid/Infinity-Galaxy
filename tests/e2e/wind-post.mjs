@@ -119,6 +119,11 @@ test('Wind Post carries flags from both ordinary entries', async (t) => {
               ),
             });
           await playWindPost(page, press);
+          if (input === 'keyboard')
+            assert.equal(
+              await page.locator('[data-wind]:focus').getAttribute('data-wind'),
+              'replay',
+            );
           if (process.env.WIND_PROOF)
             await page.locator('.wind-post').screenshot({
               path: join(
@@ -127,6 +132,11 @@ test('Wind Post carries flags from both ordinary entries', async (t) => {
               ),
             });
           await press(action('replay'));
+          if (input === 'keyboard')
+            assert.equal(
+              await page.locator('[data-wind]:focus').getAttribute('data-wind'),
+              'up',
+            );
           assert.equal(
             await page.locator('.wind-post').getAttribute('data-delivered'),
             '0',

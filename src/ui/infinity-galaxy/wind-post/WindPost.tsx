@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 import { windCopy } from './copy';
 import balloon from './puffin.webp';
@@ -22,6 +22,14 @@ export function WindPost({
   const [notice, setNotice] = useState<'edge' | 'retry' | null>(null);
   const target = stops[delivered];
   const finished = target === undefined;
+  const nextControl = useRef<HTMLButtonElement>(null);
+  const restoreKeyboardFocus = useRef(false);
+  useLayoutEffect(() => {
+    if (restoreKeyboardFocus.current) {
+      restoreKeyboardFocus.current = false;
+      nextControl.current?.focus();
+    }
+  }, [finished]);
   const cue = finished
     ? 'replay'
     : target === column
@@ -117,9 +125,18 @@ export function WindPost({
             type="button"
             data-wind={action}
             data-cue={action === cue}
+            ref={action === cue ? nextControl : undefined}
             aria-label={copy[action]}
             title={copy[action]}
-            onClick={() => move(action)}
+            onClick={(event) => {
+              restoreKeyboardFocus.current =
+                event.detail === 0 &&
+                (action === 'replay' ||
+                  (action === 'drop' &&
+                    column === target &&
+                    delivered === stops.length - 1));
+              move(action);
+            }}
           >
             {icons[action]}
           </button>
