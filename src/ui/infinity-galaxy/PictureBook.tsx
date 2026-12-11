@@ -112,6 +112,8 @@ for (const id of [
   'comet-orchard',
   'picnic-baskets',
   'grain-mill',
+  'meadow-roundup',
+  'peekaboo-picnic',
 ])
   topicsByStory.set(id, 'garden');
 for (const id of [
@@ -142,6 +144,9 @@ for (const id of [
   'beaver-ferry',
   'rainwheel',
   'sail-loft',
+  'sandcastle-beach',
+  'siphon-pools',
+  'skipping-pond',
 ])
   topicsByStory.set(id, 'water');
 for (const id of [
@@ -155,6 +160,7 @@ for (const id of [
   'snowshoe-trail',
   'pulley-loft',
   'pinecone-alley',
+  'balancing-stones',
 ])
   topicsByStory.set(id, 'journey');
 for (const id of [
