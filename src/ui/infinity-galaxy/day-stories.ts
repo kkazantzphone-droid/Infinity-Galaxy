@@ -59,7 +59,17 @@ import { PocketPlanetarium } from './pocket-planetarium/PocketPlanetarium';
 import { planetariumCopy } from './pocket-planetarium/copy';
 import planetariumCopyInvitation from './pocket-planetarium/invitation.webp';
 
+import { EchoCanyon } from './echo-canyon/EchoCanyon';
+import { echoCopy } from './echo-canyon/copy';
+import echoCopyInvitation from './echo-canyon/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'echo-canyon',
+    Board: EchoCanyon,
+    copy: echoCopy,
+    image: echoCopyInvitation,
+  },
   {
     id: 'pocket-planetarium',
     Board: PocketPlanetarium,

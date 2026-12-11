@@ -44,6 +44,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Tess the tapir with roller skates           | Cross the laces, tuck an end underneath and make two loops. Pull one loop through and draw them apart. Tess rolls out with your bows on the skates.                        |
 | Rhea beside two frogs on lily pads          | Drop an acorn beside a leaf. The ripple pushes it away from the splash. Bring the two frogs near one another to hear their duet.                                           |
 | Vela the flying squirrel with a little Moon | Move the model Moon around Earth. Find the shapes the owlets are looking for, then choose your favourite for the sky above the trees.                                      |
+| Pipit the pika calling into a misty canyon  | Call from two different listening posts. Look where their rings cross a ledge, then choose the ledge to find a bird. Reunite both birds for their song.                    |
 
 ## Night Watch stories
 
