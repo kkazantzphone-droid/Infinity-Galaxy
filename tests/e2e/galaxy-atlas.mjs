@@ -8,6 +8,52 @@ import { test } from 'node:test';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
 
+async function assertSameChart(page, first, second) {
+  assert.equal(
+    first.svg,
+    second.svg,
+    'The same star shapes and coordinates return.',
+  );
+  if (first.png.equals(second.png)) return;
+  const difference = await page.evaluate(
+    async (pictures) => {
+      async function pixels(base64) {
+        const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+        const image = await createImageBitmap(
+          new Blob([bytes], { type: 'image/png' }),
+        );
+        const canvas = new OffscreenCanvas(image.width, image.height);
+        const context = canvas.getContext('2d');
+        context.drawImage(image, 0, 0);
+        image.close();
+        return context.getImageData(0, 0, canvas.width, canvas.height);
+      }
+      const [a, b] = await Promise.all(pictures.map(pixels));
+      if (a.width !== b.width || a.height !== b.height)
+        return { sameSize: false };
+      let changed = 0,
+        maximum = 0;
+      for (let i = 0; i < a.data.length; i += 4) {
+        let delta = 0;
+        for (let c = 0; c < 4; c++) {
+          delta = Math.max(delta, Math.abs(a.data[i + c] - b.data[i + c]));
+        }
+        if (delta) changed++;
+        maximum = Math.max(maximum, delta);
+      }
+      return { sameSize: true, changed, maximum, total: a.width * a.height };
+    },
+    [first.png.toString('base64'), second.png.toString('base64')],
+  );
+  // Chrome can round a gradient channel by one even with identical SVG and bounds.
+  assert.ok(
+    difference.sameSize &&
+      difference.maximum <= 1 &&
+      difference.changed <= Math.ceil(difference.total / 10000),
+    JSON.stringify(difference),
+  );
+}
+
 test('the offline harbour, illustrated star scales and flight controls work in all three languages', async (t) => {
   const directory = await mkdtemp(join(tmpdir(), 'infinity-galaxy-atlas-'));
   const html = join(directory, 'Infinity-Galaxy.html');
@@ -150,20 +196,15 @@ test('the offline harbour, illustrated star scales and flight controls work in a
       const inward = page.locator('[data-atlas-action="in"]');
       const map = page.locator('[data-atlas-map]');
       const marks = map.locator('use[data-atlas-mark]');
-      const pictureHash = async () => {
+      const picture = async () => {
         // Compare the painted chart at the same viewport position on both visits.
         await map.evaluate((svg) =>
           svg.scrollIntoView({ block: 'center', behavior: 'instant' }),
         );
-        let previous;
-        for (let frame = 0; frame < 5; frame++) {
-          const current = createHash('sha256')
-            .update(await map.screenshot())
-            .digest('hex');
-          if (current === previous) return current;
-          previous = current;
-        }
-        assert.fail('The atlas did not settle to a repeatable picture.');
+        return {
+          svg: await map.evaluate((svg) => svg.outerHTML),
+          png: await map.screenshot(),
+        };
       };
       const format = new Intl.NumberFormat(locale);
       assert.equal(await value.textContent(), '1');
@@ -200,14 +241,22 @@ test('the offline harbour, illustrated star scales and flight controls work in a
             Array(10).fill(expectedMarks / 10),
           );
         }
-        pictures.push(await pictureHash());
+        pictures.push(await picture());
       }
-      assert.equal(new Set(pictures).size, 19);
+      assert.equal(new Set(pictures.map(({ svg }) => svg)).size, 19);
+      assert.equal(
+        new Set(
+          pictures.map(({ png }) =>
+            createHash('sha256').update(png).digest('hex'),
+          ),
+        ).size,
+        19,
+      );
       assert.equal(await outward.isDisabled(), true);
       await inward.press('Enter');
-      assert.equal(await pictureHash(), pictures[17]);
+      await assertSameChart(page, await picture(), pictures[17]);
       await outward.press('Enter');
-      assert.equal(await pictureHash(), pictures[18]);
+      await assertSameChart(page, await picture(), pictures[18]);
       await page.setViewportSize({ width: 320, height: 850 });
       await page.evaluate(() => {
         document.documentElement.style.fontSize = '32px';

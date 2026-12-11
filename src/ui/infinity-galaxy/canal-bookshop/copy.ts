@@ -57,7 +57,7 @@ const words = {
     high: 'Oberes Tor',
     lower: 'Wasser ablassen',
     raise: 'Wasser einlassen',
-    sail: 'Weiterfahren',
+    sail: 'Fahren',
     open: 'Öffnen',
     close: 'Schließen',
     introduction:
