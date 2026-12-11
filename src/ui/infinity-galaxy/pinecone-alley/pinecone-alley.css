@@ -1,0 +1,180 @@
+.pinecone-alley {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  padding: clamp(0.65rem, 2.7vw, 1.15rem);
+  color: #fff1d6;
+  background: linear-gradient(140deg, #485444, #283e3c 85%);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.pine-head,
+.pine-foot,
+.pine-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 0.7rem;
+}
+.pine-head {
+  margin-block-end: 0.6rem;
+}
+.pine-head h2 {
+  min-inline-size: 0;
+  margin: 0;
+  color: #ffe6ad;
+  font:
+    700 clamp(1.34rem, 3.8vw, 2.05rem)/1.08 Georgia,
+    serif;
+}
+.pine-head h2:focus {
+  outline: none;
+}
+.pinecone-alley button {
+  box-sizing: border-box;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0.36rem 0.7rem;
+  border: 1px solid #bebc99;
+  border-radius: 0.65rem;
+  background: #385348;
+  color: #fff5da;
+  font:
+    650 0.96rem/1.16 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.pinecone-alley button[aria-disabled='true'] {
+  cursor: default;
+}
+.pinecone-alley button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 1;
+}
+.pine-home,
+.pine-tools button,
+.pine-foot button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+}
+.pine-home {
+  flex: 0 0 auto;
+  max-inline-size: 42%;
+}
+.pine-home svg,
+.pine-tools svg,
+.pine-foot button svg {
+  width: 1.75rem;
+  height: 1.55rem;
+  flex-shrink: 0;
+}
+.pine-scene {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c6aa75;
+  background: #ccae7a;
+  border-radius: 0.8rem;
+}
+.pine-scene img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: inherit;
+  user-select: none;
+}
+.pinecone-alley .pine-lane {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  line-height: 0;
+  background: transparent;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pinecone-alley .pine-lane[aria-disabled='true'] {
+  cursor: default;
+}
+.pine-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.pine-tools {
+  justify-content: flex-start;
+  gap: 0.44rem;
+  margin-block-start: 0.46rem;
+  padding: 0.23rem 0.32rem;
+  background: #2a403b;
+  border: 1px solid #83947c;
+  border-radius: 0.75rem;
+}
+.pinecone-alley .pine-tools button {
+  padding: 0.25rem 0.55rem;
+}
+.pinecone-alley .pine-tools button:not(.pine-roll) {
+  min-inline-size: clamp(47px, 9vw, 67px);
+}
+.pine-tools .pine-roll {
+  margin-inline-start: auto;
+  min-inline-size: 6rem;
+}
+.pinecone-alley [data-pine-cue='true'] {
+  background: #e2b875;
+  border-color: #ffe2a0;
+  color: #3e3426;
+}
+.pine-foot {
+  min-block-size: 3.1rem;
+  margin-block-start: 0.45rem;
+}
+.pine-foot p {
+  flex: 1;
+  margin: 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.08rem)/1.32 system-ui,
+    sans-serif;
+}
+.pine-spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  margin: 0;
+}
+@media (max-width: 560px) {
+  .pine-foot {
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.35rem;
+    flex-direction: column;
+  }
+  .pine-foot p {
+    flex: none;
+  }
+}
+@media (max-width: 384px) {
+  .pinecone-alley .pine-home {
+    padding: 0.25rem;
+    max-inline-size: none;
+  }
+  .pine-home span {
+    display: none;
+  }
+}
