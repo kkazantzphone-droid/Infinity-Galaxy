@@ -56,6 +56,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Tavi the jerboa with a hanging sand cup                 | Choose a cord setting, pull the cup aside and let it swing. Open the spout where you want sand to fall. Light two lanterns with your own patterns.                                    |
 | Kiri the water vole with a little wheelbarrow           | Scoop a patch of earth and tip it somewhere else. Give the spring some rain. Lower a bank to help water reach both little trees.                                                      |
 | Fenn the fennec fox with two compass beetles            | Slide the magnet and turn it around. Watch where the beetles point. Aim both at the flowers, then light the two meadow arrangements you discovered.                                   |
+| Petra beside a tray of floating paint                   | Drop colour on the water and pull a comb through it. Lay paper on the paint and lift your own marbled print.                                                                          |
 
 ## Night Watch stories
 

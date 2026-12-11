@@ -107,7 +107,17 @@ import { CompassMeadow } from './compass-meadow/CompassMeadow';
 import { compassCopy } from './compass-meadow/copy';
 import compassCopyInvitation from './compass-meadow/invitation.webp';
 
+import { MarblingPond } from './marbling-pond/MarblingPond';
+import { marbleCopy } from './marbling-pond/copy';
+import marbleCopyInvitation from './marbling-pond/studio.webp';
+
 export const dayStories = [
+  {
+    id: 'marbling-pond',
+    Board: MarblingPond,
+    copy: marbleCopy,
+    image: marbleCopyInvitation,
+  },
   {
     id: 'compass-meadow',
     Board: CompassMeadow,
