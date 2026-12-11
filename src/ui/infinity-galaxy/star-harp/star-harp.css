@@ -1,0 +1,210 @@
+.star-harp {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(0.55rem, 2vw, 1.1rem);
+  color: #fff3d4;
+  background: linear-gradient(155deg, #253f4c, #373349 80%);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+}
+.harp-head {
+  display: flex;
+  gap: 0.32rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.harp-head h2 {
+  min-width: 0;
+  flex: 1;
+  margin: 0;
+  color: #ffe9ad;
+  font:
+    700 clamp(1.3rem, 3.8vw, 2.1rem)/1.07 Georgia,
+    serif;
+}
+.harp-head h2:focus {
+  outline: 0;
+}
+.star-harp button {
+  min-width: 44px;
+  min-height: 44px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #bba888;
+  border-radius: 0.72rem;
+  background: #3c4d5a;
+  color: #fff4d8;
+  font:
+    650 0.96rem/1.1 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.star-harp button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.star-harp :is(button, svg):focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 1;
+}
+.star-harp button svg {
+  width: 1.55rem;
+  height: 1.55rem;
+  flex: none;
+}
+.star-harp button[aria-pressed='true'] {
+  border-color: #ffe8a6;
+  box-shadow: inset 0 0 0 2px #e4ba70;
+}
+.star-harp button.harp-primary {
+  color: #302638;
+  background: #f4d492;
+  border-color: #ffe6b7;
+}
+.harp-stage {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid #b8a382;
+  border-radius: 0.75rem;
+}
+.harp-stage img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.harp-stage > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+.harp-stage > svg:active {
+  cursor: grabbing;
+}
+.star-harp .harp-stage > svg:focus-visible {
+  outline-offset: -4px;
+}
+.harp-waves {
+  display: flex;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+}
+.harp-waves > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #8a8177;
+  border-radius: 0.55rem;
+  background: #253643;
+  padding: 0.17rem 0.4rem;
+}
+.harp-waves span {
+  display: block;
+  font:
+    600 clamp(0.72rem, 2vw, 0.87rem)/1.15 system-ui,
+    sans-serif;
+  color: #f3e4c4;
+}
+.harp-waves svg {
+  display: block;
+  width: 100%;
+  height: clamp(20px, 4vw, 36px);
+  overflow: visible;
+}
+.harp-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.harp-strip li {
+  width: clamp(34px, 10vw, 50px);
+  height: 34px;
+  background: #283744;
+  color: #c5b794;
+  display: grid;
+  place-items: center;
+  border: 1px dashed #9f937d;
+  border-radius: 0.52rem;
+  font-size: 1.7rem;
+}
+.harp-strip li[data-harp-note] {
+  border-style: solid;
+}
+.harp-strip [aria-current='step'] {
+  box-shadow: inset 0 0 0 2px #ffe6a4;
+  background: #53535c;
+}
+.harp-strip svg {
+  width: 27px;
+  height: 27px;
+}
+.harp-message {
+  display: grid;
+  align-items: start;
+  margin: 0.35rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.05rem)/1.22 system-ui,
+    sans-serif;
+}
+.harp-message p {
+  grid-area: 1/1;
+  margin: 0;
+}
+.harp-message [aria-hidden='true'] {
+  visibility: hidden;
+}
+.harp-controls,
+.harp-adjust,
+.harp-selection {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+  flex-wrap: wrap;
+}
+.harp-selection {
+  margin-inline-end: 0.28rem;
+}
+.harp-selection button {
+  position: relative;
+}
+.harp-selection small {
+  position: absolute;
+  right: 2px;
+  bottom: 1px;
+  color: #c6f7bd;
+  font-size: 0.72rem;
+}
+@media (max-width: 480px) {
+  .star-harp button {
+    padding: 0.25rem 0.4rem;
+    font-size: 0.89rem;
+  }
+  .harp-selection,
+  .harp-controls {
+    gap: 0.22rem;
+  }
+  .harp-selection {
+    margin-inline-end: 0;
+  }
+  .star-harp .harp-head button,
+  .harp-selection button {
+    padding: 0.18rem;
+  }
+}
