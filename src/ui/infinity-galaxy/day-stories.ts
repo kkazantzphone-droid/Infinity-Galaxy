@@ -171,7 +171,17 @@ import { KeystoneCrossing } from './keystone-crossing/KeystoneCrossing';
 import { archCopy } from './keystone-crossing/copy';
 import archCopyInvitation from './keystone-crossing/invitation.webp';
 
+import { RainbowWings } from './rainbow-wings/RainbowWings';
+import { wingCopy } from './rainbow-wings/copy';
+import wingCopyInvitation from './rainbow-wings/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'rainbow-wings',
+    Board: RainbowWings,
+    copy: wingCopy,
+    image: wingCopyInvitation,
+  },
   {
     id: 'keystone-crossing',
     Board: KeystoneCrossing,
