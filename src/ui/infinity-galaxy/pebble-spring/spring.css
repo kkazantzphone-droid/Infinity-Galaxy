@@ -40,12 +40,39 @@
   min-height: clamp(210px, 34vh, 330px);
   padding: 0 3%;
 }
-.crow-water svg {
+.crow-vessel {
+  position: relative;
   width: min(72%, 310px);
+}
+.crow-vessel > svg {
+  display: block;
+  width: 100%;
   filter: drop-shadow(1px 2px 3px #18342a);
 }
-.crow-water.both svg {
+.crow-water.both .crow-vessel {
   width: min(46%, 248px);
+}
+.crow .crow-vessel button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 50%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.crow .crow-stone-pick {
+  min-width: 0;
+  min-height: 0;
+}
+.crow .crow-flower-pick {
+  width: max(44px, 17%);
+  height: max(44px, 18%);
+}
+.crow .crow-flower-pick[data-ready='true'] {
+  border: 2px dashed #ffe896;
+  box-shadow: 0 0 0 1px #68522c99;
 }
 .crow-stones {
   display: flex;
