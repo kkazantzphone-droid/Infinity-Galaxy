@@ -1,0 +1,6693 @@
+{
+  "exportedThreeBeaconMap": {
+    "method": "320 CSS pixels at 100%; 160 CSS pixels at device scale factor 2 represents a 320-pixel-wide desktop viewport at full-page 200% zoom. Both use literal touch coordinates; no programmatic scrolling.",
+    "trials": [
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "de-DE",
+        "zoom": 1,
+        "entry": "book",
+        "steps": [
+          {
+            "label": "map-to-stories",
+            "initial": {
+              "bounds": [
+                44.71875,
+                474.5,
+                188.28125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                138.859375,
+                496.5
+              ],
+              "full": true,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                54.515625,
+                484.640625,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 8397,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Bildergeschichten"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                44.71875,
+                474.5,
+                188.28125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                138.859375,
+                496.5
+              ],
+              "full": true,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                54.515625,
+                484.640625,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 8397,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Bildergeschichten"
+            },
+            "physicalTap": [
+              138.859375,
+              496.5
+            ]
+          },
+          {
+            "label": "open-picture-book",
+            "initial": {
+              "bounds": [
+                11.1875,
+                7.46875,
+                202.25,
+                44.390625
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                112.3125,
+                29.6640625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                17.265625,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "📖\nMit Bildern wählen"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                7.46875,
+                202.25,
+                44.390625
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                112.3125,
+                29.6640625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                17.265625,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "📖\nMit Bildern wählen"
+            },
+            "physicalTap": [
+              112.3125,
+              29.6640625
+            ]
+          },
+          {
+            "label": "choose-music",
+            "initial": {
+              "bounds": [
+                22.796875,
+                315.875,
+                134.40625,
+                98.640625
+              ],
+              "clipping": [
+                18.796875,
+                207.640625,
+                301.203125,
+                522.75
+              ],
+              "tap": [
+                90,
+                365.1953125
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                23.796875,
+                316.875,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Musik & Bühne"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                315.875,
+                134.40625,
+                98.640625
+              ],
+              "clipping": [
+                18.796875,
+                207.640625,
+                301.203125,
+                522.75
+              ],
+              "tap": [
+                90,
+                365.1953125
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                23.796875,
+                316.875,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Musik & Bühne"
+            },
+            "physicalTap": [
+              90,
+              365.1953125
+            ]
+          },
+          {
+            "label": "open-choir",
+            "initial": {
+              "bounds": [
+                22.796875,
+                884.5,
+                134.40625,
+                150.71875
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                23.796875,
+                885.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "swipes": 1,
+            "after": {
+              "bounds": [
+                22.796875,
+                632.5,
+                134.40625,
+                150.71875
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": [
+                90,
+                639.8515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.0975533900062202,
+              "icon": [
+                23.796875,
+                633.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 252,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "physicalTap": [
+              90,
+              640.3515625
+            ]
+          },
+          {
+            "label": "choir-first-exit",
+            "initial": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                102.484375,
+                312,
+                577.5
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                102.484375,
+                312,
+                577.5
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "physicalTap": [
+              243.171875,
+              186.1484375
+            ]
+          },
+          {
+            "label": "choir-reenter",
+            "initial": {
+              "bounds": [
+                22.796875,
+                632.5,
+                134.40625,
+                150.71875
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": [
+                90,
+                639.8515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.0975533900062202,
+              "icon": [
+                23.796875,
+                633.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": true,
+              "pageScroll": 223,
+              "bookScroll": 252,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                632.5,
+                134.40625,
+                150.71875
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": [
+                90,
+                639.8515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.0975533900062202,
+              "icon": [
+                23.796875,
+                633.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": true,
+              "pageScroll": 223,
+              "bookScroll": 252,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "physicalTap": [
+              90,
+              640.3515625
+            ]
+          },
+          {
+            "label": "choir-pictured-repeat",
+            "initial": {
+              "bounds": [
+                254.609375,
+                453.09375,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                102.484375,
+                312,
+                577.5
+              ],
+              "tap": [
+                276.609375,
+                475.8046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                266.90625,
+                459.6875,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Melodie noch einmal zeigen"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                254.609375,
+                453.09375,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                102.484375,
+                312,
+                577.5
+              ],
+              "tap": [
+                276.609375,
+                475.8046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                266.90625,
+                459.6875,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Melodie noch einmal zeigen"
+            },
+            "physicalTap": [
+              276.609375,
+              475.8046875
+            ]
+          },
+          {
+            "label": "choir-wrong-bell",
+            "initial": {
+              "bounds": [
+                133.859375,
+                336.546875,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                254.828125,
+                298.609375,
+                440.296875
+              ],
+              "tap": [
+                162.75,
+                364.0625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                154.953125,
+                385.34375,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Mondglocke"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                133.859375,
+                336.546875,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                254.828125,
+                298.609375,
+                440.296875
+              ],
+              "tap": [
+                162.75,
+                364.0625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                154.953125,
+                385.34375,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Mondglocke"
+            },
+            "physicalTap": [
+              162.75,
+              364.0625
+            ]
+          },
+          {
+            "label": "choir-pictured-retry",
+            "initial": {
+              "bounds": [
+                64.5,
+                336.546875,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                254.828125,
+                298.609375,
+                440.296875
+              ],
+              "tap": [
+                93.390625,
+                364.0625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                85.59375,
+                384.203125,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Sternenglocke"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                64.5,
+                336.546875,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                254.828125,
+                298.609375,
+                440.296875
+              ],
+              "tap": [
+                93.390625,
+                364.0625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                85.59375,
+                384.203125,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Sternenglocke"
+            },
+            "physicalTap": [
+              93.390625,
+              364.0625
+            ]
+          },
+          {
+            "label": "choir-exit-after-retry",
+            "initial": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                102.484375,
+                312,
+                577.5
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                102.484375,
+                312,
+                577.5
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "physicalTap": [
+              243.171875,
+              186.1484375
+            ]
+          },
+          {
+            "label": "section-back",
+            "initial": {
+              "bounds": [
+                18.796875,
+                83.1875,
+                118.46875,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                20.40625,
+                313.59375,
+                659.59375
+              ],
+              "tap": [
+                78.03125,
+                105.1875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "← Alle Bilder"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                18.796875,
+                83.1875,
+                118.46875,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                20.40625,
+                313.59375,
+                659.59375
+              ],
+              "tap": [
+                78.03125,
+                105.1875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "← Alle Bilder"
+            },
+            "physicalTap": [
+              78.03125,
+              105.1875
+            ]
+          },
+          {
+            "label": "close-book",
+            "initial": {
+              "bounds": [
+                257.203125,
+                157.25,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                144.859375,
+                313.59375,
+                535.140625
+              ],
+              "tap": [
+                279.203125,
+                179.25
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Buch schließen"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                257.203125,
+                157.25,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                144.859375,
+                313.59375,
+                535.140625
+              ],
+              "tap": [
+                279.203125,
+                179.25
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Buch schließen"
+            },
+            "physicalTap": [
+              279.203125,
+              179.25
+            ]
+          },
+          {
+            "label": "back-to-old-map",
+            "initial": {
+              "bounds": [
+                11.1875,
+                59.046875,
+                215.65625,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                119.015625,
+                81.046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                69.046875,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "←\nZurück zu meiner Karte"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                59.046875,
+                215.65625,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                119.015625,
+                81.046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                69.046875,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "←\nZurück zu meiner Karte"
+            },
+            "physicalTap": [
+              119.015625,
+              81.046875
+            ]
+          }
+        ],
+        "sha256": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "de-de-320-book-reentry.png"
+      },
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "de-DE",
+        "zoom": 2,
+        "entry": "book",
+        "steps": [
+          {
+            "label": "map-to-stories",
+            "initial": {
+              "bounds": [
+                20.1875,
+                710.484375,
+                119.625,
+                82
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                29.984375,
+                739.625,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 40181,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Bildergeschichten"
+            },
+            "swipes": 3,
+            "after": {
+              "bounds": [
+                20.1875,
+                225.484375,
+                119.625,
+                82
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                266.484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                29.984375,
+                254.625,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 40666,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Bildergeschichten"
+            },
+            "physicalTap": [
+              80,
+              266.484375
+            ]
+          },
+          {
+            "label": "open-picture-book",
+            "initial": {
+              "bounds": [
+                11.1875,
+                7.1875,
+                137.625,
+                81.984375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                48.1796875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                35.78125,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "📖\nMit Bildern wählen"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                7.1875,
+                137.625,
+                81.984375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                48.1796875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                35.78125,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "📖\nMit Bildern wählen"
+            },
+            "physicalTap": [
+              80,
+              48.1796875
+            ]
+          },
+          {
+            "label": "choose-music",
+            "initial": {
+              "bounds": [
+                22.796875,
+                231.625,
+                54.40625,
+                91.25
+              ],
+              "clipping": [
+                18.796875,
+                113.421875,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                274.515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.940068493150685,
+              "icon": [
+                23.796875,
+                232.625,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "bookScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Musik & Bühne"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                231.625,
+                54.40625,
+                91.25
+              ],
+              "clipping": [
+                18.796875,
+                113.421875,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                274.515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.940068493150685,
+              "icon": [
+                23.796875,
+                232.625,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "bookScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Musik & Bühne"
+            },
+            "physicalTap": [
+              50,
+              274.515625
+            ]
+          },
+          {
+            "label": "open-choir",
+            "initial": {
+              "bounds": [
+                22.796875,
+                866.640625,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                23.796875,
+                867.640625,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "bookScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "swipes": 8,
+            "after": {
+              "bounds": [
+                22.796875,
+                259.640625,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                288.5234375
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.35949047063399453,
+              "icon": [
+                23.796875,
+                260.640625,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "bookScroll": 607,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "physicalTap": [
+              50,
+              274.4296875
+            ]
+          },
+          {
+            "label": "choir-first-exit",
+            "initial": {
+              "bounds": [
+                91.734375,
+                32.1875,
+                46.875,
+                267
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                165.6875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                93.703125,
+                151.984375,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                91.734375,
+                32.1875,
+                46.875,
+                267
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                165.6875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                93.703125,
+                151.984375,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "physicalTap": [
+              115.171875,
+              165.6875
+            ]
+          },
+          {
+            "label": "choir-reenter",
+            "initial": {
+              "bounds": [
+                22.796875,
+                259.640625,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                288.5234375
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.35949047063399453,
+              "icon": [
+                23.796875,
+                260.640625,
+                52.40625,
+                27.578125
+              ],
+              "focus": true,
+              "pageScroll": 369,
+              "bookScroll": 607,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                259.640625,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                288.5234375
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.35949047063399453,
+              "icon": [
+                23.796875,
+                260.640625,
+                52.40625,
+                27.578125
+              ],
+              "focus": true,
+              "pageScroll": 369,
+              "bookScroll": 607,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Der Glöckchenchor des Glühwürmchens"
+            },
+            "physicalTap": [
+              50,
+              274.4296875
+            ]
+          },
+          {
+            "label": "choir-pictured-repeat",
+            "initial": {
+              "bounds": [
+                94.609375,
+                401.1875,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                106.90625,
+                407.78125,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Melodie noch einmal zeigen"
+            },
+            "swipes": 1,
+            "after": {
+              "bounds": [
+                94.609375,
+                246.1875,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                116.609375,
+                268.8984375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                106.90625,
+                252.78125,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Melodie noch einmal zeigen"
+            },
+            "physicalTap": [
+              116.609375,
+              268.8984375
+            ]
+          },
+          {
+            "label": "choir-wrong-bell",
+            "initial": {
+              "bounds": [
+                69.046875,
+                189.375,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                154.578125,
+                138.609375,
+                233.390625
+              ],
+              "tap": [
+                81.140625,
+                211.375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                73.34375,
+                226.375,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Mondglocke"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                69.046875,
+                189.375,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                154.578125,
+                138.609375,
+                233.390625
+              ],
+              "tap": [
+                81.140625,
+                211.375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                73.34375,
+                226.375,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Mondglocke"
+            },
+            "physicalTap": [
+              81.140625,
+              211.375
+            ]
+          },
+          {
+            "label": "choir-pictured-retry",
+            "initial": {
+              "bounds": [
+                40.015625,
+                189.375,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                154.578125,
+                138.609375,
+                233.390625
+              ],
+              "tap": [
+                52.109375,
+                211.375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.3125,
+                225.234375,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Sternenglocke"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                40.015625,
+                189.375,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                154.578125,
+                138.609375,
+                233.390625
+              ],
+              "tap": [
+                52.109375,
+                211.375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.3125,
+                225.234375,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Sternenglocke"
+            },
+            "physicalTap": [
+              52.109375,
+              211.375
+            ]
+          },
+          {
+            "label": "choir-exit-after-retry",
+            "initial": {
+              "bounds": [
+                91.734375,
+                -122.8125,
+                46.875,
+                267
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                75.4921875
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 0.5145716292134831,
+              "icon": [
+                93.703125,
+                -3.015625,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                91.734375,
+                -122.8125,
+                46.875,
+                267
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                75.4921875
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 0.5145716292134831,
+              "icon": [
+                93.703125,
+                -3.015625,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nZurück zur Karte"
+            },
+            "physicalTap": [
+              115.171875,
+              75.4921875
+            ]
+          },
+          {
+            "label": "section-back",
+            "initial": {
+              "bounds": [
+                18.796875,
+                92.3125,
+                118.46875,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                78.03125,
+                114.3125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "← Alle Bilder"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                18.796875,
+                92.3125,
+                118.46875,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                78.03125,
+                114.3125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "← Alle Bilder"
+            },
+            "physicalTap": [
+              78.03125,
+              114.3125
+            ]
+          },
+          {
+            "label": "close-book",
+            "initial": {
+              "bounds": [
+                97.203125,
+                42.8125,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                119.203125,
+                64.8125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Buch schließen"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                97.203125,
+                42.8125,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                119.203125,
+                64.8125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Buch schließen"
+            },
+            "physicalTap": [
+              119.203125,
+              64.8125
+            ]
+          },
+          {
+            "label": "back-to-old-map",
+            "initial": {
+              "bounds": [
+                11.1875,
+                96.359375,
+                137.625,
+                58
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                125.359375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                113.359375,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "←\nZurück zu meiner Karte"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                96.359375,
+                137.625,
+                58
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                125.359375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                113.359375,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 369,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "←\nZurück zu meiner Karte"
+            },
+            "physicalTap": [
+              80,
+              125.359375
+            ]
+          }
+        ],
+        "sha256": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "de-de-160-book-reentry.png"
+      },
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "el-GR",
+        "zoom": 1,
+        "entry": "book",
+        "steps": [
+          {
+            "label": "map-to-stories",
+            "initial": {
+              "bounds": [
+                99.671875,
+                507.53125,
+                200.140625,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                199.7421875,
+                529.53125
+              ],
+              "full": true,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                109.46875,
+                517.671875,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 8469,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Ιστορίες με εικόνες"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                99.671875,
+                507.53125,
+                200.140625,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                199.7421875,
+                529.53125
+              ],
+              "full": true,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                109.46875,
+                517.671875,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 8469,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Ιστορίες με εικόνες"
+            },
+            "physicalTap": [
+              199.7421875,
+              529.53125
+            ]
+          },
+          {
+            "label": "open-picture-book",
+            "initial": {
+              "bounds": [
+                11.1875,
+                7.46875,
+                200.78125,
+                44.390625
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                111.578125,
+                29.6640625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                17.265625,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "📖\nΔιάλεξε με εικόνες"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                7.46875,
+                200.78125,
+                44.390625
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                111.578125,
+                29.6640625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                17.265625,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "📖\nΔιάλεξε με εικόνες"
+            },
+            "physicalTap": [
+              111.578125,
+              29.6640625
+            ]
+          },
+          {
+            "label": "choose-music",
+            "initial": {
+              "bounds": [
+                22.796875,
+                315.875,
+                134.40625,
+                116
+              ],
+              "clipping": [
+                18.796875,
+                190.28125,
+                301.203125,
+                540.109375
+              ],
+              "tap": [
+                90,
+                373.875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                23.796875,
+                316.875,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Μουσική και θέατρο"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                315.875,
+                134.40625,
+                116
+              ],
+              "clipping": [
+                18.796875,
+                190.28125,
+                301.203125,
+                540.109375
+              ],
+              "tap": [
+                90,
+                373.875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                23.796875,
+                316.875,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Μουσική και θέατρο"
+            },
+            "physicalTap": [
+              90,
+              373.875
+            ]
+          },
+          {
+            "label": "open-choir",
+            "initial": {
+              "bounds": [
+                22.796875,
+                884.5,
+                134.40625,
+                133.359375
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                23.796875,
+                885.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "swipes": 1,
+            "after": {
+              "bounds": [
+                22.796875,
+                632.5,
+                134.40625,
+                133.359375
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": [
+                90,
+                639.8515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.11025190392501465,
+              "icon": [
+                23.796875,
+                633.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "bookScroll": 252,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "physicalTap": [
+              90,
+              640.3515625
+            ]
+          },
+          {
+            "label": "choir-first-exit",
+            "initial": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                114.140625,
+                312,
+                565.84375
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                114.140625,
+                312,
+                565.84375
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "physicalTap": [
+              243.171875,
+              186.1484375
+            ]
+          },
+          {
+            "label": "choir-reenter",
+            "initial": {
+              "bounds": [
+                22.796875,
+                632.5,
+                134.40625,
+                133.359375
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": [
+                90,
+                639.8515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.11025190392501465,
+              "icon": [
+                23.796875,
+                633.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": true,
+              "pageScroll": 223,
+              "bookScroll": 252,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                632.5,
+                134.40625,
+                133.359375
+              ],
+              "clipping": [
+                18.796875,
+                133.578125,
+                301.203125,
+                647.203125
+              ],
+              "tap": [
+                90,
+                639.8515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.11025190392501465,
+              "icon": [
+                23.796875,
+                633.5,
+                132.40625,
+                69.6875
+              ],
+              "focus": true,
+              "pageScroll": 223,
+              "bookScroll": 252,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "physicalTap": [
+              90,
+              640.3515625
+            ]
+          },
+          {
+            "label": "choir-pictured-repeat",
+            "initial": {
+              "bounds": [
+                254.609375,
+                441.4375,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                114.140625,
+                312,
+                565.84375
+              ],
+              "tap": [
+                276.609375,
+                464.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                266.90625,
+                448.03125,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Δείξε μου ξανά τη μελωδία"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                254.609375,
+                441.4375,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                114.140625,
+                312,
+                565.84375
+              ],
+              "tap": [
+                276.609375,
+                464.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                266.90625,
+                448.03125,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Δείξε μου ξανά τη μελωδία"
+            },
+            "physicalTap": [
+              276.609375,
+              464.1484375
+            ]
+          },
+          {
+            "label": "choir-wrong-bell",
+            "initial": {
+              "bounds": [
+                133.859375,
+                324.890625,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                243.171875,
+                298.609375,
+                428.640625
+              ],
+              "tap": [
+                162.75,
+                352.40625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                154.953125,
+                373.6875,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Καμπάνα με φεγγάρι"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                133.859375,
+                324.890625,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                243.171875,
+                298.609375,
+                428.640625
+              ],
+              "tap": [
+                162.75,
+                352.40625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                154.953125,
+                373.6875,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Καμπάνα με φεγγάρι"
+            },
+            "physicalTap": [
+              162.75,
+              352.40625
+            ]
+          },
+          {
+            "label": "choir-pictured-retry",
+            "initial": {
+              "bounds": [
+                64.5,
+                324.890625,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                243.171875,
+                298.609375,
+                428.640625
+              ],
+              "tap": [
+                93.390625,
+                352.40625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                85.59375,
+                372.546875,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Καμπάνα με αστέρι"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                64.5,
+                324.890625,
+                57.78125,
+                55.03125
+              ],
+              "clipping": [
+                21.390625,
+                243.171875,
+                298.609375,
+                428.640625
+              ],
+              "tap": [
+                93.390625,
+                352.40625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                85.59375,
+                372.546875,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Καμπάνα με αστέρι"
+            },
+            "physicalTap": [
+              93.390625,
+              352.40625
+            ]
+          },
+          {
+            "label": "choir-exit-after-retry",
+            "initial": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                114.140625,
+                312,
+                565.84375
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                187.734375,
+                149.84375,
+                110.875,
+                72.609375
+              ],
+              "clipping": [
+                8,
+                114.140625,
+                312,
+                565.84375
+              ],
+              "tap": [
+                243.171875,
+                186.1484375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.328125,
+                172.453125,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "physicalTap": [
+              243.171875,
+              186.1484375
+            ]
+          },
+          {
+            "label": "section-back",
+            "initial": {
+              "bounds": [
+                18.796875,
+                83.1875,
+                156.765625,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                20.40625,
+                313.59375,
+                659.59375
+              ],
+              "tap": [
+                97.1796875,
+                105.1875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "← Όλες οι εικόνες"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                18.796875,
+                83.1875,
+                156.765625,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                20.40625,
+                313.59375,
+                659.59375
+              ],
+              "tap": [
+                97.1796875,
+                105.1875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "← Όλες οι εικόνες"
+            },
+            "physicalTap": [
+              97.1796875,
+              105.1875
+            ]
+          },
+          {
+            "label": "close-book",
+            "initial": {
+              "bounds": [
+                257.203125,
+                139.890625,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                127.5,
+                313.59375,
+                552.5
+              ],
+              "tap": [
+                279.203125,
+                161.890625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Κλείσε το βιβλίο"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                257.203125,
+                139.890625,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                127.5,
+                313.59375,
+                552.5
+              ],
+              "tap": [
+                279.203125,
+                161.890625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Κλείσε το βιβλίο"
+            },
+            "physicalTap": [
+              279.203125,
+              161.890625
+            ]
+          },
+          {
+            "label": "back-to-old-map",
+            "initial": {
+              "bounds": [
+                11.1875,
+                59.046875,
+                207.453125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                114.9140625,
+                81.046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                69.046875,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "←\nΠίσω στον χάρτη μου"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                59.046875,
+                207.453125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                114.9140625,
+                81.046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                69.046875,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 223,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "←\nΠίσω στον χάρτη μου"
+            },
+            "physicalTap": [
+              114.9140625,
+              81.046875
+            ]
+          }
+        ],
+        "sha256": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "el-gr-320-book-reentry.png"
+      },
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "el-GR",
+        "zoom": 2,
+        "entry": "book",
+        "steps": [
+          {
+            "label": "map-to-stories",
+            "initial": {
+              "bounds": [
+                20.1875,
+                711.984375,
+                119.625,
+                82
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                29.984375,
+                741.125,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 46109,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Ιστορίες με εικόνες"
+            },
+            "swipes": 3,
+            "after": {
+              "bounds": [
+                20.1875,
+                226.984375,
+                119.625,
+                82
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                267.984375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H1",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                29.984375,
+                256.125,
+                28.796875,
+                23.703125
+              ],
+              "focus": false,
+              "pageScroll": 46594,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Ιστορίες με εικόνες"
+            },
+            "physicalTap": [
+              80,
+              267.984375
+            ]
+          },
+          {
+            "label": "open-picture-book",
+            "initial": {
+              "bounds": [
+                11.1875,
+                6.984375,
+                137.625,
+                81.984375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                47.9765625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                35.578125,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "📖\nΔιάλεξε με εικόνες"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                6.984375,
+                137.625,
+                81.984375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                47.9765625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "night-story-card"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                25.78125,
+                35.578125,
+                34.0625,
+                24.796875
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "📖\nΔιάλεξε με εικόνες"
+            },
+            "physicalTap": [
+              80,
+              47.9765625
+            ]
+          },
+          {
+            "label": "choose-music",
+            "initial": {
+              "bounds": [
+                22.796875,
+                248.984375,
+                54.40625,
+                125.96875
+              ],
+              "clipping": [
+                18.796875,
+                113.421875,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                283.1953125
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.5431654676258992,
+              "icon": [
+                23.796875,
+                249.984375,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "bookScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Μουσική και θέατρο"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                248.984375,
+                54.40625,
+                125.96875
+              ],
+              "clipping": [
+                18.796875,
+                113.421875,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                283.1953125
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.5431654676258992,
+              "icon": [
+                23.796875,
+                249.984375,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "bookScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Μουσική και θέατρο"
+            },
+            "physicalTap": [
+              50,
+              283.1953125
+            ]
+          },
+          {
+            "label": "open-choir",
+            "initial": {
+              "bounds": [
+                22.796875,
+                1074.953125,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                23.796875,
+                1075.953125,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "bookScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "swipes": 11,
+            "after": {
+              "bounds": [
+                22.796875,
+                240.953125,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                279.1796875
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.4757876312718786,
+              "icon": [
+                23.796875,
+                241.953125,
+                52.40625,
+                27.578125
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "bookScroll": 834,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "physicalTap": [
+              50,
+              255.7421875
+            ]
+          },
+          {
+            "label": "choir-first-exit",
+            "initial": {
+              "bounds": [
+                91.734375,
+                32.1875,
+                46.875,
+                249.328125
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                156.8515625
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                92.140625,
+                143.15625,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                91.734375,
+                32.1875,
+                46.875,
+                249.328125
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                156.8515625
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                92.140625,
+                143.15625,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "physicalTap": [
+              115.171875,
+              156.8515625
+            ]
+          },
+          {
+            "label": "choir-reenter",
+            "initial": {
+              "bounds": [
+                22.796875,
+                240.953125,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                279.1796875
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.4757876312718786,
+              "icon": [
+                23.796875,
+                241.953125,
+                52.40625,
+                27.578125
+              ],
+              "focus": true,
+              "pageScroll": 390,
+              "bookScroll": 834,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                22.796875,
+                240.953125,
+                54.40625,
+                160.6875
+              ],
+              "clipping": [
+                18.796875,
+                142.703125,
+                141.203125,
+                317.40625
+              ],
+              "tap": [
+                50,
+                279.1796875
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.4757876312718786,
+              "icon": [
+                23.796875,
+                241.953125,
+                52.40625,
+                27.578125
+              ],
+              "focus": true,
+              "pageScroll": 390,
+              "bookScroll": 834,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "physicalTap": [
+              50,
+              255.7421875
+            ]
+          },
+          {
+            "label": "choir-pictured-repeat",
+            "initial": {
+              "bounds": [
+                94.609375,
+                383.515625,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                106.90625,
+                390.109375,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Δείξε μου ξανά τη μελωδία"
+            },
+            "swipes": 1,
+            "after": {
+              "bounds": [
+                94.609375,
+                228.515625,
+                44,
+                45.421875
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                116.609375,
+                251.2265625
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                106.90625,
+                235.109375,
+                19.390625,
+                32.234375
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Δείξε μου ξανά τη μελωδία"
+            },
+            "physicalTap": [
+              116.609375,
+              251.2265625
+            ]
+          },
+          {
+            "label": "choir-wrong-bell",
+            "initial": {
+              "bounds": [
+                69.046875,
+                171.703125,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                136.90625,
+                138.609375,
+                215.71875
+              ],
+              "tap": [
+                81.140625,
+                193.703125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                73.34375,
+                208.703125,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Καμπάνα με φεγγάρι"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                69.046875,
+                171.703125,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                136.90625,
+                138.609375,
+                215.71875
+              ],
+              "tap": [
+                81.140625,
+                193.703125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-replay"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                73.34375,
+                208.703125,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Καμπάνα με φεγγάρι"
+            },
+            "physicalTap": [
+              81.140625,
+              193.703125
+            ]
+          },
+          {
+            "label": "choir-pictured-retry",
+            "initial": {
+              "bounds": [
+                40.015625,
+                171.703125,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                136.90625,
+                138.609375,
+                215.71875
+              ],
+              "tap": [
+                52.109375,
+                193.703125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.3125,
+                207.5625,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Καμπάνα με αστέρι"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                40.015625,
+                171.703125,
+                24.1875,
+                44
+              ],
+              "clipping": [
+                21.390625,
+                136.90625,
+                138.609375,
+                215.71875
+              ],
+              "tap": [
+                52.109375,
+                193.703125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.3125,
+                207.5625,
+                15.59375,
+                15.59375
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Καμπάνα με αστέρι"
+            },
+            "physicalTap": [
+              52.109375,
+              193.703125
+            ]
+          },
+          {
+            "label": "choir-exit-after-retry",
+            "initial": {
+              "bounds": [
+                91.734375,
+                -122.8125,
+                46.875,
+                249.328125
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                66.65625
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 0.4801654446324497,
+              "icon": [
+                92.140625,
+                -11.84375,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                91.734375,
+                -122.8125,
+                46.875,
+                249.328125
+              ],
+              "clipping": [
+                8,
+                6.796875,
+                152,
+                333.1875
+              ],
+              "tap": [
+                115.171875,
+                66.65625
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "choir-bell"
+              ],
+              "visibleFraction": 0.4801654446324497,
+              "icon": [
+                92.140625,
+                -11.84375,
+                28.953125,
+                27.390625
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "🗺️\nΠίσω στον χάρτη"
+            },
+            "physicalTap": [
+              115.171875,
+              66.65625
+            ]
+          },
+          {
+            "label": "section-back",
+            "initial": {
+              "bounds": [
+                18.796875,
+                92.3125,
+                122.40625,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                80,
+                114.3125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "← Όλες οι εικόνες"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                18.796875,
+                92.3125,
+                122.40625,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                80,
+                114.3125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "firefly-choir",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "← Όλες οι εικόνες"
+            },
+            "physicalTap": [
+              80,
+              114.3125
+            ]
+          },
+          {
+            "label": "close-book",
+            "initial": {
+              "bounds": [
+                97.203125,
+                42.8125,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                119.203125,
+                64.8125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Κλείσε το βιβλίο"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                97.203125,
+                42.8125,
+                44,
+                44
+              ],
+              "clipping": [
+                6.40625,
+                10.203125,
+                153.59375,
+                329.796875
+              ],
+              "tap": [
+                119.203125,
+                64.8125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "music",
+                ""
+              ],
+              "visibleFraction": 1,
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Κλείσε το βιβλίο"
+            },
+            "physicalTap": [
+              119.203125,
+              64.8125
+            ]
+          },
+          {
+            "label": "back-to-old-map",
+            "initial": {
+              "bounds": [
+                11.1875,
+                96.15625,
+                137.625,
+                58
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                125.15625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                113.15625,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "←\nΠίσω στον χάρτη μου"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                96.15625,
+                137.625,
+                58
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                125.15625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "picture-book-open"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                20.984375,
+                113.15625,
+                13.8125,
+                24
+              ],
+              "focus": false,
+              "pageScroll": 390,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "←\nΠίσω στον χάρτη μου"
+            },
+            "physicalTap": [
+              80,
+              125.15625
+            ]
+          }
+        ],
+        "sha256": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "el-gr-160-book-reentry.png"
+      }
+    ]
+  },
+  "packagedWindowsTitleInOfflineChrome": {
+    "method": "320 CSS pixels at 100%; 160 CSS pixels at device scale factor 2 represents a 320-pixel-wide desktop viewport at full-page 200% zoom. Both use literal touch coordinates; no programmatic scrolling.",
+    "trials": [
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "de-DE",
+        "zoom": 1,
+        "entry": "title",
+        "steps": [
+          {
+            "label": "gulls-invitation",
+            "initial": {
+              "bounds": [
+                11.1875,
+                375.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                413.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                377.734375,
+                83.1875,
+                72
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                375.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                413.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                377.734375,
+                83.1875,
+                72
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "physicalTap": [
+              160,
+              413.734375
+            ]
+          },
+          {
+            "label": "gulls-first-exit",
+            "initial": {
+              "bounds": [
+                191.59375,
+                133.75,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                243.3046875,
+                155.75
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.984375,
+                142.546875,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                191.59375,
+                133.75,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                243.3046875,
+                155.75
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.984375,
+                142.546875,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "physicalTap": [
+              243.3046875,
+              155.75
+            ]
+          },
+          {
+            "label": "gulls-reenter",
+            "initial": {
+              "bounds": [
+                11.1875,
+                375.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                413.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                377.734375,
+                83.1875,
+                72
+              ],
+              "focus": true,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                375.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                413.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                377.734375,
+                83.1875,
+                72
+              ],
+              "focus": true,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "physicalTap": [
+              160,
+              413.734375
+            ]
+          },
+          {
+            "label": "gulls-wrong-turn",
+            "initial": {
+              "bounds": [
+                207.984375,
+                435.046875,
+                87.03125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                251.5,
+                457.046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                212.5,
+                441.859375,
+                78,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Osten"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                207.984375,
+                435.046875,
+                87.03125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                251.5,
+                457.046875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                212.5,
+                441.859375,
+                78,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Osten"
+            },
+            "physicalTap": [
+              251.5,
+              457.046875
+            ]
+          },
+          {
+            "label": "gulls-pictured-recovery",
+            "initial": {
+              "bounds": [
+                31.78125,
+                315.09375,
+                83.46875,
+                54.28125
+              ],
+              "clipping": [
+                24.984375,
+                193.734375,
+                295.015625,
+                376.1875
+              ],
+              "tap": [
+                73.515625,
+                342.234375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.90625,
+                326.34375,
+                57.203125,
+                31.765625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Folge der Möwe nach Westen."
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                31.78125,
+                315.09375,
+                83.46875,
+                54.28125
+              ],
+              "clipping": [
+                24.984375,
+                193.734375,
+                295.015625,
+                376.1875
+              ],
+              "tap": [
+                73.515625,
+                342.234375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.90625,
+                326.34375,
+                57.203125,
+                31.765625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Folge der Möwe nach Westen."
+            },
+            "physicalTap": [
+              73.515625,
+              342.234375
+            ]
+          },
+          {
+            "label": "gulls-second-exit",
+            "initial": {
+              "bounds": [
+                191.59375,
+                133.75,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                243.3046875,
+                155.75
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.984375,
+                142.546875,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                191.59375,
+                133.75,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                243.3046875,
+                155.75
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                202.984375,
+                142.546875,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "physicalTap": [
+              243.3046875,
+              155.75
+            ]
+          }
+        ],
+        "sha256": "9b75cdc7253957176d85120c2b48c5eeb5b3c18f12ba6f4d852788f4c3de759d",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "de-de-320-title-reentry.png"
+      },
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "de-DE",
+        "zoom": 2,
+        "entry": "title",
+        "steps": [
+          {
+            "label": "gulls-invitation",
+            "initial": {
+              "bounds": [
+                10.390625,
+                697.75,
+                139.21875,
+                319.375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                12.390625,
+                797.4375,
+                83.1875,
+                120
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "swipes": 3,
+            "after": {
+              "bounds": [
+                10.390625,
+                212.75,
+                139.21875,
+                319.375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                276.375
+              ],
+              "full": false,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.3984344422700587,
+              "icon": [
+                12.390625,
+                312.4375,
+                83.1875,
+                120
+              ],
+              "focus": false,
+              "pageScroll": 485,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "physicalTap": [
+              80,
+              276.375
+            ]
+          },
+          {
+            "label": "gulls-first-exit",
+            "initial": {
+              "bounds": [
+                56.75,
+                152.796875,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                108.375,
+                174.796875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.9983381175404139,
+              "icon": [
+                68.140625,
+                161.59375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 202,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                56.75,
+                152.796875,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                108.375,
+                174.796875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.9983381175404139,
+              "icon": [
+                68.140625,
+                161.59375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 202,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "physicalTap": [
+              108.375,
+              174.796875
+            ]
+          },
+          {
+            "label": "gulls-reenter",
+            "initial": {
+              "bounds": [
+                10.390625,
+                10.75,
+                139.21875,
+                319.375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                170.4375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                12.390625,
+                110.4375,
+                83.1875,
+                120
+              ],
+              "focus": true,
+              "pageScroll": 687,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                10.390625,
+                10.75,
+                139.21875,
+                319.375
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                170.4375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                12.390625,
+                110.4375,
+                83.1875,
+                120
+              ],
+              "focus": true,
+              "pageScroll": 687,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Spiel mit den Möwen\n▶"
+            },
+            "physicalTap": [
+              80,
+              170.4375
+            ]
+          },
+          {
+            "label": "gulls-wrong-turn",
+            "initial": {
+              "bounds": [
+                101.578125,
+                485.03125,
+                34.234375,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                106.09375,
+                491.84375,
+                25.203125,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 202,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Osten"
+            },
+            "swipes": 1,
+            "after": {
+              "bounds": [
+                101.578125,
+                323.03125,
+                34.234375,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                118.6953125,
+                331.515625
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.3856534090909091,
+              "icon": [
+                106.09375,
+                329.84375,
+                25.203125,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 364,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Osten"
+            },
+            "physicalTap": [
+              118.6953125,
+              331.515625
+            ]
+          },
+          {
+            "label": "gulls-pictured-recovery",
+            "initial": {
+              "bounds": [
+                30.984375,
+                238.765625,
+                30.671875,
+                18.609375
+              ],
+              "clipping": [
+                24.1875,
+                188.75,
+                135.8125,
+                264.171875
+              ],
+              "tap": [
+                46.3203125,
+                248.0703125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                36.71875,
+                242.734375,
+                19.203125,
+                10.65625
+              ],
+              "focus": false,
+              "pageScroll": 364,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Folge der Möwe nach Westen."
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                30.984375,
+                238.765625,
+                30.671875,
+                18.609375
+              ],
+              "clipping": [
+                24.1875,
+                188.75,
+                135.8125,
+                264.171875
+              ],
+              "tap": [
+                46.3203125,
+                248.0703125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                36.71875,
+                242.734375,
+                19.203125,
+                10.65625
+              ],
+              "focus": false,
+              "pageScroll": 364,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Folge der Möwe nach Westen."
+            },
+            "physicalTap": [
+              46.3203125,
+              248.0703125
+            ]
+          },
+          {
+            "label": "gulls-second-exit",
+            "initial": {
+              "bounds": [
+                56.75,
+                -9.203125,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                108.375,
+                17.3984375
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 0.7895237882679339,
+              "icon": [
+                68.140625,
+                -0.40625,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 364,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                56.75,
+                -9.203125,
+                103.421875,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                108.375,
+                17.3984375
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 0.7895237882679339,
+              "icon": [
+                68.140625,
+                -0.40625,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 364,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Zurück zur Karte der vier Welten"
+            },
+            "physicalTap": [
+              108.375,
+              17.3984375
+            ]
+          }
+        ],
+        "sha256": "9b75cdc7253957176d85120c2b48c5eeb5b3c18f12ba6f4d852788f4c3de759d",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "de-de-160-title-reentry.png"
+      },
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "el-GR",
+        "zoom": 1,
+        "entry": "title",
+        "steps": [
+          {
+            "label": "gulls-invitation",
+            "initial": {
+              "bounds": [
+                11.1875,
+                399.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                437.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                401.734375,
+                83.1875,
+                72
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                399.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                437.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                401.734375,
+                83.1875,
+                72
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "physicalTap": [
+              160,
+              437.734375
+            ]
+          },
+          {
+            "label": "gulls-first-exit",
+            "initial": {
+              "bounds": [
+                175.515625,
+                147.546875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                235.265625,
+                169.546875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                186.90625,
+                156.34375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                175.515625,
+                147.546875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                235.265625,
+                169.546875
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                186.90625,
+                156.34375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "physicalTap": [
+              235.265625,
+              169.546875
+            ]
+          },
+          {
+            "label": "gulls-reenter",
+            "initial": {
+              "bounds": [
+                11.1875,
+                399.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                437.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                401.734375,
+                83.1875,
+                72
+              ],
+              "focus": true,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                11.1875,
+                399.734375,
+                297.625,
+                76
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                160,
+                437.734375
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                13.1875,
+                401.734375,
+                83.1875,
+                72
+              ],
+              "focus": true,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "physicalTap": [
+              160,
+              437.734375
+            ]
+          },
+          {
+            "label": "gulls-wrong-turn",
+            "initial": {
+              "bounds": [
+                207.984375,
+                462.640625,
+                87.03125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                251.5,
+                484.640625
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                212.5,
+                469.453125,
+                78,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Ανατολικά"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                207.984375,
+                462.640625,
+                87.03125,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                251.5,
+                484.640625
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                212.5,
+                469.453125,
+                78,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Ανατολικά"
+            },
+            "physicalTap": [
+              251.5,
+              484.640625
+            ]
+          },
+          {
+            "label": "gulls-pictured-recovery",
+            "initial": {
+              "bounds": [
+                31.78125,
+                342.6875,
+                83.46875,
+                54.28125
+              ],
+              "clipping": [
+                24.984375,
+                221.328125,
+                295.015625,
+                403.78125
+              ],
+              "tap": [
+                73.515625,
+                369.828125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.90625,
+                353.9375,
+                57.203125,
+                31.765625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Ακολούθησε τον γλάρο: Δυτικά."
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                31.78125,
+                342.6875,
+                83.46875,
+                54.28125
+              ],
+              "clipping": [
+                24.984375,
+                221.328125,
+                295.015625,
+                403.78125
+              ],
+              "tap": [
+                73.515625,
+                369.828125
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                44.90625,
+                353.9375,
+                57.203125,
+                31.765625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Ακολούθησε τον γλάρο: Δυτικά."
+            },
+            "physicalTap": [
+              73.515625,
+              369.828125
+            ]
+          },
+          {
+            "label": "gulls-second-exit",
+            "initial": {
+              "bounds": [
+                175.515625,
+                147.546875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                235.265625,
+                169.546875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                186.90625,
+                156.34375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                175.515625,
+                147.546875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                320,
+                680
+              ],
+              "tap": [
+                235.265625,
+                169.546875
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                186.90625,
+                156.34375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                320,
+                680
+              ],
+              "documentWidth": 320,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "physicalTap": [
+              235.265625,
+              169.546875
+            ]
+          }
+        ],
+        "sha256": "9b75cdc7253957176d85120c2b48c5eeb5b3c18f12ba6f4d852788f4c3de759d",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "el-gr-320-title-reentry.png"
+      },
+      {
+        "edition": 90,
+        "short": "7d96f5449437",
+        "locale": "el-GR",
+        "zoom": 2,
+        "entry": "title",
+        "steps": [
+          {
+            "label": "gulls-invitation",
+            "initial": {
+              "bounds": [
+                10.390625,
+                721.75,
+                139.21875,
+                357
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                12.390625,
+                840.25,
+                83.1875,
+                120
+              ],
+              "focus": false,
+              "pageScroll": 0,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "swipes": 4,
+            "after": {
+              "bounds": [
+                10.390625,
+                236.75,
+                139.21875,
+                357
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                288.375
+              ],
+              "full": false,
+              "focusedElement": [
+                "BODY",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.28921568627450983,
+              "icon": [
+                12.390625,
+                355.25,
+                83.1875,
+                120
+              ],
+              "focus": false,
+              "pageScroll": 485,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "physicalTap": [
+              80,
+              288.375
+            ]
+          },
+          {
+            "label": "gulls-first-exit",
+            "initial": {
+              "bounds": [
+                50.65625,
+                267.96875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                105.328125,
+                289.96875
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.915010460251046,
+              "icon": [
+                62.046875,
+                276.765625,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 211,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                50.65625,
+                267.96875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                105.328125,
+                289.96875
+              ],
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0.915010460251046,
+              "icon": [
+                62.046875,
+                276.765625,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 211,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "physicalTap": [
+              105.328125,
+              289.96875
+            ]
+          },
+          {
+            "label": "gulls-reenter",
+            "initial": {
+              "bounds": [
+                10.390625,
+                -8.25,
+                139.21875,
+                357
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                170
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 0.9523809523809523,
+              "icon": [
+                12.390625,
+                110.25,
+                83.1875,
+                120
+              ],
+              "focus": true,
+              "pageScroll": 730,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                10.390625,
+                -8.25,
+                139.21875,
+                357
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                80,
+                170
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-invitation"
+              ],
+              "visibleFraction": 0.9523809523809523,
+              "icon": [
+                12.390625,
+                110.25,
+                83.1875,
+                120
+              ],
+              "focus": true,
+              "pageScroll": 730,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 160,
+              "text": "Παίξε με τους γλάρους\n▶"
+            },
+            "physicalTap": [
+              80,
+              170
+            ]
+          },
+          {
+            "label": "gulls-wrong-turn",
+            "initial": {
+              "bounds": [
+                101.578125,
+                724.375,
+                34.234375,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                106.09375,
+                731.1875,
+                25.203125,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 211,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Ανατολικά"
+            },
+            "swipes": 3,
+            "after": {
+              "bounds": [
+                101.578125,
+                238.375,
+                34.234375,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                118.6953125,
+                260.375
+              ],
+              "full": true,
+              "focusedElement": [
+                "H2",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                106.09375,
+                245.1875,
+                25.203125,
+                30.359375
+              ],
+              "focus": false,
+              "pageScroll": 697,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Ανατολικά"
+            },
+            "physicalTap": [
+              118.6953125,
+              260.375
+            ]
+          },
+          {
+            "label": "gulls-pictured-recovery",
+            "initial": {
+              "bounds": [
+                30.984375,
+                154.109375,
+                30.671875,
+                18.609375
+              ],
+              "clipping": [
+                24.1875,
+                104.09375,
+                135.8125,
+                179.515625
+              ],
+              "tap": [
+                46.3203125,
+                163.4140625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                36.71875,
+                158.078125,
+                19.203125,
+                10.65625
+              ],
+              "focus": false,
+              "pageScroll": 697,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Ακολούθησε τον γλάρο: Δυτικά."
+            },
+            "swipes": 0,
+            "after": {
+              "bounds": [
+                30.984375,
+                154.109375,
+                30.671875,
+                18.609375
+              ],
+              "clipping": [
+                24.1875,
+                104.09375,
+                135.8125,
+                179.515625
+              ],
+              "tap": [
+                46.3203125,
+                163.4140625
+              ],
+              "full": true,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                ""
+              ],
+              "visibleFraction": 1,
+              "icon": [
+                36.71875,
+                158.078125,
+                19.203125,
+                10.65625
+              ],
+              "focus": false,
+              "pageScroll": 697,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Ακολούθησε τον γλάρο: Δυτικά."
+            },
+            "physicalTap": [
+              46.3203125,
+              163.4140625
+            ]
+          },
+          {
+            "label": "gulls-second-exit",
+            "initial": {
+              "bounds": [
+                50.65625,
+                -218.03125,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": null,
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 0,
+              "icon": [
+                62.046875,
+                -209.234375,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 697,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "swipes": 2,
+            "after": {
+              "bounds": [
+                50.65625,
+                105.96875,
+                119.5,
+                44
+              ],
+              "clipping": [
+                0,
+                0,
+                160,
+                340
+              ],
+              "tap": [
+                105.328125,
+                127.96875
+              ],
+              "full": false,
+              "focusedElement": [
+                "BUTTON",
+                "null",
+                "null",
+                "gull-step"
+              ],
+              "visibleFraction": 0.915010460251046,
+              "icon": [
+                62.046875,
+                114.765625,
+                32,
+                26.390625
+              ],
+              "focus": false,
+              "pageScroll": 373,
+              "view": [
+                160,
+                340
+              ],
+              "documentWidth": 170,
+              "text": "Πίσω στον χάρτη των τεσσάρων κόσμων"
+            },
+            "physicalTap": [
+              105.328125,
+              127.96875
+            ]
+          }
+        ],
+        "sha256": "9b75cdc7253957176d85120c2b48c5eeb5b3c18f12ba6f4d852788f4c3de759d",
+        "completed": true,
+        "fileIntact": true,
+        "picture": "el-gr-160-title-reentry.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "story": "leapfrog-picnic",
+    "receiptSha256": "f990dc1d7b405524e7b17e0b6544d212d7bfd976d44a8b48367c364a98f33850",
+    "pictures": [
+      "leapfrog-picnic-harbour-de-de-pictured-gus.png",
+      "leapfrog-picnic-de-de-ending.png",
+      "leapfrog-picnic-el-gr-ending.png",
+      "leapfrog-picnic-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "bottle-divers",
+    "receiptSha256": "d39354c423f91bfbdd4592b8bfc726afb7ac3c49333d543e982c015696d890db",
+    "pictures": [
+      "bottle-divers-harbour-de-de-pictured-divers.png",
+      "bottle-divers-de-de-ending.png",
+      "bottle-divers-el-gr-ending.png",
+      "bottle-divers-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "snow-globes",
+    "receiptSha256": "fe81148ffe220f4f7b80727b161e104b7448aed11ae92e8ba36fd36c19cfc04c",
+    "pictures": [
+      "snow-globes-harbour-de-de-pictured-snow-globes.png",
+      "snow-globes-de-de-ending.png",
+      "snow-globes-el-gr-ending.png",
+      "snow-globes-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "picture-cubes",
+    "receiptSha256": "8d590935d67a31c757e3cc707b29e0546ddb788674ce9348200ce71f5adf41ec",
+    "pictures": [
+      "picture-cubes-harbour-de-de-pictured-bookbinder.png",
+      "picture-cubes-de-de-ending.png",
+      "picture-cubes-el-gr-ending.png",
+      "picture-cubes-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "drawing-arm",
+    "receiptSha256": "5c07a0f62b68b140e63fdf745e7f1af1f1093ecf6aeaddfcfc649c24473b1d0e",
+    "pictures": [
+      "drawing-arm-harbour-de-de-pictured-drawing-arm.png",
+      "drawing-arm-de-de-ending.png",
+      "drawing-arm-el-gr-ending.png",
+      "drawing-arm-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "pin-pictures",
+    "receiptSha256": "08624561809c7f34d27b0f86d40372854d99d974f547db67ba72344132e82caa",
+    "pictures": [
+      "pin-pictures-harbour-de-de-pictured-pin-frame.png",
+      "pin-pictures-de-de-ending.png",
+      "pin-pictures-el-gr-ending.png",
+      "pin-pictures-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "curling-pond",
+    "receiptSha256": "f06ef6154b82cadd60d2edf91d1f551b001269d8f0e729c2f6263ac8e5d1cf18",
+    "pictures": [
+      "curling-pond-harbour-de-de-pictured-curler.png",
+      "curling-pond-de-de-ending.png",
+      "curling-pond-el-gr-ending.png",
+      "curling-pond-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "tangram-parade",
+    "receiptSha256": "5e93b2df408c02cc55aa9a7b1bb55d17d8770ad16ec51ffb4c7f02775afbcc83",
+    "pictures": [
+      "tangram-parade-harbour-de-de-pictured-tangrams.png",
+      "tangram-parade-de-de-ending.png",
+      "tangram-parade-el-gr-ending.png",
+      "tangram-parade-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "string-puppets",
+    "receiptSha256": "6d90fc111c1e4b4817519c6541bcce46276aaa0b6f6af42ac827f5ac3dfbf685",
+    "pictures": [
+      "string-puppets-harbour-de-de-pictured-puppeteer.png",
+      "string-puppets-de-de-ending.png",
+      "string-puppets-el-gr-ending.png",
+      "string-puppets-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "marble-hills",
+    "receiptSha256": "b3a1b3919bf01029158b8df72b4c58d1561226ca51f069f5f4a855efef5a0756",
+    "pictures": [
+      "marble-hills-harbour-de-de-pictured-marble-fair.png",
+      "marble-hills-de-de-ending.png",
+      "marble-hills-el-gr-ending.png",
+      "marble-hills-en-gb-ending.png"
+    ],
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  }
+]

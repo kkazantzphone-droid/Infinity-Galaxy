@@ -1,0 +1,14 @@
+{
+  "htmlSHA256": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+  "host": "Offline Chrome with existing non-touch context and WebView2 CDP touch callback",
+  "routes": [
+    {
+      "id": "pin-pictures",
+      "passed": true
+    },
+    {
+      "id": "tangram-parade",
+      "passed": true
+    }
+  ]
+}

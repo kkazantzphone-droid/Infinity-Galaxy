@@ -1,0 +1,27 @@
+{
+  "source": "7d96f544943751ca0a84edf02c0553b512628a56",
+  "executableSHA256": "81aac00f618e028127681a3d9083982aada4525d83b4f480616c63a0fb241cf3",
+  "firstAttempt": "../windows-7ZV0JK",
+  "reason": "Playwright locator.tap rejected the existing WebView2 context. The supplied native press callback delivers touchStart and touchEnd through the same controlled page.",
+  "changedCalls": [
+    "Pin Pictures: await box.tap() becomes await f(box).",
+    "Tangram Parade: await picture.locator(\":scope > rect\").tap() becomes await f(picture.locator(\":scope > rect\"))."
+  ],
+  "files": [
+    {
+      "file": "pin-pictures-route.mjs",
+      "archivedSHA256": "146ced22ac671aae60427ab5f8c67dfecd625f0f053f5e9263a6d4782a8c3b1d",
+      "nativeFixtureSHA256": "bad6e55fda0dc9b8edcc95a000abc507752d1dcd0023aa6aa29b24c189ef6bcc"
+    },
+    {
+      "file": "tangram-parade-route.mjs",
+      "archivedSHA256": "a13a4c6b14d1f62749b04d303fb21f6981b1239bde2947627032d7ebead5d804",
+      "nativeFixtureSHA256": "1053513c32a4951900ccfceefbe475fdb275a2df71b58032555f7800f6f57b57"
+    },
+    {
+      "file": "story-keyboard.mjs",
+      "archivedSHA256": "ccc50352f9193d890372bb56cec5a167c4931eaf3469688d2b227ad9c5cb2ef9",
+      "nativeFixtureSHA256": "ccc50352f9193d890372bb56cec5a167c4931eaf3469688d2b227ad9c5cb2ef9"
+    }
+  ]
+}

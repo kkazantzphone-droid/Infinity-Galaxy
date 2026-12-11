@@ -1,0 +1,63 @@
+{
+  "revision": "7d96f544943751ca0a84edf02c0553b512628a56",
+  "run": "support-20261211T231252873Z",
+  "exe": "81aac00f618e028127681a3d9083982aada4525d83b4f480616c63a0fb241cf3",
+  "extra": [
+    {
+      "name": "leapfrog-picnic",
+      "file": "leapfrog-picnic-windows-extra.json"
+    },
+    {
+      "name": "bottle-divers",
+      "file": "bottle-divers-windows-extra.json"
+    },
+    {
+      "name": "snow-globes",
+      "file": "snow-globes-windows-extra.json"
+    },
+    {
+      "name": "picture-cubes",
+      "file": "picture-cubes-windows-extra.json"
+    },
+    {
+      "name": "drawing-arm",
+      "file": "drawing-arm-windows-extra.json"
+    },
+    {
+      "name": "pin-pictures",
+      "file": "pin-pictures-windows-extra.json"
+    },
+    {
+      "name": "curling-pond",
+      "file": "curling-pond-windows-extra.json"
+    },
+    {
+      "name": "tangram-parade",
+      "file": "tangram-parade-windows-extra.json"
+    },
+    {
+      "name": "string-puppets",
+      "file": "string-puppets-windows-extra.json"
+    },
+    {
+      "name": "marble-hills",
+      "file": "marble-hills-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}

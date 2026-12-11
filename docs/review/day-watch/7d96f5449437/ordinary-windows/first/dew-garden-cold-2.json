@@ -1,0 +1,44 @@
+{
+  "name": "dew-garden",
+  "launch": 2,
+  "observedBeforeCleanup": {
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-11T23:08:22.4913692+00:00",
+      "pid": 63648,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 108143948,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 104,
+          "screenshot": "dew-garden-cold-2-0.png"
+        }
+      ],
+      "webViewChildren": [
+        {
+          "pid": 149020,
+          "childCount": 5
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797030472004,
+      "mainWindowHandle": 108143948,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

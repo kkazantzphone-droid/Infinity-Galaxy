@@ -1,0 +1,411 @@
+{
+  "revision": "7d96f544943751ca0a84edf02c0553b512628a56",
+  "htmlSha256": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+  "ordinaryReceiptSha256": "e42f8b8c4821d0a24d1555716dd1569c83041e890776f3d1524f6575cf635acc",
+  "files": {
+    "book-1280-book-sections.png": {
+      "bytes": 364409,
+      "sha256": "db6dffed7921282c2a624a1c0818a75b1ed2982c8c2dcb0b50cce7f4cc64af59"
+    },
+    "book-1280-last-target.png": {
+      "bytes": 569566,
+      "sha256": "b937dcf2d983fe7b90f7905cd325356543159ac0ba8125cec04d9de6a9c4cc01"
+    },
+    "book-1280-longest-target.png": {
+      "bytes": 763098,
+      "sha256": "0ce8ab6ba9a5a4aa527cc9fa50fde57e3ad5faf0cb61b2a05fe15ff9d2422e65"
+    },
+    "book-320-book-sections.png": {
+      "bytes": 191150,
+      "sha256": "41a013bc61d1b0942125cf6d9a0cf78cb8408896d38bf1284162951902fa0dd4"
+    },
+    "book-320-last-target.png": {
+      "bytes": 176531,
+      "sha256": "a3259a9f94ec8884dc63c8a34b14d50fad291c9ec922e7103620433a8c5060bf"
+    },
+    "book-320-longest-target.png": {
+      "bytes": 175154,
+      "sha256": "52d19cf16046403a8cb488dd98756926cac8007064cb3c6932eff5585bf69f79"
+    },
+    "book-360-book-sections.png": {
+      "bytes": 249112,
+      "sha256": "215f2d6d717f5b1a7c649f33eebd42273a97aec9865503f91b2a4c6d34a7c83b"
+    },
+    "book-360-last-target.png": {
+      "bytes": 252858,
+      "sha256": "54066b1bcec088b8633ee557806a790193a6fc0cd2a51e6af0adc30accbdc363"
+    },
+    "book-360-longest-target.png": {
+      "bytes": 257130,
+      "sha256": "718f1208957108dc324340216debb0b856fd76fb701841b6a7f50256ed391e4b"
+    },
+    "bottle-divers-de-de-ending.png": {
+      "bytes": 144750,
+      "sha256": "123b2c5af7febeba071f7652f8f963040b3aa7ea9d4604e46e0e740a91b1074a"
+    },
+    "bottle-divers-el-gr-ending.png": {
+      "bytes": 175712,
+      "sha256": "77911f8c58869c6d41b5e3b8bf91ce241375e38f3ac68fbde9eab296a95da216"
+    },
+    "bottle-divers-en-gb-ending.png": {
+      "bytes": 500815,
+      "sha256": "7462836975248684e51a52b92d67b456917dc65c07a443b911280c2cd93580c9"
+    },
+    "bottle-divers-harbour-de-de-pictured-divers.png": {
+      "bytes": 13703,
+      "sha256": "9f2d14c20bb3b8648e1440ee5280c066e3bc75c2816d01550dc07b94cc6c684d"
+    },
+    "curling-pond-de-de-ending.png": {
+      "bytes": 132064,
+      "sha256": "49712bcb2cdf8ae58bcdce004adc265014be619d2072222a9006422d74fc5ebd"
+    },
+    "curling-pond-el-gr-ending.png": {
+      "bytes": 160795,
+      "sha256": "bc3fa8bc336453fea07820ad90989a5a0e764fffa991863686d178ac8d732381"
+    },
+    "curling-pond-en-gb-ending.png": {
+      "bytes": 446724,
+      "sha256": "055a957fe86f36eebc3c9779aef640a5e2e573cef3cf4187f46032a49ece266e"
+    },
+    "curling-pond-harbour-de-de-pictured-curler.png": {
+      "bytes": 13293,
+      "sha256": "c5b5c41e28fa6429acbdf0f7ae761a5121f78443b1c80bca5965efda961ced9c"
+    },
+    "de-de-160-book-reentry.png": {
+      "bytes": 79837,
+      "sha256": "0c0fd3e6ad26039acefb3624ad184032d830699670a14e928c2e6ba50db3d03f"
+    },
+    "de-de-160-title-reentry.png": {
+      "bytes": 170511,
+      "sha256": "01aa6f2e23a14e26cdbe7c46db51773428e16392a3558bc1dc0b0641b5ac2f3d"
+    },
+    "de-de-320-book-reentry.png": {
+      "bytes": 217989,
+      "sha256": "a4705e341998ae2c81fb952e21376525a4978f0f4ddb843cfbc150f0e7b3b88b"
+    },
+    "de-de-320-title-reentry.png": {
+      "bytes": 148531,
+      "sha256": "d8a3792f50e35aaef4e8d3e15f9d393da1e20fc326aae45fa11018b9d4a0e71f"
+    },
+    "drawing-arm-de-de-ending.png": {
+      "bytes": 97280,
+      "sha256": "eceb1ecbad71bb1a2ef30b064160c48d284298a2f53bce8f8205d57ff3196fa5"
+    },
+    "drawing-arm-el-gr-ending.png": {
+      "bytes": 114212,
+      "sha256": "0432237915dbf440d89e2c013424094c7706929756156aea587386ba3bb66fd4"
+    },
+    "drawing-arm-en-gb-ending.png": {
+      "bytes": 230023,
+      "sha256": "8c67637ecf9fac8d85fe8e11bcadc0d9dfd9a30fd08d8c49add60907632bb0d7"
+    },
+    "drawing-arm-harbour-de-de-pictured-drawing-arm.png": {
+      "bytes": 13184,
+      "sha256": "e4b07822c8e0e93d4850863eec3b9f29c66abc961d43c8cba48c1d0ba5de3552"
+    },
+    "el-gr-160-book-reentry.png": {
+      "bytes": 65025,
+      "sha256": "7bca05d45282f5068aab6377b65b25378a65381e27cb3fe52835a6e562946687"
+    },
+    "el-gr-160-title-reentry.png": {
+      "bytes": 176308,
+      "sha256": "c2f4919e62d423442e985aae8defdda8d62d05efc83f3d5009f28c0cd29445ae"
+    },
+    "el-gr-320-book-reentry.png": {
+      "bytes": 223053,
+      "sha256": "6f484852b33bad0eb6433e203976c05ad9e7165a9a6aa957f48c33a9a33c6569"
+    },
+    "el-gr-320-title-reentry.png": {
+      "bytes": 145634,
+      "sha256": "fcbaf2069f368293a22bf23b9a5b4f2b22fa62df12662e4abbedcc5adc27967d"
+    },
+    "first-action-centres.json": {
+      "bytes": 136261,
+      "sha256": "7c8b2f6e73c3ec2bde11b8b2fb1bd5f95ac3eeb8715a09d411021632a3e1e398"
+    },
+    "flight-60-captain.png": {
+      "bytes": 143531,
+      "sha256": "c4b24c98f325b29686d7cdc5e8f5ebc6b60f2011787292e73976705ebf1f7618"
+    },
+    "flight-60-explorer.png": {
+      "bytes": 301760,
+      "sha256": "806b982ebd90732408eaa1af77ee191a7130f9c006a51d57efd82b16bf65271f"
+    },
+    "flight-60-navigator.png": {
+      "bytes": 636549,
+      "sha256": "b728b5b9d5ff95081e3fd61216fdfd99559796f5ee53311aecf4397f86675fd1"
+    },
+    "flight-72-captain.png": {
+      "bytes": 143531,
+      "sha256": "c4b24c98f325b29686d7cdc5e8f5ebc6b60f2011787292e73976705ebf1f7618"
+    },
+    "flight-72-explorer.png": {
+      "bytes": 301760,
+      "sha256": "806b982ebd90732408eaa1af77ee191a7130f9c006a51d57efd82b16bf65271f"
+    },
+    "flight-72-navigator.png": {
+      "bytes": 636549,
+      "sha256": "b728b5b9d5ff95081e3fd61216fdfd99559796f5ee53311aecf4397f86675fd1"
+    },
+    "flight-80-captain.png": {
+      "bytes": 143531,
+      "sha256": "c4b24c98f325b29686d7cdc5e8f5ebc6b60f2011787292e73976705ebf1f7618"
+    },
+    "flight-80-explorer.png": {
+      "bytes": 301760,
+      "sha256": "806b982ebd90732408eaa1af77ee191a7130f9c006a51d57efd82b16bf65271f"
+    },
+    "flight-80-navigator.png": {
+      "bytes": 636549,
+      "sha256": "b728b5b9d5ff95081e3fd61216fdfd99559796f5ee53311aecf4397f86675fd1"
+    },
+    "flights-60-to-90.json": {
+      "bytes": 4708,
+      "sha256": "39520bc16bba929db1021deff1fe5c31586806ce53d3eb8a259a5be7955417e1"
+    },
+    "flights-72-to-90.json": {
+      "bytes": 4708,
+      "sha256": "8ef4cea6bc619dd2409bb429878eb06e534eb3f7213a222a034d3f50d9b19d75"
+    },
+    "flights-80-to-90.json": {
+      "bytes": 4708,
+      "sha256": "a83e23cba1347b0b74dcac703ebb83ed3c3849f7bffd7598aeb76c43777ce7c4"
+    },
+    "leapfrog-picnic-de-de-ending.png": {
+      "bytes": 150709,
+      "sha256": "31ed0b3a984c19ac83429242f88bb1af8cddf68a1637c0a502cd6cd3316cc654"
+    },
+    "leapfrog-picnic-el-gr-ending.png": {
+      "bytes": 185551,
+      "sha256": "ab70d9bf5c2e479a723c37e19f025b8a9a3f258473a4df2b0ad2b6c6051b4550"
+    },
+    "leapfrog-picnic-en-gb-ending.png": {
+      "bytes": 545501,
+      "sha256": "56b22a4885ee71f53cf4bc9e4e77e6bbb3f2401e6a5db3d433c316765f756989"
+    },
+    "leapfrog-picnic-harbour-de-de-pictured-gus.png": {
+      "bytes": 14072,
+      "sha256": "7a12df75473cf4ef94d632af1315599508ec577e1208703bc3a9c5e5c2a5e574"
+    },
+    "marble-hills-de-de-ending.png": {
+      "bytes": 140718,
+      "sha256": "bf156009c8413af778b3fd9d83dc96c22ab782146000c15a8135f4dcfb096f88"
+    },
+    "marble-hills-el-gr-ending.png": {
+      "bytes": 177222,
+      "sha256": "471cf6109a03cab95c08f13bc79649c67c7536458753022dacbc3afba91c975e"
+    },
+    "marble-hills-en-gb-ending.png": {
+      "bytes": 440079,
+      "sha256": "83eb0955aeba4d2ed9216cbb540e1c0dc878359cb0fdf20862338f85a413083e"
+    },
+    "marble-hills-harbour-de-de-pictured-marble-fair.png": {
+      "bytes": 13941,
+      "sha256": "10afc0341ef57d231819766ccb05f8b86c035c0c0ade320a9e4be01f0e9a24b8"
+    },
+    "nico-ring.json": {
+      "bytes": 11423,
+      "sha256": "8d47f242b9d924f4304938eaf5329161f6249b3c94b4353f8e79647cf119ae93"
+    },
+    "picture-book-tracked.json": {
+      "bytes": 504,
+      "sha256": "fa319845b1519cfe5f9b4e4ab8fe525648f36bc2a0808040950338cfb83fffe6"
+    },
+    "picture-book.json": {
+      "bytes": 145961,
+      "sha256": "deeb8c6c70865d4e6e30f1df5d788d39026b8695f42141ee9a462122577b8c0d"
+    },
+    "picture-cubes-de-de-ending.png": {
+      "bytes": 139399,
+      "sha256": "58569b419d9e54f2600eeb9b481a99a6a6c5f4788548b1a0758f601de65c021c"
+    },
+    "picture-cubes-el-gr-ending.png": {
+      "bytes": 166426,
+      "sha256": "9b57fd19ac73b72f90a8ffe0974c5b9df922afa0a9a9c6b8d2f9cad6c7437889"
+    },
+    "picture-cubes-en-gb-ending.png": {
+      "bytes": 468221,
+      "sha256": "1e07887a45ff317e7de81e11a7e929011c8bec7c588a0a7d489b6534d7906426"
+    },
+    "picture-cubes-harbour-de-de-pictured-bookbinder.png": {
+      "bytes": 13252,
+      "sha256": "b27e7d5ca985b5902cb6e30d8c13d91b196489dcc639d26374e006d0385d3569"
+    },
+    "picture-return-at-160-and-320.json": {
+      "bytes": 168359,
+      "sha256": "259a35aa493ea456d7c290e1154b684bf2904388f2d7ee2022dbd68b3e52e332"
+    },
+    "pin-pictures-de-de-ending.png": {
+      "bytes": 137621,
+      "sha256": "975f62aea33fed6305d2778dcbeb37278c7624addc9c4f30862c060106ab758a"
+    },
+    "pin-pictures-el-gr-ending.png": {
+      "bytes": 168140,
+      "sha256": "b3b6ff6e1df2106207c4a62df6ceb24a16895e08b92c917a79043821bbf16036"
+    },
+    "pin-pictures-en-gb-ending.png": {
+      "bytes": 450171,
+      "sha256": "2b7f12c3148ceede568deafac81015780eb7f3f94edf92da4046e54900b8f9f2"
+    },
+    "pin-pictures-harbour-de-de-pictured-pin-frame.png": {
+      "bytes": 13511,
+      "sha256": "0ab6dcbd407f6124cc2ee498b891d533d2d7718cbcfc582368612721738c75b4"
+    },
+    "ravi-escape.json": {
+      "bytes": 49084,
+      "sha256": "7cb609dd86c7e4375f9fbb2e8b1d69b045437713bf54a04c9b760d19514f9b74"
+    },
+    "ravi-keyboard.png": {
+      "bytes": 134739,
+      "sha256": "01acd9897f29423efa8de605e8df5c268076c65d8275bf16b18943718cedd011"
+    },
+    "ravi-mixed.png": {
+      "bytes": 133585,
+      "sha256": "066801b0eaf066b3afb6351c5cc4bbd76c3c08bc173ee139d8e17ea38dd0c33d"
+    },
+    "ravi-mouse-scrub.png": {
+      "bytes": 133585,
+      "sha256": "066801b0eaf066b3afb6351c5cc4bbd76c3c08bc173ee139d8e17ea38dd0c33d"
+    },
+    "ravi-original.png": {
+      "bytes": 177972,
+      "sha256": "4d742bdc4b17a997e2dacef3b2d7f558b0d0f0e9c0eedb1033f3ac6d04b8362f"
+    },
+    "ravi-touch-no-scrub.png": {
+      "bytes": 133585,
+      "sha256": "066801b0eaf066b3afb6351c5cc4bbd76c3c08bc173ee139d8e17ea38dd0c33d"
+    },
+    "ravi-touch-scrub-delay.png": {
+      "bytes": 133585,
+      "sha256": "066801b0eaf066b3afb6351c5cc4bbd76c3c08bc173ee139d8e17ea38dd0c33d"
+    },
+    "ravi-touch-scrub.png": {
+      "bytes": 133585,
+      "sha256": "066801b0eaf066b3afb6351c5cc4bbd76c3c08bc173ee139d8e17ea38dd0c33d"
+    },
+    "snow-globes-de-de-ending.png": {
+      "bytes": 147497,
+      "sha256": "a780db2025ada9e38698d854d6b7b155a244471d7a408662e825b61784d65f8e"
+    },
+    "snow-globes-el-gr-ending.png": {
+      "bytes": 182625,
+      "sha256": "8abdc4241d4c36f47a7fd0d35ea3fd967fb06d124d24fdab09691c0a35af76e8"
+    },
+    "snow-globes-en-gb-ending.png": {
+      "bytes": 510029,
+      "sha256": "9f095d3878f77a446a6795d26a34645667f3c9639b4b99c0f2f03fbfeb1d808b"
+    },
+    "snow-globes-harbour-de-de-pictured-snow-globes.png": {
+      "bytes": 13950,
+      "sha256": "34daf9df2681a9f0e5e35043d1b1de4743a91fa7e8087983211542f602fda6e9"
+    },
+    "string-puppets-de-de-ending.png": {
+      "bytes": 148335,
+      "sha256": "57535b84d86bb719ed56796479d068a22da6808d46d97b65906270438fd1d8c0"
+    },
+    "string-puppets-el-gr-ending.png": {
+      "bytes": 179372,
+      "sha256": "0ed762b3c00a551049dc5aba97235885606a86486e84fb02c1fa2b9ae4d96622"
+    },
+    "string-puppets-en-gb-ending.png": {
+      "bytes": 505565,
+      "sha256": "e23a2e00fe45a6b33727a1e92e99f8df6405d6a70c96f0d802433862a2867f32"
+    },
+    "string-puppets-harbour-de-de-pictured-puppeteer.png": {
+      "bytes": 13064,
+      "sha256": "b3582f968be01ad8659e89c02b7ad7b94eac11f0587d739076dba3a366189afd"
+    },
+    "tangram-parade-de-de-ending.png": {
+      "bytes": 141957,
+      "sha256": "e5161af788af1cbe5a64441eddfc5830aefedce10e56c1cc223e14132e627fd1"
+    },
+    "tangram-parade-el-gr-ending.png": {
+      "bytes": 184258,
+      "sha256": "e46dc799bc2ca9e9ce670f0e3afad61a8029e369b3fc43f655cc4f539fd72d43"
+    },
+    "tangram-parade-en-gb-ending.png": {
+      "bytes": 444739,
+      "sha256": "1dc97ec7b12d146170f29c823e78a502a7d0d61ba6ce37c7bb992119d66e75b2"
+    },
+    "tangram-parade-harbour-de-de-pictured-tangrams.png": {
+      "bytes": 14062,
+      "sha256": "e987150cc4e5240ddc8b338928ce52e4fd67f1612ba83083c9b9058b7b84739f"
+    },
+    "ten-new-stories.json": {
+      "bytes": 6982,
+      "sha256": "83ef098014cc32516cc3f5ac63798104a1a890e6f0e221355e2c93ee45ba7692"
+    },
+    "vera-1280-current-ending.png": {
+      "bytes": 198896,
+      "sha256": "e89eed12a9a67b1611ac2afde5f39057dda138df451c202f6ae4f5eb41708f99"
+    },
+    "vera-1280-current-first.png": {
+      "bytes": 236285,
+      "sha256": "d54f3de1a00d56ccdd34da9a5ebb034d5422bffc31e7a3a97aa962d2e276391c"
+    },
+    "vera-1280-original-ending.png": {
+      "bytes": 198939,
+      "sha256": "533c3e38c2e2d9bf4343d4dfbbbb36a9ff3023fccbe025abc1a64c875343a902"
+    },
+    "vera-1280-original-first.png": {
+      "bytes": 236264,
+      "sha256": "5ea092406aeb2db3274676b7e27119f4d5c8295f239d91fcbb79751e805ae4a7"
+    },
+    "vera-320-current-ending.png": {
+      "bytes": 168563,
+      "sha256": "bd007db5c7f8c5ce81e0f78352bba98d33f7838f8a4eaa47d44b2dba8e9a61fb"
+    },
+    "vera-320-current-first.png": {
+      "bytes": 84257,
+      "sha256": "8634fd534c894a5bc3deefe65dae13daa8ad0384916801b174bbf0ad48efa07a"
+    },
+    "vera-320-original-ending.png": {
+      "bytes": 60886,
+      "sha256": "ebe0525bd0705a90f0474f2e79da5a51c35b733911234c3c3f2403120ea7adb4"
+    },
+    "vera-320-original-first.png": {
+      "bytes": 84540,
+      "sha256": "2915a2857a7a561083ccda59de552e908c2db5c3e8ecd04634afab39c9e2988f"
+    },
+    "vera-360-current-ending.png": {
+      "bytes": 209127,
+      "sha256": "9cba80a4e7a07de48b6c052778a80c1b58595363e2e802e835790151914c2fcf"
+    },
+    "vera-360-current-first.png": {
+      "bytes": 100904,
+      "sha256": "a78eccc2739133acc4e8f99891e035f5eb3fd3ab3579bfba608fc8de5c859472"
+    },
+    "vera-360-original-ending.png": {
+      "bytes": 76061,
+      "sha256": "94c0eaad97f6f5670152ab2b556b23de38acca4942c2664c4da6455eaabe3cb7"
+    },
+    "vera-360-original-first.png": {
+      "bytes": 100876,
+      "sha256": "aa95490eea6da2bbdf8ec38c23514d20983886d5d1653adb49174479856d1b6d"
+    },
+    "vera-pictures.json": {
+      "bytes": 11998,
+      "sha256": "05a006e34baddef65d3e0954c3d4c6564fc88a8735194d55fdcf4947af317f67"
+    },
+    "yuki-1280-tulip-magnified-trail.png": {
+      "bytes": 204774,
+      "sha256": "e788f077cb743cf1db95811e017ecca85fa656ff7fa5b8f24a91bc24e1e55a5a"
+    },
+    "yuki-320-reversed-before-the-crest.png": {
+      "bytes": 127936,
+      "sha256": "a13f0d2d85a94e0dc39b1f99bb4e3f6085409a7eb4528d47d882b41896c0661f"
+    },
+    "yuki-360-saved-both-original-tracks.png": {
+      "bytes": 176065,
+      "sha256": "a4dc7c8c9c646f8c0c5c49ddd97ec5fa0b28532666ec5aaecaef4efe3ff51a65"
+    },
+    "yuki-atomic-samples.json": {
+      "bytes": 94358,
+      "sha256": "6a4860c066a3b075f5c11fa467393930d2d8308911916298ac480ebf44f69e16"
+    },
+    "yuki-original-sampling-failure.png": {
+      "bytes": 196353,
+      "sha256": "3fd662e7f7f722ccd5efd980c7f2ff7c5a85245bbfb340e3d441a372b1f917f2"
+    }
+  }
+}

@@ -1,0 +1,5028 @@
+{
+  "html": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+  "legacy": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+  "profiles": [
+    {
+      "width": 320,
+      "height": 640,
+      "touch": true,
+      "targets": [
+        {
+          "kind": "middle",
+          "id": "clockwork-carousel",
+          "category": "journey",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.46875,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 223,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 22.796875,
+              "y": 417.46875,
+              "w": 134.40625,
+              "h": 98.640625,
+              "art": {
+                "x": 23.796875,
+                "y": 418.46875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ρόδες και ταξίδια"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 417.46875,
+              "w": 134.40625,
+              "h": 98.640625,
+              "art": {
+                "x": 23.796875,
+                "y": 418.46875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ρόδες και ταξίδια"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "marble-hills",
+              "caption": "Οι λόφοι της Γιούκι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "balancing-stones",
+              "caption": "Οι πέτρες της Ζέφης",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pulley-loft",
+              "caption": "Οι τροχαλίες της Φερν",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "snowshoe-trail",
+              "caption": "Στα χιόνια με τον Λίο",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "keystone-crossing",
+              "caption": "Τα πέτρινα γεφύρια της Μάρνι",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "spinning-tops",
+              "caption": "Οι σβούρες της Σούκι",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "compass-meadow",
+              "caption": "Το λιβάδι με τις πυξίδες του Φεν",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "clockwork-carousel",
+              "caption": "Το καρουζέλ της Ζούρι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "picnic-railway",
+              "caption": "Το τρενάκι του Ίβο",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "snowplough",
+              "caption": "Το εκχιονιστικό της Έντα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "wind-post",
+              "caption": "Το αερόστατο του θαλασσοψιττακού",
+              "cardHeight": 150.71875,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 79.03125,
+              "cropped": false
+            },
+            {
+              "id": "pinecone-alley",
+              "caption": "Τα κουκουνάρια του Ρόουαν",
+              "cardHeight": 150.71875,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 12,
+          "index": 8,
+          "target": {
+            "initial": {
+              "x": 162.796875,
+              "y": 518.515625,
+              "w": 134.40625,
+              "h": 116,
+              "art": {
+                "x": 163.796875,
+                "y": 519.515625,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 26.109375,
+              "text": "Το καρουζέλ της Ζούρι"
+            },
+            "onScreen": {
+              "x": 162.796875,
+              "y": 436.515625,
+              "w": 134.40625,
+              "h": 116,
+              "art": {
+                "x": 163.796875,
+                "y": 437.515625,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 82,
+              "remaining": 0,
+              "text": "Το καρουζέλ της Ζούρι"
+            },
+            "gestures": [
+              82
+            ],
+            "minScroll": 27,
+            "travel": 82
+          },
+          "title": "Το καρουζέλ της Ζούρι",
+          "observedMsIncludingScreenshots": 1328,
+          "inputAndSwipeMs": 849,
+          "scrollAfterBoard": 82,
+          "nextTab": "picnic-railway"
+        },
+        {
+          "kind": "last",
+          "id": "firefly-choir",
+          "category": "music",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.46875,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 223,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 22.796875,
+              "y": 295.875,
+              "w": 134.40625,
+              "h": 116,
+              "art": {
+                "x": 23.796875,
+                "y": 296.875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Μουσική και θέατρο"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 295.875,
+              "w": 134.40625,
+              "h": 116,
+              "art": {
+                "x": 23.796875,
+                "y": 296.875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Μουσική και θέατρο"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "string-puppets",
+              "caption": "Οι κούκλες του Νίκο",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "puddle-band",
+              "caption": "Η ορχήστρα της Πίας στη λιμνούλα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "treetop-telephone",
+              "caption": "Το τηλέφωνο του Παξ στα δέντρα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "magic-lantern",
+              "caption": "Το μαγικό φανάρι της Πρου",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "music-box",
+              "caption": "Το μουσικό κουτί του Τζόρι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "tumbling-tiles",
+              "caption": "Τα ντόμινο της Πόπης",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "bell-tower",
+              "caption": "Τα καμπανάκια της Μάλοου",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "echo-canyon",
+              "caption": "Ο Πίπιτ και η ηχώ",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "star-harp",
+              "caption": "Η άρπα της Λιν",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "flipbook-cinema",
+              "caption": "Το σινεμά του Τίκο",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "harbour-chimes",
+              "caption": "Τα κουδουνάκια της Ίριδας",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "shadow-theatre",
+              "caption": "Το θέατρο σκιών του Πιπ",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "firefly-choir",
+              "caption": "Οι καμπανούλες της πυγολαμπίδας",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 13,
+          "index": 13,
+          "target": {
+            "initial": {
+              "x": 22.796875,
+              "y": 883.296875,
+              "w": 134.40625,
+              "h": 133.359375,
+              "art": {
+                "x": 23.796875,
+                "y": 884.296875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 61.671875,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 408.25,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 471.296875,
+              "w": 134.40625,
+              "h": 133.359375,
+              "art": {
+                "x": 23.796875,
+                "y": 472.296875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 61.671875,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 412,
+              "remaining": 0,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "gestures": [
+              309,
+              103
+            ],
+            "minScroll": 409,
+            "travel": 412
+          },
+          "title": "Οι καμπανούλες της πυγολαμπίδας",
+          "observedMsIncludingScreenshots": 1794,
+          "inputAndSwipeMs": 1489,
+          "scrollAfterBoard": 412,
+          "nextTab": "bookClose"
+        },
+        {
+          "kind": "longest",
+          "id": "woodland-camera",
+          "category": "craft",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.46875,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 223,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "coldReopen": "same raw saved HTML and flight code, no book reopened",
+          "topic": {
+            "initial": {
+              "x": 22.796875,
+              "y": 174.28125,
+              "w": 134.40625,
+              "h": 116,
+              "art": {
+                "x": 23.796875,
+                "y": 175.28125,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ζωγραφική και κατασκευές"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 174.28125,
+              "w": 134.40625,
+              "h": 116,
+              "art": {
+                "x": 23.796875,
+                "y": 175.28125,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ζωγραφική και κατασκευές"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "tangram-parade",
+              "caption": "Η παρέλαση τάνγκραμ της Φάρα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "pin-pictures",
+              "caption": "Οι ανάγλυφες εικόνες της Μάιρας",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "drawing-arm",
+              "caption": "Ο παντογράφος της Λιννέας",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "picture-cubes",
+              "caption": "Οι κύβοι του Έλι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "snow-globes",
+              "caption": "Οι χιονόμπαλες της Συλβί",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "paper-beads",
+              "caption": "Οι χάρτινες χάντρες του Μόμο",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "star-pockets",
+              "caption": "Οι τσέπες της Λένι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "blanket-fort",
+              "caption": "Η κρυψώνα της Πένι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pony-brushes",
+              "caption": "Τα πόνι της Μαργκό",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "walking-colours",
+              "caption": "Τα χρώματα της Μπίμπι πάνε βόλτα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "leaf-rubbings",
+              "caption": "Τα φύλλα με κηρομπογιά της Ίριδας",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "balloon-animals",
+              "caption": "Τα ζωάκια του Πίπκιν",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "daisy-wheels",
+              "caption": "Τα λουλούδια της Ρόζας",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "patchwork-quilt",
+              "caption": "Τα παπλώματα της Άιβι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "wool-spindle",
+              "caption": "Το αδράχτι της Τούλας",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "candle-cottage",
+              "caption": "Το σπιτάκι με τα κεριά της Έφης",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "snowflake-studio",
+              "caption": "Οι χιονονιφάδες του τρυποφράχτη",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "marbling-pond",
+              "caption": "Τα μαρμαρόνερα της Πέτρας",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "sand-pendulum",
+              "caption": "Το εκκρεμές της Τάβι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "rockpool-printshop",
+              "caption": "Το τυπογραφείο της Ίντα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "reef-sketcher",
+              "caption": "Η Ούνα ζωγραφίζει στον βυθό",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "popup-book",
+              "caption": "Το ζωντανό βιβλίο του Μπέτο",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "button-market",
+              "caption": "Τα κουμπιά της Νίμα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "skate-bows",
+              "caption": "Τα πατίνια της Τες",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "ribbon-loom",
+              "caption": "Ο αργαλειός της Τζούνιπερ",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pottery-wheel",
+              "caption": "Ο τροχός της Μίρα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "paper-fox",
+              "caption": "Η χάρτινη αλεπού της Όρλα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "fossil-beach",
+              "caption": "Ο Μπραμπλ ψάχνει απολιθώματα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "woodland-camera",
+              "caption": "Ο Ότο φωτογραφίζει το δάσος",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 29,
+          "index": 29,
+          "target": {
+            "initial": {
+              "x": 22.796875,
+              "y": 1960.203125,
+              "w": 134.40625,
+              "h": 133.359375,
+              "art": {
+                "x": 23.796875,
+                "y": 1961.203125,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 61.671875,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 1485.15625,
+              "text": "Ο Ότο φωτογραφίζει το δάσος"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 471.203125,
+              "w": 134.40625,
+              "h": 133.359375,
+              "art": {
+                "x": 23.796875,
+                "y": 472.203125,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 61.671875,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 1489,
+              "remaining": 0,
+              "text": "Ο Ότο φωτογραφίζει το δάσος"
+            },
+            "gestures": [
+              309,
+              308,
+              309,
+              309,
+              254
+            ],
+            "minScroll": 1486,
+            "travel": 1489
+          },
+          "title": "Ο Ότο φωτογραφίζει το δάσος",
+          "observedMsIncludingScreenshots": 7300,
+          "inputAndSwipeMs": 3489,
+          "scrollAfterBoard": 1489,
+          "nextTab": "bookClose",
+          "resavedSha": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+          "original": {
+            "swipes": 19,
+            "scroll": 6624,
+            "elapsedMs": 11149
+          }
+        },
+        {
+          "kind": "sky",
+          "id": "cloudwhale-post",
+          "category": "sky",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.46875,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 223,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 162.796875,
+              "y": 417.46875,
+              "w": 134.40625,
+              "h": 98.640625,
+              "art": {
+                "x": 163.796875,
+                "y": 418.46875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ουρανός και φως"
+            },
+            "onScreen": {
+              "x": 162.796875,
+              "y": 417.46875,
+              "w": 134.40625,
+              "h": 98.640625,
+              "art": {
+                "x": 163.796875,
+                "y": 418.46875,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                170.28125,
+                520.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ουρανός και φως"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "comet-ribbons",
+              "caption": "Οι κορδέλες του Ράβι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "sundial-picnic",
+              "caption": "Το ηλιακό ρολόι της Ούνα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "confetti-parade",
+              "caption": "Τα κομφετί της Νόρι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "parcel-parachutes",
+              "caption": "Τα αλεξίπτωτα της Ζόγια",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "glowing-postcards",
+              "caption": "Οι φωτεινές κάρτες του Κίκο",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "rainbow-wings",
+              "caption": "Τα πολύχρωμα φτερά της Άσα",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "moonlight-mail",
+              "caption": "Το φεγγαρόταχυδρομείο του Νιξ",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "star-mobile",
+              "caption": "Τα κρεμαστά αστέρια της Λούμα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "glider-fair",
+              "caption": "Το πανηγύρι της Νελ με τα ανεμόπτερα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "pocket-planetarium",
+              "caption": "Το πλανητάριο τσέπης της Βέλας",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "starlight-window",
+              "caption": "Το φωτεινό παράθυρο της Σόρελ",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "lantern-cavern",
+              "caption": "Το σπήλαιο της Σόλα",
+              "cardHeight": 133.359375,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "kite-meadow",
+              "caption": "Οι χαρταετοί της Νόρι",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "moon-moth",
+              "caption": "Ο κήπος της φεγγαρόπτερας",
+              "cardHeight": 116,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "cloudwhale-post",
+              "caption": "Το ταχυδρομείο των συννεφοφαλαινών",
+              "cardHeight": 150.71875,
+              "art": [
+                132.40625,
+                69.6875
+              ],
+              "labelHeight": 79.03125,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 15,
+          "index": 15,
+          "target": {
+            "initial": {
+              "x": 22.796875,
+              "y": 1039.609375,
+              "w": 134.40625,
+              "h": 150.71875,
+              "art": {
+                "x": 23.796875,
+                "y": 1040.609375,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 79.03125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 581.921875,
+              "text": "Το ταχυδρομείο των συννεφοφαλαινών"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 453.609375,
+              "w": 134.40625,
+              "h": 150.71875,
+              "art": {
+                "x": 23.796875,
+                "y": 454.609375,
+                "w": 132.40625,
+                "h": 69.6875
+              },
+              "label": {
+                "w": 132.40625,
+                "h": 79.03125,
+                "clipped": false,
+                "wordWidth": 132,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                132.375,
+                608.40625
+              ],
+              "scrollTop": 586,
+              "remaining": 0,
+              "text": "Το ταχυδρομείο των συννεφοφαλαινών"
+            },
+            "gestures": [
+              309,
+              277
+            ],
+            "minScroll": 582,
+            "travel": 586
+          },
+          "title": "Το ταχυδρομείο των συννεφοφαλαινών",
+          "observedMsIncludingScreenshots": 1744,
+          "inputAndSwipeMs": 1482,
+          "scrollAfterBoard": 586,
+          "nextTab": "bookClose",
+          "original": {
+            "swipes": 20,
+            "scroll": 6996,
+            "elapsedMs": 12137
+          }
+        }
+      ],
+      "direct": [
+        {
+          "version": "candidate",
+          "entry": "harbour",
+          "id": "marble-hills",
+          "code": "IG1-H-0-D",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 282.046875,
+            "w": 291.1875,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 291.84375,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 149.03125,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 149,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 0,
+            "remaining": 0,
+            "text": "Οι λόφοι της Γιούκι\n▶"
+          },
+          "tapToVisibleMs": 785,
+          "totalMs": 815
+        },
+        {
+          "version": "candidate",
+          "entry": "map",
+          "id": "marble-hills",
+          "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 110.234375,
+            "w": 291.1875,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 120.03125,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 149.03125,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 149,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 223,
+            "remaining": 0,
+            "text": "Οι λόφοι της Γιούκι\n▶"
+          },
+          "tapToVisibleMs": 284,
+          "totalMs": 504
+        },
+        {
+          "version": "original",
+          "entry": "harbour",
+          "id": "window-sprouts",
+          "code": "IG1-H-0-D",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 282.046875,
+            "w": 297.625,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 291.84375,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 155.46875,
+              "h": 41.59375,
+              "clipped": false,
+              "wordWidth": 155,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 0,
+            "remaining": 0,
+            "text": "Τα βλασταράκια της Λόττε\n▶"
+          },
+          "tapToVisibleMs": 144,
+          "totalMs": 170
+        },
+        {
+          "version": "original",
+          "entry": "map",
+          "id": "window-sprouts",
+          "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 110.234375,
+            "w": 297.625,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 120.03125,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 155.46875,
+              "h": 41.59375,
+              "clipped": false,
+              "wordWidth": 155,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              640
+            ],
+            "scrollTop": 223,
+            "remaining": 0,
+            "text": "Τα βλασταράκια της Λόττε\n▶"
+          },
+          "tapToVisibleMs": 164,
+          "totalMs": 243
+        }
+      ],
+      "catalogue": {
+        "craft": [
+          "tangram-parade",
+          "pin-pictures",
+          "drawing-arm",
+          "picture-cubes",
+          "snow-globes",
+          "paper-beads",
+          "star-pockets",
+          "blanket-fort",
+          "pony-brushes",
+          "walking-colours",
+          "leaf-rubbings",
+          "balloon-animals",
+          "daisy-wheels",
+          "patchwork-quilt",
+          "wool-spindle",
+          "candle-cottage",
+          "snowflake-studio",
+          "marbling-pond",
+          "sand-pendulum",
+          "rockpool-printshop",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "skate-bows",
+          "ribbon-loom",
+          "pottery-wheel",
+          "paper-fox",
+          "fossil-beach",
+          "woodland-camera"
+        ],
+        "garden": [
+          "leapfrog-picnic",
+          "window-sprouts",
+          "parallax-perch",
+          "snow-hares",
+          "peekaboo-picnic",
+          "meadow-roundup",
+          "crumb-trail",
+          "grain-mill",
+          "pollen-garden",
+          "pumpkin-wagon",
+          "cuckoo-house",
+          "canopy-climb",
+          "meadow-fences",
+          "rain-garden",
+          "acorn-run",
+          "moon-bakery",
+          "waggle-dance",
+          "dew-garden",
+          "picnic-baskets",
+          "comet-orchard"
+        ],
+        "music": [
+          "string-puppets",
+          "puddle-band",
+          "treetop-telephone",
+          "magic-lantern",
+          "music-box",
+          "tumbling-tiles",
+          "bell-tower",
+          "echo-canyon",
+          "star-harp",
+          "flipbook-cinema",
+          "harbour-chimes",
+          "shadow-theatre",
+          "firefly-choir"
+        ],
+        "water": [
+          "curling-pond",
+          "bottle-divers",
+          "skipping-pond",
+          "siphon-pools",
+          "sandcastle-beach",
+          "foil-boat-pond",
+          "lily-fountain",
+          "bubble-patch",
+          "pebble-spring",
+          "duckling-canoe",
+          "shore-sieves",
+          "ripple-pond",
+          "bubble-garden",
+          "canal-bookshop",
+          "sail-loft",
+          "beaver-ferry",
+          "rainwheel"
+        ],
+        "journey": [
+          "marble-hills",
+          "balancing-stones",
+          "pulley-loft",
+          "snowshoe-trail",
+          "keystone-crossing",
+          "spinning-tops",
+          "compass-meadow",
+          "clockwork-carousel",
+          "picnic-railway",
+          "snowplough",
+          "wind-post",
+          "pinecone-alley"
+        ],
+        "sky": [
+          "comet-ribbons",
+          "sundial-picnic",
+          "confetti-parade",
+          "parcel-parachutes",
+          "glowing-postcards",
+          "rainbow-wings",
+          "moonlight-mail",
+          "star-mobile",
+          "glider-fair",
+          "pocket-planetarium",
+          "starlight-window",
+          "lantern-cavern",
+          "kite-meadow",
+          "moon-moth",
+          "cloudwhale-post"
+        ]
+      },
+      "sections": [
+        {
+          "id": "craft",
+          "text": "Ζωγραφική και κατασκευές",
+          "image": true
+        },
+        {
+          "id": "garden",
+          "text": "Κήπος και πικνίκ",
+          "image": true
+        },
+        {
+          "id": "music",
+          "text": "Μουσική και θέατρο",
+          "image": true
+        },
+        {
+          "id": "water",
+          "text": "Νερό και βαρκάκια",
+          "image": true
+        },
+        {
+          "id": "journey",
+          "text": "Ρόδες και ταξίδια",
+          "image": true
+        },
+        {
+          "id": "sky",
+          "text": "Ουρανός και φως",
+          "image": true
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "touch": true,
+      "targets": [
+        {
+          "kind": "middle",
+          "id": "clockwork-carousel",
+          "category": "journey",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.28125,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 206,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 22.796875,
+              "y": 464.046875,
+              "w": 154.40625,
+              "h": 109.15625,
+              "art": {
+                "x": 23.796875,
+                "y": 465.046875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ρόδες και ταξίδια"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 464.046875,
+              "w": 154.40625,
+              "h": 109.15625,
+              "art": {
+                "x": 23.796875,
+                "y": 465.046875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ρόδες και ταξίδια"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "marble-hills",
+              "caption": "Οι λόφοι της Γιούκι",
+              "cardHeight": 109.15625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "balancing-stones",
+              "caption": "Οι πέτρες της Ζέφης",
+              "cardHeight": 109.15625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "pulley-loft",
+              "caption": "Οι τροχαλίες της Φερν",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "snowshoe-trail",
+              "caption": "Στα χιόνια με τον Λίο",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "keystone-crossing",
+              "caption": "Τα πέτρινα γεφύρια της Μάρνι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "spinning-tops",
+              "caption": "Οι σβούρες της Σούκι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "compass-meadow",
+              "caption": "Το λιβάδι με τις πυξίδες του Φεν",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "clockwork-carousel",
+              "caption": "Το καρουζέλ της Ζούρι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "picnic-railway",
+              "caption": "Το τρενάκι του Ίβο",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "snowplough",
+              "caption": "Το εκχιονιστικό της Έντα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "wind-post",
+              "caption": "Το αερόστατο του θαλασσοψιττακού",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pinecone-alley",
+              "caption": "Τα κουκουνάρια του Ρόουαν",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 12,
+          "index": 8,
+          "target": {
+            "initial": {
+              "x": 182.796875,
+              "y": 518.34375,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 183.796875,
+                "y": 519.34375,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Το καρουζέλ της Ζούρι"
+            },
+            "onScreen": {
+              "x": 182.796875,
+              "y": 518.34375,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 183.796875,
+                "y": 519.34375,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Το καρουζέλ της Ζούρι"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "title": "Το καρουζέλ της Ζούρι",
+          "observedMsIncludingScreenshots": 687,
+          "inputAndSwipeMs": 238,
+          "scrollAfterBoard": 0,
+          "nextTab": "picnic-railway"
+        },
+        {
+          "kind": "last",
+          "id": "firefly-choir",
+          "category": "music",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.28125,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 206,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 22.796875,
+              "y": 349.296875,
+              "w": 154.40625,
+              "h": 109.15625,
+              "art": {
+                "x": 23.796875,
+                "y": 350.296875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Μουσική και θέατρο"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 349.296875,
+              "w": 154.40625,
+              "h": 109.15625,
+              "art": {
+                "x": 23.796875,
+                "y": 350.296875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Μουσική και θέατρο"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "string-puppets",
+              "caption": "Οι κούκλες του Νίκο",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "puddle-band",
+              "caption": "Η ορχήστρα της Πίας στη λιμνούλα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "treetop-telephone",
+              "caption": "Το τηλέφωνο του Παξ στα δέντρα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "magic-lantern",
+              "caption": "Το μαγικό φανάρι της Πρου",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "music-box",
+              "caption": "Το μουσικό κουτί του Τζόρι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "tumbling-tiles",
+              "caption": "Τα ντόμινο της Πόπης",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "bell-tower",
+              "caption": "Τα καμπανάκια της Μάλοου",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "echo-canyon",
+              "caption": "Ο Πίπιτ και η ηχώ",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "star-harp",
+              "caption": "Η άρπα της Λιν",
+              "cardHeight": 109.15625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "flipbook-cinema",
+              "caption": "Το σινεμά του Τίκο",
+              "cardHeight": 109.15625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "harbour-chimes",
+              "caption": "Τα κουδουνάκια της Ίριδας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "shadow-theatre",
+              "caption": "Το θέατρο σκιών του Πιπ",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "firefly-choir",
+              "caption": "Οι καμπανούλες της πυγολαμπίδας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 13,
+          "index": 13,
+          "target": {
+            "initial": {
+              "x": 22.796875,
+              "y": 914.671875,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 23.796875,
+                "y": 915.671875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 335.78125,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 574.671875,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 23.796875,
+                "y": 575.671875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 340,
+              "remaining": 0,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "gestures": [
+              340
+            ],
+            "minScroll": 336,
+            "travel": 340
+          },
+          "title": "Οι καμπανούλες της πυγολαμπίδας",
+          "observedMsIncludingScreenshots": 1159,
+          "inputAndSwipeMs": 850,
+          "scrollAfterBoard": 340,
+          "nextTab": "bookClose"
+        },
+        {
+          "kind": "longest",
+          "id": "woodland-camera",
+          "category": "craft",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.28125,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 206,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "coldReopen": "same raw saved HTML and flight code, no book reopened",
+          "topic": {
+            "initial": {
+              "x": 22.796875,
+              "y": 217.1875,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 23.796875,
+                "y": 218.1875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ζωγραφική και κατασκευές"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 217.1875,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 23.796875,
+                "y": 218.1875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ζωγραφική και κατασκευές"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "tangram-parade",
+              "caption": "Η παρέλαση τάνγκραμ της Φάρα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pin-pictures",
+              "caption": "Οι ανάγλυφες εικόνες της Μάιρας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "drawing-arm",
+              "caption": "Ο παντογράφος της Λιννέας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "picture-cubes",
+              "caption": "Οι κύβοι του Έλι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "snow-globes",
+              "caption": "Οι χιονόμπαλες της Συλβί",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "paper-beads",
+              "caption": "Οι χάρτινες χάντρες του Μόμο",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "star-pockets",
+              "caption": "Οι τσέπες της Λένι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "blanket-fort",
+              "caption": "Η κρυψώνα της Πένι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pony-brushes",
+              "caption": "Τα πόνι της Μαργκό",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "walking-colours",
+              "caption": "Τα χρώματα της Μπίμπι πάνε βόλτα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "leaf-rubbings",
+              "caption": "Τα φύλλα με κηρομπογιά της Ίριδας",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "balloon-animals",
+              "caption": "Τα ζωάκια του Πίπκιν",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "daisy-wheels",
+              "caption": "Τα λουλούδια της Ρόζας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "patchwork-quilt",
+              "caption": "Τα παπλώματα της Άιβι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "wool-spindle",
+              "caption": "Το αδράχτι της Τούλας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "candle-cottage",
+              "caption": "Το σπιτάκι με τα κεριά της Έφης",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "snowflake-studio",
+              "caption": "Οι χιονονιφάδες του τρυποφράχτη",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "marbling-pond",
+              "caption": "Τα μαρμαρόνερα της Πέτρας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "sand-pendulum",
+              "caption": "Το εκκρεμές της Τάβι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "rockpool-printshop",
+              "caption": "Το τυπογραφείο της Ίντα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "reef-sketcher",
+              "caption": "Η Ούνα ζωγραφίζει στον βυθό",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "popup-book",
+              "caption": "Το ζωντανό βιβλίο του Μπέτο",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "button-market",
+              "caption": "Τα κουμπιά της Νίμα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "skate-bows",
+              "caption": "Τα πατίνια της Τες",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "ribbon-loom",
+              "caption": "Ο αργαλειός της Τζούνιπερ",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "pottery-wheel",
+              "caption": "Ο τροχός της Μίρα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "paper-fox",
+              "caption": "Η χάρτινη αλεπού της Όρλα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "fossil-beach",
+              "caption": "Ο Μπραμπλ ψάχνει απολιθώματα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "woodland-camera",
+              "caption": "Ο Ότο φωτογραφίζει το δάσος",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 29,
+          "index": 29,
+          "target": {
+            "initial": {
+              "x": 22.796875,
+              "y": 2006.265625,
+              "w": 154.40625,
+              "h": 143.875,
+              "art": {
+                "x": 23.796875,
+                "y": 2007.265625,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 61.671875,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 1444.734375,
+              "text": "Ο Ότο φωτογραφίζει το δάσος"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 557.265625,
+              "w": 154.40625,
+              "h": 143.875,
+              "art": {
+                "x": 23.796875,
+                "y": 558.265625,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 61.671875,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 1449,
+              "remaining": 0,
+              "text": "Ο Ότο φωτογραφίζει το δάσος"
+            },
+            "gestures": [
+              373,
+              372,
+              373,
+              331
+            ],
+            "minScroll": 1445,
+            "travel": 1449
+          },
+          "title": "Ο Ότο φωτογραφίζει το δάσος",
+          "observedMsIncludingScreenshots": 5781,
+          "inputAndSwipeMs": 2694,
+          "scrollAfterBoard": 1449,
+          "nextTab": "bookClose",
+          "resavedSha": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+          "original": {
+            "swipes": 16,
+            "scroll": 6430,
+            "elapsedMs": 9323
+          }
+        },
+        {
+          "kind": "sky",
+          "id": "cloudwhale-post",
+          "category": "sky",
+          "trigger": {
+            "x": 11.1875,
+            "y": 7.28125,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 206,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 182.796875,
+              "y": 464.046875,
+              "w": 154.40625,
+              "h": 109.15625,
+              "art": {
+                "x": 183.796875,
+                "y": 465.046875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ουρανός και φως"
+            },
+            "onScreen": {
+              "x": 182.796875,
+              "y": 464.046875,
+              "w": 154.40625,
+              "h": 109.15625,
+              "art": {
+                "x": 183.796875,
+                "y": 465.046875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 26.953125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                213.1875,
+                577.203125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ουρανός και φως"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "comet-ribbons",
+              "caption": "Οι κορδέλες του Ράβι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "sundial-picnic",
+              "caption": "Το ηλιακό ρολόι της Ούνα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "confetti-parade",
+              "caption": "Τα κομφετί της Νόρι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 26.953125,
+              "cropped": false
+            },
+            {
+              "id": "parcel-parachutes",
+              "caption": "Τα αλεξίπτωτα της Ζόγια",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "glowing-postcards",
+              "caption": "Οι φωτεινές κάρτες του Κίκο",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "rainbow-wings",
+              "caption": "Τα πολύχρωμα φτερά της Άσα",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "moonlight-mail",
+              "caption": "Το φεγγαρόταχυδρομείο του Νιξ",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "star-mobile",
+              "caption": "Τα κρεμαστά αστέρια της Λούμα",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "glider-fair",
+              "caption": "Το πανηγύρι της Νελ με τα ανεμόπτερα",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "pocket-planetarium",
+              "caption": "Το πλανητάριο τσέπης της Βέλας",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "starlight-window",
+              "caption": "Το φωτεινό παράθυρο της Σόρελ",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 61.671875,
+              "cropped": false
+            },
+            {
+              "id": "lantern-cavern",
+              "caption": "Το σπήλαιο της Σόλα",
+              "cardHeight": 143.875,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "kite-meadow",
+              "caption": "Οι χαρταετοί της Νόρι",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "moon-moth",
+              "caption": "Ο κήπος της φεγγαρόπτερας",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            },
+            {
+              "id": "cloudwhale-post",
+              "caption": "Το ταχυδρομείο των συννεφοφαλαινών",
+              "cardHeight": 126.515625,
+              "art": [
+                152.40625,
+                80.203125
+              ],
+              "labelHeight": 44.3125,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 15,
+          "index": 15,
+          "target": {
+            "initial": {
+              "x": 22.796875,
+              "y": 1116.21875,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 23.796875,
+                "y": 1117.21875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 0,
+              "remaining": 537.328125,
+              "text": "Το ταχυδρομείο των συννεφοφαλαινών"
+            },
+            "onScreen": {
+              "x": 22.796875,
+              "y": 575.21875,
+              "w": 154.40625,
+              "h": 126.515625,
+              "art": {
+                "x": 23.796875,
+                "y": 576.21875,
+                "w": 152.40625,
+                "h": 80.203125
+              },
+              "label": {
+                "w": 152.40625,
+                "h": 44.3125,
+                "clipped": false,
+                "wordWidth": 152,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                135.375,
+                705.40625
+              ],
+              "scrollTop": 541,
+              "remaining": 0,
+              "text": "Το ταχυδρομείο των συννεφοφαλαινών"
+            },
+            "gestures": [
+              373,
+              168
+            ],
+            "minScroll": 538,
+            "travel": 541
+          },
+          "title": "Το ταχυδρομείο των συννεφοφαλαινών",
+          "observedMsIncludingScreenshots": 1614,
+          "inputAndSwipeMs": 1358,
+          "scrollAfterBoard": 541,
+          "nextTab": "bookClose",
+          "original": {
+            "swipes": 17,
+            "scroll": 6824,
+            "elapsedMs": 9995
+          }
+        }
+      ],
+      "direct": [
+        {
+          "version": "candidate",
+          "entry": "harbour",
+          "id": "marble-hills",
+          "code": "IG1-H-0-D",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 264.859375,
+            "w": 291.1875,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 274.65625,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 149.03125,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 149,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 0,
+            "remaining": 0,
+            "text": "Οι λόφοι της Γιούκι\n▶"
+          },
+          "tapToVisibleMs": 82,
+          "totalMs": 109
+        },
+        {
+          "version": "candidate",
+          "entry": "map",
+          "id": "marble-hills",
+          "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 110.046875,
+            "w": 291.1875,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 119.84375,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 149.03125,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 149,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 206,
+            "remaining": 0,
+            "text": "Οι λόφοι της Γιούκι\n▶"
+          },
+          "tapToVisibleMs": 148,
+          "totalMs": 186
+        },
+        {
+          "version": "original",
+          "entry": "harbour",
+          "id": "window-sprouts",
+          "code": "IG1-H-0-D",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 264.859375,
+            "w": 337.625,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 274.65625,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 195.46875,
+              "h": 41.59375,
+              "clipped": false,
+              "wordWidth": 195,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 0,
+            "remaining": 0,
+            "text": "Τα βλασταράκια της Λόττε\n▶"
+          },
+          "tapToVisibleMs": 61,
+          "totalMs": 84
+        },
+        {
+          "version": "original",
+          "entry": "map",
+          "id": "window-sprouts",
+          "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 11.1875,
+            "y": 110.046875,
+            "w": 337.625,
+            "h": 71.59375,
+            "art": {
+              "x": 25.78125,
+              "y": 119.84375,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 195.46875,
+              "h": 41.59375,
+              "clipped": false,
+              "wordWidth": 195,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              740
+            ],
+            "scrollTop": 206,
+            "remaining": 0,
+            "text": "Τα βλασταράκια της Λόττε\n▶"
+          },
+          "tapToVisibleMs": 83,
+          "totalMs": 143
+        }
+      ],
+      "catalogue": {
+        "craft": [
+          "tangram-parade",
+          "pin-pictures",
+          "drawing-arm",
+          "picture-cubes",
+          "snow-globes",
+          "paper-beads",
+          "star-pockets",
+          "blanket-fort",
+          "pony-brushes",
+          "walking-colours",
+          "leaf-rubbings",
+          "balloon-animals",
+          "daisy-wheels",
+          "patchwork-quilt",
+          "wool-spindle",
+          "candle-cottage",
+          "snowflake-studio",
+          "marbling-pond",
+          "sand-pendulum",
+          "rockpool-printshop",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "skate-bows",
+          "ribbon-loom",
+          "pottery-wheel",
+          "paper-fox",
+          "fossil-beach",
+          "woodland-camera"
+        ],
+        "garden": [
+          "leapfrog-picnic",
+          "window-sprouts",
+          "parallax-perch",
+          "snow-hares",
+          "peekaboo-picnic",
+          "meadow-roundup",
+          "crumb-trail",
+          "grain-mill",
+          "pollen-garden",
+          "pumpkin-wagon",
+          "cuckoo-house",
+          "canopy-climb",
+          "meadow-fences",
+          "rain-garden",
+          "acorn-run",
+          "moon-bakery",
+          "waggle-dance",
+          "dew-garden",
+          "picnic-baskets",
+          "comet-orchard"
+        ],
+        "music": [
+          "string-puppets",
+          "puddle-band",
+          "treetop-telephone",
+          "magic-lantern",
+          "music-box",
+          "tumbling-tiles",
+          "bell-tower",
+          "echo-canyon",
+          "star-harp",
+          "flipbook-cinema",
+          "harbour-chimes",
+          "shadow-theatre",
+          "firefly-choir"
+        ],
+        "water": [
+          "curling-pond",
+          "bottle-divers",
+          "skipping-pond",
+          "siphon-pools",
+          "sandcastle-beach",
+          "foil-boat-pond",
+          "lily-fountain",
+          "bubble-patch",
+          "pebble-spring",
+          "duckling-canoe",
+          "shore-sieves",
+          "ripple-pond",
+          "bubble-garden",
+          "canal-bookshop",
+          "sail-loft",
+          "beaver-ferry",
+          "rainwheel"
+        ],
+        "journey": [
+          "marble-hills",
+          "balancing-stones",
+          "pulley-loft",
+          "snowshoe-trail",
+          "keystone-crossing",
+          "spinning-tops",
+          "compass-meadow",
+          "clockwork-carousel",
+          "picnic-railway",
+          "snowplough",
+          "wind-post",
+          "pinecone-alley"
+        ],
+        "sky": [
+          "comet-ribbons",
+          "sundial-picnic",
+          "confetti-parade",
+          "parcel-parachutes",
+          "glowing-postcards",
+          "rainbow-wings",
+          "moonlight-mail",
+          "star-mobile",
+          "glider-fair",
+          "pocket-planetarium",
+          "starlight-window",
+          "lantern-cavern",
+          "kite-meadow",
+          "moon-moth",
+          "cloudwhale-post"
+        ]
+      },
+      "sections": [
+        {
+          "id": "craft",
+          "text": "Ζωγραφική και κατασκευές",
+          "image": true
+        },
+        {
+          "id": "garden",
+          "text": "Κήπος και πικνίκ",
+          "image": true
+        },
+        {
+          "id": "music",
+          "text": "Μουσική και θέατρο",
+          "image": true
+        },
+        {
+          "id": "water",
+          "text": "Νερό και βαρκάκια",
+          "image": true
+        },
+        {
+          "id": "journey",
+          "text": "Ρόδες και ταξίδια",
+          "image": true
+        },
+        {
+          "id": "sky",
+          "text": "Ουρανός και φως",
+          "image": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "touch": false,
+      "targets": [
+        {
+          "kind": "middle",
+          "id": "clockwork-carousel",
+          "category": "journey",
+          "trigger": {
+            "x": 192,
+            "y": 7.65625,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 115,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 899.90625,
+              "y": 296.59375,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 900.90625,
+                "y": 297.59375,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 28.46875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ρόδες και ταξίδια"
+            },
+            "onScreen": {
+              "x": 899.90625,
+              "y": 296.59375,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 900.90625,
+                "y": 297.59375,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 28.46875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ρόδες και ταξίδια"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "marble-hills",
+              "caption": "Οι λόφοι της Γιούκι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "balancing-stones",
+              "caption": "Οι πέτρες της Ζέφης",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "pulley-loft",
+              "caption": "Οι τροχαλίες της Φερν",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "snowshoe-trail",
+              "caption": "Στα χιόνια με τον Λίο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "keystone-crossing",
+              "caption": "Τα πέτρινα γεφύρια της Μάρνι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "spinning-tops",
+              "caption": "Οι σβούρες της Σούκι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "compass-meadow",
+              "caption": "Το λιβάδι με τις πυξίδες του Φεν",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "clockwork-carousel",
+              "caption": "Το καρουζέλ της Ζούρι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "picnic-railway",
+              "caption": "Το τρενάκι του Ίβο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "snowplough",
+              "caption": "Το εκχιονιστικό της Έντα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "wind-post",
+              "caption": "Το αερόστατο του θαλασσοψιττακού",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "pinecone-alley",
+              "caption": "Τα κουκουνάρια του Ρόουαν",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 12,
+          "index": 8,
+          "target": {
+            "initial": {
+              "x": 558.140625,
+              "y": 383.171875,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 559.140625,
+                "y": 384.171875,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                237.546875,
+                663.234375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Το καρουζέλ της Ζούρι"
+            },
+            "onScreen": {
+              "x": 558.140625,
+              "y": 383.171875,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 559.140625,
+                "y": 384.171875,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                237.546875,
+                663.234375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Το καρουζέλ της Ζούρι"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "title": "Το καρουζέλ της Ζούρι",
+          "observedMsIncludingScreenshots": 834,
+          "inputAndSwipeMs": 177,
+          "scrollAfterBoard": 0,
+          "nextTab": "picnic-railway"
+        },
+        {
+          "kind": "last",
+          "id": "firefly-choir",
+          "category": "music",
+          "trigger": {
+            "x": 192,
+            "y": 7.65625,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 115,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 558.140625,
+              "y": 296.59375,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 559.140625,
+                "y": 297.59375,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Μουσική και θέατρο"
+            },
+            "onScreen": {
+              "x": 558.140625,
+              "y": 296.59375,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 559.140625,
+                "y": 297.59375,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Μουσική και θέατρο"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "string-puppets",
+              "caption": "Οι κούκλες του Νίκο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "puddle-band",
+              "caption": "Η ορχήστρα της Πίας στη λιμνούλα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "treetop-telephone",
+              "caption": "Το τηλέφωνο του Παξ στα δέντρα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "magic-lantern",
+              "caption": "Το μαγικό φανάρι της Πρου",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "music-box",
+              "caption": "Το μουσικό κουτί του Τζόρι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "tumbling-tiles",
+              "caption": "Τα ντόμινο της Πόπης",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "bell-tower",
+              "caption": "Τα καμπανάκια της Μάλοου",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "echo-canyon",
+              "caption": "Ο Πίπιτ και η ηχώ",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "star-harp",
+              "caption": "Η άρπα της Λιν",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "flipbook-cinema",
+              "caption": "Το σινεμά του Τίκο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "harbour-chimes",
+              "caption": "Τα κουδουνάκια της Ίριδας",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "shadow-theatre",
+              "caption": "Το θέατρο σκιών του Πιπ",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "firefly-choir",
+              "caption": "Οι καμπανούλες της πυγολαμπίδας",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 13,
+          "index": 13,
+          "target": {
+            "initial": {
+              "x": 558.140625,
+              "y": 524.796875,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 559.140625,
+                "y": 525.796875,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                237.546875,
+                663.234375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "onScreen": {
+              "x": 558.140625,
+              "y": 524.796875,
+              "w": 163.703125,
+              "h": 134.4375,
+              "art": {
+                "x": 559.140625,
+                "y": 525.796875,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                237.546875,
+                663.234375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Οι καμπανούλες της πυγολαμπίδας"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "title": "Οι καμπανούλες της πυγολαμπίδας",
+          "observedMsIncludingScreenshots": 538,
+          "inputAndSwipeMs": 161,
+          "scrollAfterBoard": 0,
+          "nextTab": "bookClose"
+        },
+        {
+          "kind": "longest",
+          "id": "woodland-camera",
+          "category": "craft",
+          "trigger": {
+            "x": 192,
+            "y": 7.65625,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 115,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "coldReopen": "same raw saved HTML and flight code, no book reopened",
+          "topic": {
+            "initial": {
+              "x": 216.390625,
+              "y": 296.59375,
+              "w": 163.6875,
+              "h": 134.4375,
+              "art": {
+                "x": 217.390625,
+                "y": 297.59375,
+                "w": 161.6875,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.6875,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ζωγραφική και κατασκευές"
+            },
+            "onScreen": {
+              "x": 216.390625,
+              "y": 296.59375,
+              "w": 163.6875,
+              "h": 134.4375,
+              "art": {
+                "x": 217.390625,
+                "y": 297.59375,
+                "w": 161.6875,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.6875,
+                "h": 47.34375,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ζωγραφική και κατασκευές"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "tangram-parade",
+              "caption": "Η παρέλαση τάνγκραμ της Φάρα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "pin-pictures",
+              "caption": "Οι ανάγλυφες εικόνες της Μάιρας",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "drawing-arm",
+              "caption": "Ο παντογράφος της Λιννέας",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "picture-cubes",
+              "caption": "Οι κύβοι του Έλι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "snow-globes",
+              "caption": "Οι χιονόμπαλες της Συλβί",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "paper-beads",
+              "caption": "Οι χάρτινες χάντρες του Μόμο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "star-pockets",
+              "caption": "Οι τσέπες της Λένι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "blanket-fort",
+              "caption": "Η κρυψώνα της Πένι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "pony-brushes",
+              "caption": "Τα πόνι της Μαργκό",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "walking-colours",
+              "caption": "Τα χρώματα της Μπίμπι πάνε βόλτα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "leaf-rubbings",
+              "caption": "Τα φύλλα με κηρομπογιά της Ίριδας",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 66.21875,
+              "cropped": false
+            },
+            {
+              "id": "balloon-animals",
+              "caption": "Τα ζωάκια του Πίπκιν",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "daisy-wheels",
+              "caption": "Τα λουλούδια της Ρόζας",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "patchwork-quilt",
+              "caption": "Τα παπλώματα της Άιβι",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "wool-spindle",
+              "caption": "Το αδράχτι της Τούλας",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "candle-cottage",
+              "caption": "Το σπιτάκι με τα κεριά της Έφης",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "snowflake-studio",
+              "caption": "Οι χιονονιφάδες του τρυποφράχτη",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "marbling-pond",
+              "caption": "Τα μαρμαρόνερα της Πέτρας",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "sand-pendulum",
+              "caption": "Το εκκρεμές της Τάβι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "rockpool-printshop",
+              "caption": "Το τυπογραφείο της Ίντα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "reef-sketcher",
+              "caption": "Η Ούνα ζωγραφίζει στον βυθό",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "popup-book",
+              "caption": "Το ζωντανό βιβλίο του Μπέτο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "button-market",
+              "caption": "Τα κουμπιά της Νίμα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "skate-bows",
+              "caption": "Τα πατίνια της Τες",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "ribbon-loom",
+              "caption": "Ο αργαλειός της Τζούνιπερ",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "pottery-wheel",
+              "caption": "Ο τροχός της Μίρα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 28.46875,
+              "cropped": false
+            },
+            {
+              "id": "paper-fox",
+              "caption": "Η χάρτινη αλεπού της Όρλα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "fossil-beach",
+              "caption": "Ο Μπραμπλ ψάχνει απολιθώματα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "woodland-camera",
+              "caption": "Ο Ότο φωτογραφίζει το δάσος",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 66.21875,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 29,
+          "index": 29,
+          "target": {
+            "initial": {
+              "x": 729.03125,
+              "y": 868.171875,
+              "w": 163.6875,
+              "h": 153.3125,
+              "art": {
+                "x": 730.03125,
+                "y": 869.171875,
+                "w": 161.6875,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.6875,
+                "h": 66.21875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": false,
+              "window": [
+                137.171875,
+                763.609375
+              ],
+              "scrollTop": 0,
+              "remaining": 257.875,
+              "text": "Ο Ότο φωτογραφίζει το δάσος"
+            },
+            "onScreen": {
+              "x": 729.03125,
+              "y": 607.171875,
+              "w": 163.6875,
+              "h": 153.3125,
+              "art": {
+                "x": 730.03125,
+                "y": 608.171875,
+                "w": 161.6875,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.6875,
+                "h": 66.21875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                137.171875,
+                763.609375
+              ],
+              "scrollTop": 261,
+              "remaining": 0,
+              "text": "Ο Ότο φωτογραφίζει το δάσος"
+            },
+            "gestures": [
+              261
+            ],
+            "minScroll": 258,
+            "travel": 261
+          },
+          "title": "Ο Ότο φωτογραφίζει το δάσος",
+          "observedMsIncludingScreenshots": 3966,
+          "inputAndSwipeMs": 362,
+          "scrollAfterBoard": 261,
+          "nextTab": "bookClose",
+          "resavedSha": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca",
+          "original": {
+            "swipes": 7,
+            "scroll": 2868,
+            "elapsedMs": 1410
+          }
+        },
+        {
+          "kind": "sky",
+          "id": "cloudwhale-post",
+          "category": "sky",
+          "trigger": {
+            "x": 192,
+            "y": 7.65625,
+            "w": 200.78125,
+            "h": 44.390625,
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 115,
+            "remaining": 0,
+            "text": "📖\nΔιάλεξε με εικόνες"
+          },
+          "topic": {
+            "initial": {
+              "x": 216.390625,
+              "y": 438.21875,
+              "w": 163.6875,
+              "h": 115.5625,
+              "art": {
+                "x": 217.390625,
+                "y": 439.21875,
+                "w": 161.6875,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.6875,
+                "h": 28.46875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ουρανός και φως"
+            },
+            "onScreen": {
+              "x": 216.390625,
+              "y": 438.21875,
+              "w": 163.6875,
+              "h": 115.5625,
+              "art": {
+                "x": 217.390625,
+                "y": 439.21875,
+                "w": 161.6875,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.6875,
+                "h": 28.46875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                292.59375,
+                557.78125
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Ουρανός και φως"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "layout": [
+            {
+              "id": "comet-ribbons",
+              "caption": "Οι κορδέλες του Ράβι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "sundial-picnic",
+              "caption": "Το ηλιακό ρολόι της Ούνα",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "confetti-parade",
+              "caption": "Τα κομφετί της Νόρι",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "parcel-parachutes",
+              "caption": "Τα αλεξίπτωτα της Ζόγια",
+              "cardHeight": 134.4375,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "glowing-postcards",
+              "caption": "Οι φωτεινές κάρτες του Κίκο",
+              "cardHeight": 134.4375,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "rainbow-wings",
+              "caption": "Τα πολύχρωμα φτερά της Άσα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "moonlight-mail",
+              "caption": "Το φεγγαρόταχυδρομείο του Νιξ",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 66.21875,
+              "cropped": false
+            },
+            {
+              "id": "star-mobile",
+              "caption": "Τα κρεμαστά αστέρια της Λούμα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "glider-fair",
+              "caption": "Το πανηγύρι της Νελ με τα ανεμόπτερα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 66.21875,
+              "cropped": false
+            },
+            {
+              "id": "pocket-planetarium",
+              "caption": "Το πλανητάριο τσέπης της Βέλας",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "starlight-window",
+              "caption": "Το φωτεινό παράθυρο της Σόρελ",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 66.21875,
+              "cropped": false
+            },
+            {
+              "id": "lantern-cavern",
+              "caption": "Το σπήλαιο της Σόλα",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "kite-meadow",
+              "caption": "Οι χαρταετοί της Νόρι",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "moon-moth",
+              "caption": "Ο κήπος της φεγγαρόπτερας",
+              "cardHeight": 153.3125,
+              "art": [
+                161.6875,
+                85.09375
+              ],
+              "labelHeight": 47.34375,
+              "cropped": false
+            },
+            {
+              "id": "cloudwhale-post",
+              "caption": "Το ταχυδρομείο των συννεφοφαλαινών",
+              "cardHeight": 153.3125,
+              "art": [
+                161.703125,
+                85.09375
+              ],
+              "labelHeight": 66.21875,
+              "cropped": false
+            }
+          ],
+          "categoryCount": 15,
+          "index": 15,
+          "target": {
+            "initial": {
+              "x": 899.90625,
+              "y": 524.796875,
+              "w": 163.703125,
+              "h": 153.3125,
+              "art": {
+                "x": 900.90625,
+                "y": 525.796875,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 66.21875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                218.671875,
+                682.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Το ταχυδρομείο των συννεφοφαλαινών"
+            },
+            "onScreen": {
+              "x": 899.90625,
+              "y": 524.796875,
+              "w": 163.703125,
+              "h": 153.3125,
+              "art": {
+                "x": 900.90625,
+                "y": 525.796875,
+                "w": 161.703125,
+                "h": 85.09375
+              },
+              "label": {
+                "w": 161.703125,
+                "h": 66.21875,
+                "clipped": false,
+                "wordWidth": 162,
+                "display": "grid"
+              },
+              "full": true,
+              "window": [
+                218.671875,
+                682.109375
+              ],
+              "scrollTop": 0,
+              "remaining": 0,
+              "text": "Το ταχυδρομείο των συννεφοφαλαινών"
+            },
+            "gestures": [],
+            "minScroll": 0,
+            "travel": 0
+          },
+          "title": "Το ταχυδρομείο των συννεφοφαλαινών",
+          "observedMsIncludingScreenshots": 555,
+          "inputAndSwipeMs": 148,
+          "scrollAfterBoard": 0,
+          "nextTab": "bookClose",
+          "original": {
+            "swipes": 7,
+            "scroll": 3025,
+            "elapsedMs": 1333
+          }
+        }
+      ],
+      "direct": [
+        {
+          "version": "candidate",
+          "entry": "harbour",
+          "id": "marble-hills",
+          "code": "IG1-H-0-D",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 192,
+            "y": 174.234375,
+            "w": 291.1875,
+            "h": 71.59375,
+            "art": {
+              "x": 206.59375,
+              "y": 184.03125,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 149.03125,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 149,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 0,
+            "remaining": 0,
+            "text": "Οι λόφοι της Γιούκι\n▶"
+          },
+          "tapToVisibleMs": 48,
+          "totalMs": 67
+        },
+        {
+          "version": "candidate",
+          "entry": "map",
+          "id": "marble-hills",
+          "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 192,
+            "y": 59.234375,
+            "w": 291.1875,
+            "h": 71.59375,
+            "art": {
+              "x": 206.59375,
+              "y": 69.03125,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 149.03125,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 149,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 115,
+            "remaining": 0,
+            "text": "Οι λόφοι της Γιούκι\n▶"
+          },
+          "tapToVisibleMs": 133,
+          "totalMs": 182
+        },
+        {
+          "version": "original",
+          "entry": "harbour",
+          "id": "window-sprouts",
+          "code": "IG1-H-0-D",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 192,
+            "y": 174.234375,
+            "w": 348.171875,
+            "h": 71.59375,
+            "art": {
+              "x": 206.59375,
+              "y": 184.03125,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 206.015625,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 206,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 0,
+            "remaining": 0,
+            "text": "Τα βλασταράκια της Λόττε\n▶"
+          },
+          "tapToVisibleMs": 26,
+          "totalMs": 46
+        },
+        {
+          "version": "original",
+          "entry": "map",
+          "id": "window-sprouts",
+          "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+          "gestures": 0,
+          "scroll": 0,
+          "initial": {
+            "x": 192,
+            "y": 59.234375,
+            "w": 348.171875,
+            "h": 71.59375,
+            "art": {
+              "x": 206.59375,
+              "y": 69.03125,
+              "w": 75.1875,
+              "h": 52
+            },
+            "label": {
+              "w": 206.015625,
+              "h": 20.796875,
+              "clipped": false,
+              "wordWidth": 206,
+              "display": "flex"
+            },
+            "full": true,
+            "window": [
+              0,
+              800
+            ],
+            "scrollTop": 115,
+            "remaining": 0,
+            "text": "Τα βλασταράκια της Λόττε\n▶"
+          },
+          "tapToVisibleMs": 105,
+          "totalMs": 143
+        }
+      ],
+      "catalogue": {
+        "craft": [
+          "tangram-parade",
+          "pin-pictures",
+          "drawing-arm",
+          "picture-cubes",
+          "snow-globes",
+          "paper-beads",
+          "star-pockets",
+          "blanket-fort",
+          "pony-brushes",
+          "walking-colours",
+          "leaf-rubbings",
+          "balloon-animals",
+          "daisy-wheels",
+          "patchwork-quilt",
+          "wool-spindle",
+          "candle-cottage",
+          "snowflake-studio",
+          "marbling-pond",
+          "sand-pendulum",
+          "rockpool-printshop",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "skate-bows",
+          "ribbon-loom",
+          "pottery-wheel",
+          "paper-fox",
+          "fossil-beach",
+          "woodland-camera"
+        ],
+        "garden": [
+          "leapfrog-picnic",
+          "window-sprouts",
+          "parallax-perch",
+          "snow-hares",
+          "peekaboo-picnic",
+          "meadow-roundup",
+          "crumb-trail",
+          "grain-mill",
+          "pollen-garden",
+          "pumpkin-wagon",
+          "cuckoo-house",
+          "canopy-climb",
+          "meadow-fences",
+          "rain-garden",
+          "acorn-run",
+          "moon-bakery",
+          "waggle-dance",
+          "dew-garden",
+          "picnic-baskets",
+          "comet-orchard"
+        ],
+        "music": [
+          "string-puppets",
+          "puddle-band",
+          "treetop-telephone",
+          "magic-lantern",
+          "music-box",
+          "tumbling-tiles",
+          "bell-tower",
+          "echo-canyon",
+          "star-harp",
+          "flipbook-cinema",
+          "harbour-chimes",
+          "shadow-theatre",
+          "firefly-choir"
+        ],
+        "water": [
+          "curling-pond",
+          "bottle-divers",
+          "skipping-pond",
+          "siphon-pools",
+          "sandcastle-beach",
+          "foil-boat-pond",
+          "lily-fountain",
+          "bubble-patch",
+          "pebble-spring",
+          "duckling-canoe",
+          "shore-sieves",
+          "ripple-pond",
+          "bubble-garden",
+          "canal-bookshop",
+          "sail-loft",
+          "beaver-ferry",
+          "rainwheel"
+        ],
+        "journey": [
+          "marble-hills",
+          "balancing-stones",
+          "pulley-loft",
+          "snowshoe-trail",
+          "keystone-crossing",
+          "spinning-tops",
+          "compass-meadow",
+          "clockwork-carousel",
+          "picnic-railway",
+          "snowplough",
+          "wind-post",
+          "pinecone-alley"
+        ],
+        "sky": [
+          "comet-ribbons",
+          "sundial-picnic",
+          "confetti-parade",
+          "parcel-parachutes",
+          "glowing-postcards",
+          "rainbow-wings",
+          "moonlight-mail",
+          "star-mobile",
+          "glider-fair",
+          "pocket-planetarium",
+          "starlight-window",
+          "lantern-cavern",
+          "kite-meadow",
+          "moon-moth",
+          "cloudwhale-post"
+        ]
+      },
+      "sections": [
+        {
+          "id": "craft",
+          "text": "Ζωγραφική και κατασκευές",
+          "image": true
+        },
+        {
+          "id": "garden",
+          "text": "Κήπος και πικνίκ",
+          "image": true
+        },
+        {
+          "id": "music",
+          "text": "Μουσική και θέατρο",
+          "image": true
+        },
+        {
+          "id": "water",
+          "text": "Νερό και βαρκάκια",
+          "image": true
+        },
+        {
+          "id": "journey",
+          "text": "Ρόδες και ταξίδια",
+          "image": true
+        },
+        {
+          "id": "sky",
+          "text": "Ουρανός και φως",
+          "image": true
+        }
+      ]
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "passed": true,
+  "saved": "ee6402875e21bde23d7ae1b944a179869e30015a0038269d0ed5b9d2f1b47dca"
+}

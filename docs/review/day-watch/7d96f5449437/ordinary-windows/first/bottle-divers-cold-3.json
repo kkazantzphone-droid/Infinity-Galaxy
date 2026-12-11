@@ -1,0 +1,44 @@
+{
+  "name": "bottle-divers",
+  "launch": 3,
+  "observedBeforeCleanup": {
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-11T22:19:38.9787738+00:00",
+      "pid": 6944,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 121250040,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 104,
+          "screenshot": "bottle-divers-cold-3-0.png"
+        }
+      ],
+      "webViewChildren": [
+        {
+          "pid": 165012,
+          "childCount": 5
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797027548404,
+      "mainWindowHandle": 121250040,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

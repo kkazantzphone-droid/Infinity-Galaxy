@@ -1,0 +1,260 @@
+{
+  "sourceRevision": "7d96f544943751ca0a84edf02c0553b512628a56",
+  "executableSHA256": "81aac00f618e028127681a3d9083982aada4525d83b4f480616c63a0fb241cf3",
+  "surfaces": [
+    {
+      "entry": "title",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 106,
+      "atEntry": {
+        "top": 599.875,
+        "bottom": 665.46875,
+        "width": 284.390625,
+        "scroll": [
+          [
+            "window",
+            0
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 599.875,
+        "bottom": 665.46875,
+        "width": 284.390625,
+        "scroll": [
+          [
+            "window",
+            0
+          ]
+        ]
+      },
+      "first": {
+        "id": "marble-hills",
+        "timing": {
+          "ms": 36.59999990463257,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 599.875,
+          "bottom": 665.46875,
+          "width": 284.390625,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        },
+        "after": {
+          "top": 599.875,
+          "bottom": 665.46875,
+          "width": 284.390625,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 599.875,
+          "bottom": 665.46875,
+          "width": 284.390625,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        },
+        "after": {
+          "top": 34.875,
+          "bottom": 100.46875,
+          "width": 284.390625,
+          "scroll": [
+            [
+              "window",
+              565
+            ]
+          ]
+        },
+        "returned": {
+          "id": "bottle-divers",
+          "timing": {
+            "ms": 36.299999713897705,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 617.125,
+            "bottom": 682.71875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                565
+              ]
+            ]
+          },
+          "after": {
+            "top": 617.125,
+            "bottom": 682.71875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                565
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 106
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "entry": "map",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 106,
+      "atEntry": {
+        "top": -8043.75,
+        "bottom": -7972.15625,
+        "width": 291.1875,
+        "scroll": [
+          [
+            "window",
+            8547
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 110.25,
+        "bottom": 181.84375,
+        "width": 291.1875,
+        "scroll": [
+          [
+            "window",
+            393
+          ]
+        ]
+      },
+      "first": {
+        "id": "marble-hills",
+        "timing": {
+          "ms": 41.5,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 291.1875,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 291.1875,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 291.1875,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": -54.75,
+          "bottom": 16.84375,
+          "width": 291.1875,
+          "scroll": [
+            [
+              "window",
+              558
+            ]
+          ]
+        },
+        "returned": {
+          "id": "leapfrog-picnic",
+          "timing": {
+            "ms": 36.39999961853027,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 654.28125,
+            "bottom": 725.875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                558
+              ]
+            ]
+          },
+          "after": {
+            "top": 654.28125,
+            "bottom": 725.875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                558
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 106
+      },
+      "rawSlotsUnchanged": true
+    }
+  ]
+}

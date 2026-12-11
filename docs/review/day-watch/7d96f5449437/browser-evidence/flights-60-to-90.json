@@ -1,0 +1,128 @@
+{
+  "old": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+  "new": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+  "profiles": [
+    {
+      "level": "explorer",
+      "locale": "el-GR",
+      "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystalsMoved": 1,
+      "previousSha256": "b117f8a4e7d8c69119cd25377cef6313bffb17c5bbb4c6f6ffa3cd1373358537",
+      "reexportedSha256": "ea37c1ed244d60fb8a659f0177bf1a0360b2546fca01c268b5ac2124f7ea90c9"
+    },
+    {
+      "level": "navigator",
+      "locale": "en-GB",
+      "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystalsMoved": 2,
+      "previousSha256": "e564cf58680487914847d508a376a862b2273dca2e9856e8b7a8f44675c032dc",
+      "reexportedSha256": "5cb375598af34fd27831c3af5d9a7ae3dbc3e42b0ff7034e7fd51da809e1d6df"
+    },
+    {
+      "level": "captain",
+      "locale": "de-DE",
+      "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystalsMoved": 3,
+      "previousSha256": "944672e73db8fbbaee3b44f256b6dfc8f5cf79527bfc1b6e6f4a35a7ad15f3f5",
+      "reexportedSha256": "3de61217d2eb18a76ce0af2783a3e7dbd45244a37f2502194770c05ca966e5e4"
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "passed": true,
+  "changes": [
+    {
+      "when": "prior",
+      "level": "explorer",
+      "locale": "el-GR",
+      "baseSha256": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "savedSha256": "b117f8a4e7d8c69119cd25377cef6313bffb17c5bbb4c6f6ffa3cd1373358537",
+      "savedBytes": 42209539,
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "change": {
+        "offset": 17,
+        "remove": 0,
+        "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-0-0-0-0-0-5-1-1-9-->\n<"
+      }
+    },
+    {
+      "when": "prior",
+      "level": "navigator",
+      "locale": "en-GB",
+      "baseSha256": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "savedSha256": "e564cf58680487914847d508a376a862b2273dca2e9856e8b7a8f44675c032dc",
+      "savedBytes": 42209540,
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "change": {
+        "offset": 17,
+        "remove": 16,
+        "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-1-1-0-0-0-A-1-1-4E-->\n<html lang=\"en-GB"
+      }
+    },
+    {
+      "when": "prior",
+      "level": "captain",
+      "locale": "de-DE",
+      "baseSha256": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "savedSha256": "944672e73db8fbbaee3b44f256b6dfc8f5cf79527bfc1b6e6f4a35a7ad15f3f5",
+      "savedBytes": 42209541,
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "change": {
+        "offset": 17,
+        "remove": 16,
+        "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-2-2-0-0-0-F-1-1-1YF-->\n<html lang=\"de-DE"
+      }
+    },
+    {
+      "when": "current",
+      "level": "explorer",
+      "locale": "el-GR",
+      "baseSha256": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+      "savedSha256": "ea37c1ed244d60fb8a659f0177bf1a0360b2546fca01c268b5ac2124f7ea90c9",
+      "savedBytes": 61171315,
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "change": {
+        "offset": 17,
+        "remove": 0,
+        "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-0-0-0-0-0-5-1-1-9-->\n<"
+      }
+    },
+    {
+      "when": "current",
+      "level": "navigator",
+      "locale": "en-GB",
+      "baseSha256": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+      "savedSha256": "5cb375598af34fd27831c3af5d9a7ae3dbc3e42b0ff7034e7fd51da809e1d6df",
+      "savedBytes": 61171316,
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "change": {
+        "offset": 17,
+        "remove": 16,
+        "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-1-1-0-0-0-A-1-1-4E-->\n<html lang=\"en-GB"
+      }
+    },
+    {
+      "when": "current",
+      "level": "captain",
+      "locale": "de-DE",
+      "baseSha256": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+      "savedSha256": "3de61217d2eb18a76ce0af2783a3e7dbd45244a37f2502194770c05ca966e5e4",
+      "savedBytes": 61171317,
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "change": {
+        "offset": 17,
+        "remove": 16,
+        "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-2-2-0-0-0-F-1-1-1YF-->\n<html lang=\"de-DE"
+      }
+    }
+  ],
+  "pictures": [
+    "flight-60-explorer.png",
+    "flight-60-navigator.png",
+    "flight-60-captain.png"
+  ],
+  "restore": "At the zero-based byte offset of the HTML matching baseSha256, remove the indicated number of bytes and insert the UTF-8 bytes of insertUtf8. The result hashes to savedSha256."
+}

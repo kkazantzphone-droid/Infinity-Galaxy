@@ -1,0 +1,783 @@
+{
+  "sourceRevision": "7d96f544943751ca0a84edf02c0553b512628a56",
+  "executableSHA256": "81aac00f618e028127681a3d9083982aada4525d83b4f480616c63a0fb241cf3",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "moves": [
+        {
+          "figure": "duck",
+          "id": "a",
+          "dest": "b",
+          "n": 6,
+          "angles": [
+            "90",
+            "135",
+            "180",
+            "225",
+            "270",
+            "315",
+            "0"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "a",
+            "slot": "b",
+            "x": "367.6666666666667",
+            "y": "244.66666666666666",
+            "angle": "0",
+            "flip": "false",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "a",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "duck",
+          "id": "b",
+          "dest": "a",
+          "n": 2,
+          "angles": [
+            "0",
+            "45",
+            "90"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "b",
+            "slot": "a",
+            "x": "306.3333333333333",
+            "y": "244.66666666666666",
+            "angle": "90",
+            "flip": "false",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "b",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "duck",
+          "id": "small",
+          "dest": "small",
+          "n": 1,
+          "angles": [
+            "225",
+            "270"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "small",
+            "slot": "small",
+            "x": "444.3333333333333",
+            "y": "152.66666666666666",
+            "angle": "270",
+            "flip": "false",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "small",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "duck",
+          "id": "slant",
+          "dest": "slant",
+          "n": 0,
+          "angles": [
+            "0"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "slant",
+            "slot": "slant",
+            "x": "383",
+            "y": "191",
+            "angle": "0",
+            "flip": "true",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "slant",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "boat",
+          "id": "a",
+          "dest": "a",
+          "n": 0,
+          "angles": [
+            "180"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "a",
+            "slot": "a",
+            "x": "315.5333333333333",
+            "y": "212.33333333333334",
+            "angle": "180",
+            "flip": "false",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "a",
+            "note": "seat",
+            "order": "duck"
+          }
+        },
+        {
+          "figure": "boat",
+          "id": "small",
+          "dest": "small",
+          "n": 1,
+          "angles": [
+            "45",
+            "90"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "small",
+            "slot": "small",
+            "x": "275.6666666666667",
+            "y": "258.3333333333333",
+            "angle": "90",
+            "flip": "false",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "small",
+            "note": "seat",
+            "order": "duck"
+          }
+        },
+        {
+          "figure": "boat",
+          "id": "slant",
+          "dest": "slant",
+          "n": 0,
+          "angles": [
+            "0"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "slant",
+            "slot": "slant",
+            "x": "429",
+            "y": "266",
+            "angle": "0",
+            "flip": "true",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "slant",
+            "note": "seat",
+            "order": "duck"
+          }
+        }
+      ],
+      "assemblies": [
+        {
+          "figure": "duck",
+          "exchange": true,
+          "covered": [
+            {
+              "id": "a",
+              "dest": "b",
+              "atlas": [
+                0,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "b",
+              "dest": "a",
+              "atlas": [
+                224,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "medium",
+              "dest": "medium",
+              "atlas": [
+                448,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "small",
+              "dest": "small",
+              "atlas": [
+                672,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "little",
+              "dest": "little",
+              "atlas": [
+                896,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "square",
+              "dest": "square",
+              "atlas": [
+                1120,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "slant",
+              "dest": "slant",
+              "atlas": [
+                1344,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0.0008841732979664014
+            }
+          ]
+        },
+        {
+          "figure": "boat",
+          "exchange": false,
+          "covered": [
+            {
+              "id": "a",
+              "dest": "a",
+              "atlas": [
+                0,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "b",
+              "dest": "b",
+              "atlas": [
+                224,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "medium",
+              "dest": "medium",
+              "atlas": [
+                448,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "small",
+              "dest": "small",
+              "atlas": [
+                672,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "little",
+              "dest": "little",
+              "atlas": [
+                896,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "square",
+              "dest": "square",
+              "atlas": [
+                1120,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "slant",
+              "dest": "slant",
+              "atlas": [
+                1344,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0.0008841732979664014
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "moves": [
+        {
+          "figure": "boat",
+          "id": "a",
+          "dest": "b",
+          "n": 2,
+          "angles": [
+            "180",
+            "225",
+            "270"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "a",
+            "slot": "b",
+            "x": "383.7666666666667",
+            "y": "212.33333333333334",
+            "angle": "270",
+            "flip": "false",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "a",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "boat",
+          "id": "b",
+          "dest": "a",
+          "n": 6,
+          "angles": [
+            "270",
+            "315",
+            "0",
+            "45",
+            "90",
+            "135",
+            "180"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "b",
+            "slot": "a",
+            "x": "315.5333333333333",
+            "y": "212.33333333333334",
+            "angle": "180",
+            "flip": "false",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "b",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "boat",
+          "id": "small",
+          "dest": "small",
+          "n": 1,
+          "angles": [
+            "45",
+            "90"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "small",
+            "slot": "small",
+            "x": "275.6666666666667",
+            "y": "258.3333333333333",
+            "angle": "90",
+            "flip": "false",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "small",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "boat",
+          "id": "slant",
+          "dest": "slant",
+          "n": 0,
+          "angles": [
+            "0"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "slant",
+            "slot": "slant",
+            "x": "429",
+            "y": "266",
+            "angle": "0",
+            "flip": "true",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "boat",
+            "selected": "slant",
+            "note": "seat",
+            "order": ""
+          }
+        },
+        {
+          "figure": "duck",
+          "id": "a",
+          "dest": "a",
+          "n": 0,
+          "angles": [
+            "90"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "a",
+            "slot": "a",
+            "x": "306.3333333333333",
+            "y": "244.66666666666666",
+            "angle": "90",
+            "flip": "false",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "a",
+            "note": "seat",
+            "order": "boat"
+          }
+        },
+        {
+          "figure": "duck",
+          "id": "small",
+          "dest": "small",
+          "n": 1,
+          "angles": [
+            "225",
+            "270"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "small",
+            "slot": "small",
+            "x": "444.3333333333333",
+            "y": "152.66666666666666",
+            "angle": "270",
+            "flip": "false",
+            "stain": "1"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "small",
+            "note": "seat",
+            "order": "boat"
+          }
+        },
+        {
+          "figure": "duck",
+          "id": "slant",
+          "dest": "slant",
+          "n": 0,
+          "angles": [
+            "0"
+          ],
+          "remainingTurns": 0,
+          "actual": {
+            "tanTile": "slant",
+            "slot": "slant",
+            "x": "383",
+            "y": "191",
+            "angle": "0",
+            "flip": "true",
+            "stain": "0"
+          },
+          "message": {
+            "tanRoot": "",
+            "tanPhase": "work",
+            "figure": "duck",
+            "selected": "slant",
+            "note": "seat",
+            "order": "boat"
+          }
+        }
+      ],
+      "assemblies": [
+        {
+          "figure": "boat",
+          "exchange": true,
+          "covered": [
+            {
+              "id": "a",
+              "dest": "b",
+              "atlas": [
+                0,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "b",
+              "dest": "a",
+              "atlas": [
+                224,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "medium",
+              "dest": "medium",
+              "atlas": [
+                448,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "small",
+              "dest": "small",
+              "atlas": [
+                672,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "little",
+              "dest": "little",
+              "atlas": [
+                896,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "square",
+              "dest": "square",
+              "atlas": [
+                1120,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "slant",
+              "dest": "slant",
+              "atlas": [
+                1344,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0.0008841732979664014
+            }
+          ]
+        },
+        {
+          "figure": "duck",
+          "exchange": false,
+          "covered": [
+            {
+              "id": "a",
+              "dest": "a",
+              "atlas": [
+                0,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "b",
+              "dest": "b",
+              "atlas": [
+                224,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "medium",
+              "dest": "medium",
+              "atlas": [
+                448,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "small",
+              "dest": "small",
+              "atlas": [
+                672,
+                224,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "little",
+              "dest": "little",
+              "atlas": [
+                896,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "square",
+              "dest": "square",
+              "atlas": [
+                1120,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0
+            },
+            {
+              "id": "slant",
+              "dest": "slant",
+              "atlas": [
+                1344,
+                0,
+                224,
+                224
+              ],
+              "paintedInside": 1,
+              "opaqueOutside": 0.0008841732979664014
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "skipping-pond",
+  "launch": 3,
+  "observedBeforeCleanup": {
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-11T22:27:56.2375396+00:00",
+      "pid": 167856,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 164499444,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 104,
+          "screenshot": "skipping-pond-cold-3-0.png"
+        }
+      ],
+      "webViewChildren": [
+        {
+          "childCount": 5,
+          "pid": 99340
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797028045266,
+      "mainWindowHandle": 164499444,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}
