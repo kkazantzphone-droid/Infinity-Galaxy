@@ -112,6 +112,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Kalle holding a clear bottle with a little toy diver                   | Squeeze the bottle to send its diver down. Pick up the shell when the hook meets it. Ease your grip to bring it back, then watch both dives again at the cabinet.                             |
 | Sylvie beside a snowy glass globe and a red mitten                     | Tip the globe to catch snow on the cottage or the fir tree. Shake the mitten to lift the flakes and try again. Put both globes on your window and look closely.                               |
 | Eli rolling a carved wooden picture cube across a sheet of paper       | Roll the cube one square and look at the picture it prints. Tip it back to change the next picture. Help the boat and leaf find their friends, then unfold both picture trails.               |
+| Linnea the hare at a drawing table with two linked pencils             | Put the nib down and guide the tracer through the stars. A second pencil draws your path bigger. Lift the nib for gaps, change the pins to choose a size, then hang both signs.               |
 
 ## Night Watch stories
 

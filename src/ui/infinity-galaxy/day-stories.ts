@@ -331,7 +331,17 @@ import { PictureCubes } from './picture-cubes/PictureCubes';
 import { cubesCopy } from './picture-cubes/copy';
 import cubesCopyInvitation from './picture-cubes/invitation.webp';
 
+import { DrawingArm } from './drawing-arm/DrawingArm';
+import { armCopy } from './drawing-arm/copy';
+import armCopyInvitation from './drawing-arm/studio.webp';
+
 export const dayStories = [
+  {
+    id: 'drawing-arm',
+    Board: DrawingArm,
+    copy: armCopy,
+    image: armCopyInvitation,
+  },
   {
     id: 'picture-cubes',
     Board: PictureCubes,
