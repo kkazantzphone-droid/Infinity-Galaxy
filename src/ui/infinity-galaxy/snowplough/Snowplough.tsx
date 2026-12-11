@@ -508,7 +508,7 @@ export function Snowplough({
     const begin = performance.now(),
       duration = moving ? 640 : 850;
     function tick(now: number) {
-      const value = Math.min(1, (now - begin) / duration);
+      const value = Math.max(0, Math.min(1, (now - begin) / duration));
       setProgress({ key, value });
       if (value < 1) raf = requestAnimationFrame(tick);
       else next();
