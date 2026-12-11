@@ -1,0 +1,32 @@
+{
+  "initial": {
+    "focus": "board",
+    "rig": "dolphin",
+    "pair": "reef"
+  },
+  "afterBoard": {
+    "focus": "slow",
+    "rig": "seahorse",
+    "pair": "reef"
+  },
+  "afterTab": {
+    "focus": "reef",
+    "rig": "seahorse",
+    "pair": "reef"
+  },
+  "afterFrame": {
+    "focus": "reef",
+    "rig": "seahorse",
+    "pair": "reef"
+  },
+  "afterEnter": {
+    "focus": "reef",
+    "rig": "seahorse",
+    "pair": "reef"
+  },
+  "settled": {
+    "focus": "reef",
+    "rig": "seahorse",
+    "pair": "reef"
+  }
+}

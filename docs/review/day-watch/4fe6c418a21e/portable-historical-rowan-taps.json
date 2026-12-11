@@ -1,0 +1,239 @@
+{
+  "htmlSHA256": "cd03d374e75d25240ddcc2e4cb59b0fcc69db6697b279140a6af6c4c08c3f975",
+  "runs": [
+    {
+      "locale": "de-DE",
+      "point": {
+        "x": 164.75,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "en-GB",
+      "point": {
+        "x": 170.3671875,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "point": {
+        "x": 180,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "point": {
+        "x": 164.75,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "en-GB",
+      "point": {
+        "x": 170.3671875,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "point": {
+        "x": 180,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "point": {
+        "x": 164.75,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "en-GB",
+      "point": {
+        "x": 170.3671875,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "point": {
+        "x": 180,
+        "y": 369.515625
+      },
+      "hit": "pinecone-alley",
+      "opened": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "card": "pinecone-alley"
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "card": "pinecone-alley"
+        }
+      ]
+    }
+  ]
+}

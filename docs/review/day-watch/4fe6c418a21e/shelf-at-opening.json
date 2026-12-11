@@ -1,0 +1,134 @@
+{
+  "revision": "4fe6c418a21eabaf4cf38c5e90628ede540798f6",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 44,
+      "fullyVisibleAtOpening": [
+        "compass-meadow",
+        "rain-garden",
+        "sand-pendulum",
+        "acorn-run",
+        "rockpool-printshop"
+      ],
+      "firstCard": "compass-meadow",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 44,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "compass-meadow",
+      "firstCardTopRelativeToViewportPx": -3168,
+      "scrollUpPxToSeeFirstCard": 3168
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 44,
+      "fullyVisibleAtOpening": [
+        "compass-meadow",
+        "rain-garden",
+        "sand-pendulum",
+        "acorn-run",
+        "rockpool-printshop",
+        "clockwork-carousel"
+      ],
+      "firstCard": "compass-meadow",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 44,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "compass-meadow",
+      "firstCardTopRelativeToViewportPx": -3128,
+      "scrollUpPxToSeeFirstCard": 3128
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 44,
+      "fullyVisibleAtOpening": [
+        "compass-meadow",
+        "rain-garden",
+        "sand-pendulum",
+        "acorn-run",
+        "rockpool-printshop",
+        "clockwork-carousel",
+        "bell-tower",
+        "reef-sketcher",
+        "popup-book",
+        "button-market",
+        "glider-fair",
+        "echo-canyon",
+        "pocket-planetarium",
+        "ripple-pond",
+        "skate-bows",
+        "starlight-window",
+        "star-harp"
+      ],
+      "firstCard": "compass-meadow",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 44,
+      "fullyVisibleAtOpening": [
+        "fossil-beach",
+        "woodland-camera",
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "compass-meadow",
+      "firstCardTopRelativeToViewportPx": -1226,
+      "scrollUpPxToSeeFirstCard": 1227
+    }
+  ]
+}

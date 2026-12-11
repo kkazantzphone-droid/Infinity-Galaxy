@@ -1,0 +1,88 @@
+{
+  "sourceRevision": "4fe6c418a21eabaf4cf38c5e90628ede540798f6",
+  "executableSHA256": "ac47bb605607e8665df6fb3522ddae15151d7f98b01969188549606175e30909",
+  "boards": [
+    {
+      "name": "pinecone-alley",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "pinecone-alley-desktop-start.png",
+        "pinecone-alley-ending.png",
+        "pinecone-alley-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1587,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1941,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1836,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 35,
+        "visibleControls": 51,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post",
+          "ribbon-loom",
+          "pottery-wheel",
+          "paper-fox",
+          "pinecone-alley"
+        ]
+      },
+      "status": "pass"
+    }
+  ]
+}

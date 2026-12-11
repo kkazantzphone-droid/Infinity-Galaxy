@@ -1,0 +1,77 @@
+{
+  "sourceRevision": "4fe6c418a21eabaf4cf38c5e90628ede540798f6",
+  "executableSHA256": "ac47bb605607e8665df6fb3522ddae15151d7f98b01969188549606175e30909",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "before": {
+        "focus": "board",
+        "rig": "dolphin",
+        "selection": "reef"
+      },
+      "boarded": {
+        "focus": "slow",
+        "rig": "seahorse",
+        "selection": "slow"
+      },
+      "tabbed": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "slow"
+      },
+      "nextFrame": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "slow"
+      },
+      "pressed": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "reef"
+      },
+      "settled": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "reef"
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "de-DE",
+      "before": {
+        "focus": "board",
+        "rig": "dolphin",
+        "selection": "reef"
+      },
+      "boarded": {
+        "focus": "slow",
+        "rig": "seahorse",
+        "selection": "slow"
+      },
+      "tabbed": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "slow"
+      },
+      "nextFrame": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "slow"
+      },
+      "pressed": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "reef"
+      },
+      "settled": {
+        "focus": "reef",
+        "rig": "seahorse",
+        "selection": "reef"
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,205 @@
+{
+  "htmlSha256": "4e0a81fb1ed8269923326f4b87ad1b5ae6dacfc29ae96b3582062f0ee72547fb",
+  "profiles": [
+    {
+      "mode": "manual-off",
+      "setting": "off",
+      "rows": [
+        {
+          "story": "wind-post",
+          "before": {
+            "property": "none",
+            "duration": "0.45s, 0.4s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0.45s, 0.4s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "dew-garden",
+          "before": {
+            "property": "none",
+            "duration": "0.25s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0.25s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "canal-bookshop",
+          "before": {
+            "property": "none",
+            "duration": "0.45s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0.45s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "rainwheel",
+          "before": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          }
+        }
+      ]
+    },
+    {
+      "mode": "normal",
+      "setting": "on",
+      "rows": [
+        {
+          "story": "wind-post",
+          "before": {
+            "property": "none",
+            "duration": "0.45s, 0.4s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0.45s, 0.4s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "dew-garden",
+          "before": {
+            "property": "none",
+            "duration": "0.25s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0.25s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "canal-bookshop",
+          "before": {
+            "property": "none",
+            "duration": "0.45s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0.45s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "rainwheel",
+          "before": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "rainwheel-spin",
+            "animations": [
+              "CSSAnimation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "mode": "os-reduce",
+      "setting": "off",
+      "rows": [
+        {
+          "story": "wind-post",
+          "before": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "dew-garden",
+          "before": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "canal-bookshop",
+          "before": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          }
+        },
+        {
+          "story": "rainwheel",
+          "before": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          },
+          "after": {
+            "property": "none",
+            "duration": "0s",
+            "animation": "none",
+            "animations": []
+          }
+        }
+      ]
+    }
+  ]
+}

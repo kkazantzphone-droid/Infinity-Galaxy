@@ -1,0 +1,24 @@
+{
+  "sha256": "cd03d374e75d25240ddcc2e4cb59b0fcc69db6697b279140a6af6c4c08c3f975",
+  "savedSha256": "9670b2c406dab806230e8d279d965459f7c069a647bc6c0d0a451dd2c7b16971",
+  "gestures": [
+    {
+      "entry": "harbour",
+      "afterBoard": "slow",
+      "afterTab": "reef",
+      "afterFourFrames": "reef",
+      "selected": "reef",
+      "returnedFocus": true
+    },
+    {
+      "entry": "map",
+      "afterBoard": "slow",
+      "afterTab": "reef",
+      "afterFourFrames": "reef",
+      "selected": "reef",
+      "returnedFocus": true
+    }
+  ],
+  "external": [],
+  "passed": true
+}
