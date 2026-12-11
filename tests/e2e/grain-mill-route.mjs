@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { keyboardPress } from './story-keyboard.mjs';
+import { atStoryHarbour } from './story-entry.mjs';
 const root = '[data-mill-root]',
   field = '[data-mill-field]',
   action = (k) => '[data-mill-action="' + k + '"]',
@@ -105,9 +106,7 @@ async function again(p, f) {
   assert.equal(await attr(p, 'mode'), 'mill');
 }
 async function firstGuest(p) {
-  return (await p.locator('[data-flight-code]').innerText()).includes('IG1-H-')
-    ? 'robin'
-    : 'baker';
+  return (await atStoryHarbour(p)) ? 'robin' : 'baker';
 }
 async function wrong(p, f) {
   await firstPass(p, f);

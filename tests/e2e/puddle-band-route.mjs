@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { keyboardPress } from './story-keyboard.mjs';
+import { atStoryHarbour } from './story-entry.mjs';
 const root = '[data-band-root]',
   field = '[data-band-field]',
   action = (k) => '[data-band-action="' + k + '"]',
@@ -124,8 +125,7 @@ async function display(p, b) {
     assert.equal(got[name], b.voice === name || b.voice === 'both' ? b.a : 0);
 }
 async function chooseLead(p) {
-  const code = await p.locator('[data-flight-code]').innerText();
-  return code.includes('IG1-H-') ? 'frog' : 'bird';
+  return (await atStoryHarbour(p)) ? 'frog' : 'bird';
 }
 async function wrong(p, f) {
   if (f !== keyboardPress) {

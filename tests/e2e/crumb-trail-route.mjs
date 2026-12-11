@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { keyboardPress } from './story-keyboard.mjs';
+import { atStoryHarbour } from './story-entry.mjs';
 const root = '[data-crumb-root]',
   field = '[data-crumb-field]',
   action = (k) => '[data-crumb-action="' + k + '"]',
@@ -119,9 +120,7 @@ async function program(q, f, branch, food) {
   for (const e of [branch, branch + '-meeting', food]) await trace(q, f, e);
 }
 async function proposed(q) {
-  const harbour = (await q.locator('[data-flight-code]').innerText()).includes(
-    'IG1-H-',
-  );
+  const harbour = await atStoryHarbour(q);
   if (harbour) return ['north', 'berry', 'south', 'oat'];
   const locale = await q
     .locator(root)
