@@ -113,6 +113,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Sylvie beside a snowy glass globe and a red mitten                     | Tip the globe to catch snow on the cottage or the fir tree. Shake the mitten to lift the flakes and try again. Put both globes on your window and look closely.                               |
 | Eli rolling a carved wooden picture cube across a sheet of paper       | Roll the cube one square and look at the picture it prints. Tip it back to change the next picture. Help the boat and leaf find their friends, then unfold both picture trails.               |
 | Linnea the hare at a drawing table with two linked pencils             | Put the nib down and guide the tracer through the stars. A second pencil draws your path bigger. Lift the nib for gaps, change the pins to choose a size, then hang both signs.               |
+| Myra the sandpiper with a carved shell and a board of brass pins       | Slide a carving under the board and press the handle. Lift it to see the picture in the pins. Smooth the bits you want to change, then look closely at both pictures in the beach gallery.    |
 
 ## Night Watch stories
 

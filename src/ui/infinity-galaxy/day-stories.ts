@@ -335,7 +335,17 @@ import { DrawingArm } from './drawing-arm/DrawingArm';
 import { armCopy } from './drawing-arm/copy';
 import armCopyInvitation from './drawing-arm/studio.webp';
 
+import { PinPictures } from './pin-pictures/PinPictures';
+import { pinsCopy } from './pin-pictures/copy';
+import pinsCopyInvitation from './pin-pictures/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'pin-pictures',
+    Board: PinPictures,
+    copy: pinsCopy,
+    image: pinsCopyInvitation,
+  },
   {
     id: 'drawing-arm',
     Board: DrawingArm,
