@@ -235,7 +235,17 @@ import { CrumbTrail } from './crumb-trail/CrumbTrail';
 import { crumbCopy } from './crumb-trail/copy';
 import crumbCopyInvitation from './crumb-trail/invitation.webp';
 
+import { PuddleBand } from './puddle-band/PuddleBand';
+import { bandCopy } from './puddle-band/copy';
+import bandCopyInvitation from './puddle-band/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'puddle-band',
+    Board: PuddleBand,
+    copy: bandCopy,
+    image: bandCopyInvitation,
+  },
   {
     id: 'crumb-trail',
     Board: CrumbTrail,
