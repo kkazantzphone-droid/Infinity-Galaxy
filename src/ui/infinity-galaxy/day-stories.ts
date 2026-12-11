@@ -387,7 +387,12 @@ import { RisingStage } from './rising-stage/RisingStage';
 import { stageCopy } from './rising-stage/copy';
 import stageCopyInvitation from './rising-stage/theatre.webp';
 
+import { WaxFish } from './wax-fish/WaxFish';
+import { waxCopy } from './wax-fish/copy';
+import waxCopyInvitation from './wax-fish/invitation.webp';
+
 export const dayStories = [
+  { id: 'wax-fish', Board: WaxFish, copy: waxCopy, image: waxCopyInvitation },
   {
     id: 'rising-stage',
     Board: RisingStage,
