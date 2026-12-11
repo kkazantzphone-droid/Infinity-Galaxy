@@ -51,7 +51,17 @@ import { SkateBows } from './skate-bows/SkateBows';
 import { skateCopy } from './skate-bows/copy';
 import skateCopyInvitation from './skate-bows/invitation.webp';
 
+import { RipplePond } from './ripple-pond/RipplePond';
+import { rippleCopy } from './ripple-pond/copy';
+import rippleCopyInvitation from './ripple-pond/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'ripple-pond',
+    Board: RipplePond,
+    copy: rippleCopy,
+    image: rippleCopyInvitation,
+  },
   {
     id: 'skate-bows',
     Board: SkateBows,
