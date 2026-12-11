@@ -59,6 +59,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Petra beside a tray of floating paint                   | Drop colour on the water and pull a comb through it. Lay paper on the paint and lift your own marbled print.                                                                          |
 | Luma the owl with a moon and stars                      | Hang the charms and slide them along the beam until it sits level. Hang both balanced mobiles in the nursery.                                                                         |
 | Bess the sheepdog with a meadow ribbon                  | Hook the ribbon around the posts to give each lamb a patch of clover. Leave the duck pond outside. See the lambs graze inside your two fences.                                        |
+| Suki the flying squirrel at the spinning-top fair       | Slide the bead and pull the cord. Keep a top inside the daisies and send another past two lanterns. Spin them again along the paths you made.                                         |
 
 ## Night Watch stories
 

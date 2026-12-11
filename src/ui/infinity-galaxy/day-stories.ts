@@ -119,7 +119,17 @@ import { MeadowFences } from './meadow-fences/MeadowFences';
 import { fenceCopy } from './meadow-fences/copy';
 import fenceCopyInvitation from './meadow-fences/invitation.webp';
 
+import { SpinningTops } from './spinning-tops/SpinningTops';
+import { topCopy } from './spinning-tops/copy';
+import topCopyInvitation from './spinning-tops/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'spinning-tops',
+    Board: SpinningTops,
+    copy: topCopy,
+    image: topCopyInvitation,
+  },
   {
     id: 'meadow-fences',
     Board: MeadowFences,
