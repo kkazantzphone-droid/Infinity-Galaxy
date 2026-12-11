@@ -7,8 +7,17 @@ import windPost from './wind-post/invitation.webp';
 import { LanternCavern } from './lantern-cavern/LanternCavern';
 import { cavernCopy } from './lantern-cavern/copy';
 import lanternCavern from './lantern-cavern/invitation.webp';
+import { FlipbookCinema } from './flipbook-cinema/FlipbookCinema';
+import { cinemaCopy } from './flipbook-cinema/copy';
+import flipbookCinema from './flipbook-cinema/invitation.webp';
 
 export const dayStories = [
+  {
+    id: 'flipbook-cinema',
+    Board: FlipbookCinema,
+    copy: cinemaCopy,
+    image: flipbookCinema,
+  },
   {
     id: 'lantern-cavern',
     Board: LanternCavern,
