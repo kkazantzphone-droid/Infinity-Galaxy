@@ -355,7 +355,17 @@ import { MarbleHills } from './marble-hills/MarbleHills';
 import { hillsCopy } from './marble-hills/copy';
 import hillsCopyInvitation from './marble-hills/invitation.webp';
 
+import { PaperBridges } from './paper-bridges/PaperBridges';
+import { bridgesCopy } from './paper-bridges/copy';
+import bridgesCopyInvitation from './paper-bridges/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'paper-bridges',
+    Board: PaperBridges,
+    copy: bridgesCopy,
+    image: bridgesCopyInvitation,
+  },
   {
     id: 'marble-hills',
     Board: MarbleHills,

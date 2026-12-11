@@ -118,6 +118,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Farah arranging painted wooden shapes for a duck and a boat            | Slide a wooden piece onto its outline. Turn it, or flip the slanted piece over. You can lift the pieces again. Take the duck and boat you made to the pond parade.                            |
 | Nico the dormouse pulling the golden ring of a wooden frog             | Slip the loose loop over a golden peg. Pull the ring to make the puppet jump, then let it rise for a bow. Put both puppets on the little stage and watch your own dances.                     |
 | Yuki beside wooden hill posts and a shiny glass marble                 | Slide a post to change the shape of the hill. Release the marble. If it rolls back, lower the tall crest and try again. Replay both of your tracks at the lantern fair.                       |
+| Jia folding a printed paper bridge for a little strawberry cart        | Press a dot down to fold the paper and roll your cart over the brook. Lift a cart that gets wet and deepen a fold. Take both bridges to the garden and look underneath.                       |
 
 ## Night Watch stories
 
