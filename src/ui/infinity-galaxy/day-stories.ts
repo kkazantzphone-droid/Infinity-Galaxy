@@ -323,7 +323,17 @@ import { BottleDivers } from './bottle-divers/BottleDivers';
 import { diversCopy } from './bottle-divers/copy';
 import diversCopyInvitation from './bottle-divers/invitation.webp';
 
+import { SnowGlobes } from './snow-globes/SnowGlobes';
+import { globesCopy } from './snow-globes/copy';
+import globesCopyInvitation from './snow-globes/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'snow-globes',
+    Board: SnowGlobes,
+    copy: globesCopy,
+    image: globesCopyInvitation,
+  },
   {
     id: 'bottle-divers',
     Board: BottleDivers,
