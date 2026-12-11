@@ -64,6 +64,12 @@
   );
   border: 2px solid transparent;
   opacity: 1;
+  touch-action: none;
+  user-select: none;
+}
+.mallow-pile,
+.mallow-landmark {
+  pointer-events: none;
 }
 .mallow-pile {
   display: flex;
@@ -71,7 +77,8 @@
   flex-direction: column;
   align-items: center;
 }
-.mallow-pile i {
+.mallow-pile i,
+.mallow-carried {
   display: block;
   width: 85%;
   height: clamp(16px, 3vw, 30px);
@@ -100,16 +107,41 @@
     #7d442f
   );
 }
-.mallow-pile i[data-size='0'] {
+.mallow-pile i[data-size='0'],
+.mallow-carried[data-size='0'] {
   width: 37%;
   background: linear-gradient(110deg, #71415c, #f4c7cf 42%, #c16f88);
 }
-.mallow-pile i[data-size='1'] {
+.mallow-pile i[data-size='1'],
+.mallow-carried[data-size='1'] {
   width: 60%;
   background: linear-gradient(110deg, #33716f, #b7efce 42%, #448e84);
 }
 .mallow-pile i[data-lifted='true'] {
   transform: translateY(-8px);
+}
+.mallow-pile i[data-in-flight] {
+  visibility: hidden;
+}
+.mallow-carried {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+}
+.mallow-status {
+  display: grid;
+  align-items: center;
+  margin: 1em 0;
+}
+.mallow-status p,
+.mallow-status span {
+  grid-area: 1/1;
+  margin: 0;
+}
+.mallow-status span {
+  visibility: hidden;
+  pointer-events: none;
 }
 .mallow-landmark {
   line-height: 1.15;
@@ -168,6 +200,9 @@
   .mallow-music span:nth-child(3) {
     animation-delay: 0.3s;
   }
+}
+.infinity-galaxy[data-motion='off'] .mallow-music span {
+  animation: none;
 }
 @keyframes mallow-ring {
   from {
