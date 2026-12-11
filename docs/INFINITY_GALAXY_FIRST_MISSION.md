@@ -10,6 +10,8 @@ On Windows x64, extract **Infinity-Galaxy-Windows-x64.zip** and open **InfinityG
 
 On the four-world chart, tap the picture of the gull on its boat for a side trip. On Windows you can also tap the same picture on the start screen before choosing a ship. Tap the highlighted square to move, use the steering arrows, or press an arrow key. The map button takes you back at any time. The side trip starts fresh on each visit and your story keeps its place. With three beacons lit, the arrow on the remaining world shows where to continue the story.
 
+Other painted pictures open short stories in the same way. To make a flag with Juniper, pick the mouse at the loom. Choose a ribbon and a pedal, slide the shuttle across, then press the wooden bar. Change pedals for the next stripe. To carry flags with the puffin, pick the balloon above the cliffs. Fly higher for the wind that blows right or lower for the wind that blows left. When the balloon reaches the matching picture, lower the flag. In either story, the map picture takes you home with your saved adventure intact.
+
 Visit the four destinations in any order. Each solved puzzle lights a beacon on the chart. Lighting all four opens the Infinity Gate and unlocks the next chart. Three chart arrangements are available at each difficulty. Explorer uses short counts and directly visible targets. Navigator introduces descending sequences and larger constructions. Captain adds alternating intervals, factory dimensions hidden in an order and bridge gears that turn their neighbours. A player chooses the difficulty without an age or time gate.
 
 | Destination         | Adventure                                                                                                |

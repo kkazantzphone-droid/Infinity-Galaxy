@@ -1,0 +1,141 @@
+.wind-post {
+  background: #fff2cf;
+  color: #342918;
+  padding: clamp(8px, 2vw, 18px);
+  border-radius: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+.wind-post header,
+.wind-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.wind-post h2 {
+  font-size: clamp(1rem, 3vw, 1.55rem);
+  margin: 0;
+}
+.night-story-dialog .wind-post button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 2px solid #79502f;
+  border-radius: 14px;
+  background: #fff9e6;
+  color: #44301e;
+  cursor: pointer;
+  font-size: 1.55rem;
+  line-height: 1;
+}
+.night-story-dialog .wind-post button:focus-visible {
+  outline: 3px solid #164ca0;
+  outline-offset: 2px;
+}
+.wind-sky {
+  position: relative;
+  margin: 8px 0;
+  isolation: isolate;
+  border-radius: 12px;
+  overflow: hidden;
+  height: clamp(215px, 39vh, 345px);
+  background: url('./cliffs.webp') center/100% 100%;
+}
+.wind-current {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  text-align: center;
+  letter-spacing: 0.3em;
+  font: bold clamp(18px, 4vw, 36px)/1 sans-serif;
+  color: #fff;
+  text-shadow: 0 1px 5px #135a79;
+}
+.wind-current.upper {
+  top: 14%;
+}
+.wind-current.lower {
+  top: 48%;
+}
+.wind-balloon {
+  position: absolute;
+  height: 40%;
+  transform: translate(-50%, -50%);
+  transition:
+    left 0.45s ease,
+    top 0.4s ease;
+}
+.wind-balloon img {
+  height: 100%;
+  width: auto;
+  display: block;
+}
+.wind-post i {
+  font: bold 17px/1.35 sans-serif;
+  color: white;
+  background: #b13e28;
+  padding: 1px 7px 4px 3px;
+  clip-path: polygon(0 0, 100% 13%, 76% 93%, 0 85%);
+  display: block;
+  text-shadow: 0 1px 2px #553820;
+}
+.wind-post i[data-pattern='1'] {
+  background: #136a60;
+}
+.wind-post i[data-pattern='2'] {
+  background: #975300;
+}
+.wind-balloon i {
+  position: absolute;
+  bottom: 0;
+  left: 70%;
+}
+.wind-pole {
+  position: absolute;
+  top: 69%;
+  height: 19%;
+  border-left: 4px solid #4d3121;
+  transform: translateX(-2px);
+}
+.wind-pole i {
+  opacity: 0.7;
+  transform: scale(0.75);
+  transform-origin: top left;
+}
+.wind-pole[data-target='true']::before {
+  content: '↓';
+  position: absolute;
+  bottom: 100%;
+  left: -0.45em;
+  background: #fff5cb;
+  border-radius: 100%;
+  color: #512e14;
+  font: bold 20px/1.15 sans-serif;
+}
+.wind-pole[data-flying='true'] i {
+  opacity: 1;
+  transform: scale(1.45);
+}
+.wind-controls {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.wind-controls button {
+  width: clamp(44px, 13vw, 80px);
+  box-shadow: 0 2px #a38158;
+}
+.night-story-dialog .wind-controls button[data-cue='true'] {
+  background: #ffdf80;
+  border-color: #805816;
+  box-shadow: 0 0 0 3px #eca832;
+}
+.wind-post p {
+  margin: 8px 0 12px;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wind-balloon {
+    transition: none;
+  }
+}

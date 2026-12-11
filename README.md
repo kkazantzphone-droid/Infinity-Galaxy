@@ -2,7 +2,7 @@
 
 Pilot a scout from Star Harbour, rescue a stranded ferry and explore four puzzle worlds. Bring the boats home through Tideglass Lighthouse, then find a brass compass and follow the gulls to the island light. Both editions offer draft Greek (el-GR), British English (en-GB) and German (de-DE). The [player guide](docs/INFINITY_GALAXY_FIRST_MISSION.md) explains the controls, the Star Atlas and the flight codes.
 
-The illustrated Night Watch story buttons open short side trips, including a cloudwhale post office and a comet orchard. You can try them from the adventure or the Windows title screen and return to the same flight.
+Choose a painted story picture at Star Harbour, on the four-world map or on the Windows start screen. You can deliver letters at the cloudwhale post office, weave a festival flag on Juniper’s loom or ride the puffin’s balloon. The map picture in each story takes you back to your flight.
 
 ## Play
 
