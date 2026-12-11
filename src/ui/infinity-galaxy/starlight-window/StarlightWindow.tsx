@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+import { StoryButton } from '../StoryButton';
 import { firstLayout, guide, openSpace, slide } from './panes';
 import { windowCopy } from './copy';
 import art from './window.webp';
@@ -139,9 +140,9 @@ export function StarlightWindow({
     >
       <header>
         <h2>{c.title}</h2>
-        <button aria-label={c.home} data-window-home="" onClick={onHome}>
+        <StoryButton aria-label={c.home} data-window-home="" press={onHome}>
           🗺️
-        </button>
+        </StoryButton>
       </header>
       <div className="window-table">
         <div className="window-panes" data-lit={light ?? ''}>
