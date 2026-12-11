@@ -105,6 +105,12 @@ test('Wind Post carries flags from both ordinary entries', async (t) => {
               .locator('.wind-post')
               .evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
           );
+          assert.ok(
+            await page
+              .locator('dialog[open]')
+              .evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+            'The complete stage fits the dialog',
+          );
           if (process.env.WIND_PROOF)
             await page.locator('.wind-post').screenshot({
               path: join(

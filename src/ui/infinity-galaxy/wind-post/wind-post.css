@@ -3,7 +3,7 @@
   color: #342918;
   padding: clamp(8px, 2vw, 18px);
   border-radius: 16px;
-  width: min(760px, 88vw);
+  width: 100%;
   box-sizing: border-box;
   font-family: inherit;
 }
@@ -18,7 +18,7 @@
   font-size: clamp(1rem, 3vw, 1.55rem);
   margin: 0;
 }
-.wind-post button {
+.night-story-dialog .wind-post button {
   min-width: 44px;
   min-height: 44px;
   border: 2px solid #79502f;
@@ -29,7 +29,7 @@
   font-size: 1.55rem;
   line-height: 1;
 }
-.wind-post button:focus-visible {
+.night-story-dialog .wind-post button:focus-visible {
   outline: 3px solid #164ca0;
   outline-offset: 2px;
 }
@@ -125,7 +125,7 @@
   width: clamp(44px, 13vw, 80px);
   box-shadow: 0 2px #a38158;
 }
-.wind-controls [data-cue='true'] {
+.night-story-dialog .wind-controls button[data-cue='true'] {
   background: #ffdf80;
   border-color: #805816;
   box-shadow: 0 0 0 3px #eca832;
