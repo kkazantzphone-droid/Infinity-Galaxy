@@ -1,0 +1,287 @@
+{
+  "sha256": "9706138eeea2e8647b0d6731e22841e0766f6b9f6c83a0aa5d4f520090558ff5",
+  "screens": [
+    {
+      "width": 320,
+      "height": 680,
+      "locale": "de-DE",
+      "stage": "working",
+      "label": "packaged",
+      "filename": "320-working-packaged.png",
+      "points": {
+        "ear": {
+          "x": 54.48707592891762,
+          "y": 109.33403170436188,
+          "visible": true
+        },
+        "nearEye": {
+          "x": 69.81156603392569,
+          "y": 119.20981421647821,
+          "visible": true
+        },
+        "farEye": {
+          "x": 86.15768881260098,
+          "y": 123.63688913570275,
+          "visible": true
+        },
+        "nose": {
+          "x": 80.70898121970922,
+          "y": 128.0639640549273,
+          "visible": true
+        }
+      },
+      "section": [
+        300,
+        427.171875
+      ],
+      "stageHeight": 210.796875,
+      "basins": [
+        [
+          106.8125,
+          89.96875,
+          187.1875,
+          141.234375
+        ]
+      ],
+      "minControl": 44
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "locale": "de-DE",
+      "stage": "ending",
+      "label": "packaged",
+      "filename": "320-ending-packaged.png",
+      "points": {
+        "ear": {
+          "x": 54.281098546042,
+          "y": 109.12934168012924,
+          "visible": true
+        },
+        "nearEye": {
+          "x": 69.54765751211632,
+          "y": 118.96779079159933,
+          "visible": true
+        },
+        "farEye": {
+          "x": 85.83198707592891,
+          "y": 123.37813004846527,
+          "visible": true
+        },
+        "nose": {
+          "x": 80.4038772213247,
+          "y": 127.7884693053312,
+          "visible": true
+        }
+      },
+      "section": [
+        300,
+        358.375
+      ],
+      "stageHeight": 210,
+      "basins": [
+        [
+          10.421875,
+          156.671875,
+          135.359375,
+          102.125
+        ],
+        [
+          154.203125,
+          156.671875,
+          135.359375,
+          102.125
+        ]
+      ],
+      "minControl": 44
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "locale": "el-GR",
+      "stage": "working",
+      "label": "packaged",
+      "filename": "360-working-packaged.png",
+      "points": {
+        "ear": {
+          "x": 59.29321486268175,
+          "y": 114.11013226978997,
+          "visible": true
+        },
+        "nearEye": {
+          "x": 75.969431542811,
+          "y": 124.85702746365104,
+          "visible": true
+        },
+        "farEye": {
+          "x": 93.75739600161552,
+          "y": 129.67460117124392,
+          "visible": true
+        },
+        "nose": {
+          "x": 87.82807451534734,
+          "y": 134.49217487883686,
+          "visible": true
+        }
+      },
+      "section": [
+        340,
+        445.765625
+      ],
+      "stageHeight": 229.390625,
+      "basins": [
+        [
+          121.046875,
+          89.84375,
+          212.15625,
+          160.078125
+        ]
+      ],
+      "minControl": 44
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "locale": "el-GR",
+      "stage": "ending",
+      "label": "packaged",
+      "filename": "360-ending-packaged.png",
+      "points": {
+        "ear": {
+          "x": 54.281098546042,
+          "y": 109.12934168012924,
+          "visible": true
+        },
+        "nearEye": {
+          "x": 69.54765751211632,
+          "y": 118.96779079159933,
+          "visible": true
+        },
+        "farEye": {
+          "x": 85.83198707592891,
+          "y": 123.37813004846527,
+          "visible": true
+        },
+        "nose": {
+          "x": 80.4038772213247,
+          "y": 127.7884693053312,
+          "visible": true
+        }
+      },
+      "section": [
+        340,
+        358.375
+      ],
+      "stageHeight": 210,
+      "basins": [
+        [
+          11.984375,
+          143.046875,
+          153.40625,
+          115.75
+        ],
+        [
+          174.59375,
+          143.046875,
+          153.40625,
+          115.75
+        ]
+      ],
+      "minControl": 44
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "locale": "en-GB",
+      "stage": "working",
+      "label": "packaged",
+      "filename": "1280-working-packaged.png",
+      "points": {
+        "ear": {
+          "x": 90.18181818181819,
+          "y": 94.36022727272729,
+          "visible": true
+        },
+        "nearEye": {
+          "x": 115.5454545454545,
+          "y": 110.7056818181818,
+          "visible": true
+        },
+        "farEye": {
+          "x": 142.60000000000002,
+          "y": 118.03295454545457,
+          "visible": true
+        },
+        "nose": {
+          "x": 133.58181818181816,
+          "y": 125.36022727272729,
+          "visible": true
+        }
+      },
+      "section": [
+        620,
+        440.375
+      ],
+      "stageHeight": 248,
+      "basins": [
+        [
+          287.609375,
+          58.453125,
+          320,
+          241.453125
+        ]
+      ],
+      "minControl": 44
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "locale": "en-GB",
+      "stage": "ending",
+      "label": "packaged",
+      "filename": "1280-ending-packaged.png",
+      "points": {
+        "ear": {
+          "x": 90.18181818181819,
+          "y": 130.3602272727273,
+          "visible": true
+        },
+        "nearEye": {
+          "x": 115.5454545454545,
+          "y": 146.7056818181818,
+          "visible": true
+        },
+        "farEye": {
+          "x": 142.60000000000002,
+          "y": 154.03295454545457,
+          "visible": true
+        },
+        "nose": {
+          "x": 133.58181818181816,
+          "y": 161.3602272727273,
+          "visible": true
+        }
+      },
+      "section": [
+        620,
+        468.375
+      ],
+      "stageHeight": 320,
+      "basins": [
+        [
+          56.125,
+          195.265625,
+          230,
+          173.53125
+        ],
+        [
+          333.859375,
+          195.265625,
+          230,
+          173.53125
+        ]
+      ],
+      "minControl": 44
+    }
+  ]
+}

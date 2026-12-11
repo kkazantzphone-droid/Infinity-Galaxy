@@ -1,0 +1,238 @@
+{
+  "sourceRevision": "f4ad7553ebdcf310d7a8e7224b3019bd6ed91d45",
+  "executableSHA256": "b610fb8728a432806d145b29f0123da7c6ab99c74ea2be00bc8b341f5ce5cc28",
+  "surfaces": [
+    {
+      "entry": "title",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 76,
+      "atEntry": {
+        "top": 548.6875,
+        "bottom": 614.28125,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            0
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 548.6875,
+        "bottom": 614.28125,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            0
+          ]
+        ]
+      },
+      "first": {
+        "id": "crumb-trail",
+        "timing": {
+          "ms": 35.5,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 548.6875,
+          "bottom": 614.28125,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        },
+        "after": {
+          "top": 548.6875,
+          "bottom": 614.28125,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 548.6875,
+          "bottom": 614.28125,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        },
+        "after": {
+          "top": -667.3125,
+          "bottom": -601.71875,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              1216
+            ]
+          ]
+        },
+        "returned": {
+          "id": "magic-lantern",
+          "timing": {
+            "ms": 36.09999990463257,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 428.75,
+            "bottom": 494.34375,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                1430
+              ]
+            ]
+          },
+          "after": {
+            "top": 428.75,
+            "bottom": 494.34375,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                1430
+              ]
+            ]
+          }
+        }
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "entry": "map",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 76,
+      "atEntry": {
+        "top": -5670.328125,
+        "bottom": -5598.734375,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            6122
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 58.671875,
+        "bottom": 130.265625,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            393
+          ]
+        ]
+      },
+      "first": {
+        "id": "crumb-trail",
+        "timing": {
+          "ms": 59.40000009536743,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 58.671875,
+          "bottom": 130.265625,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": 58.671875,
+          "bottom": 130.265625,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 58.671875,
+          "bottom": 130.265625,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": -208.328125,
+          "bottom": -136.734375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              660
+            ]
+          ]
+        },
+        "returned": {
+          "id": "pumpkin-wagon",
+          "timing": {
+            "ms": 35.5,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 658.265625,
+            "bottom": 729.859375,
+            "width": 300.734375,
+            "scroll": [
+              [
+                "window",
+                660
+              ]
+            ]
+          },
+          "after": {
+            "top": 658.265625,
+            "bottom": 729.859375,
+            "width": 300.734375,
+            "scroll": [
+              [
+                "window",
+                660
+              ]
+            ]
+          }
+        }
+      },
+      "rawSlotsUnchanged": true
+    }
+  ]
+}

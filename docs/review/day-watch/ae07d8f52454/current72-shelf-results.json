@@ -1,0 +1,260 @@
+{
+  "sourceRevision": "ae07d8f524541ab362484c9df9f8e15a23cde26f",
+  "executableSHA256": "d4c53cea1d4b13242290a4c6c5d55091642ad50fdedb85798e998454c0466cc1",
+  "surfaces": [
+    {
+      "entry": "title",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 88,
+      "atEntry": {
+        "top": 599.875,
+        "bottom": 665.46875,
+        "width": 265.1875,
+        "scroll": [
+          [
+            "window",
+            0
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 599.875,
+        "bottom": 665.46875,
+        "width": 265.1875,
+        "scroll": [
+          [
+            "window",
+            0
+          ]
+        ]
+      },
+      "first": {
+        "id": "skipping-pond",
+        "timing": {
+          "ms": 35.40000009536743,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 599.875,
+          "bottom": 665.46875,
+          "width": 265.1875,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        },
+        "after": {
+          "top": 599.875,
+          "bottom": 665.46875,
+          "width": 265.1875,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 599.875,
+          "bottom": 665.46875,
+          "width": 265.1875,
+          "scroll": [
+            [
+              "window",
+              0
+            ]
+          ]
+        },
+        "after": {
+          "top": -741.125,
+          "bottom": -675.53125,
+          "width": 265.1875,
+          "scroll": [
+            [
+              "window",
+              1341
+            ]
+          ]
+        },
+        "returned": {
+          "id": "parcel-parachutes",
+          "timing": {
+            "ms": 35.59999990463257,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 305.71875,
+            "bottom": 371.3125,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                1677
+              ]
+            ]
+          },
+          "after": {
+            "top": 305.71875,
+            "bottom": 371.3125,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                1677
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 88
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "entry": "map",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 88,
+      "atEntry": {
+        "top": -6625.75,
+        "bottom": -6554.15625,
+        "width": 271.984375,
+        "scroll": [
+          [
+            "window",
+            7129
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 110.25,
+        "bottom": 181.84375,
+        "width": 271.984375,
+        "scroll": [
+          [
+            "window",
+            393
+          ]
+        ]
+      },
+      "first": {
+        "id": "skipping-pond",
+        "timing": {
+          "ms": 38.09999990463257,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 271.984375,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 271.984375,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 271.984375,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": -145.75,
+          "bottom": -74.15625,
+          "width": 271.984375,
+          "scroll": [
+            [
+              "window",
+              649
+            ]
+          ]
+        },
+        "returned": {
+          "id": "daisy-wheels",
+          "timing": {
+            "ms": 36,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 652.453125,
+            "bottom": 724.046875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                649
+              ]
+            ]
+          },
+          "after": {
+            "top": 652.453125,
+            "bottom": 724.046875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                649
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 88
+      },
+      "rawSlotsUnchanged": true
+    }
+  ]
+}

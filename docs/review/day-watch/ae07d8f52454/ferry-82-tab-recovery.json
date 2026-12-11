@@ -1,0 +1,42 @@
+{
+  "tabsToFerry": 82,
+  "results": [
+    {
+      "side": "left",
+      "immediate": {
+        "tag": "BUTTON",
+        "label": "Eine Laterne nach rechts",
+        "inside": true
+      },
+      "current": {
+        "tag": "BUTTON",
+        "label": "Eine Laterne nach rechts",
+        "inside": true
+      },
+      "afterTab": {
+        "tag": "BUTTON",
+        "label": "🗺️ Zurück zur Karte",
+        "inside": true
+      }
+    },
+    {
+      "side": "right",
+      "immediate": {
+        "tag": "BUTTON",
+        "label": "Eine Laterne nach links",
+        "inside": true
+      },
+      "current": {
+        "tag": "BUTTON",
+        "label": "Eine Laterne nach links",
+        "inside": true
+      },
+      "afterTab": {
+        "tag": "BUTTON",
+        "label": "Über den Fluss fahren",
+        "inside": true
+      }
+    }
+  ],
+  "mapFocus": true
+}

@@ -1,0 +1,71 @@
+{
+  "revision": "ae07d8f524541ab362484c9df9f8e15a23cde26f",
+  "run": "support-20261211T194759151Z",
+  "exe": "d4c53cea1d4b13242290a4c6c5d55091642ad50fdedb85798e998454c0466cc1",
+  "extra": [
+    {
+      "name": "puddle-band",
+      "file": "puddle-band-windows-extra.json"
+    },
+    {
+      "name": "daisy-wheels",
+      "file": "daisy-wheels-windows-extra.json"
+    },
+    {
+      "name": "balloon-animals",
+      "file": "balloon-animals-windows-extra.json"
+    },
+    {
+      "name": "sundial-picnic",
+      "file": "sundial-picnic-windows-extra.json"
+    },
+    {
+      "name": "leaf-rubbings",
+      "file": "leaf-rubbings-windows-extra.json"
+    },
+    {
+      "name": "walking-colours",
+      "file": "walking-colours-windows-extra.json"
+    },
+    {
+      "name": "sandcastle-beach",
+      "file": "sandcastle-beach-windows-extra.json"
+    },
+    {
+      "name": "balancing-stones",
+      "file": "balancing-stones-windows-extra.json"
+    },
+    {
+      "name": "meadow-roundup",
+      "file": "meadow-roundup-windows-extra.json"
+    },
+    {
+      "name": "siphon-pools",
+      "file": "siphon-pools-windows-extra.json"
+    },
+    {
+      "name": "peekaboo-picnic",
+      "file": "peekaboo-picnic-windows-extra.json"
+    },
+    {
+      "name": "skipping-pond",
+      "file": "skipping-pond-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}

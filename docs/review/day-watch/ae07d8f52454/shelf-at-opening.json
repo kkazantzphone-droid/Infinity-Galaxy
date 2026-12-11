@@ -1,0 +1,135 @@
+{
+  "revision": "ae07d8f524541ab362484c9df9f8e15a23cde26f",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 88,
+      "fullyVisibleAtOpening": [
+        "skipping-pond",
+        "peekaboo-picnic",
+        "siphon-pools",
+        "meadow-roundup",
+        "balancing-stones"
+      ],
+      "firstCard": "skipping-pond",
+      "firstCardTopRelativeToViewportPx": 282,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 88,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "skipping-pond",
+      "firstCardTopRelativeToViewportPx": -6645,
+      "scrollUpPxToSeeFirstCard": 6645
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 88,
+      "fullyVisibleAtOpening": [
+        "skipping-pond",
+        "peekaboo-picnic",
+        "siphon-pools",
+        "meadow-roundup",
+        "balancing-stones",
+        "sandcastle-beach"
+      ],
+      "firstCard": "skipping-pond",
+      "firstCardTopRelativeToViewportPx": 265,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 88,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "skipping-pond",
+      "firstCardTopRelativeToViewportPx": -6594,
+      "scrollUpPxToSeeFirstCard": 6594
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 88,
+      "fullyVisibleAtOpening": [
+        "skipping-pond",
+        "peekaboo-picnic",
+        "siphon-pools",
+        "meadow-roundup",
+        "balancing-stones",
+        "sandcastle-beach",
+        "walking-colours",
+        "leaf-rubbings",
+        "sundial-picnic",
+        "balloon-animals",
+        "daisy-wheels",
+        "puddle-band",
+        "crumb-trail",
+        "foil-boat-pond",
+        "pulley-loft",
+        "grain-mill",
+        "snowshoe-trail",
+        "confetti-parade"
+      ],
+      "firstCard": "skipping-pond",
+      "firstCardTopRelativeToViewportPx": 174,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 88,
+      "fullyVisibleAtOpening": [
+        "fossil-beach",
+        "woodland-camera",
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "skipping-pond",
+      "firstCardTopRelativeToViewportPx": -2881,
+      "scrollUpPxToSeeFirstCard": 2881
+    }
+  ]
+}

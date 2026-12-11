@@ -1,0 +1,12 @@
+✔ picture book opens from the new Windows title without creating a ship (12115.149ms)
+✔ picture book keeps every card and returns to a cold map in el-GR (26053.6051ms)
+✔ picture book keeps every card and returns to a cold map in de-DE (38434.9386ms)
+✔ picture book keeps every card and returns to a cold map in en-GB (22154.8647ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 99783.7034

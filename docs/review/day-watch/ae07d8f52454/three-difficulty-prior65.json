@@ -1,0 +1,36 @@
+{
+  "old": "0dcf5c616a3891635c8a574af774488aac384de541ac841799a41b0c73ac7522",
+  "new": "9706138eeea2e8647b0d6731e22841e0766f6b9f6c83a0aa5d4f520090558ff5",
+  "profiles": [
+    {
+      "level": "explorer",
+      "locale": "el-GR",
+      "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystalsMoved": 1,
+      "previousSha256": "712737692506ebe23e426ca7c49f816971a096700bd0bd7910f0ee483d76b729",
+      "reexportedSha256": "0690885b794d9aedaed5502575765a49ad6b4437b1fd954ee259e79346058ca4"
+    },
+    {
+      "level": "navigator",
+      "locale": "en-GB",
+      "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystalsMoved": 2,
+      "previousSha256": "c52aff8b37cdc0e60cfc6ea9240eeddaa3aefaf45faca39a13540c53b2b28153",
+      "reexportedSha256": "067a261a18543d5d1e305ddb544f3ea8fc72991a68fd80aaeaffe26943085843"
+    },
+    {
+      "level": "captain",
+      "locale": "de-DE",
+      "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystalsMoved": 3,
+      "previousSha256": "5685b468e68661e1c514b090f3b08d47cc49a57ddd0fa34bdc2ea4cced811caa",
+      "reexportedSha256": "414f0d730c28f6a7e02056e28a43e3810042be23e45f64db5762c8fc5e8fc43e"
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "passed": true
+}
