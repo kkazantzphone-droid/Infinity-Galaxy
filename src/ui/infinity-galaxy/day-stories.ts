@@ -403,7 +403,17 @@ import { PaintedRollers } from './painted-rollers/PaintedRollers';
 import { rollerCopy } from './painted-rollers/copy';
 import rollerCopyInvitation from './painted-rollers/invitation.webp';
 
+import { BumperCarts } from './bumper-carts/BumperCarts';
+import { bumperCopy } from './bumper-carts/copy';
+import bumperCopyInvitation from './bumper-carts/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'bumper-carts',
+    Board: BumperCarts,
+    copy: bumperCopy,
+    image: bumperCopyInvitation,
+  },
   {
     id: 'painted-rollers',
     Board: PaintedRollers,

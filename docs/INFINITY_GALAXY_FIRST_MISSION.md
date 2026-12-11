@@ -130,6 +130,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Pico with a wooden beetle on a drum                                    | Slide the beetle away from the quiet middle and give it a buzz. The loose seeds hop towards a still line. Try the second drum, then open both pictures at the evening fair to see exactly where your seeds danced.            |
 | Saffron’s bottle beside the kingfisher and the frog                    | Puff across the neck to play for the bird, or tap the glass for the frog. Slide the water level and watch one voice rise while the other falls. Keep the two pond duets, then touch the animals to play your own notes again. |
 | Neri with two colourful rims on a wooden roller                        | Push the roller across each garden. Equal rims print straight tracks. Fit a larger rim on one side and the paths curve. Flip it, roll back or change the ink. Open both postcards to see the marks you really made.           |
+| Beni the badger with two little flower wagons                          | Pull back the gold wagon and let go. Try spring bumpers to send the blue wagon ahead, or cloth loops to carry both to the picnic. Load a basket or change the pull. Replay both stops to see where your wagons rolled.        |
 
 ## Night Watch stories
 
