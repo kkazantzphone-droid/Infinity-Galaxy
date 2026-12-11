@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { keyboardPress } from './story-keyboard.mjs';
+export { keyboardPress } from './story-keyboard.mjs';
 const root = '[data-glider-fair]';
 const button = (name) => 'button[data-glider-action="' + name + '"]';
 const attr = (p, key) => p.locator(root).getAttribute('data-glider-' + key);
@@ -6,18 +8,6 @@ const ready = (p, id) =>
   p.locator(root + '[data-glider-phase="' + id + '"]').waitFor();
 const click = (p, press, name) => press(p.locator(button(name)));
 const shots = new WeakMap();
-export async function keyboardPress(control) {
-  const p = control.page(),
-    limit = (await p.locator('button,select,[tabindex]').count()) + 3;
-  for (
-    let i = 0;
-    i < limit && !(await control.evaluate((n) => document.activeElement === n));
-    i++
-  )
-    await p.keyboard.press('Tab');
-  assert.ok(await control.evaluate((n) => document.activeElement === n));
-  await p.keyboard.press('Enter');
-}
 async function move(p, part, from, to) {
   const svg = p.locator('[data-glider-bench]');
   const points = await svg.evaluate(

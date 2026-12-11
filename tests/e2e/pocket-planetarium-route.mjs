@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { keyboardPress } from './story-keyboard.mjs';
+export { keyboardPress } from './story-keyboard.mjs';
 
 const root = '[data-pocket-planetarium]';
 const action = (name) => 'button[data-orbit-action="' + name + '"]';
@@ -14,19 +16,6 @@ function near(actual, wanted) {
     Math.abs(((actual - wanted + 540) % 360) - 180) < 3,
     'Expected ' + wanted + ' degrees, got ' + actual,
   );
-}
-
-export async function keyboardPress(control) {
-  const page = control.page(),
-    limit = (await page.locator('button,select,[tabindex]').count()) + 3;
-  for (
-    let i = 0;
-    i < limit && !(await control.evaluate((n) => document.activeElement === n));
-    i++
-  )
-    await page.keyboard.press('Tab');
-  assert.ok(await control.evaluate((n) => document.activeElement === n));
-  await page.keyboard.press('Enter');
 }
 
 export async function rotateMoon(p, press, angle) {
