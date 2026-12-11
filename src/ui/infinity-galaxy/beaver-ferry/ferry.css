@@ -1,0 +1,58 @@
+.beaver-ferry {
+  box-sizing: border-box;
+  width: min(92vw, 40rem);
+  padding: 1rem;
+  background: #12373c;
+  color: #fff4d9;
+  text-align: center;
+  border-radius: 1rem;
+}
+.beaver-ferry h2 {
+  margin: 0.25rem auto 0.5rem;
+}
+.ferry-scene {
+  display: block;
+  width: 100%;
+  height: min(38vh, 20rem);
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+.ferry-deck {
+  margin: 1rem auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  width: 90%;
+  min-height: 3rem;
+  padding: 0 0.4rem;
+  border-bottom: 0.8rem solid #b07d52;
+  transform-origin: center bottom;
+}
+.ferry-deck span {
+  display: flex;
+  max-width: 48%;
+  overflow-wrap: anywhere;
+  display: block;
+  font-size: clamp(0.85rem, 3vw, 1.35rem);
+}
+.ferry-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.beaver-ferry button {
+  min-width: 3rem;
+  min-height: 3rem;
+  border-radius: 0.6rem;
+  padding: 0.3rem 0.6rem;
+  color: #153a3d;
+  background: #fff2c9;
+  font-size: 1.2rem;
+}
+.beaver-ferry button[data-cue='true'] {
+  box-shadow: 0 0 0 4px #ffc14c;
+}
+.beaver-ferry button:focus-visible {
+  outline: 3px dashed white;
+  outline-offset: 5px;
+}
