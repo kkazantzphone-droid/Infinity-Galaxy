@@ -87,7 +87,17 @@ import { ClockworkCarousel } from './clockwork-carousel/ClockworkCarousel';
 import { carouselCopy } from './clockwork-carousel/copy';
 import carouselCopyInvitation from './clockwork-carousel/invitation.webp';
 
+import { RockpoolPrintshop } from './rockpool-printshop/RockpoolPrintshop';
+import { printCopy } from './rockpool-printshop/copy';
+import printCopyInvitation from './rockpool-printshop/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'rockpool-printshop',
+    Board: RockpoolPrintshop,
+    copy: printCopy,
+    image: printCopyInvitation,
+  },
   {
     id: 'clockwork-carousel',
     Board: ClockworkCarousel,
