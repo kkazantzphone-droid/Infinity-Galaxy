@@ -91,7 +91,17 @@ import { RockpoolPrintshop } from './rockpool-printshop/RockpoolPrintshop';
 import { printCopy } from './rockpool-printshop/copy';
 import printCopyInvitation from './rockpool-printshop/invitation.webp';
 
+import { AcornRun } from './acorn-run/AcornRun';
+import { acornCopy } from './acorn-run/copy';
+import acornCopyInvitation from './acorn-run/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'acorn-run',
+    Board: AcornRun,
+    copy: acornCopy,
+    image: acornCopyInvitation,
+  },
   {
     id: 'rockpool-printshop',
     Board: RockpoolPrintshop,
