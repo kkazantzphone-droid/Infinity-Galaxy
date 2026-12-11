@@ -1,0 +1,16 @@
+▶ the two viewing stools are placed offline from the title and saved map
+  ✔ harbour · el-GR · touch (3830.716428ms)
+  ✔ saved map · el-GR · touch (3893.160214ms)
+  ✔ harbour · de-DE · keyboard (1638.491679ms)
+  ✔ saved map · de-DE · keyboard (1706.248117ms)
+  ✔ harbour · en-GB · mouse (2937.065287ms)
+  ✔ saved map · en-GB · mouse (3018.650233ms)
+✔ the two viewing stools are placed offline from the title and saved map (17884.612888ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18121.813727
