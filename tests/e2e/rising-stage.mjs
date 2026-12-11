@@ -69,6 +69,19 @@ async function dragHandle(page, input, press) {
       await send('touchStart', a);
       await send('touchMove', b);
       await send('touchEnd');
+      assert.equal(await svg.getAttribute('data-stroke'), '2');
+      for (let i = 0; i < 4; i++) await press(page.locator('[data-pull]'));
+      await press(page.locator('[data-fit="2"]'));
+      const start = await point(10);
+      const target = await point(21);
+      await send('touchStart', start);
+      await send('touchMove', target);
+      assert.equal(await svg.getAttribute('data-stroke'), '5.5');
+      await send('touchEnd');
+      assert.equal(await svg.getAttribute('data-stroke'), '5.5');
+      for (let i = 0; i < 11; i++) await press(page.locator('[data-pull]'));
+      await press(page.locator('[data-fit="1"]'));
+      return;
     } finally {
       await session.detach();
     }
@@ -160,6 +173,15 @@ test('the two stage puppets take a bow offline from the title and saved map', as
         }
         try {
           await enter();
+          const handle = page.locator('[data-handle]');
+          if (input !== 'keyboard') {
+            await press(handle);
+            assert.equal(
+              await page.locator('.tilda svg').getAttribute('data-stroke'),
+              '0.5',
+            );
+            await press(page.locator('[data-pull]'));
+          }
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
             await page
               .locator('[data-rising-stage]')
@@ -181,6 +203,28 @@ test('the two stage puppets take a bow offline from the title and saved map', as
           await firstPress(page, press);
 
           await finishLift(page, press, route === 'saved map');
+          const bows = page.locator('[data-tilda-bow]');
+          const animals = await bows
+            .locator('[data-tilda-puppet]')
+            .evaluateAll((nodes) =>
+              nodes.map((n) => n.getAttribute('data-tilda-puppet')),
+            );
+          assert.deepEqual(animals, ['songbird', 'whale']);
+          for (const actor of [0, 1]) {
+            await press(bows.nth(actor));
+            assert.equal(
+              await bows
+                .nth(actor)
+                .locator('[data-tilda-bowing]')
+                .getAttribute('data-tilda-bowing'),
+              'false',
+            );
+            assert.equal(
+              await bows.nth(1 - actor).getAttribute('aria-pressed'),
+              'true',
+            );
+            await press(bows.nth(actor));
+          }
           if (screenshots) {
             await page.locator('[data-rising-stage]').screenshot({
               path: join(
