@@ -1,3 +1,6 @@
+import { PicnicBaskets } from './picnic-baskets/PicnicBaskets';
+import { picnicCopy } from './picnic-baskets/copy';
+import picnicArt from './picnic-baskets/picnic.webp';
 import { FossilBeach } from './fossil-beach/FossilBeach';
 import { fossilCopy } from './fossil-beach/copy';
 import shore from './fossil-beach/shore.webp';
@@ -43,6 +46,7 @@ export function NightStories({
     | 'firefly-choir'
     | 'moon-moth'
     | 'fossil-beach'
+    | 'picnic-baskets'
     | 'woodland-camera'
     | 'rainwheel'
     | 'kite-meadow'
@@ -59,7 +63,14 @@ export function NightStories({
   const rain = rainwheelCopy(locale);
   const camera = cameraCopy(locale);
   const fossil = fossilCopy(locale);
+  const picnic = picnicCopy(locale);
   const stories = [
+    {
+      id: 'picnic-baskets',
+      invitation: picnic.title,
+      title: picnic.title,
+      image: picnicArt,
+    },
     {
       id: 'fossil-beach',
       invitation: fossil.title,
@@ -163,6 +174,9 @@ export function NightStories({
         )}
         {active === 'fossil-beach' && (
           <FossilBeach locale={locale} onHome={close} />
+        )}
+        {active === 'picnic-baskets' && (
+          <PicnicBaskets locale={locale} onHome={close} />
         )}
         {active === 'kite-meadow' && (
           <KiteMeadow locale={locale} onHome={close} />
