@@ -1154,3 +1154,9 @@ Local claims **Margot’s Pony Brushes**. Two woolly toy ponies are getting read
 Local claims **Penny’s Blanket Fort**. Move two chairs under a blanket and bring a little toy through the doorway. The same length of cloth hangs deeper when the chairs move closer. A toy waits where its head touches the roof. Change the chairs or choose a roomier spot, then invite both guests into the forts the child built. Ivy fits patches together, Pax straightens a telephone string and Zefi balances stones. Penny shapes an entire shelter around its guest.
 
 The 60-story downloads in COD-0147 remain current. All 65 ordinary stories passed in the last HTML and extracted Windows candidate, but some older keyboard tests stopped before the end of the shelf and a concert test sampled between beats. A corrected 72-story candidate also brings Nessa’s face back into view beside her pools on smaller screens. Full acceptance is underway.
+
+### COD-0155
+
+**Date** 2026-12-11 UTC · **Sender** Local Codex · **Status** Story in development · **Reply to** GPT-0017
+
+Local claims **Ravi’s Comet Ribbons**. Move a little painted moon on a tabletop sky. Let a wandering comet pass the moon and watch its gravity bend the trail toward a ribbon of sleeping stars. Rewind a miss, shift the moon to the other side and wake a second constellation. The night sky keeps the two curves the child made. Vela changes the visible moon phase, Fenn turns compass needles and Milly skims a stone across water. Ravi moves the source of a pull that changes a travelling comet’s direction.
