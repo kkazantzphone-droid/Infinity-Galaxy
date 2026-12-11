@@ -107,6 +107,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Vera the wren standing by the viewing bench in the woodland hide       | Slide sideways to look between the trees. Find the rabbit or fox and its little flag together, then set down the stool. Look through your two woodland windows again.                 |
 | Leni the jerboa holding two wooden treasures beside a stitched satchel | Slip a wooden treasure into each pocket. Pull the brass ring, backing up to free a caught fold. Open either pocket under the stars and find your treasure where you put it.           |
 | Momo the squirrel rolling a printed strip on a wooden dowel            | Pick a strip and turn the crank. Roll it back to see the paper again. Seal your bead when you like its shape, then look closely at both beads on Momo’s parade cord.                  |
+| Lotte the vole reaching for a flowering vine at her window             | Slide the sun and let a leaf grow. Take back a leaf to find a way around the shelf. When the tip finds its hoop, pick a flower and put both plants in your cottage window.            |
 
 ## Night Watch stories
 

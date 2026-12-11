@@ -311,7 +311,17 @@ import { PaperBeads } from './paper-beads/PaperBeads';
 import { beadsCopy } from './paper-beads/copy';
 import beadsCopyInvitation from './paper-beads/invitation.webp';
 
+import { WindowSprouts } from './window-sprouts/WindowSprouts';
+import { sproutsCopy } from './window-sprouts/copy';
+import sproutsCopyInvitation from './window-sprouts/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'window-sprouts',
+    Board: WindowSprouts,
+    copy: sproutsCopy,
+    image: sproutsCopyInvitation,
+  },
   {
     id: 'paper-beads',
     Board: PaperBeads,
