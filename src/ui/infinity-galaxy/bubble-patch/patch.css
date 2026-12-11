@@ -1,0 +1,145 @@
+.mira-patch {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4db;
+}
+.mira-patch header,
+.patch-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.mira-patch header {
+  justify-content: space-between;
+  margin-block-end: 0.5rem;
+}
+.mira-patch h2 {
+  margin: 0;
+  text-align: left;
+  color: #ffe1a0;
+  font:
+    700 clamp(1.25rem, 3.8vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.patch-stage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 620/365;
+  border: 1px solid #aa956d;
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #d6c39d;
+}
+.patch-stage > img,
+.patch-stage > svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.patch-stage > img {
+  object-fit: fill;
+  pointer-events: none;
+}
+.patch-stage > svg {
+  touch-action: none;
+}
+.patch-name {
+  position: absolute;
+  top: 0.35rem;
+  left: 0.4rem;
+  padding: 0.15rem 0.5rem;
+  background: #3c4940e8;
+  color: #fff3ce;
+  border-radius: 0.5rem;
+  font: 600 clamp(0.72rem, 2.4vw, 0.95rem)/1.25 system-ui;
+  pointer-events: none;
+}
+.patch-status {
+  display: grid;
+  margin: 0.4rem auto;
+  line-height: 1.28;
+  max-width: 52ch;
+}
+.patch-status > * {
+  grid-area: 1/1;
+  align-self: center;
+  margin: 0;
+}
+.patch-status > [aria-hidden] {
+  visibility: hidden;
+}
+.patch-row {
+  flex-wrap: wrap;
+  margin: 0.4rem 0;
+}
+.mira-patch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.38rem;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  border: 1.75px solid #aeb8a1;
+  border-radius: 0.72rem;
+  background: #385553;
+  color: #fff4d9;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mira-patch button:hover {
+  background: #4b6f65;
+}
+.mira-patch button[aria-pressed='true'] {
+  background: #5b664b;
+  border-color: #ffe69a;
+}
+.mira-patch .patch-lead {
+  background: #ffe5a9;
+  color: #3b4034;
+  border-color: #fff1cf;
+}
+.mira-patch .patch-lead:hover {
+  background: #fff0d0;
+}
+.mira-patch button svg {
+  width: 25px;
+  height: 25px;
+}
+.mira-patch :focus-visible {
+  outline: 3px solid #ffe6aa;
+  outline-offset: 2px;
+}
+.patch-stage svg:focus-visible {
+  outline-offset: -4px;
+}
+.patch-stage [data-patch-keepsake],
+.patch-stage [data-patch-jet],
+.patch-stage [data-patch-pump],
+.patch-stage [data-patch-pick] {
+  cursor: pointer;
+}
+.patch-stage [data-patch-ring],
+.patch-stage [data-patch-cloth] {
+  cursor: grab;
+}
+@media (max-width: 420px) {
+  .patch-row {
+    gap: 0.25rem;
+  }
+  .mira-patch button {
+    padding: 0.25rem 0.4rem;
+  }
+  .patch-name {
+    max-width: 68%;
+  }
+}
