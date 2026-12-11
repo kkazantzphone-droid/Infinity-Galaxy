@@ -1,0 +1,82 @@
+.nessa {
+  background-position: left center;
+  background-size: cover;
+  color: #fff4d8;
+  border-radius: 1rem;
+  text-align: center;
+  overflow: hidden;
+}
+.nessa header,
+.nessa footer {
+  background: #1b382fe8;
+  padding: 0.35rem;
+}
+.nessa header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.nessa h2 {
+  margin: 0;
+  font:
+    bold clamp(1.05rem, 3vw, 1.8rem) Georgia,
+    serif;
+}
+.nessa button {
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.nessa :focus-visible {
+  outline: 3px solid #ffc660;
+  outline-offset: 1px;
+}
+.nessa-stage {
+  min-height: clamp(195px, 31vh, 320px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 2%;
+}
+.nessa-stage svg {
+  width: min(65%, 320px);
+  touch-action: none;
+  user-select: none;
+}
+.nessa-stage.both {
+  justify-content: space-evenly;
+  gap: 4px;
+}
+.nessa-stage.both svg {
+  width: min(47%, 230px);
+}
+.nessa-ends,
+.nessa-ends div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.nessa-ends {
+  gap: 7px;
+}
+.nessa footer > button {
+  margin: 3px;
+}
+.nessa p {
+  margin: 0.25rem 0;
+}
+.nessa-current {
+  animation: nessa-flow 0.8s linear infinite;
+}
+@keyframes nessa-flow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nessa-current {
+    animation: none;
+  }
+}

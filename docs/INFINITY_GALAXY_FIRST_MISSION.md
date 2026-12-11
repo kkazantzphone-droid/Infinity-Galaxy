@@ -97,6 +97,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Tamsin the crab with a pail and two sandcastles            | Fill the pail with sand, sprinkle water and press across the whole pail. Turn and lift it. Rescue a crumbled tower, add a shell and keep both castles for the crab village.           |
 | Zefi with a pile of painted trail stones                   | Place stones on top of each other and watch where they lean. Bring back any that tip. The fireflies light the two trail markers you balanced.                                         |
 | Bram the sheepdog beside a flock of little lambs           | Move Bram around the flock to guide the lambs through the open gate. Visit the next meadow, then look back at the paths both flocks walked to supper.                                 |
+| Nessa with a hose and two paper boats at the rock pools    | Dunk the hose, keep its red end under the water and lower the blue end to fill a pool. Pinch the hose to pause. Float both boats to their docks.                                      |
 
 ## Night Watch stories
 

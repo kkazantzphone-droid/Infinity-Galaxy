@@ -271,7 +271,17 @@ import { MeadowRoundup } from './meadow-roundup/MeadowRoundup';
 import { roundupCopy } from './meadow-roundup/copy';
 import roundupCopyInvitation from './meadow-roundup/invitation.webp';
 
+import { SiphonPools } from './siphon-pools/SiphonPools';
+import { poolCopy } from './siphon-pools/copy';
+import poolCopyInvitation from './siphon-pools/pools.webp';
+
 export const dayStories = [
+  {
+    id: 'siphon-pools',
+    Board: SiphonPools,
+    copy: poolCopy,
+    image: poolCopyInvitation,
+  },
   {
     id: 'meadow-roundup',
     Board: MeadowRoundup,
