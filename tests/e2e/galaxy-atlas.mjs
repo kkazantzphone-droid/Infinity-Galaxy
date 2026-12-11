@@ -150,10 +150,21 @@ test('the offline harbour, illustrated star scales and flight controls work in a
       const inward = page.locator('[data-atlas-action="in"]');
       const map = page.locator('[data-atlas-map]');
       const marks = map.locator('use[data-atlas-mark]');
-      const pictureHash = async () =>
-        createHash('sha256')
-          .update(await map.screenshot())
-          .digest('hex');
+      const pictureHash = async () => {
+        // Compare the painted chart at the same viewport position on both visits.
+        await map.evaluate((svg) =>
+          svg.scrollIntoView({ block: 'center', behavior: 'instant' }),
+        );
+        let previous;
+        for (let frame = 0; frame < 5; frame++) {
+          const current = createHash('sha256')
+            .update(await map.screenshot())
+            .digest('hex');
+          if (current === previous) return current;
+          previous = current;
+        }
+        assert.fail('The atlas did not settle to a repeatable picture.');
+      };
       const format = new Intl.NumberFormat(locale);
       assert.equal(await value.textContent(), '1');
       const power = page.locator('.atlas-power sup');
