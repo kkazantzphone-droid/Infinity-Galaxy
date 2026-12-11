@@ -149,6 +149,18 @@ test('the marbled print dries offline from the title and saved map', async (t) =
           if (route === 'saved map') await assertThreeBeacons(page);
           await page.locator('.portable-language select').selectOption(locale);
           await enterMarbling(page, press);
+          const targets = await page
+            .locator('[data-drop]')
+            .evaluateAll((buttons) =>
+              buttons.map((button) => {
+                const { width, height } = button.getBoundingClientRect();
+                return { width, height };
+              }),
+            );
+          assert.equal(targets.length, 9);
+          assert.ok(
+            targets.every(({ width, height }) => width >= 44 && height >= 44),
+          );
           assert.equal(
             await page.locator('[data-marbling-pond]').getAttribute('lang'),
             locale,
