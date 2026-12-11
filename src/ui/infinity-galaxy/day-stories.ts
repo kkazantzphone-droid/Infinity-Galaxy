@@ -223,7 +223,17 @@ import { GrainMill } from './grain-mill/GrainMill';
 import { millCopy } from './grain-mill/copy';
 import millCopyInvitation from './grain-mill/invitation.webp';
 
+import { PulleyLoft } from './pulley-loft/PulleyLoft';
+import { loftCopy } from './pulley-loft/copy';
+import loftCopyInvitation from './pulley-loft/loft.webp';
+
 export const dayStories = [
+  {
+    id: 'pulley-loft',
+    Board: PulleyLoft,
+    copy: loftCopy,
+    image: loftCopyInvitation,
+  },
   {
     id: 'grain-mill',
     Board: GrainMill,

@@ -85,6 +85,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Nori holding a balloon beside felt and paper stars         | Rub the balloon on felt and use it to pick up tissue stars. Bring the stars to a parade banner and touch the brass leaf to let them drift onto the cloth.                             |
 | Lio the hare in willow snowshoes with a basket of buns     | Spread the willow shoes to walk on soft snow. Fold them between the trunks. Bring a bun to each friend and follow the footprints you left on your fireside map.                       |
 | Thea turning a hand mill beside two grain bowls            | Turn the millstone and change its gap. Feed the same pieces through again until the robin has cracked grain and the baker has flour. Look closely at your bowls.                      |
+| Fern with a rope and a basket in the toy theatre           | Thread the rope around the wheels and pull the knot to raise each basket. Try two or four strands to lift the loads and light the two balconies.                                      |
 
 ## Night Watch stories
 
