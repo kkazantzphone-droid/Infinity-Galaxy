@@ -1,0 +1,16 @@
+▶ the sundial rings offline from the title and saved map
+  ✔ harbour · el-GR · touch (12609.526583ms)
+  ✔ saved map · el-GR · touch (11248.1591ms)
+  ✔ harbour · de-DE · keyboard (10879.545995ms)
+  ✔ saved map · de-DE · keyboard (10247.312101ms)
+  ✔ harbour · en-GB · mouse (11726.35459ms)
+  ✔ saved map · en-GB · mouse (10748.959102ms)
+✔ the sundial rings offline from the title and saved map (68467.408662ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 68748.082273
