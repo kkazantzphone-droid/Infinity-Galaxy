@@ -81,6 +81,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Kiko the red panda holding a glowing paper window          | Lay copper ribbon between the shiny dots. Turn the lamp and press the folded corner to light the window. Try both finished cards in the shop.                                         |
 | Lulu the water vole beside a bellows and a brass fountain  | Squeeze the bellows, tip the spout and open the tap to water the flowers. See each blossom open under the curve of water you aimed.                                                   |
 | Zoya the flying squirrel holding a patchwork parachute     | Slide a parcel above the meadow, let go and pull the golden ring. Open the canopy earlier to slow down or move your starting spot to land on the picnic blanket.                      |
+| Aya the fuzzy bumblebee between two bell flowers           | Brush against the dusty tips and carry the pollen to the centre of the other flower. Open the two seedpods to see the seeds your visits helped grow.                                  |
 
 ## Night Watch stories
 

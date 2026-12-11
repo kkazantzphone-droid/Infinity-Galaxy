@@ -207,7 +207,17 @@ import { ParcelParachutes } from './parcel-parachutes/ParcelParachutes';
 import { parachuteCopy } from './parcel-parachutes/copy';
 import parachuteCopyInvitation from './parcel-parachutes/invitation.webp';
 
+import { PollenGarden } from './pollen-garden/PollenGarden';
+import { pollenCopy } from './pollen-garden/copy';
+import pollenCopyInvitation from './pollen-garden/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'pollen-garden',
+    Board: PollenGarden,
+    copy: pollenCopy,
+    image: pollenCopyInvitation,
+  },
   {
     id: 'parcel-parachutes',
     Board: ParcelParachutes,
