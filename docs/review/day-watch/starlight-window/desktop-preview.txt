@@ -1,0 +1,6 @@
+de-DE key title passed
+de-DE key map passed
+en-GB mouse title passed
+en-GB mouse map passed
+el-GR touch title passed
+el-GR touch map passed

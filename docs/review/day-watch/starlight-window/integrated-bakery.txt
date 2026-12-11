@@ -1,0 +1,14 @@
+▶ Moon Biscuit Bakery is playable from the harbour and the saved map
+  ✔ el-GR / touch (10409.387151ms)
+  ✔ de-DE / touch (10344.395484ms)
+  ✔ de-DE / keyboard (5681.694471ms)
+  ✔ en-GB / mouse (9102.51283ms)
+✔ Moon Biscuit Bakery is playable from the harbour and the saved map (42435.371039ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42911.476498

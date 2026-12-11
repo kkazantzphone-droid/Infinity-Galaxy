@@ -1,0 +1,16 @@
+▶ the painted window shines offline from the title and saved map
+  ✔ harbour · el-GR · touch (2477.142917ms)
+  ✔ saved map · el-GR · touch (2625.958474ms)
+  ✔ harbour · de-DE · keyboard (1665.638563ms)
+  ✔ saved map · de-DE · keyboard (1941.001201ms)
+  ✔ harbour · en-GB · mouse (2045.70684ms)
+  ✔ saved map · en-GB · mouse (2144.804564ms)
+✔ the painted window shines offline from the title and saved map (13641.552665ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13867.627251
