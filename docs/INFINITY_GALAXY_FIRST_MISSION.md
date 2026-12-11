@@ -90,6 +90,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Mina the ant with a leaf and two picnic crumbs             | Rub the scented leaf along the forks. Watch the ants find the crumbs and wipe a distracting branch with the dew sponge. Follow the two trails back to the picnic.                     |
 | Pia conducting a frog and a reed bird beside a puddle      | Lift the baton and sweep down to give a beat. Cue a player and try a big or small sweep. Replay your two performances with the guests, accents and rests you chose.                   |
 | Rosa the beetle drawing with a pencil in a wooden wheel    | Choose a pencil hole and roll the wheel inside the ring. Give the bee a three-petal picture and the butterfly a five-petal one. Each framed drawing keeps your lines and colours.     |
+| Pipkin with long colourful toy balloons                    | Pinch the balloon into bubbles, bring the free ends to the join and turn to lock the ears or wings. Take both balloon puppets to the theatre and make them bow.                       |
 
 ## Night Watch stories
 

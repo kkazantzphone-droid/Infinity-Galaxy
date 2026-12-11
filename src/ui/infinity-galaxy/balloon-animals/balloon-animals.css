@@ -1,0 +1,167 @@
+.balloon-animals {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d9;
+  font-family: inherit;
+}
+.balloon-animals header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.balloon-animals header h2 {
+  margin: 0;
+  line-height: 1.04;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+.balloon-animals [data-balloon-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #74a89c;
+  touch-action: pan-y;
+  user-select: none;
+}
+.balloon-animals [data-balloon-grip],
+.balloon-animals [data-balloon-grip] *,
+.balloon-animals [data-balloon-pinch],
+.balloon-animals [data-balloon-turn-grip],
+.balloon-animals [data-balloon-crank],
+.balloon-animals [data-balloon-crank] * {
+  cursor: grab;
+  touch-action: none;
+}
+.balloon-animals [data-balloon-display] {
+  cursor: pointer;
+}
+.balloon-animals .balloon-touch-spot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: auto;
+  touch-action: none;
+}
+.balloon-animals .balloon-round-spot {
+  border-radius: 50%;
+}
+.balloon-animals .balloon-ring-spot {
+  clip-path: path(
+    evenodd,
+    'M48 0a48 48 0 1 1 0 96a48 48 0 1 1 0-96z M48 26a22 22 0 1 1 0 44a22 22 0 1 1 0-44z'
+  );
+}
+.balloon-animals .balloon-note {
+  margin: 0.35rem 0;
+  min-height: 2.4em;
+  font-size: clamp(0.9rem, 2.5vw, 1.08rem);
+  line-height: 1.18;
+}
+.balloon-animals .balloon-row {
+  display: grid;
+  gap: 6px;
+  margin: 5px 0;
+}
+.balloon-animals .balloon-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.balloon-animals .balloon-trio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.balloon-animals .balloon-bottom {
+  display: flex;
+  justify-content: center;
+}
+.balloon-animals .balloon-row button,
+.balloon-animals header button,
+.balloon-animals .balloon-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 5px;
+  border: 1px solid #d5b879;
+  border-radius: 9px;
+  color: #43301e;
+  background: #f0d7a4;
+  padding: 4px 8px;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.balloon-animals .balloon-row button[aria-pressed='true'],
+.balloon-animals .balloon-row button.primary,
+.balloon-animals .balloon-next {
+  background: #ffdf89;
+  box-shadow: inset 0 0 0 2px #ad7546;
+}
+.balloon-animals .balloon-next {
+  margin: 5px auto;
+  min-width: 65%;
+}
+.balloon-animals button:disabled {
+  opacity: 0.62;
+  cursor: default;
+}
+.balloon-animals :focus-visible {
+  outline: 3px solid #fff3a7;
+  outline-offset: 2px;
+}
+.balloon-animals .toy-badge {
+  width: 37px;
+  height: 36px;
+  flex-shrink: 0;
+}
+.balloon-animals [data-balloon-field] .toy-badge {
+  width: 100%;
+  height: 100%;
+}
+.balloon-animals .toy-swatch {
+  display: inline-block;
+  width: 25px;
+  height: 14px;
+  border: 1px solid #9a6957;
+  border-radius: 48%;
+  background: linear-gradient(#ffcdc1, #ed8288 62%, #bd5665);
+}
+.balloon-animals .toy-swatch.blue {
+  background: linear-gradient(#d1f6f1, #66c3cb 62%, #3f8798);
+}
+.balloon-animals .toy-swatch.gold {
+  background: linear-gradient(#fff1bb, #edbd62 62%, #bd8744);
+}
+@media (max-width: 540px) {
+  .balloon-animals .balloon-note {
+    min-height: 3.54em;
+  }
+  .balloon-animals .balloon-row button,
+  .balloon-animals .balloon-next {
+    font-size: 0.84rem;
+    line-height: 1.08;
+    padding: 3px 4px;
+    gap: 3px;
+  }
+  .balloon-animals .toy-badge {
+    width: 27px;
+    height: 28px;
+  }
+  .balloon-animals [data-balloon-grip] foreignObject {
+    x: -45px;
+    y: -45px;
+    width: 90px;
+    height: 90px;
+  }
+  .balloon-animals [data-balloon-crank] foreignObject {
+    x: -30px;
+    y: -30px;
+    width: 60px;
+    height: 60px;
+  }
+}

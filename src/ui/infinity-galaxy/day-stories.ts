@@ -243,7 +243,17 @@ import { DaisyWheels } from './daisy-wheels/DaisyWheels';
 import { daisyCopy } from './daisy-wheels/copy';
 import daisyCopyInvitation from './daisy-wheels/invitation.webp';
 
+import { BalloonAnimals } from './balloon-animals/BalloonAnimals';
+import { balloonCopy } from './balloon-animals/copy';
+import balloonCopyInvitation from './balloon-animals/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'balloon-animals',
+    Board: BalloonAnimals,
+    copy: balloonCopy,
+    image: balloonCopyInvitation,
+  },
   {
     id: 'daisy-wheels',
     Board: DaisyWheels,
