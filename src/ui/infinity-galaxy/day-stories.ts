@@ -99,7 +99,17 @@ import { SandPendulum } from './sand-pendulum/SandPendulum';
 import { pendulumCopy } from './sand-pendulum/copy';
 import pendulumCopyInvitation from './sand-pendulum/invitation.webp';
 
+import { RainGarden } from './rain-garden/RainGarden';
+import { rainCopy } from './rain-garden/copy';
+import rainCopyInvitation from './rain-garden/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'rain-garden',
+    Board: RainGarden,
+    copy: rainCopy,
+    image: rainCopyInvitation,
+  },
   {
     id: 'sand-pendulum',
     Board: SandPendulum,
