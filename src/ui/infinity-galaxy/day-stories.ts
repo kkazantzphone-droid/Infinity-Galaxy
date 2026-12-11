@@ -15,7 +15,17 @@ import { Snowplough } from './snowplough/Snowplough';
 import { snowCopy } from './snowplough/copy';
 import snowCopyInvitation from './snowplough/invitation.webp';
 
+import { PicnicRailway } from './picnic-railway/PicnicRailway';
+import { railwayCopy } from './picnic-railway/copy';
+import railwayCopyInvitation from './picnic-railway/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'picnic-railway',
+    Board: PicnicRailway,
+    copy: railwayCopy,
+    image: railwayCopyInvitation,
+  },
   {
     id: 'snowplough',
     Board: Snowplough,
