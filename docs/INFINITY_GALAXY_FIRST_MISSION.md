@@ -87,6 +87,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Thea turning a hand mill beside two grain bowls            | Turn the millstone and change its gap. Feed the same pieces through again until the robin has cracked grain and the baker has flour. Look closely at your bowls.                      |
 | Fern with a rope and a basket in the toy theatre           | Thread the rope around the wheels and pull the knot to raise each basket. Try two or four strands to lift the loads and light the two balconies.                                      |
 | Faye the otter floating a silver boat                      | Pull up the foil corners, invite two wooden animals and float the boat. If water comes over one edge, lift it out and reshape it. Send both boats to their docks.                     |
+| Mina the ant with a leaf and two picnic crumbs             | Rub the scented leaf along the forks. Watch the ants find the crumbs and wipe a distracting branch with the dew sponge. Follow the two trails back to the picnic.                     |
 
 ## Night Watch stories
 

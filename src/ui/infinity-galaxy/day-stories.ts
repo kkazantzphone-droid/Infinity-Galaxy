@@ -231,7 +231,17 @@ import { FoilBoatPond } from './foil-boat-pond/FoilBoatPond';
 import { foilBoatCopy } from './foil-boat-pond/copy';
 import foilBoatCopyInvitation from './foil-boat-pond/invitation.webp';
 
+import { CrumbTrail } from './crumb-trail/CrumbTrail';
+import { crumbCopy } from './crumb-trail/copy';
+import crumbCopyInvitation from './crumb-trail/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'crumb-trail',
+    Board: CrumbTrail,
+    copy: crumbCopy,
+    image: crumbCopyInvitation,
+  },
   {
     id: 'foil-boat-pond',
     Board: FoilBoatPond,
