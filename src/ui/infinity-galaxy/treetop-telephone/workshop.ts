@@ -62,8 +62,9 @@ export function workshop(s: Workshop, a: Input): Workshop {
   if (a.type === 'step') {
     const who = s.phase === 'village' ? s.playing : s.who;
     if (!who || (s.phase !== 'sending' && s.phase !== 'village')) return s;
-    const line = s.phase === 'village' ? s.saved[who]! : s.line,
-      cord = route(line, who),
+    const line = s.phase === 'village' ? s.saved[who] : s.line;
+    if (!line) return s;
+    const cord = route(line, who),
       finish = tail(line, cord),
       progress = Math.min(finish, s.progress + a.by);
     if (progress < finish) return { ...s, progress };

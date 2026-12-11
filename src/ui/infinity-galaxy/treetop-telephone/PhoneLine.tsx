@@ -1,5 +1,6 @@
 import {
   along,
+  reelCentre,
   sender,
   twig,
   type Neighbour,
@@ -48,18 +49,18 @@ function Twigs({ who }: { who: Neighbour }) {
   return (
     <g aria-hidden="true" strokeLinecap="round" strokeLinejoin="round">
       <path
-        d={chain([a!, b!, c!])}
+        d={chain([a, b, c])}
         stroke="#543a28"
         strokeWidth="16"
         fill="none"
       />
       <path
-        d={chain([{ x: a!.x - 2, y: a!.y }, { x: b!.x - 2, y: b!.y }, c!])}
+        d={chain([{ x: a.x - 2, y: a.y }, { x: b.x - 2, y: b.y }, c])}
         stroke="#998052"
         strokeWidth="7"
         fill="none"
       />
-      <g transform={`translate(${c!.x},${c!.y + s * 1}) scale(1,${s})`}>
+      <g transform={`translate(${c.x},${c.y + s}) scale(1,${s})`}>
         <path
           d="M1 1Q-17 -13 -18 -3Q-14 8 0 6M2 4Q13 -16 21 -10Q23 3 2 7"
           fill="#7fa548"
@@ -111,7 +112,6 @@ export function Ripples({
     </g>
   );
 }
-export const reelCentre = { x: 142, y: 285 };
 export function PhoneLine({
   who,
   line,
