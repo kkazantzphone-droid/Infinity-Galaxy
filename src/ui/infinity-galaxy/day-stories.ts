@@ -315,7 +315,17 @@ import { WindowSprouts } from './window-sprouts/WindowSprouts';
 import { sproutsCopy } from './window-sprouts/copy';
 import sproutsCopyInvitation from './window-sprouts/invitation.webp';
 
+import { LeapfrogPicnic } from './leapfrog-picnic/LeapfrogPicnic';
+import { leapCopy } from './leapfrog-picnic/copy';
+import leapCopyInvitation from './leapfrog-picnic/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'leapfrog-picnic',
+    Board: LeapfrogPicnic,
+    copy: leapCopy,
+    image: leapCopyInvitation,
+  },
   {
     id: 'window-sprouts',
     Board: WindowSprouts,
