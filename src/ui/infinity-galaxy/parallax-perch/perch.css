@@ -1,0 +1,73 @@
+.vera {
+  background: #193e37;
+  color: #fff4d7;
+  padding: 0.7rem;
+  border-radius: 1rem;
+  text-align: center;
+  max-width: 42rem;
+  margin: auto;
+}
+.vera header {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-align: left;
+}
+.vera header img {
+  width: 24%;
+  height: 4.7rem;
+  object-fit: cover;
+  object-position: 8% 60%;
+  border-radius: 0.7rem;
+}
+.vera h2 {
+  flex: 1;
+  font-size: clamp(1rem, 3vw, 1.65rem);
+  margin: 0;
+}
+.vera button {
+  min-width: 42px;
+  min-height: 44px;
+  background: #375749;
+  color: white;
+  border: 2px solid #e6c997;
+  border-radius: 0.65rem;
+  font-size: 1.05rem;
+}
+.vera svg {
+  display: block;
+  width: 100%;
+  border: 4px solid #a4774d;
+  border-radius: 0.65rem;
+  box-sizing: border-box;
+}
+.vera-target {
+  font-size: 1.35rem;
+  margin: 0.25rem;
+}
+.vera-controls {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+.vera input {
+  min-width: 0;
+  flex: 1;
+  height: 44px;
+  accent-color: #e4b75e;
+  touch-action: pan-y;
+}
+.vera-views {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3rem;
+  margin-top: 0.65rem;
+}
+.vera p {
+  margin: 0.4rem 0;
+}
+.vera :focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}

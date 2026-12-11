@@ -299,7 +299,17 @@ import { CometRibbons } from './comet-ribbons/CometRibbons';
 import { cometCopy } from './comet-ribbons/copy';
 import cometCopyInvitation from './comet-ribbons/invitation.webp';
 
+import { BirdwatchingPerch } from './parallax-perch/BirdwatchingPerch';
+import { perchCopy } from './parallax-perch/copy';
+import perchCopyInvitation from './parallax-perch/perch.webp';
+
 export const dayStories = [
+  {
+    id: 'parallax-perch',
+    Board: BirdwatchingPerch,
+    copy: perchCopy,
+    image: perchCopyInvitation,
+  },
   {
     id: 'comet-ribbons',
     Board: CometRibbons,
