@@ -82,3 +82,8 @@
 .fern .fern-rigging button {
   padding: 3px;
 }
+@media (max-width: 600px) {
+  .fern:not([data-stage='2']) {
+    background-position: 27% center;
+  }
+}
