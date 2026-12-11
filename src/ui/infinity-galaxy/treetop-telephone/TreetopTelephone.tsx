@@ -10,8 +10,15 @@ import type { PrototypeLocale } from '../../../presentation/localisation/locales
 import { StoryButton } from '../StoryButton';
 import { useStoryMotion } from '../useStoryMotion';
 import { phoneCopy } from './copy';
-import { clamp, distance, neighbours, route, type Point } from './cord';
-import { MemoryLine, PhoneLine, reelCentre } from './PhoneLine';
+import {
+  clamp,
+  distance,
+  neighbours,
+  reelCentre,
+  route,
+  type Point,
+} from './cord';
+import { MemoryLine, PhoneLine } from './PhoneLine';
 import { initial, workshop } from './workshop';
 import canopy from './canopy.webp';
 import burrow from './burrow.webp';
@@ -287,9 +294,10 @@ export function TreetopTelephone({
               ArrowLeft: [-16, 0],
               ArrowRight: [16, 0],
             };
-            if (moves[e.key]) {
+            const direction = moves[e.key];
+            if (direction) {
               e.preventDefault();
-              move(...moves[e.key]!);
+              move(...direction);
             } else if (e.key === 'Enter' || e.key === ' ') {
               e.preventDefault();
               act({ type: 'send' });
@@ -298,7 +306,8 @@ export function TreetopTelephone({
         >
           {end ? (
             neighbours.map((who) => {
-              const line = s.saved[who]!;
+              const line = s.saved[who];
+              if (!line) return null;
               return (
                 <MemoryLine
                   key={who}

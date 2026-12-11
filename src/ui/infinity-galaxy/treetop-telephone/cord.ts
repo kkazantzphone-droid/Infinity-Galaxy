@@ -3,6 +3,7 @@ export type Point = { x: number; y: number };
 export type Line = { end: Point; length: number; beats: number };
 export type Outcome = 'slack' | 'twig' | 'heard';
 export const sender = { x: 102, y: 177 };
+export const reelCentre = { x: 142, y: 285 };
 export const neighbours = ['robin', 'mouse'] as const;
 export const clamp = (n: number, min: number, max: number) =>
   Math.max(min, Math.min(max, n));
@@ -17,7 +18,7 @@ export const limits = (point: Point): Point => ({
 });
 export const distance = (a: Point, b: Point) =>
   Math.hypot(a.x - b.x, a.y - b.y);
-export const twig = (who: Neighbour): readonly Point[] =>
+export const twig = (who: Neighbour): readonly [Point, Point, Point] =>
   who === 'robin'
     ? [
         { x: 245, y: 354 },
@@ -70,15 +71,15 @@ export function route(line: Line, who: Neighbour) {
   const points = Array.from({ length: 81 }, (_, i) =>
     hanging(line.end, sag, i / 80),
   );
-  const lengths = points.map((point, i) => {
+  const samples = points.map((point, i) => {
     const prev = points[i - 1];
     if (prev) travelled += distance(prev, point);
     if (
-      nearSegment(point, branch[0]!, branch[1]!) <= 8 ||
-      nearSegment(point, branch[1]!, branch[2]!) <= 8
+      nearSegment(point, branch[0], branch[1]) <= 8 ||
+      nearSegment(point, branch[1], branch[2]) <= 8
     )
       first = Math.min(first, travelled);
-    return travelled;
+    return { point, at: travelled };
   });
   const damping = clamp(1 - spare / 40, 0, 1);
   const reach = spare > 6 ? clamp(0.24 + damping * 0.46, 0.24, 0.7) : 1;
@@ -86,19 +87,25 @@ export function route(line: Line, who: Neighbour) {
   const stop = Math.min(1, reach, contact);
   const outcome: Outcome =
     contact <= reach ? 'twig' : reach < 1 ? 'slack' : 'heard';
-  return { points, lengths, travelled, sag, spare, damping, stop, outcome };
+  return { points, samples, travelled, sag, spare, damping, stop, outcome };
 }
 export type Route = ReturnType<typeof route>;
 export function along(cord: Route, fraction: number): Point {
   const target = clamp(fraction, 0, 1) * cord.travelled;
-  const index = cord.lengths.findIndex((n) => n >= target);
-  if (index <= 0) return cord.points[index === 0 ? 0 : 80]!;
-  const a = cord.points[index - 1]!,
-    b = cord.points[index]!;
-  const t =
-    (target - cord.lengths[index - 1]!) /
-    (cord.lengths[index]! - cord.lengths[index - 1]!);
-  return { x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t };
+  let previous = sender,
+    left = 0;
+  for (const { point, at } of cord.samples) {
+    if (at >= target && at > left) {
+      const t = (target - left) / (at - left);
+      return {
+        x: previous.x + (point.x - previous.x) * t,
+        y: previous.y + (point.y - previous.y) * t,
+      };
+    }
+    previous = point;
+    left = at;
+  }
+  return previous;
 }
 export const tail = (line: Line, cord: Route) =>
   cord.stop + (line.beats - 1) * 0.17;
