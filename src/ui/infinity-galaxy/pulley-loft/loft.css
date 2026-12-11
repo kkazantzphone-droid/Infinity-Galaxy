@@ -1,0 +1,84 @@
+.fern {
+  background-position: 10% center;
+  background-size: cover;
+  color: #fff4d8;
+  border-radius: 1rem;
+  text-align: center;
+  overflow: hidden;
+}
+.fern header,
+.fern footer {
+  background: #1b332feb;
+  padding: 0.4rem;
+}
+.fern header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.fern h2 {
+  margin: 0;
+  font:
+    bold clamp(1.05rem, 3vw, 1.8rem) Georgia,
+    serif;
+}
+.fern button {
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.fern button:focus-visible {
+  outline: 3px solid #ffc660;
+  outline-offset: 1px;
+}
+.fern-stage {
+  min-height: clamp(210px, 34vh, 335px);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 2%;
+}
+.fern-stage svg {
+  width: min(72%, 280px);
+  background: #17322fb5;
+  border-radius: 12px;
+  touch-action: none;
+}
+.fern-stage.both {
+  justify-content: space-evenly;
+  gap: 4px;
+}
+.fern-stage.both svg {
+  width: min(47%, 230px);
+}
+.fern-rigging {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+.fern-rigging [aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #ffc660;
+}
+.fern footer > button {
+  margin: 3px;
+}
+.fern p {
+  margin: 0.25rem 0;
+}
+.fern svg text {
+  fill: #fff0af;
+}
+
+.fern .fern-rigging svg {
+  display: block;
+  width: 40px;
+  height: 32px;
+}
+.fern[data-hint='heavy'] [data-strands='2'],
+.fern[data-hint='floor'] [data-lower] {
+  outline: 3px solid #ffc660;
+}
+.fern .fern-rigging button {
+  padding: 3px;
+}
