@@ -1,0 +1,2916 @@
+{
+  "sourceRevision": "dc949fcfb9a5cb91bdb77a335548b199ad5ad695",
+  "executableSHA256": "02d315c0757a9293d73c9827a0d762352597ebaef454b68f97fab753a06c6ba9",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "el-GR",
+      "opening": [
+        {
+          "id": 0,
+          "volume": 8,
+          "centre": [
+            298,
+            144
+          ],
+          "r": 31.999999999999996,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 1,
+          "volume": 1,
+          "centre": [
+            170,
+            220
+          ],
+          "r": 15.999999999999998,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 2,
+          "volume": 1,
+          "centre": [
+            428,
+            210
+          ],
+          "r": 15.999999999999998,
+          "seat": null,
+          "light": null,
+          "prints": []
+        }
+      ],
+      "bounceRecovered": [
+        {
+          "id": 0,
+          "volume": 8,
+          "centre": [
+            298,
+            144
+          ],
+          "r": 31.999999999999996,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 1,
+          "volume": 1,
+          "centre": [
+            170,
+            220
+          ],
+          "r": 15.999999999999998,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 2,
+          "volume": 1,
+          "centre": [
+            428,
+            210
+          ],
+          "r": 15.999999999999998,
+          "seat": null,
+          "light": null,
+          "prints": []
+        }
+      ],
+      "split": [
+        {
+          "id": 0,
+          "volume": 4,
+          "centre": [
+            268.1,
+            144
+          ],
+          "r": 25.398416519165036,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 1,
+          "volume": 1,
+          "centre": [
+            170,
+            220
+          ],
+          "r": 15.999999999999998,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 2,
+          "volume": 1,
+          "centre": [
+            428,
+            210
+          ],
+          "r": 15.999999999999998,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 3,
+          "volume": 4,
+          "centre": [
+            327.9,
+            144
+          ],
+          "r": 25.398416519165036,
+          "seat": null,
+          "light": null,
+          "prints": []
+        }
+      ],
+      "weightedContact": {
+        "expected": [
+          327.9,
+          152.199683303833
+        ],
+        "observed": [
+          327.9,
+          152.2
+        ]
+      },
+      "order": [
+        "large",
+        "small"
+      ],
+      "pair": [
+        {
+          "id": 0,
+          "volume": 4,
+          "centre": [
+            150,
+            301.71
+          ],
+          "r": 25.398416519165036,
+          "seat": "small",
+          "light": "leaf",
+          "prints": [
+            [
+              "path",
+              "M-2 14Q-2 3 5 -6",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ],
+            [
+              "path",
+              "M0 5Q-16 5 -15 -10Q0 -11 2 1Q3 -13 16 -14Q17 1 4 5Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(173, 212, 120)"
+            ],
+            [
+              "path",
+              "m-11 -7 10 10M13 -10 3 3",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "volume": 6,
+          "centre": [
+            465,
+            299.07
+          ],
+          "r": 29.07392883300781,
+          "seat": "large",
+          "light": "drop",
+          "prints": [
+            [
+              "path",
+              "M1 -16Q4 -8 10 -2Q16 6 8 12Q1 19 -8 12Q-15 6 -10 -2Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(116, 201, 230)"
+            ],
+            [
+              "path",
+              "M-6 7Q-9 2 -3 -5",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ]
+          ]
+        }
+      ],
+      "lift": [
+        {
+          "phase": "ready",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 465,
+              "y": 299.07,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 27
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 465,
+              "y": 299.07,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 59
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 463.52,
+              "y": 294.53,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 89
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 461.79,
+              "y": 289.23,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 120
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 460.04,
+              "y": 283.84,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 151
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 458.34,
+              "y": 278.55,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 183
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 456.64,
+              "y": 273.21,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 214
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 454.96,
+              "y": 267.85,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 245
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 453.32,
+              "y": 262.52,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 277
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 451.71,
+              "y": 257.2,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 308
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 450.12,
+              "y": 251.84,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 339
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 448.58,
+              "y": 246.48,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 370
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 447.1,
+              "y": 241.19,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 401
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 445.67,
+              "y": 235.89,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 433
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 444.26,
+              "y": 230.5,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 464
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 442.92,
+              "y": 225.17,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 495
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 441.65,
+              "y": 219.88,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 527
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 440.41,
+              "y": 214.49,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 558
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 439.25,
+              "y": 209.16,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 589
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 438.16,
+              "y": 203.84,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 620
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 437.12,
+              "y": 198.51,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 652
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 436.16,
+              "y": 193.19,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 683
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 435.26,
+              "y": 187.86,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 714
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 434.5,
+              "y": 183,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 745
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 433.75,
+              "y": 177.81,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 776
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 433.05,
+              "y": 172.5,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 808
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 432.41,
+              "y": 167.19,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 839
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 431.84,
+              "y": 161.86,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 870
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 431.33,
+              "y": 156.52,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 902
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430.88,
+              "y": 151.11,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 933
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430.5,
+              "y": 145.79,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 964
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430.18,
+              "y": 140.49,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 996
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.92,
+              "y": 135.12,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1027
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.71,
+              "y": 129.79,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1058
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.55,
+              "y": 124.5,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1089
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.43,
+              "y": 119.19,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1121
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.36,
+              "y": 113.8,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1152
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.33,
+              "y": 108.49,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1183
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.34,
+              "y": 103.18,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1214
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.38,
+              "y": 97.8,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1245
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.45,
+              "y": 92.5,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1277
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.54,
+              "y": 87.12,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1308
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.64,
+              "y": 81.83,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1339
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.76,
+              "y": 76.52,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1370
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 429.89,
+              "y": 71.13,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1402
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 150,
+              "y": 301.71,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1433
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 152.48,
+              "y": 296.94,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1464
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 155.06,
+              "y": 291.98,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1495
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 157.63,
+              "y": 287.01,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1527
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 160.21,
+              "y": 281.98,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1558
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 162.76,
+              "y": 276.98,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1589
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 165.25,
+              "y": 272.05,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1620
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 167.74,
+              "y": 267.07,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1652
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 170.23,
+              "y": 262.01,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1683
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 172.63,
+              "y": 257.05,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1714
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 174.99,
+              "y": 252.06,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1745
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 177.31,
+              "y": 247.08,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1776
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 179.57,
+              "y": 242.12,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1808
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 181.8,
+              "y": 237.11,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1839
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 183.94,
+              "y": 232.14,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1870
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 186.06,
+              "y": 227.1,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1901
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 188.06,
+              "y": 222.18,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1933
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 190.05,
+              "y": 217.12,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1964
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 191.94,
+              "y": 212.15,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 1996
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 193.77,
+              "y": 207.14,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2027
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 195.53,
+              "y": 202.15,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2058
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 197.2,
+              "y": 197.18,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2089
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 198.5,
+              "y": 193.16,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2120
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 199.98,
+              "y": 188.4,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2151
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 201.45,
+              "y": 183.45,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2183
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 202.87,
+              "y": 178.42,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2214
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 204.2,
+              "y": 173.46,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2245
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 205.46,
+              "y": 168.48,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2277
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 206.67,
+              "y": 163.43,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2308
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 207.8,
+              "y": 158.47,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2339
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 208.87,
+              "y": 153.44,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2370
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 209.87,
+              "y": 148.47,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2402
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 210.82,
+              "y": 143.51,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2433
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 211.72,
+              "y": 138.48,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2464
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 212.56,
+              "y": 133.5,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2495
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 213.35,
+              "y": 128.53,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2526
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 214.1,
+              "y": 123.59,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2558
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 214.81,
+              "y": 118.57,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2589
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 215.5,
+              "y": 113.54,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2621
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 216.14,
+              "y": 108.55,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2652
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 216.76,
+              "y": 103.58,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2683
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 217.37,
+              "y": 98.6,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2714
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 217.95,
+              "y": 93.67,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2745
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 218.53,
+              "y": 88.66,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2777
+        },
+        {
+          "phase": "canopy",
+          "spheres": [
+            {
+              "id": 0,
+              "seat": "small",
+              "x": 219,
+              "y": 84.6,
+              "r": 25.39841651916504,
+              "light": "leaf"
+            },
+            {
+              "id": 1,
+              "seat": "large",
+              "x": 430,
+              "y": 66.93,
+              "r": 29.073928833007812,
+              "light": "drop"
+            }
+          ],
+          "ms": 2808
+        }
+      ],
+      "canopy": [
+        {
+          "id": 0,
+          "volume": 4,
+          "centre": [
+            219,
+            84.6
+          ],
+          "r": 25.398416519165036,
+          "seat": "small",
+          "light": "leaf",
+          "prints": [
+            [
+              "path",
+              "M-2 14Q-2 3 5 -6",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ],
+            [
+              "path",
+              "M0 5Q-16 5 -15 -10Q0 -11 2 1Q3 -13 16 -14Q17 1 4 5Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(173, 212, 120)"
+            ],
+            [
+              "path",
+              "m-11 -7 10 10M13 -10 3 3",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "volume": 6,
+          "centre": [
+            430,
+            66.93
+          ],
+          "r": 29.07392883300781,
+          "seat": "large",
+          "light": "drop",
+          "prints": [
+            [
+              "path",
+              "M1 -16Q4 -8 10 -2Q16 6 8 12Q1 19 -8 12Q-15 6 -10 -2Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(116, 201, 230)"
+            ],
+            [
+              "path",
+              "M-6 7Q-9 2 -3 -5",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ]
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "opening": [
+        {
+          "id": 0,
+          "volume": 8,
+          "centre": [
+            298,
+            144
+          ],
+          "r": 32,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 1,
+          "volume": 1,
+          "centre": [
+            170,
+            220
+          ],
+          "r": 16,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 2,
+          "volume": 1,
+          "centre": [
+            428,
+            210
+          ],
+          "r": 16,
+          "seat": null,
+          "light": null,
+          "prints": []
+        }
+      ],
+      "bounceRecovered": [
+        {
+          "id": 0,
+          "volume": 8,
+          "centre": [
+            298,
+            144
+          ],
+          "r": 32,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 1,
+          "volume": 1,
+          "centre": [
+            170,
+            220
+          ],
+          "r": 16,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 2,
+          "volume": 1,
+          "centre": [
+            428,
+            210
+          ],
+          "r": 16,
+          "seat": null,
+          "light": null,
+          "prints": []
+        }
+      ],
+      "split": [
+        {
+          "id": 0,
+          "volume": 4,
+          "centre": [
+            268.1,
+            144
+          ],
+          "r": 25.39841651916504,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 1,
+          "volume": 1,
+          "centre": [
+            170,
+            220
+          ],
+          "r": 16,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 2,
+          "volume": 1,
+          "centre": [
+            428,
+            210
+          ],
+          "r": 16,
+          "seat": null,
+          "light": null,
+          "prints": []
+        },
+        {
+          "id": 3,
+          "volume": 4,
+          "centre": [
+            327.9,
+            144
+          ],
+          "r": 25.39841651916504,
+          "seat": null,
+          "light": null,
+          "prints": []
+        }
+      ],
+      "order": [
+        "small",
+        "large"
+      ],
+      "pair": [
+        {
+          "id": 1,
+          "volume": 3,
+          "centre": [
+            150,
+            303.39
+          ],
+          "r": 23.075992584228516,
+          "seat": "small",
+          "light": "sun",
+          "prints": [
+            [
+              "path",
+              "m0 -16 3 6 6 -4 0 7 7 0 -4 6 5 4 -8 2 2 7 -7 -3 -4 7 -3 -7 -7 2 1 -7 -7 -2 5 -5 -4 -6 7 0 1 -7 5 4Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(237, 184, 90)"
+            ],
+            [
+              "circle",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "7.5",
+              null,
+              null,
+              null,
+              "rgb(255, 233, 134)"
+            ],
+            [
+              "circle",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "-2",
+              "-2",
+              "2",
+              null,
+              null,
+              null,
+              "rgb(255, 246, 196)"
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "volume": 7,
+          "centre": [
+            465,
+            297.96
+          ],
+          "r": 30.60689926147461,
+          "seat": "large",
+          "light": "leaf",
+          "prints": [
+            [
+              "path",
+              "M-2 14Q-2 3 5 -6",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ],
+            [
+              "path",
+              "M0 5Q-16 5 -15 -10Q0 -11 2 1Q3 -13 16 -14Q17 1 4 5Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(173, 212, 120)"
+            ],
+            [
+              "path",
+              "m-11 -7 10 10M13 -10 3 3",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ]
+          ]
+        }
+      ],
+      "lift": [
+        {
+          "phase": "ready",
+          "spheres": [
+            {
+              "id": 1,
+              "seat": "small",
+              "x": 150,
+              "y": 303.39,
+              "r": 23.075992584228516,
+              "light": "sun"
+            },
+            {
+              "id": 2,
+              "seat": "large",
+              "x": 465,
+              "y": 297.96,
+              "r": 30.60689926147461,
+              "light": "leaf"
+            }
+          ],
+          "ms": 8
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 1,
+              "seat": "small",
+              "x": 150,
+              "y": 303.39,
+              "r": 23.075992584228516,
+              "light": "sun"
+            },
+            {
+              "id": 2,
+              "seat": "large",
+              "x": 465,
+              "y": 297.96,
+              "r": 30.60689926147461,
+              "light": "leaf"
+            }
+          ],
+          "ms": 133
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 1,
+              "seat": "small",
+              "x": 198.5,
+              "y": 195.15,
+              "r": 23.075992584228516,
+              "light": "sun"
+            },
+            {
+              "id": 2,
+              "seat": "large",
+              "x": 465,
+              "y": 297.96,
+              "r": 30.60689926147461,
+              "light": "leaf"
+            }
+          ],
+          "ms": 289
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 1,
+              "seat": "small",
+              "x": 219,
+              "y": 86.92,
+              "r": 23.075992584228516,
+              "light": "sun"
+            },
+            {
+              "id": 2,
+              "seat": "large",
+              "x": 465,
+              "y": 297.96,
+              "r": 30.60689926147461,
+              "light": "leaf"
+            }
+          ],
+          "ms": 414
+        },
+        {
+          "phase": "rising",
+          "spheres": [
+            {
+              "id": 1,
+              "seat": "small",
+              "x": 219,
+              "y": 86.92,
+              "r": 23.075992584228516,
+              "light": "sun"
+            },
+            {
+              "id": 2,
+              "seat": "large",
+              "x": 434.5,
+              "y": 181.68,
+              "r": 30.60689926147461,
+              "light": "leaf"
+            }
+          ],
+          "ms": 539
+        },
+        {
+          "phase": "canopy",
+          "spheres": [
+            {
+              "id": 1,
+              "seat": "small",
+              "x": 219,
+              "y": 86.92,
+              "r": 23.075992584228516,
+              "light": "sun"
+            },
+            {
+              "id": 2,
+              "seat": "large",
+              "x": 430,
+              "y": 65.39,
+              "r": 30.60689926147461,
+              "light": "leaf"
+            }
+          ],
+          "ms": 664
+        }
+      ],
+      "canopy": [
+        {
+          "id": 1,
+          "volume": 3,
+          "centre": [
+            219,
+            86.92
+          ],
+          "r": 23.075992584228516,
+          "seat": "small",
+          "light": "sun",
+          "prints": [
+            [
+              "path",
+              "m0 -16 3 6 6 -4 0 7 7 0 -4 6 5 4 -8 2 2 7 -7 -3 -4 7 -3 -7 -7 2 1 -7 -7 -2 5 -5 -4 -6 7 0 1 -7 5 4Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(237, 184, 90)"
+            ],
+            [
+              "circle",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "7.5",
+              null,
+              null,
+              null,
+              "rgb(255, 233, 134)"
+            ],
+            [
+              "circle",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "-2",
+              "-2",
+              "2",
+              null,
+              null,
+              null,
+              "rgb(255, 246, 196)"
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "volume": 7,
+          "centre": [
+            430,
+            65.39
+          ],
+          "r": 30.60689926147461,
+          "seat": "large",
+          "light": "leaf",
+          "prints": [
+            [
+              "path",
+              "M-2 14Q-2 3 5 -6",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ],
+            [
+              "path",
+              "M0 5Q-16 5 -15 -10Q0 -11 2 1Q3 -13 16 -14Q17 1 4 5Z",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "rgb(173, 212, 120)"
+            ],
+            [
+              "path",
+              "m-11 -7 10 10M13 -10 3 3",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "none"
+            ]
+          ]
+        }
+      ],
+      "touchTarget": {
+        "physicalRadiusCSS": 8.405625,
+        "outsideMissCSS": 25,
+        "successfulPickCSS": 20
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,577 @@
+{
+  "sourceRevision": "dc949fcfb9a5cb91bdb77a335548b199ad5ad695",
+  "executableSHA256": "02d315c0757a9293d73c9827a0d762352597ebaef454b68f97fab753a06c6ba9",
+  "attempts": [
+    {
+      "run": "windows-tp3EBc",
+      "sha256": "e5e884168358ca5eed727c1f1662b65fb611c242780c59abe095ed1b9dfc2573",
+      "boards": [
+        {
+          "name": "bubble-garden",
+          "status": "pass"
+        },
+        {
+          "name": "dew-garden",
+          "status": "pass"
+        },
+        {
+          "name": "canal-bookshop",
+          "status": "pass"
+        },
+        {
+          "name": "picnic-railway",
+          "status": "pass"
+        },
+        {
+          "name": "snowplough",
+          "status": "pass"
+        },
+        {
+          "name": "flipbook-cinema",
+          "status": "pass"
+        },
+        {
+          "name": "lantern-cavern",
+          "status": "pass"
+        },
+        {
+          "name": "wind-post",
+          "status": "pass"
+        },
+        {
+          "name": "ribbon-loom",
+          "status": "fail",
+          "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+        }
+      ]
+    },
+    {
+      "run": "windows-Gb4CJU",
+      "sha256": "0acea9a11b956a42fc4dd1b43129ff45b4fa75a45f0fc11e8e157b80e26ebb46",
+      "boards": [
+        {
+          "name": "ribbon-loom",
+          "status": "pass"
+        }
+      ]
+    }
+  ],
+  "initiallyFailed": [
+    "ribbon-loom"
+  ],
+  "boards": [
+    {
+      "name": "bubble-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "bubble-garden-desktop-start.png",
+        "bubble-garden-ending.png",
+        "bubble-garden-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1466,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1752,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1678,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "dew-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "dew-garden-desktop-start.png",
+        "dew-garden-ending.png",
+        "dew-garden-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1260,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1430,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1391,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 6,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "canal-bookshop",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "canal-bookshop-desktop-start.png",
+        "canal-bookshop-ending.png",
+        "canal-bookshop-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1362,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1472,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 2782,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 7,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "picnic-railway",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "picnic-railway-desktop-start.png",
+        "picnic-railway-ending.png",
+        "picnic-railway-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1808,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1577,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1760,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "snowplough",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "snowplough-desktop-start.png",
+        "snowplough-ending.png",
+        "snowplough-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1055,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1333,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1292,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 9,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "flipbook-cinema",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "flipbook-cinema-desktop-start.png",
+        "flipbook-cinema-ending.png",
+        "flipbook-cinema-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1188,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1253,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1156,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "lantern-cavern",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "lantern-cavern-desktop-start.png",
+        "lantern-cavern-ending.png",
+        "lantern-cavern-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1208,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1345,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1351,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 11,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "wind-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "wind-post-desktop-start.png",
+        "wind-post-ending.png",
+        "wind-post-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1072,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1566,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1250,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 12,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-tp3EBc"
+    },
+    {
+      "name": "ribbon-loom",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "ribbon-loom-desktop-start.png",
+        "ribbon-loom-ending.png",
+        "ribbon-loom-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1354,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1708,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1623,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 13,
+        "visibleControls": 32,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post",
+          "ribbon-loom"
+        ]
+      },
+      "status": "pass",
+      "evidenceRun": "windows-Gb4CJU"
+    }
+  ]
+}
