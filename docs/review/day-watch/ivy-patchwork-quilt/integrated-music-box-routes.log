@@ -1,0 +1,14 @@
+▶ Jori’s pegs pluck two personal tunes in the tiny theatre
+  ✔ el-GR / touch (8962.253693ms)
+  ✔ de-DE / touch (9001.597166ms)
+  ✔ de-DE / keyboard (6719.698039ms)
+  ✔ en-GB / mouse (7594.887724ms)
+✔ Jori’s pegs pluck two personal tunes in the tiny theatre (39411.120351ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 39871.344229

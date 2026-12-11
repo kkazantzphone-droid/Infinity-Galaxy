@@ -1,0 +1,16 @@
+▶ the quilts fit offline from the title and saved map
+  ✔ harbour · el-GR · touch (3518.119653ms)
+  ✔ saved map · el-GR · touch (3715.862866ms)
+  ✔ harbour · de-DE · keyboard (2381.148185ms)
+  ✔ saved map · de-DE · keyboard (2716.992198ms)
+  ✔ harbour · en-GB · mouse (2534.453529ms)
+  ✔ saved map · en-GB · mouse (2879.454971ms)
+✔ the quilts fit offline from the title and saved map (18692.066809ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18933.457885
