@@ -67,7 +67,17 @@ import { GliderFair } from './glider-fair/GliderFair';
 import { gliderCopy } from './glider-fair/copy';
 import gliderCopyInvitation from './glider-fair/invitation.webp';
 
+import { ButtonMarket } from './button-market/ButtonMarket';
+import { marketCopy } from './button-market/copy';
+import marketCopyInvitation from './button-market/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'button-market',
+    Board: ButtonMarket,
+    copy: marketCopy,
+    image: marketCopyInvitation,
+  },
   {
     id: 'glider-fair',
     Board: GliderFair,

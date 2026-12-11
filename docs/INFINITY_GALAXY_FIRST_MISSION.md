@@ -46,6 +46,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Vela the flying squirrel with a little Moon | Move the model Moon around Earth. Find the shapes the owlets are looking for, then choose your favourite for the sky above the trees.                                      |
 | Pipit the pika calling into a misty canyon  | Call from two different listening posts. Look where their rings cross a ledge, then choose the ledge to find a bird. Reunite both birds for their song.                    |
 | Nell the jerboa with a paper glider         | Slide the paper clip or bend the tail flap, then let the glider go. Try both ribbon heights. The air show follows your own two flights.                                    |
+| Nima the alpaca at the button stalls        | Lay your craft pieces on a cloth to see the swap. Take them back or accept. Pick a button and ribbon for your friend to wear.                                              |
 
 ## Night Watch stories
 
