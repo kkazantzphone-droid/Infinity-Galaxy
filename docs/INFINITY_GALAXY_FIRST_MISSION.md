@@ -102,6 +102,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Milly holding a smooth pebble beside a floating shell      | Tilt the pebble and draw back your sweep. Skim it across the pond to ring the two shell chimes. Watch the ripples from each of your throws again at dusk.                             |
 | Alma rolling a snowball beside a snow hare                 | Roll your ball through fresh powder. Return to the scarf and try on ears. Make two hares and look for the wide and narrow tracks each snowball left behind.                           |
 | Margot holding a wooden brush beside two woolly toy ponies | Brush each yarn mane gently from its free ends. Sweep the loose strands to the side and add a flower. Watch both ponies wear their new manes as they bow.                             |
+| Penny the mouse draping a blanket between two chairs       | Slide the chairs to give your bear and rabbit room to walk under the blanket. Choose a door and a cushion. Visit both of your forts by lantern light.                                 |
 
 ## Night Watch stories
 

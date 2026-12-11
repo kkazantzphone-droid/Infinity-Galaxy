@@ -291,7 +291,17 @@ import { PonyBrushes } from './pony-brushes/PonyBrushes';
 import { brushCopy } from './pony-brushes/copy';
 import brushCopyInvitation from './pony-brushes/invitation.webp';
 
+import { BlanketFort } from './blanket-fort/BlanketFort';
+import { fortCopy } from './blanket-fort/copy';
+import fortCopyInvitation from './blanket-fort/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'blanket-fort',
+    Board: BlanketFort,
+    copy: fortCopy,
+    image: fortCopyInvitation,
+  },
   {
     id: 'pony-brushes',
     Board: PonyBrushes,
