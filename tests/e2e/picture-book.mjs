@@ -156,7 +156,21 @@ async function openAndReturn(page, press, topicId, requested, screen) {
   if (!requested && page.viewportSize().width <= 320)
     assert.ok(scroll > 0, 'Last craft story requires real internal scrolling');
   await capture(page, screen);
+  const activation = await card.evaluateHandle((button) => {
+    const position = { scroll: null };
+    button.addEventListener(
+      'click',
+      () => {
+        position.scroll = button.closest('.picture-book-pages').scrollTop;
+      },
+      { capture: true, once: true },
+    );
+    return position;
+  });
   await press(card);
+  const departure = await activation.evaluate((position) => position.scroll);
+  await activation.dispose();
+  assert.equal(typeof departure, 'number');
   const story = page.locator(storySelector);
   await story.waitFor();
   assert.equal(
@@ -167,7 +181,7 @@ async function openAndReturn(page, press, topicId, requested, screen) {
   await story.waitFor({ state: 'hidden' });
   await focused(card);
   assert.ok(
-    Math.abs((await scroller.evaluate((n) => n.scrollTop)) - scroll) < 2,
+    Math.abs((await scroller.evaluate((n) => n.scrollTop)) - departure) < 2,
   );
   if (!requested) {
     const close = book.locator('[data-book-close]');
