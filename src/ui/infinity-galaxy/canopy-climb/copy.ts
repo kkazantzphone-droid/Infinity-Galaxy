@@ -1,0 +1,66 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Esme’s Canopy Climb',
+  ending: 'An orchid for your friend',
+  reach: 'Keep one paw hooked. Reach for a branch with the other.',
+  far: 'Too far for this paw. Try holding a closer branch first.',
+  hold: 'Your paws are safe. Reach for a knot in the next branch.',
+  orchid: 'An orchid! Take it to your friend at the end of the branch.',
+  need: 'Your friend loves orchids. Pick the pink flower or the golden one.',
+  homeMessage:
+    'You brought a flower! Follow your pawprints back through the trees.',
+  undo: 'Go back one handhold',
+  replay: 'Climb again',
+  home: 'Back to the map',
+  step: 'Show the next pawprint',
+  branch: 'Branch',
+  nest: 'Your friend’s branch',
+  pink: 'Pink orchid',
+  gold: 'Golden orchid',
+  valley: 'The branches above the cloud forest',
+  friends: 'Esme and her sleepy friend',
+};
+const el: typeof en = {
+  title: 'Η Έσμε στα ψηλά κλαδιά',
+  ending: 'Μια ορχιδέα για τον φίλο σου',
+  reach: 'Κράτα το κλαδί με το ένα ποδαράκι. Με το άλλο πιάσε το επόμενο.',
+  far: 'Αυτό το κλαδί είναι μακριά. Πιάσε πρώτα ένα πιο κοντινό.',
+  hold: 'Κρατιέσαι γερά. Άπλωσε το ποδαράκι σε έναν ρόζο στο επόμενο κλαδί.',
+  orchid: 'Μια ορχιδέα! Πήγαινέ τη στον φίλο σου, στην άκρη του κλαδιού.',
+  need: 'Ο φίλος σου αγαπά τις ορχιδέες. Διάλεξε τη ροζ ή τη χρυσαφιά.',
+  homeMessage: 'Έφερες ένα λουλούδι! Ακολούθησε τις πατημασιές σου στα κλαδιά.',
+  undo: 'Γύρισε ένα κλαδί πίσω',
+  replay: 'Σκαρφάλωσε ξανά',
+  home: 'Πίσω στον χάρτη',
+  step: 'Δείξε την επόμενη πατημασιά',
+  branch: 'Κλαδί',
+  nest: 'Το κλαδί του φίλου σου',
+  pink: 'Ροζ ορχιδέα',
+  gold: 'Χρυσαφιά ορχιδέα',
+  valley: 'Τα κλαδιά πάνω από το ομιχλώδες δάσος',
+  friends: 'Η Έσμε και ο νυσταγμένος φίλος της',
+};
+const de: typeof en = {
+  title: 'Esme klettert durch die Baumkronen',
+  ending: 'Eine Orchidee für deinen Freund',
+  reach:
+    'Halte dich mit einer Pfote fest. Greif mit der anderen nach einem Ast.',
+  far: 'Zu weit für diese Pfote. Halte dich zuerst an einem näheren Ast fest.',
+  hold: 'Du hältst dich gut fest. Greif nach einem Knoten am nächsten Ast.',
+  orchid: 'Eine Orchidee! Bring sie deinem Freund am Ende des Astes.',
+  need: 'Dein Freund mag Orchideen. Pflück die rosa oder die goldene Blüte.',
+  homeMessage:
+    'Du hast eine Blume gebracht! Folge deinen Pfotenspuren durch die Bäume.',
+  undo: 'Einen Griff zurück',
+  replay: 'Noch einmal klettern',
+  home: 'Zurück zur Karte',
+  step: 'Die nächste Pfotenspur zeigen',
+  branch: 'Ast',
+  nest: 'Der Ast deines Freundes',
+  pink: 'Rosa Orchidee',
+  gold: 'Goldene Orchidee',
+  valley: 'Die Äste über dem Nebelwald',
+  friends: 'Esme und ihr schläfriger Freund',
+};
+export const canopyCopy = (locale: PrototypeLocale) =>
+  locale === 'el-GR' ? el : locale === 'de-DE' ? de : en;

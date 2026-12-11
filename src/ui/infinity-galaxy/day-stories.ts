@@ -123,7 +123,17 @@ import { SpinningTops } from './spinning-tops/SpinningTops';
 import { topCopy } from './spinning-tops/copy';
 import topCopyInvitation from './spinning-tops/invitation.webp';
 
+import { CanopyClimb } from './canopy-climb/CanopyClimb';
+import { canopyCopy } from './canopy-climb/copy';
+import canopyCopyInvitation from './canopy-climb/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'canopy-climb',
+    Board: CanopyClimb,
+    copy: canopyCopy,
+    image: canopyCopyInvitation,
+  },
   {
     id: 'spinning-tops',
     Board: SpinningTops,
