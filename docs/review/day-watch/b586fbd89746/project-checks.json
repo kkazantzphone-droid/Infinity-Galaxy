@@ -1,0 +1,21 @@
+{
+  "revision": "b586fbd897468ef186ee9b5224b557c0f6eb615a",
+  "formatLintTypecheckBuild": "passed",
+  "unit": {
+    "files": 27,
+    "passed": 138
+  },
+  "installedChromeFull": {
+    "failed": 2,
+    "details": "English atlas final picture hash and its enclosing test. The complete cave keyboard fixture passed.",
+    "total": 86,
+    "passed": 84
+  },
+  "installedChromeRepeat": {
+    "skipped": 0,
+    "file": "tests/e2e/galaxy-atlas.mjs",
+    "details": "The three atlas languages and enclosing test passed on the same revision in an isolated rerun.",
+    "failed": 0,
+    "passed": 4
+  }
+}

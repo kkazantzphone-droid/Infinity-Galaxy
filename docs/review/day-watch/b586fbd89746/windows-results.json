@@ -1,0 +1,220 @@
+{
+  "sourceRevision": "b586fbd897468ef186ee9b5224b557c0f6eb615a",
+  "executableSHA256": "77da4235829d018a6ee2a0cf86cc2607171e37680d3747c52d82b60d319ef4d6",
+  "boards": [
+    {
+      "name": "flipbook-cinema",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "flipbook-cinema-desktop-start.png",
+        "flipbook-cinema-ending.png",
+        "flipbook-cinema-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 2192,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 2706,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 2042,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 27,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "flipbook-cinema"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "lantern-cavern",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "lantern-cavern-desktop-start.png",
+        "lantern-cavern-ending.png",
+        "lantern-cavern-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1587,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1678,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1567,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 6,
+        "visibleControls": 27,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "flipbook-cinema",
+          "lantern-cavern"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "wind-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "wind-post-desktop-start.png",
+        "wind-post-ending.png",
+        "wind-post-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1554,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1760,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1890,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 7,
+        "visibleControls": 27,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "ribbon-loom",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "ribbon-loom-desktop-start.png",
+        "ribbon-loom-ending.png",
+        "ribbon-loom-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1772,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 2120,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1775,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 27,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post",
+          "ribbon-loom"
+        ]
+      },
+      "status": "pass"
+    }
+  ]
+}

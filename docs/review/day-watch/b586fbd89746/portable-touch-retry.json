@@ -1,0 +1,345 @@
+{
+  "sha256": "7265a4cf9f42ece9d5db96f15792ff1c499c5bb748958c03866addaceff4e557",
+  "savedSha256": "da129bbbb34daccf87c049fade66ad75c43c91d710d475662475fcf41114dcb2",
+  "profiles": [
+    {
+      "width": 320,
+      "height": 568,
+      "entry": "IG1-H-0-D",
+      "wrong": {
+        "x": 142,
+        "y": 67,
+        "legs": "spring",
+        "joints": [
+          {
+            "path": "M-8 -16 L-24 -13 L-14 -3 L-20 1 L-27 0",
+            "transform": null
+          },
+          {
+            "path": "M-5 -14 L-19 -12 L-9 -3 L-13 1 L-20 1",
+            "transform": null
+          }
+        ]
+      },
+      "recovered": {
+        "x": 58,
+        "y": 103,
+        "legs": "spring",
+        "joints": [
+          {
+            "path": "M-8 -16 L-24 -13 L-14 -3 L-20 1 L-27 0",
+            "transform": null
+          },
+          {
+            "path": "M-5 -14 L-19 -12 L-9 -3 L-13 1 L-20 1",
+            "transform": null
+          }
+        ]
+      },
+      "trace": [
+        [
+          "pointerdown",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointermove",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointermove",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointermove",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointermove",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointermove",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointermove",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ],
+        [
+          "pointerup",
+          98.765625,
+          113.953125,
+          173.984375,
+          88.375
+        ]
+      ],
+      "movie": {
+        "frames": [
+          [
+            46,
+            115,
+            "tuck"
+          ],
+          [
+            106,
+            67,
+            "spring"
+          ],
+          [
+            178,
+            55,
+            "stretch"
+          ],
+          [
+            250,
+            115,
+            "tuck"
+          ]
+        ],
+        "pixels": {
+          "movingFrog": {
+            "mean": 5.089079594499653,
+            "changed": 0.09605540499849442,
+            "pixels": 6642
+          },
+          "staticTiko": {
+            "mean": 0,
+            "changed": 0,
+            "pixels": 1380
+          }
+        },
+        "projectionPixels": {
+          "startPad": {
+            "mean": 24.89911816578484,
+            "changed": 0.6724867724867725,
+            "pixels": 1890
+          },
+          "landingPad": {
+            "mean": 24.26402116402116,
+            "changed": 0.6952380952380952,
+            "pixels": 1890
+          },
+          "stillSky": {
+            "mean": 0,
+            "changed": 0,
+            "pixels": 1738
+          }
+        },
+        "projected": [
+          {
+            "x": 46,
+            "y": 115,
+            "joints": "220722be174817049a61d593b6564396c6a6220fb715b430105bfeb0b0ed67bc"
+          },
+          {
+            "x": 106,
+            "y": 67,
+            "joints": "d5ca9d889f3c72f4c0e965010810baf923941e6d81cec68761cd4e249957b286"
+          },
+          {
+            "x": 178,
+            "y": 55,
+            "joints": "2d05edf23299e4d8e6101042916267cbd28849d21d28e7bdb4498b6e1a6d5a0a"
+          },
+          {
+            "x": 250,
+            "y": 115,
+            "joints": "220722be174817049a61d593b6564396c6a6220fb715b430105bfeb0b0ed67bc"
+          }
+        ]
+      }
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "entry": "IG2-E-0-0-0-E-1-3-2-3-0",
+      "wrong": {
+        "x": 142,
+        "y": 67,
+        "legs": "spring",
+        "joints": [
+          {
+            "path": "M-8 -16 L-24 -13 L-14 -3 L-20 1 L-27 0",
+            "transform": null
+          },
+          {
+            "path": "M-5 -14 L-19 -12 L-9 -3 L-13 1 L-20 1",
+            "transform": null
+          }
+        ]
+      },
+      "recovered": {
+        "x": 58,
+        "y": 103,
+        "legs": "spring",
+        "joints": [
+          {
+            "path": "M-8 -16 L-24 -13 L-14 -3 L-20 1 L-27 0",
+            "transform": null
+          },
+          {
+            "path": "M-5 -14 L-19 -12 L-9 -3 L-13 1 L-20 1",
+            "transform": null
+          }
+        ]
+      },
+      "trace": [
+        [
+          "pointerdown",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointermove",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointermove",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointermove",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointermove",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointermove",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointermove",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ],
+        [
+          "pointerup",
+          109.90625,
+          186.828125,
+          199.1875,
+          101.171875
+        ]
+      ],
+      "movie": {
+        "frames": [
+          [
+            58,
+            103,
+            "stretch"
+          ],
+          [
+            118,
+            67,
+            "tuck"
+          ],
+          [
+            190,
+            79,
+            "spring"
+          ],
+          [
+            238,
+            115,
+            "stretch"
+          ]
+        ],
+        "pixels": {
+          "movingFrog": {
+            "mean": 6.752383820134483,
+            "changed": 0.11878952122854562,
+            "pixels": 6642
+          },
+          "staticTiko": {
+            "mean": 0,
+            "changed": 0,
+            "pixels": 1380
+          }
+        },
+        "projectionPixels": {
+          "startPad": {
+            "mean": 29.541282746160753,
+            "changed": 0.5875338753387533,
+            "pixels": 1845
+          },
+          "landingPad": {
+            "mean": 22.22557319223986,
+            "changed": 0.5264550264550265,
+            "pixels": 1890
+          },
+          "stillSky": {
+            "mean": 0,
+            "changed": 0,
+            "pixels": 1738
+          }
+        },
+        "projected": [
+          {
+            "x": 58,
+            "y": 103,
+            "joints": "2d05edf23299e4d8e6101042916267cbd28849d21d28e7bdb4498b6e1a6d5a0a"
+          },
+          {
+            "x": 118,
+            "y": 67,
+            "joints": "220722be174817049a61d593b6564396c6a6220fb715b430105bfeb0b0ed67bc"
+          },
+          {
+            "x": 190,
+            "y": 79,
+            "joints": "d5ca9d889f3c72f4c0e965010810baf923941e6d81cec68761cd4e249957b286"
+          },
+          {
+            "x": 238,
+            "y": 115,
+            "joints": "2d05edf23299e4d8e6101042916267cbd28849d21d28e7bdb4498b6e1a6d5a0a"
+          }
+        ]
+      }
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "passed": true
+}

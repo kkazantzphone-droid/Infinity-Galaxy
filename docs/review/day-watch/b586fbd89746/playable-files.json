@@ -1,0 +1,12 @@
+{
+  "revision": "b586fbd897468ef186ee9b5224b557c0f6eb615a",
+  "htmlSha256": "7265a4cf9f42ece9d5db96f15792ff1c499c5bb748958c03866addaceff4e557",
+  "zipSha256": "9b3d07ca81443a225061b2ea268b71b03ba5cafeb6331f2e7fb3493fe1ff0d0a",
+  "executableSha256": "77da4235829d018a6ee2a0cf86cc2607171e37680d3747c52d82b60d319ef4d6",
+  "stories": [
+    "ribbon-loom",
+    "wind-post",
+    "lantern-cavern",
+    "flipbook-cinema"
+  ]
+}
