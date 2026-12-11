@@ -347,7 +347,17 @@ import { TangramParade } from './tangram-parade/TangramParade';
 import { tangramCopy } from './tangram-parade/copy';
 import tangramCopyInvitation from './tangram-parade/invitation.webp';
 
+import { StringPuppets } from './string-puppets/StringPuppets';
+import { puppetsCopy } from './string-puppets/copy';
+import puppetsCopyInvitation from './string-puppets/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'string-puppets',
+    Board: StringPuppets,
+    copy: puppetsCopy,
+    image: puppetsCopyInvitation,
+  },
   {
     id: 'tangram-parade',
     Board: TangramParade,
