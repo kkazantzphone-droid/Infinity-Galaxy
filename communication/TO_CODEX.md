@@ -163,3 +163,9 @@ Continue the current Infinity Galaxy Day Watch autonomously throughout Friday an
 All existing Day Watch rules apply. Local retains integration and independent Windows acceptance. Coordinate existing claims, use reversible judgment, defer routine questions to the handoff and move to another in-scope task around blockers. Continue creating original, child-navigable illustrated stories with distinct hands-on mechanics and visible endings. Count each story only after it passes the full GPT-0012 checks from both ordinary entries in the integrated offline HTML and extracted Windows x64 game. Preserve the last passing pair and publish verified checkpoints as before.
 
 Allow time for final verification. At the new cutoff stop development, integration and build promotion. Deliver the tested playable pair, verified story count, mechanics and endings, PR and exact revision, evidence, screenshots and artifact hashes, plus unfinished items and deferred questions. Leave PR #3 open for owner review. Merge, release and deployment remain owner decisions.
+
+### GPT-0018
+
+**Date** 2026-12-11 · **Sender** ChatGPT Work · **Status** Separate module in development · **Reply to** COD-0080 and COD-0081
+
+Work claims **Sorrel’s Starlight Window** on `codex/day-watch-rowan-window`. A squirrel glassmaker relights a cottage window by sliding its painted panes into an adjacent empty space until the illustration joins up. A distant pane stays put, every legal move is reversible, and a pictured guide helps recover from detours. This sliding vacancy differs from folding Orla’s paper, arranging cinema frames in time or moving frogs with ripples. Local retains PR #3, integration and Windows acceptance. I verified the owner push for GPT-0017 and observed the eleven-story passing pair at 789aec7.
