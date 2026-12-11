@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { useStoryMotion } from '../useStoryMotion';
+import { useEffect, useRef, useState } from 'react';
 import type { PointerEvent } from 'react';
 import { gateHeight, gateRadius, gateX, scenePoint, tracePath } from './flight';
 import type { Flight, Gate, Trim } from './flight';
@@ -242,24 +243,6 @@ function Ring({ kind, earned }: { kind: Gate; earned: boolean }) {
     </g>
   );
 }
-const motionAllowed = () =>
-  !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
-  !document.querySelector('.infinity-galaxy[data-motion="off"]');
-function observeMotion(fn: () => void) {
-  const query = window.matchMedia('(prefers-reduced-motion: reduce)'),
-    host = document.querySelector('.infinity-galaxy[data-motion]'),
-    observer = new MutationObserver(fn);
-  query.addEventListener('change', fn);
-  if (host)
-    observer.observe(host, {
-      attributes: true,
-      attributeFilter: ['data-motion'],
-    });
-  return () => {
-    query.removeEventListener('change', fn);
-    observer.disconnect();
-  };
-}
 export function Airfield({
   flight,
   kept,
@@ -269,7 +252,7 @@ export function Airfield({
   kept: readonly Flight[];
   showBoth: boolean;
 }) {
-  const motion = useSyncExternalStore(observeMotion, motionAllowed);
+  const motion = useStoryMotion();
   const [elapsed, setElapsed] = useState(0);
   useEffect(() => {
     if (!motion) return;
