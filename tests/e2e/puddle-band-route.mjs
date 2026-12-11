@@ -204,7 +204,7 @@ async function finish(p, f) {
     // The automatic concert keeps playing while the test driver reads it.
     const recording = await p.locator(root).evaluateHandle((board, lead) => {
       const frames = new Map();
-      const observer = new MutationObserver(() => {
+      const observer = new window.MutationObserver(() => {
         const index = Number(board.dataset.index);
         if (board.dataset.playing !== lead || index < 0 || frames.has(index))
           return;
