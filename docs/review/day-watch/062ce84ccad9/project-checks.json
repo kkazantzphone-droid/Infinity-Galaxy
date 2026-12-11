@@ -1,0 +1,23 @@
+{
+  "revision": "062ce84ccad9a00f0c7f06ce7812fbca348eac4b",
+  "runStartUTC": "20261211T100354258Z",
+  "formatLintTypecheckBuild": "passed",
+  "unit": {
+    "passed": 148
+  },
+  "installedChromeFull": {
+    "total": 96,
+    "passed": 94,
+    "failed": 2,
+    "skipped": 0,
+    "cancelled": 0,
+    "failedFile": "tests/e2e/galaxy-atlas.mjs"
+  },
+  "installedChromeRepeat": {
+    "file": "tests/e2e/galaxy-atlas.mjs",
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "details": "The atlas in all three languages and its enclosing test passed independently at the same revision."
+  }
+}

@@ -1,0 +1,6677 @@
+{
+  "sourceRevision": "062ce84ccad9a00f0c7f06ce7812fbca348eac4b",
+  "executableSHA256": "a35aaf6d485d1713999bcb4310d27f681ba4e2a6697ca73dc6f204bd6cdf242e",
+  "surfaces": [
+    {
+      "surface": "title",
+      "partial": {
+        "engine": {
+          "position": [
+            170,
+            222
+          ],
+          "front": [
+            143,
+            212
+          ],
+          "rear": [
+            197,
+            212
+          ]
+        },
+        "wagons": {
+          "berries": {
+            "position": [
+              505,
+              134
+            ],
+            "front": [
+              478,
+              124
+            ],
+            "rear": [
+              532,
+              124
+            ],
+            "attached": false,
+            "load": [
+              [
+                "path",
+                "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(197, 144, 80)"
+              ],
+              [
+                "path",
+                "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          },
+          "tea": {
+            "position": [
+              505,
+              293
+            ],
+            "front": [
+              478,
+              283
+            ],
+            "rear": [
+              532,
+              283
+            ],
+            "attached": false,
+            "load": [
+              [
+                "path",
+                "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(134, 185, 174)"
+              ],
+              [
+                "path",
+                "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(118, 172, 170)"
+              ],
+              [
+                "path",
+                "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(185, 203, 180)"
+              ],
+              [
+                "circle",
+                null,
+                null,
+                null,
+                null,
+                "-20",
+                "3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(207, 153, 85)"
+              ],
+              [
+                "path",
+                "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          }
+        },
+        "links": 0
+      },
+      "runs": [
+        {
+          "name": "berries",
+          "approach": [
+            {
+              "state": "yard",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 13
+            },
+            {
+              "state": "moving",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 74
+            },
+            {
+              "state": "moving",
+              "loco": [
+                90.95,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 106
+            },
+            {
+              "state": "moving",
+              "loco": [
+                105.76,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 137
+            },
+            {
+              "state": "moving",
+              "loco": [
+                120.57,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 168
+            },
+            {
+              "state": "moving",
+              "loco": [
+                135.52,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 199
+            },
+            {
+              "state": "moving",
+              "loco": [
+                150.38,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 230
+            },
+            {
+              "state": "moving",
+              "loco": [
+                165.19,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 262
+            },
+            {
+              "state": "moving",
+              "loco": [
+                180.19,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 293
+            },
+            {
+              "state": "moving",
+              "loco": [
+                194.95,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 324
+            },
+            {
+              "state": "moving",
+              "loco": [
+                210,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 355
+            },
+            {
+              "state": "moving",
+              "loco": [
+                224.81,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 387
+            },
+            {
+              "state": "moving",
+              "loco": [
+                239.52,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 418
+            },
+            {
+              "state": "moving",
+              "loco": [
+                254.62,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 449
+            },
+            {
+              "state": "moving",
+              "loco": [
+                269.31,
+                220.59
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 481
+            },
+            {
+              "state": "moving",
+              "loco": [
+                283.22,
+                215.11
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 512
+            },
+            {
+              "state": "moving",
+              "loco": [
+                295.45,
+                206.87
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 543
+            },
+            {
+              "state": "moving",
+              "loco": [
+                306.48,
+                197.07
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 574
+            },
+            {
+              "state": "moving",
+              "loco": [
+                316.99,
+                186.3
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 606
+            },
+            {
+              "state": "moving",
+              "loco": [
+                326.98,
+                175.43
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 637
+            },
+            {
+              "state": "moving",
+              "loco": [
+                337.24,
+                164.49
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 668
+            },
+            {
+              "state": "moving",
+              "loco": [
+                347.91,
+                154.22
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 699
+            },
+            {
+              "state": "moving",
+              "loco": [
+                359.69,
+                144.97
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 731
+            },
+            {
+              "state": "moving",
+              "loco": [
+                372.68,
+                137.91
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 762
+            },
+            {
+              "state": "moving",
+              "loco": [
+                386.93,
+                134.27
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 793
+            },
+            {
+              "state": "moving",
+              "loco": [
+                401.93,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 824
+            },
+            {
+              "state": "moving",
+              "loco": [
+                416.74,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 856
+            },
+            {
+              "state": "moving",
+              "loco": [
+                431.78,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 887
+            },
+            {
+              "state": "moving",
+              "loco": [
+                446.55,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 918
+            },
+            {
+              "state": "yard",
+              "loco": [
+                451,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 950
+            }
+          ],
+          "returning": [
+            {
+              "state": "yard",
+              "loco": [
+                451,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 16
+            },
+            {
+              "state": "moving",
+              "loco": [
+                451,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 78
+            },
+            {
+              "state": "moving",
+              "loco": [
+                438.81,
+                134
+              ],
+              "berries": [
+                492.81,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 109
+            },
+            {
+              "state": "moving",
+              "loco": [
+                423.86,
+                134
+              ],
+              "berries": [
+                477.86,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 140
+            },
+            {
+              "state": "moving",
+              "loco": [
+                409.05,
+                134
+              ],
+              "berries": [
+                463.05,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 171
+            },
+            {
+              "state": "moving",
+              "loco": [
+                394.24,
+                134
+              ],
+              "berries": [
+                448.24,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 202
+            },
+            {
+              "state": "moving",
+              "loco": [
+                379.53,
+                135.66
+              ],
+              "berries": [
+                433.38,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 234
+            },
+            {
+              "state": "moving",
+              "loco": [
+                365.63,
+                141.31
+              ],
+              "berries": [
+                418.33,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 265
+            },
+            {
+              "state": "moving",
+              "loco": [
+                353.37,
+                149.59
+              ],
+              "berries": [
+                403.52,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 296
+            },
+            {
+              "state": "moving",
+              "loco": [
+                342.35,
+                159.4
+              ],
+              "berries": [
+                388.77,
+                134.17
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 328
+            },
+            {
+              "state": "moving",
+              "loco": [
+                331.88,
+                170.13
+              ],
+              "berries": [
+                374.18,
+                137.36
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 359
+            },
+            {
+              "state": "moving",
+              "loco": [
+                321.91,
+                180.96
+              ],
+              "berries": [
+                361.1,
+                144.03
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 390
+            },
+            {
+              "state": "moving",
+              "loco": [
+                311.59,
+                191.97
+              ],
+              "berries": [
+                349.1,
+                153.16
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 421
+            },
+            {
+              "state": "moving",
+              "loco": [
+                301,
+                202.18
+              ],
+              "berries": [
+                338.43,
+                163.29
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 453
+            },
+            {
+              "state": "moving",
+              "loco": [
+                289.17,
+                211.46
+              ],
+              "berries": [
+                328.09,
+                174.22
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 484
+            },
+            {
+              "state": "moving",
+              "loco": [
+                276.18,
+                218.39
+              ],
+              "berries": [
+                318.1,
+                185.09
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 515
+            },
+            {
+              "state": "moving",
+              "loco": [
+                261.64,
+                221.8
+              ],
+              "berries": [
+                307.7,
+                195.89
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 546
+            },
+            {
+              "state": "moving",
+              "loco": [
+                246.88,
+                222
+              ],
+              "berries": [
+                296.77,
+                205.8
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 578
+            },
+            {
+              "state": "moving",
+              "loco": [
+                231.93,
+                222
+              ],
+              "berries": [
+                284.52,
+                214.35
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 609
+            },
+            {
+              "state": "moving",
+              "loco": [
+                217.07,
+                222
+              ],
+              "berries": [
+                270.9,
+                220.16
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 640
+            },
+            {
+              "state": "moving",
+              "loco": [
+                202.31,
+                222
+              ],
+              "berries": [
+                256.31,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 671
+            },
+            {
+              "state": "moving",
+              "loco": [
+                187.31,
+                222
+              ],
+              "berries": [
+                241.31,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 702
+            },
+            {
+              "state": "moving",
+              "loco": [
+                172.55,
+                222
+              ],
+              "berries": [
+                226.55,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 734
+            },
+            {
+              "state": "moving",
+              "loco": [
+                157.5,
+                222
+              ],
+              "berries": [
+                211.5,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 765
+            },
+            {
+              "state": "moving",
+              "loco": [
+                142.69,
+                222
+              ],
+              "berries": [
+                196.69,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 796
+            },
+            {
+              "state": "moving",
+              "loco": [
+                127.69,
+                222
+              ],
+              "berries": [
+                181.69,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 828
+            },
+            {
+              "state": "moving",
+              "loco": [
+                112.93,
+                222
+              ],
+              "berries": [
+                166.93,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 858
+            },
+            {
+              "state": "moving",
+              "loco": [
+                98.17,
+                222
+              ],
+              "berries": [
+                152.17,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 890
+            },
+            {
+              "state": "moving",
+              "loco": [
+                83.12,
+                222
+              ],
+              "berries": [
+                137.12,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 921
+            },
+            {
+              "state": "yard",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                134,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 953
+            }
+          ],
+          "contact": [
+            [
+              478,
+              124
+            ],
+            [
+              478,
+              124
+            ]
+          ],
+          "train": {
+            "engine": {
+              "position": [
+                80,
+                222
+              ],
+              "front": [
+                53,
+                212
+              ],
+              "rear": [
+                107,
+                212
+              ]
+            },
+            "wagons": {
+              "tea": {
+                "position": [
+                  505,
+                  293
+                ],
+                "front": [
+                  478,
+                  283
+                ],
+                "rear": [
+                  532,
+                  283
+                ],
+                "attached": false,
+                "load": [
+                  [
+                    "path",
+                    "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(134, 185, 174)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(118, 172, 170)"
+                  ],
+                  [
+                    "path",
+                    "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(185, 203, 180)"
+                  ],
+                  [
+                    "circle",
+                    null,
+                    null,
+                    null,
+                    null,
+                    "-20",
+                    "3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(207, 153, 85)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              },
+              "berries": {
+                "position": [
+                  134,
+                  222
+                ],
+                "front": [
+                  107,
+                  212
+                ],
+                "rear": [
+                  161,
+                  212
+                ],
+                "attached": true,
+                "load": [
+                  [
+                    "path",
+                    "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(197, 144, 80)"
+                  ],
+                  [
+                    "path",
+                    "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              }
+            },
+            "links": 1
+          }
+        },
+        {
+          "name": "tea",
+          "approach": [
+            {
+              "state": "yard",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                134,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 19
+            },
+            {
+              "state": "moving",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                134,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 83
+            },
+            {
+              "state": "moving",
+              "loco": [
+                92.05,
+                222
+              ],
+              "berries": [
+                146.05,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 113
+            },
+            {
+              "state": "moving",
+              "loco": [
+                107.05,
+                222
+              ],
+              "berries": [
+                161.05,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 144
+            },
+            {
+              "state": "moving",
+              "loco": [
+                121.86,
+                222
+              ],
+              "berries": [
+                175.86,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 175
+            },
+            {
+              "state": "moving",
+              "loco": [
+                136.62,
+                222
+              ],
+              "berries": [
+                190.62,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 207
+            },
+            {
+              "state": "moving",
+              "loco": [
+                151.57,
+                222
+              ],
+              "berries": [
+                205.57,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 238
+            },
+            {
+              "state": "moving",
+              "loco": [
+                166.52,
+                222
+              ],
+              "berries": [
+                220.52,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 269
+            },
+            {
+              "state": "moving",
+              "loco": [
+                181.38,
+                222
+              ],
+              "berries": [
+                235.38,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 301
+            },
+            {
+              "state": "moving",
+              "loco": [
+                196.29,
+                222
+              ],
+              "berries": [
+                250.29,
+                222
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 332
+            },
+            {
+              "state": "moving",
+              "loco": [
+                211.14,
+                222
+              ],
+              "berries": [
+                265.12,
+                222.49
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 363
+            },
+            {
+              "state": "moving",
+              "loco": [
+                226.14,
+                222
+              ],
+              "berries": [
+                279.63,
+                226.11
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 394
+            },
+            {
+              "state": "moving",
+              "loco": [
+                240.9,
+                222
+              ],
+              "berries": [
+                292.86,
+                232.61
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 425
+            },
+            {
+              "state": "moving",
+              "loco": [
+                255.71,
+                222
+              ],
+              "berries": [
+                305.05,
+                241
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 457
+            },
+            {
+              "state": "moving",
+              "loco": [
+                270.61,
+                223.42
+              ],
+              "berries": [
+                316.65,
+                250.51
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 488
+            },
+            {
+              "state": "moving",
+              "loco": [
+                284.63,
+                228.22
+              ],
+              "berries": [
+                327.82,
+                260.31
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 519
+            },
+            {
+              "state": "moving",
+              "loco": [
+                297.48,
+                235.55
+              ],
+              "berries": [
+                339.09,
+                269.91
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 551
+            },
+            {
+              "state": "moving",
+              "loco": [
+                309.46,
+                244.49
+              ],
+              "berries": [
+                351.05,
+                278.87
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 582
+            },
+            {
+              "state": "moving",
+              "loco": [
+                320.7,
+                254.05
+              ],
+              "berries": [
+                363.81,
+                286.26
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 613
+            },
+            {
+              "state": "moving",
+              "loco": [
+                332.05,
+                264
+              ],
+              "berries": [
+                378,
+                291.32
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 644
+            },
+            {
+              "state": "moving",
+              "loco": [
+                343.38,
+                273.31
+              ],
+              "berries": [
+                392.53,
+                293
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 676
+            },
+            {
+              "state": "moving",
+              "loco": [
+                355.74,
+                281.88
+              ],
+              "berries": [
+                407.58,
+                293
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 707
+            },
+            {
+              "state": "moving",
+              "loco": [
+                369.1,
+                288.55
+              ],
+              "berries": [
+                422.53,
+                293
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 738
+            },
+            {
+              "state": "moving",
+              "loco": [
+                383.42,
+                292.34
+              ],
+              "berries": [
+                437.39,
+                293
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 769
+            },
+            {
+              "state": "yard",
+              "loco": [
+                397,
+                293
+              ],
+              "berries": [
+                451,
+                293
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 802
+            }
+          ],
+          "returning": [
+            {
+              "state": "moving",
+              "loco": [
+                397,
+                293
+              ],
+              "berries": [
+                451,
+                293
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 31
+            },
+            {
+              "state": "moving",
+              "loco": [
+                384.22,
+                292.45
+              ],
+              "berries": [
+                438.19,
+                293
+              ],
+              "tea": [
+                492.19,
+                293
+              ],
+              "ms": 62
+            },
+            {
+              "state": "moving",
+              "loco": [
+                369.94,
+                288.87
+              ],
+              "berries": [
+                423.43,
+                293
+              ],
+              "tea": [
+                477.43,
+                293
+              ],
+              "ms": 93
+            },
+            {
+              "state": "moving",
+              "loco": [
+                356.67,
+                282.44
+              ],
+              "berries": [
+                408.67,
+                293
+              ],
+              "tea": [
+                462.67,
+                293
+              ],
+              "ms": 125
+            },
+            {
+              "state": "moving",
+              "loco": [
+                344.24,
+                273.98
+              ],
+              "berries": [
+                393.62,
+                293
+              ],
+              "tea": [
+                447.62,
+                293
+              ],
+              "ms": 156
+            },
+            {
+              "state": "moving",
+              "loco": [
+                332.77,
+                264.62
+              ],
+              "berries": [
+                378.92,
+                291.53
+              ],
+              "tea": [
+                432.81,
+                293
+              ],
+              "ms": 187
+            },
+            {
+              "state": "moving",
+              "loco": [
+                321.52,
+                254.77
+              ],
+              "berries": [
+                364.8,
+                286.72
+              ],
+              "tea": [
+                417.86,
+                293
+              ],
+              "ms": 218
+            },
+            {
+              "state": "moving",
+              "loco": [
+                310.26,
+                245.14
+              ],
+              "berries": [
+                351.92,
+                279.45
+              ],
+              "tea": [
+                403.05,
+                293
+              ],
+              "ms": 250
+            },
+            {
+              "state": "moving",
+              "loco": [
+                298.26,
+                236.08
+              ],
+              "berries": [
+                339.82,
+                270.5
+              ],
+              "tea": [
+                388,
+                292.83
+              ],
+              "ms": 281
+            },
+            {
+              "state": "moving",
+              "loco": [
+                285.53,
+                228.64
+              ],
+              "berries": [
+                328.56,
+                260.96
+              ],
+              "tea": [
+                373.54,
+                290.1
+              ],
+              "ms": 312
+            },
+            {
+              "state": "moving",
+              "loco": [
+                271.67,
+                223.66
+              ],
+              "berries": [
+                317.47,
+                251.23
+              ],
+              "tea": [
+                359.99,
+                284.31
+              ],
+              "ms": 344
+            },
+            {
+              "state": "moving",
+              "loco": [
+                256.66,
+                222
+              ],
+              "berries": [
+                305.8,
+                241.58
+              ],
+              "tea": [
+                347.23,
+                276.19
+              ],
+              "ms": 375
+            },
+            {
+              "state": "moving",
+              "loco": [
+                241.99,
+                222
+              ],
+              "berries": [
+                293.78,
+                233.18
+              ],
+              "tea": [
+                335.71,
+                267.11
+              ],
+              "ms": 406
+            },
+            {
+              "state": "moving",
+              "loco": [
+                226.94,
+                222
+              ],
+              "berries": [
+                280.38,
+                226.4
+              ],
+              "tea": [
+                324.34,
+                257.25
+              ],
+              "ms": 437
+            },
+            {
+              "state": "moving",
+              "loco": [
+                212.23,
+                222
+              ],
+              "berries": [
+                266.2,
+                222.63
+              ],
+              "tea": [
+                313.23,
+                247.61
+              ],
+              "ms": 469
+            },
+            {
+              "state": "moving",
+              "loco": [
+                197.13,
+                222
+              ],
+              "berries": [
+                251.13,
+                222
+              ],
+              "tea": [
+                301.38,
+                238.27
+              ],
+              "ms": 499
+            },
+            {
+              "state": "moving",
+              "loco": [
+                182.42,
+                222
+              ],
+              "berries": [
+                236.42,
+                222
+              ],
+              "tea": [
+                288.96,
+                230.4
+              ],
+              "ms": 531
+            },
+            {
+              "state": "moving",
+              "loco": [
+                167.66,
+                222
+              ],
+              "berries": [
+                221.66,
+                222
+              ],
+              "tea": [
+                275.39,
+                224.67
+              ],
+              "ms": 562
+            },
+            {
+              "state": "moving",
+              "loco": [
+                152.61,
+                222
+              ],
+              "berries": [
+                206.61,
+                222
+              ],
+              "tea": [
+                260.61,
+                222.12
+              ],
+              "ms": 593
+            },
+            {
+              "state": "moving",
+              "loco": [
+                137.8,
+                222
+              ],
+              "berries": [
+                191.8,
+                222
+              ],
+              "tea": [
+                245.8,
+                222
+              ],
+              "ms": 625
+            },
+            {
+              "state": "moving",
+              "loco": [
+                122.75,
+                222
+              ],
+              "berries": [
+                176.75,
+                222
+              ],
+              "tea": [
+                230.75,
+                222
+              ],
+              "ms": 656
+            },
+            {
+              "state": "moving",
+              "loco": [
+                108.04,
+                222
+              ],
+              "berries": [
+                162.04,
+                222
+              ],
+              "tea": [
+                216.04,
+                222
+              ],
+              "ms": 687
+            },
+            {
+              "state": "moving",
+              "loco": [
+                93.18,
+                222
+              ],
+              "berries": [
+                147.18,
+                222
+              ],
+              "tea": [
+                201.18,
+                222
+              ],
+              "ms": 718
+            },
+            {
+              "state": "ready",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                134,
+                222
+              ],
+              "tea": [
+                188,
+                222
+              ],
+              "ms": 750
+            }
+          ],
+          "contact": [
+            [
+              478,
+              283
+            ],
+            [
+              478,
+              283
+            ]
+          ],
+          "train": {
+            "engine": {
+              "position": [
+                80,
+                222
+              ],
+              "front": [
+                53,
+                212
+              ],
+              "rear": [
+                107,
+                212
+              ]
+            },
+            "wagons": {
+              "berries": {
+                "position": [
+                  134,
+                  222
+                ],
+                "front": [
+                  107,
+                  212
+                ],
+                "rear": [
+                  161,
+                  212
+                ],
+                "attached": true,
+                "load": [
+                  [
+                    "path",
+                    "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(197, 144, 80)"
+                  ],
+                  [
+                    "path",
+                    "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              },
+              "tea": {
+                "position": [
+                  188,
+                  222
+                ],
+                "front": [
+                  161,
+                  212
+                ],
+                "rear": [
+                  215,
+                  212
+                ],
+                "attached": true,
+                "load": [
+                  [
+                    "path",
+                    "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(134, 185, 174)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(118, 172, 170)"
+                  ],
+                  [
+                    "path",
+                    "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(185, 203, 180)"
+                  ],
+                  [
+                    "circle",
+                    null,
+                    null,
+                    null,
+                    null,
+                    "-20",
+                    "3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(207, 153, 85)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              }
+            },
+            "links": 2
+          }
+        }
+      ],
+      "meadow": [
+        {
+          "state": "ready",
+          "loco": [
+            80,
+            222
+          ],
+          "berries": [
+            134,
+            222
+          ],
+          "tea": [
+            188,
+            222
+          ],
+          "ms": 3
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            410,
+            275
+          ],
+          "berries": [
+            464,
+            275
+          ],
+          "tea": [
+            518,
+            275
+          ],
+          "ms": 35
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            407.55,
+            275
+          ],
+          "berries": [
+            461.55,
+            275
+          ],
+          "tea": [
+            515.55,
+            275
+          ],
+          "ms": 65
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            404.31,
+            275
+          ],
+          "berries": [
+            458.31,
+            275
+          ],
+          "tea": [
+            512.31,
+            275
+          ],
+          "ms": 96
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            401.13,
+            275
+          ],
+          "berries": [
+            455.13,
+            275
+          ],
+          "tea": [
+            509.13,
+            275
+          ],
+          "ms": 128
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            397.89,
+            275
+          ],
+          "berries": [
+            451.89,
+            275
+          ],
+          "tea": [
+            505.89,
+            275
+          ],
+          "ms": 159
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            394.7,
+            275
+          ],
+          "berries": [
+            448.7,
+            275
+          ],
+          "tea": [
+            502.7,
+            275
+          ],
+          "ms": 191
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            391.47,
+            275
+          ],
+          "berries": [
+            445.47,
+            275
+          ],
+          "tea": [
+            499.47,
+            275
+          ],
+          "ms": 222
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            388.28,
+            275
+          ],
+          "berries": [
+            442.28,
+            275
+          ],
+          "tea": [
+            496.28,
+            275
+          ],
+          "ms": 253
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            385.08,
+            275
+          ],
+          "berries": [
+            439.08,
+            275
+          ],
+          "tea": [
+            493.08,
+            275
+          ],
+          "ms": 284
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            381.86,
+            275
+          ],
+          "berries": [
+            435.86,
+            275
+          ],
+          "tea": [
+            489.86,
+            275
+          ],
+          "ms": 315
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            378.68,
+            275
+          ],
+          "berries": [
+            432.68,
+            275
+          ],
+          "tea": [
+            486.68,
+            275
+          ],
+          "ms": 347
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            375.44,
+            275
+          ],
+          "berries": [
+            429.44,
+            275
+          ],
+          "tea": [
+            483.44,
+            275
+          ],
+          "ms": 378
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            372.26,
+            275
+          ],
+          "berries": [
+            426.26,
+            275
+          ],
+          "tea": [
+            480.26,
+            275
+          ],
+          "ms": 409
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            369.02,
+            275
+          ],
+          "berries": [
+            423.02,
+            275
+          ],
+          "tea": [
+            477.02,
+            275
+          ],
+          "ms": 440
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            365.85,
+            275
+          ],
+          "berries": [
+            419.85,
+            275
+          ],
+          "tea": [
+            473.85,
+            275
+          ],
+          "ms": 472
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            362.61,
+            275
+          ],
+          "berries": [
+            416.61,
+            275
+          ],
+          "tea": [
+            470.61,
+            275
+          ],
+          "ms": 503
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            359.43,
+            275
+          ],
+          "berries": [
+            413.43,
+            275
+          ],
+          "tea": [
+            467.43,
+            275
+          ],
+          "ms": 534
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            356.21,
+            275
+          ],
+          "berries": [
+            410.21,
+            275
+          ],
+          "tea": [
+            464.21,
+            275
+          ],
+          "ms": 565
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            353.04,
+            275
+          ],
+          "berries": [
+            407.04,
+            275
+          ],
+          "tea": [
+            461.04,
+            275
+          ],
+          "ms": 597
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            349.82,
+            275
+          ],
+          "berries": [
+            403.82,
+            275
+          ],
+          "tea": [
+            457.82,
+            275
+          ],
+          "ms": 628
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            346.58,
+            275
+          ],
+          "berries": [
+            400.58,
+            275
+          ],
+          "tea": [
+            454.58,
+            275
+          ],
+          "ms": 659
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            343.41,
+            275
+          ],
+          "berries": [
+            397.41,
+            275
+          ],
+          "tea": [
+            451.41,
+            275
+          ],
+          "ms": 691
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            340.18,
+            275
+          ],
+          "berries": [
+            394.18,
+            275
+          ],
+          "tea": [
+            448.18,
+            275
+          ],
+          "ms": 722
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            336.98,
+            275
+          ],
+          "berries": [
+            390.98,
+            275
+          ],
+          "tea": [
+            444.98,
+            275
+          ],
+          "ms": 753
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            333.8,
+            275
+          ],
+          "berries": [
+            387.8,
+            275
+          ],
+          "tea": [
+            441.8,
+            275
+          ],
+          "ms": 784
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            330.56,
+            275
+          ],
+          "berries": [
+            384.56,
+            275
+          ],
+          "tea": [
+            438.56,
+            275
+          ],
+          "ms": 815
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            327.38,
+            275
+          ],
+          "berries": [
+            381.38,
+            275
+          ],
+          "tea": [
+            435.38,
+            275
+          ],
+          "ms": 847
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            324.16,
+            275
+          ],
+          "berries": [
+            378.16,
+            275
+          ],
+          "tea": [
+            432.16,
+            275
+          ],
+          "ms": 878
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            320.97,
+            275
+          ],
+          "berries": [
+            374.97,
+            275
+          ],
+          "tea": [
+            428.97,
+            275
+          ],
+          "ms": 909
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            317.78,
+            275
+          ],
+          "berries": [
+            371.78,
+            275
+          ],
+          "tea": [
+            425.78,
+            275
+          ],
+          "ms": 941
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            317.67,
+            275
+          ],
+          "berries": [
+            371.67,
+            275
+          ],
+          "tea": [
+            425.67,
+            275
+          ],
+          "ms": 972
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            314.71,
+            275
+          ],
+          "berries": [
+            368.71,
+            275
+          ],
+          "tea": [
+            422.71,
+            275
+          ],
+          "ms": 1003
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            311.48,
+            275
+          ],
+          "berries": [
+            365.48,
+            275
+          ],
+          "tea": [
+            419.48,
+            275
+          ],
+          "ms": 1034
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            308.3,
+            275
+          ],
+          "berries": [
+            362.3,
+            275
+          ],
+          "tea": [
+            416.3,
+            275
+          ],
+          "ms": 1066
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            305.07,
+            275
+          ],
+          "berries": [
+            359.07,
+            275
+          ],
+          "tea": [
+            413.07,
+            275
+          ],
+          "ms": 1097
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            301.88,
+            275
+          ],
+          "berries": [
+            355.88,
+            275
+          ],
+          "tea": [
+            409.88,
+            275
+          ],
+          "ms": 1128
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            298.7,
+            275
+          ],
+          "berries": [
+            352.7,
+            275
+          ],
+          "tea": [
+            406.7,
+            275
+          ],
+          "ms": 1159
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            295.46,
+            275
+          ],
+          "berries": [
+            349.46,
+            275
+          ],
+          "tea": [
+            403.46,
+            275
+          ],
+          "ms": 1191
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            292.15,
+            275
+          ],
+          "berries": [
+            346.15,
+            275
+          ],
+          "tea": [
+            400.15,
+            275
+          ],
+          "ms": 1222
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            289.04,
+            275
+          ],
+          "berries": [
+            343.04,
+            275
+          ],
+          "tea": [
+            397.04,
+            275
+          ],
+          "ms": 1253
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            285.84,
+            275
+          ],
+          "berries": [
+            339.84,
+            275
+          ],
+          "tea": [
+            393.84,
+            275
+          ],
+          "ms": 1284
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            282.65,
+            275
+          ],
+          "berries": [
+            336.65,
+            275
+          ],
+          "tea": [
+            390.65,
+            275
+          ],
+          "ms": 1316
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            279.42,
+            275
+          ],
+          "berries": [
+            333.42,
+            275
+          ],
+          "tea": [
+            387.42,
+            275
+          ],
+          "ms": 1347
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            276.24,
+            275
+          ],
+          "berries": [
+            330.24,
+            275
+          ],
+          "tea": [
+            384.24,
+            275
+          ],
+          "ms": 1378
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            273.01,
+            275
+          ],
+          "berries": [
+            327.01,
+            275
+          ],
+          "tea": [
+            381.01,
+            275
+          ],
+          "ms": 1409
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            269.85,
+            275
+          ],
+          "berries": [
+            323.85,
+            275
+          ],
+          "tea": [
+            377.85,
+            275
+          ],
+          "ms": 1440
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            266.62,
+            275
+          ],
+          "berries": [
+            320.62,
+            275
+          ],
+          "tea": [
+            374.62,
+            275
+          ],
+          "ms": 1471
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            263.43,
+            275
+          ],
+          "berries": [
+            317.43,
+            275
+          ],
+          "tea": [
+            371.43,
+            275
+          ],
+          "ms": 1503
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            260.18,
+            275
+          ],
+          "berries": [
+            314.18,
+            275
+          ],
+          "tea": [
+            368.18,
+            275
+          ],
+          "ms": 1534
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            257,
+            275
+          ],
+          "berries": [
+            311,
+            275
+          ],
+          "tea": [
+            365,
+            275
+          ],
+          "ms": 1565
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            253.78,
+            275
+          ],
+          "berries": [
+            307.78,
+            275
+          ],
+          "tea": [
+            361.78,
+            275
+          ],
+          "ms": 1597
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            250.58,
+            275
+          ],
+          "berries": [
+            304.58,
+            275
+          ],
+          "tea": [
+            358.58,
+            275
+          ],
+          "ms": 1628
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            247.39,
+            275
+          ],
+          "berries": [
+            301.39,
+            275
+          ],
+          "tea": [
+            355.39,
+            275
+          ],
+          "ms": 1659
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            244.15,
+            275
+          ],
+          "berries": [
+            298.15,
+            275
+          ],
+          "tea": [
+            352.15,
+            275
+          ],
+          "ms": 1691
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            240.94,
+            275
+          ],
+          "berries": [
+            294.94,
+            275
+          ],
+          "tea": [
+            348.94,
+            275
+          ],
+          "ms": 1722
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            237.76,
+            275
+          ],
+          "berries": [
+            291.76,
+            275
+          ],
+          "tea": [
+            345.76,
+            275
+          ],
+          "ms": 1753
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            234.57,
+            275
+          ],
+          "berries": [
+            288.57,
+            275
+          ],
+          "tea": [
+            342.57,
+            275
+          ],
+          "ms": 1784
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            231.34,
+            275
+          ],
+          "berries": [
+            285.33,
+            275
+          ],
+          "tea": [
+            339.33,
+            275
+          ],
+          "ms": 1815
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            228.15,
+            275
+          ],
+          "berries": [
+            282.15,
+            275
+          ],
+          "tea": [
+            336.15,
+            275
+          ],
+          "ms": 1847
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            225.33,
+            275
+          ],
+          "berries": [
+            279.33,
+            275
+          ],
+          "tea": [
+            333.33,
+            275
+          ],
+          "ms": 1878
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            222.4,
+            275
+          ],
+          "berries": [
+            276.4,
+            275
+          ],
+          "tea": [
+            330.4,
+            275
+          ],
+          "ms": 1909
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            219.21,
+            275
+          ],
+          "berries": [
+            273.21,
+            275
+          ],
+          "tea": [
+            327.21,
+            275
+          ],
+          "ms": 1940
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            216.02,
+            275
+          ],
+          "berries": [
+            270.02,
+            275
+          ],
+          "tea": [
+            324.02,
+            275
+          ],
+          "ms": 1972
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            212.79,
+            275
+          ],
+          "berries": [
+            266.79,
+            275
+          ],
+          "tea": [
+            320.79,
+            275
+          ],
+          "ms": 2003
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            209.61,
+            275
+          ],
+          "berries": [
+            263.61,
+            275
+          ],
+          "tea": [
+            317.61,
+            275
+          ],
+          "ms": 2034
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            206.37,
+            275
+          ],
+          "berries": [
+            260.37,
+            275
+          ],
+          "tea": [
+            314.37,
+            275
+          ],
+          "ms": 2065
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            203.19,
+            275
+          ],
+          "berries": [
+            257.19,
+            275
+          ],
+          "tea": [
+            311.19,
+            275
+          ],
+          "ms": 2097
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            199.96,
+            275
+          ],
+          "berries": [
+            253.96,
+            275
+          ],
+          "tea": [
+            307.96,
+            275
+          ],
+          "ms": 2128
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            196.77,
+            275
+          ],
+          "berries": [
+            250.77,
+            275
+          ],
+          "tea": [
+            304.77,
+            275
+          ],
+          "ms": 2159
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            193.58,
+            275
+          ],
+          "berries": [
+            247.58,
+            275
+          ],
+          "tea": [
+            301.58,
+            275
+          ],
+          "ms": 2191
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            190.35,
+            275
+          ],
+          "berries": [
+            244.35,
+            275
+          ],
+          "tea": [
+            298.35,
+            275
+          ],
+          "ms": 2222
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            187.16,
+            275
+          ],
+          "berries": [
+            241.16,
+            275
+          ],
+          "tea": [
+            295.16,
+            275
+          ],
+          "ms": 2253
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            183.98,
+            275
+          ],
+          "berries": [
+            237.98,
+            275
+          ],
+          "tea": [
+            291.98,
+            275
+          ],
+          "ms": 2284
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            180.74,
+            275
+          ],
+          "berries": [
+            234.74,
+            275
+          ],
+          "tea": [
+            288.74,
+            275
+          ],
+          "ms": 2315
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            177.55,
+            275
+          ],
+          "berries": [
+            231.55,
+            275
+          ],
+          "tea": [
+            285.55,
+            275
+          ],
+          "ms": 2347
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            174.36,
+            275
+          ],
+          "berries": [
+            228.36,
+            275
+          ],
+          "tea": [
+            282.36,
+            275
+          ],
+          "ms": 2378
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            171.12,
+            275
+          ],
+          "berries": [
+            225.12,
+            275
+          ],
+          "tea": [
+            279.12,
+            275
+          ],
+          "ms": 2409
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            167.93,
+            275
+          ],
+          "berries": [
+            221.93,
+            275
+          ],
+          "tea": [
+            275.93,
+            275
+          ],
+          "ms": 2440
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            164.7,
+            275
+          ],
+          "berries": [
+            218.7,
+            275
+          ],
+          "tea": [
+            272.7,
+            275
+          ],
+          "ms": 2471
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            161.52,
+            275
+          ],
+          "berries": [
+            215.52,
+            275
+          ],
+          "tea": [
+            269.52,
+            275
+          ],
+          "ms": 2503
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            158.27,
+            275
+          ],
+          "berries": [
+            212.27,
+            275
+          ],
+          "tea": [
+            266.27,
+            275
+          ],
+          "ms": 2534
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            155.07,
+            275
+          ],
+          "berries": [
+            209.07,
+            275
+          ],
+          "tea": [
+            263.07,
+            275
+          ],
+          "ms": 2565
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            151.89,
+            275
+          ],
+          "berries": [
+            205.89,
+            275
+          ],
+          "tea": [
+            259.89,
+            275
+          ],
+          "ms": 2597
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            148.7,
+            275
+          ],
+          "berries": [
+            202.7,
+            275
+          ],
+          "tea": [
+            256.7,
+            275
+          ],
+          "ms": 2628
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            145.49,
+            275
+          ],
+          "berries": [
+            199.49,
+            275
+          ],
+          "tea": [
+            253.49,
+            275
+          ],
+          "ms": 2659
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            142.24,
+            275
+          ],
+          "berries": [
+            196.24,
+            275
+          ],
+          "tea": [
+            250.24,
+            275
+          ],
+          "ms": 2690
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            139.07,
+            275
+          ],
+          "berries": [
+            193.07,
+            275
+          ],
+          "tea": [
+            247.07,
+            275
+          ],
+          "ms": 2722
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            135.84,
+            275
+          ],
+          "berries": [
+            189.84,
+            275
+          ],
+          "tea": [
+            243.84,
+            275
+          ],
+          "ms": 2753
+        },
+        {
+          "state": "picnic",
+          "loco": [
+            133,
+            275
+          ],
+          "berries": [
+            187,
+            275
+          ],
+          "tea": [
+            241,
+            275
+          ],
+          "ms": 2785
+        }
+      ],
+      "final": {
+        "engine": {
+          "position": [
+            133,
+            275
+          ],
+          "front": [
+            106,
+            265
+          ],
+          "rear": [
+            160,
+            265
+          ]
+        },
+        "wagons": {
+          "berries": {
+            "position": [
+              187,
+              275
+            ],
+            "front": [
+              160,
+              265
+            ],
+            "rear": [
+              214,
+              265
+            ],
+            "attached": true,
+            "load": [
+              [
+                "path",
+                "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(197, 144, 80)"
+              ],
+              [
+                "path",
+                "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          },
+          "tea": {
+            "position": [
+              241,
+              275
+            ],
+            "front": [
+              214,
+              265
+            ],
+            "rear": [
+              268,
+              265
+            ],
+            "attached": true,
+            "load": [
+              [
+                "path",
+                "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(134, 185, 174)"
+              ],
+              [
+                "path",
+                "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(118, 172, 170)"
+              ],
+              [
+                "path",
+                "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(185, 203, 180)"
+              ],
+              [
+                "circle",
+                null,
+                null,
+                null,
+                null,
+                "-20",
+                "3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(207, 153, 85)"
+              ],
+              [
+                "path",
+                "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          }
+        },
+        "links": 2
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "partial": {
+        "engine": {
+          "position": [
+            170,
+            222
+          ],
+          "front": [
+            143,
+            212
+          ],
+          "rear": [
+            197,
+            212
+          ]
+        },
+        "wagons": {
+          "berries": {
+            "position": [
+              505,
+              134
+            ],
+            "front": [
+              478,
+              124
+            ],
+            "rear": [
+              532,
+              124
+            ],
+            "attached": false,
+            "load": [
+              [
+                "path",
+                "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(197, 144, 80)"
+              ],
+              [
+                "path",
+                "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          },
+          "tea": {
+            "position": [
+              505,
+              293
+            ],
+            "front": [
+              478,
+              283
+            ],
+            "rear": [
+              532,
+              283
+            ],
+            "attached": false,
+            "load": [
+              [
+                "path",
+                "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(134, 185, 174)"
+              ],
+              [
+                "path",
+                "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(118, 172, 170)"
+              ],
+              [
+                "path",
+                "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(185, 203, 180)"
+              ],
+              [
+                "circle",
+                null,
+                null,
+                null,
+                null,
+                "-20",
+                "3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(207, 153, 85)"
+              ],
+              [
+                "path",
+                "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          }
+        },
+        "links": 0
+      },
+      "runs": [
+        {
+          "name": "tea",
+          "approach": [
+            {
+              "state": "yard",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 22
+            },
+            {
+              "state": "moving",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 148
+            },
+            {
+              "state": "yard",
+              "loco": [
+                451,
+                293
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 306
+            }
+          ],
+          "returning": [
+            {
+              "state": "yard",
+              "loco": [
+                451,
+                293
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 2
+            },
+            {
+              "state": "moving",
+              "loco": [
+                451,
+                293
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                505,
+                293
+              ],
+              "ms": 190
+            },
+            {
+              "state": "yard",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                134,
+                222
+              ],
+              "ms": 347
+            }
+          ],
+          "contact": [
+            [
+              478,
+              283
+            ],
+            [
+              478,
+              283
+            ]
+          ],
+          "train": {
+            "engine": {
+              "position": [
+                80,
+                222
+              ],
+              "front": [
+                53,
+                212
+              ],
+              "rear": [
+                107,
+                212
+              ]
+            },
+            "wagons": {
+              "berries": {
+                "position": [
+                  505,
+                  134
+                ],
+                "front": [
+                  478,
+                  124
+                ],
+                "rear": [
+                  532,
+                  124
+                ],
+                "attached": false,
+                "load": [
+                  [
+                    "path",
+                    "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(197, 144, 80)"
+                  ],
+                  [
+                    "path",
+                    "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              },
+              "tea": {
+                "position": [
+                  134,
+                  222
+                ],
+                "front": [
+                  107,
+                  212
+                ],
+                "rear": [
+                  161,
+                  212
+                ],
+                "attached": true,
+                "load": [
+                  [
+                    "path",
+                    "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(134, 185, 174)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(118, 172, 170)"
+                  ],
+                  [
+                    "path",
+                    "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(185, 203, 180)"
+                  ],
+                  [
+                    "circle",
+                    null,
+                    null,
+                    null,
+                    null,
+                    "-20",
+                    "3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(207, 153, 85)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              }
+            },
+            "links": 1
+          }
+        },
+        {
+          "name": "berries",
+          "approach": [
+            {
+              "state": "yard",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                134,
+                222
+              ],
+              "ms": 18
+            },
+            {
+              "state": "moving",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                134,
+                222
+              ],
+              "ms": 143
+            },
+            {
+              "state": "yard",
+              "loco": [
+                397,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                451,
+                134
+              ],
+              "ms": 301
+            }
+          ],
+          "returning": [
+            {
+              "state": "yard",
+              "loco": [
+                397,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                451,
+                134
+              ],
+              "ms": 26
+            },
+            {
+              "state": "moving",
+              "loco": [
+                397,
+                134
+              ],
+              "berries": [
+                505,
+                134
+              ],
+              "tea": [
+                451,
+                134
+              ],
+              "ms": 151
+            },
+            {
+              "state": "ready",
+              "loco": [
+                80,
+                222
+              ],
+              "berries": [
+                188,
+                222
+              ],
+              "tea": [
+                134,
+                222
+              ],
+              "ms": 308
+            }
+          ],
+          "contact": [
+            [
+              478,
+              124
+            ],
+            [
+              478,
+              124
+            ]
+          ],
+          "train": {
+            "engine": {
+              "position": [
+                80,
+                222
+              ],
+              "front": [
+                53,
+                212
+              ],
+              "rear": [
+                107,
+                212
+              ]
+            },
+            "wagons": {
+              "tea": {
+                "position": [
+                  134,
+                  222
+                ],
+                "front": [
+                  107,
+                  212
+                ],
+                "rear": [
+                  161,
+                  212
+                ],
+                "attached": true,
+                "load": [
+                  [
+                    "path",
+                    "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(134, 185, 174)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(118, 172, 170)"
+                  ],
+                  [
+                    "path",
+                    "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(185, 203, 180)"
+                  ],
+                  [
+                    "circle",
+                    null,
+                    null,
+                    null,
+                    null,
+                    "-20",
+                    "3",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(207, 153, 85)"
+                  ],
+                  [
+                    "path",
+                    "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              },
+              "berries": {
+                "position": [
+                  188,
+                  222
+                ],
+                "front": [
+                  161,
+                  212
+                ],
+                "rear": [
+                  215,
+                  212
+                ],
+                "attached": true,
+                "load": [
+                  [
+                    "path",
+                    "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(217, 86, 67)"
+                  ],
+                  [
+                    "path",
+                    "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(88, 119, 82)"
+                  ],
+                  [
+                    "path",
+                    "M-2 0v1m4 0v1m-2 2v1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(0, 0, 0)"
+                  ],
+                  [
+                    "path",
+                    "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "rgb(197, 144, 80)"
+                  ],
+                  [
+                    "path",
+                    "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    "none"
+                  ]
+                ]
+              }
+            },
+            "links": 2
+          }
+        }
+      ],
+      "stops": [
+        [
+          410,
+          275
+        ],
+        [
+          317.67,
+          275
+        ],
+        [
+          225.33,
+          275
+        ],
+        [
+          133,
+          275
+        ]
+      ],
+      "meadow": [
+        {
+          "state": "ready",
+          "loco": [
+            80,
+            222
+          ],
+          "berries": [
+            188,
+            222
+          ],
+          "tea": [
+            134,
+            222
+          ],
+          "ms": 3
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            410,
+            275
+          ],
+          "berries": [
+            518,
+            275
+          ],
+          "tea": [
+            464,
+            275
+          ],
+          "ms": 127
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            317.67,
+            275
+          ],
+          "berries": [
+            425.67,
+            275
+          ],
+          "tea": [
+            371.67,
+            275
+          ],
+          "ms": 252
+        },
+        {
+          "state": "meadow",
+          "loco": [
+            225.33,
+            275
+          ],
+          "berries": [
+            333.33,
+            275
+          ],
+          "tea": [
+            279.33,
+            275
+          ],
+          "ms": 377
+        },
+        {
+          "state": "picnic",
+          "loco": [
+            133,
+            275
+          ],
+          "berries": [
+            241,
+            275
+          ],
+          "tea": [
+            187,
+            275
+          ],
+          "ms": 502
+        }
+      ],
+      "final": {
+        "engine": {
+          "position": [
+            133,
+            275
+          ],
+          "front": [
+            106,
+            265
+          ],
+          "rear": [
+            160,
+            265
+          ]
+        },
+        "wagons": {
+          "tea": {
+            "position": [
+              187,
+              275
+            ],
+            "front": [
+              160,
+              265
+            ],
+            "rear": [
+              214,
+              265
+            ],
+            "attached": true,
+            "load": [
+              [
+                "path",
+                "M9 -11Q26 -21 23 -6Q20 4 10 3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-12 -7Q-19 -6 -25 -15Q-22 1 -12 4Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(134, 185, 174)"
+              ],
+              [
+                "path",
+                "M-10 -13Q-18 -9 -14 3Q-12 11 0 12Q15 12 16 1Q18 -8 10 -13Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(118, 172, 170)"
+              ],
+              [
+                "path",
+                "M-12 -12Q-10 -18 0 -18Q11 -18 13 -12Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(185, 203, 180)"
+              ],
+              [
+                "circle",
+                null,
+                null,
+                null,
+                null,
+                "-20",
+                "3",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(207, 153, 85)"
+              ],
+              [
+                "path",
+                "M-10 -4Q-4 -8 3 -5M-9 5Q-4 9 2 8",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          },
+          "berries": {
+            "position": [
+              241,
+              275
+            ],
+            "front": [
+              214,
+              265
+            ],
+            "rear": [
+              268,
+              265
+            ],
+            "attached": true,
+            "load": [
+              [
+                "path",
+                "M-17 1Q-15 -28 0 -25Q15 -25 18 2",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-6 0Q-7 -6 -2 -5Q0 -7 4 -5Q10 -3 5 4L0 9Q-6 5 -6 0Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(217, 86, 67)"
+              ],
+              [
+                "path",
+                "m-4 -5 3 2 3 -5 1 4 4 1 -6 2Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(88, 119, 82)"
+              ],
+              [
+                "path",
+                "M-2 0v1m4 0v1m-2 2v1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(0, 0, 0)"
+              ],
+              [
+                "path",
+                "M-19 -3Q0 3 19 -3L15 10Q0 14 -14 10Z",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "rgb(197, 144, 80)"
+              ],
+              [
+                "path",
+                "m-12 0 2 8m5 -7 1 9m5 -8v8m6 -9 -1 8m6 -9 -2 7M-16 4q16 5 33 -1",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "none"
+              ]
+            ]
+          }
+        },
+        "links": 2
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,147 @@
+{
+  "sha256": "36c46d0de98df9af0bb5b5f3b70d4baa887b389e26cbdb7e2b26aa68579b6182",
+  "savedSha256": "5d0ce513d9a376abd84834f260bc302341b87ae9b48e45444babef0275c5fa88",
+  "profiles": [
+    {
+      "locale": "en-GB",
+      "width": 1040,
+      "height": 780,
+      "code": "IG1-H-0-D",
+      "order": "berries-tea",
+      "finish": {
+        "chosenOrder": [
+          "berries",
+          "tea"
+        ],
+        "arrived": [
+          {
+            "load": "engine",
+            "axle": [
+              133,
+              275
+            ]
+          },
+          {
+            "load": "berries",
+            "axle": [
+              187,
+              275
+            ]
+          },
+          {
+            "load": "tea",
+            "axle": [
+              241,
+              275
+            ]
+          }
+        ],
+        "meadowMovementSamples": 89,
+        "meadowStart": 410,
+        "meadowFinish": 133,
+        "cargoPaint": {
+          "berries": "01856f9d19a8fb330841a8c67b913791de722bad6421a8ddaf81e6dd13165806",
+          "tea": "cfdd9f6bf218654c53ee97407d5faae13364a02fa4cf4271f0999b18ce4f2d11"
+        },
+        "pixels": {
+          "station": {
+            "mean": 68.22089947089948,
+            "changed": 0.8888888888888888,
+            "pixels": 252
+          },
+          "still": {
+            "mean": 0,
+            "changed": 0,
+            "pixels": 315
+          }
+        }
+      },
+      "movement": {
+        "samples": {
+          "curve": 43,
+          "consistOfThree": 23,
+          "berries": 28,
+          "tea": 45
+        },
+        "maximum": {
+          "axleOffset": 0.000021055114024416995,
+          "linkEndpointOffset": 0.00002668303871474512
+        }
+      },
+      "screenshot": "en-GB-delivered-berries-tea.png",
+      "screenshotSha256": "059db8295cf3c838bea558371052f2876f1afe14a08406c45debe94b17948848"
+    },
+    {
+      "locale": "el-GR",
+      "width": 360,
+      "height": 740,
+      "code": "IG2-E-0-0-0-E-1-3-2-3-0",
+      "order": "tea-berries",
+      "finish": {
+        "chosenOrder": [
+          "tea",
+          "berries"
+        ],
+        "arrived": [
+          {
+            "load": "engine",
+            "axle": [
+              133,
+              275
+            ]
+          },
+          {
+            "load": "tea",
+            "axle": [
+              187,
+              275
+            ]
+          },
+          {
+            "load": "berries",
+            "axle": [
+              241,
+              275
+            ]
+          }
+        ],
+        "meadowMovementSamples": 88,
+        "meadowStart": 410,
+        "meadowFinish": 133,
+        "cargoPaint": {
+          "berries": "01856f9d19a8fb330841a8c67b913791de722bad6421a8ddaf81e6dd13165806",
+          "tea": "cfdd9f6bf218654c53ee97407d5faae13364a02fa4cf4271f0999b18ce4f2d11"
+        },
+        "pixels": {
+          "station": {
+            "mean": 66.65211640211645,
+            "changed": 0.8809523809523809,
+            "pixels": 252
+          },
+          "still": {
+            "mean": 0,
+            "changed": 0,
+            "pixels": 315
+          }
+        }
+      },
+      "movement": {
+        "samples": {
+          "curve": 43,
+          "consistOfThree": 24,
+          "berries": 46,
+          "tea": 27
+        },
+        "maximum": {
+          "axleOffset": 0.00001641633643866075,
+          "linkEndpointOffset": 0.000027833193587252222
+        }
+      },
+      "screenshot": "el-GR-delivered-tea-berries.png",
+      "screenshotSha256": "07a59b04c9bc7f99e2f450e5ae0d429559122770789e2b0344997165cd6186f5"
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "passed": true
+}
