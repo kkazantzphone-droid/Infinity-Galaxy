@@ -101,7 +101,9 @@ async function drawStroke(page, input, press) {
       const points = await sheet.evaluate(
         (el, path) =>
           path.map(([x, y]) => {
-            const p = new window.DOMPoint(x, y).matrixTransform(el.getScreenCTM());
+            const p = new window.DOMPoint(x, y).matrixTransform(
+              el.getScreenCTM(),
+            );
             return { x: p.x, y: p.y };
           }),
         stroke,
@@ -113,7 +115,10 @@ async function drawStroke(page, input, press) {
       await page.mouse.up();
     }
     assert.equal(await sheet.getAttribute('data-strokes'), '2');
-    assert.equal(await page.evaluate(() => window.getSelection().toString()), '');
+    assert.equal(
+      await page.evaluate(() => window.getSelection().toString()),
+      '',
+    );
   }
   await leaveArm(page, press);
   await enterArm(page, press);
