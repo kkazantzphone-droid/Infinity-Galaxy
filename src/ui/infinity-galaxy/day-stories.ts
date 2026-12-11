@@ -327,7 +327,17 @@ import { SnowGlobes } from './snow-globes/SnowGlobes';
 import { globesCopy } from './snow-globes/copy';
 import globesCopyInvitation from './snow-globes/invitation.webp';
 
+import { PictureCubes } from './picture-cubes/PictureCubes';
+import { cubesCopy } from './picture-cubes/copy';
+import cubesCopyInvitation from './picture-cubes/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'picture-cubes',
+    Board: PictureCubes,
+    copy: cubesCopy,
+    image: cubesCopyInvitation,
+  },
   {
     id: 'snow-globes',
     Board: SnowGlobes,

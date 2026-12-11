@@ -111,6 +111,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Gus the flower-crowned frog jumping over a friend on a lily pad        | Hop over one friend onto the empty pad beyond. The friend underneath swims to the picnic. Take back a hop to try a different path, then watch the frogs from both ponds in your picture book. |
 | Kalle holding a clear bottle with a little toy diver                   | Squeeze the bottle to send its diver down. Pick up the shell when the hook meets it. Ease your grip to bring it back, then watch both dives again at the cabinet.                             |
 | Sylvie beside a snowy glass globe and a red mitten                     | Tip the globe to catch snow on the cottage or the fir tree. Shake the mitten to lift the flakes and try again. Put both globes on your window and look closely.                               |
+| Eli rolling a carved wooden picture cube across a sheet of paper       | Roll the cube one square and look at the picture it prints. Tip it back to change the next picture. Help the boat and leaf find their friends, then unfold both picture trails.               |
 
 ## Night Watch stories
 
