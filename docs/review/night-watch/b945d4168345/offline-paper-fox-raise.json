@@ -1,0 +1,658 @@
+[
+  {
+    "ms": 0,
+    "entry": "harbour",
+    "kind": "tap",
+    "rect": {
+      "x": 20.390625,
+      "y": 463.375,
+      "width": 172.734375,
+      "height": 44
+    },
+    "outcome": "parade",
+    "events": [
+      {
+        "type": "state",
+        "time": 1358.5999999046326,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2166.0999999046326,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2174.5999999046326,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2360.2000002861023,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2425.5,
+        "target": "right",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 2435.9000000953674,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2621.800000190735,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2639.5,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2917.4000000953674,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2964.4000000953674,
+        "target": "nose",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 2972.7000002861023,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 3430.800000190735,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 3449.300000190735,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 3749.5999999046326,
+        "phase": "ready"
+      },
+      {
+        "type": "pointerdown",
+        "time": 3985.7000002861023,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "pointerup",
+        "time": 3985.800000190735,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "touchend",
+        "time": 3985.800000190735,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "state",
+        "time": 4002.300000190735,
+        "phase": "parade"
+      }
+    ]
+  },
+  {
+    "ms": 0,
+    "entry": "saved map",
+    "kind": "tap",
+    "rect": {
+      "x": 20.390625,
+      "y": 463.375,
+      "width": 172.734375,
+      "height": 44
+    },
+    "outcome": "parade",
+    "events": [
+      {
+        "type": "state",
+        "time": 1463.6999998092651,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1648.5,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1666.0999999046326,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1865.0999999046326,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1891.1999998092651,
+        "target": "right",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1902.6999998092651,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2098.199999809265,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2115.699999809265,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2393.7999997138977,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2435.5999999046326,
+        "target": "nose",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 2437.5,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2625,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2645.5,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2939,
+        "phase": "ready"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2996.5,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "pointerup",
+        "time": 2996.5999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "touchend",
+        "time": 2996.5999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "state",
+        "time": 3015.5,
+        "phase": "parade"
+      }
+    ]
+  },
+  {
+    "ms": 650,
+    "entry": "harbour",
+    "kind": "tap",
+    "rect": {
+      "x": 20.390625,
+      "y": 463.375,
+      "width": 172.734375,
+      "height": 44
+    },
+    "outcome": "parade",
+    "events": [
+      {
+        "type": "state",
+        "time": 1063.6999998092651,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1331.0999999046326,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1349.5,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1534.6999998092651,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1574.5,
+        "target": "right",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1590.0999999046326,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1780.5,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1799.6999998092651,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2073.699999809265,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2129.199999809265,
+        "target": "nose",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 2136.199999809265,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2341,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2358.800000190735,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2651.300000190735,
+        "phase": "ready"
+      },
+      {
+        "type": "pointerdown",
+        "time": 3370,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "pointerup",
+        "time": 3370.0999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "touchend",
+        "time": 3370.0999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "state",
+        "time": 3387.4000000953674,
+        "phase": "parade"
+      }
+    ]
+  },
+  {
+    "ms": 650,
+    "entry": "saved map",
+    "kind": "tap",
+    "rect": {
+      "x": 20.390625,
+      "y": 463.375,
+      "width": 172.734375,
+      "height": 44
+    },
+    "outcome": "parade",
+    "events": [
+      {
+        "type": "state",
+        "time": 920.5,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1103.1999998092651,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1122,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1320.5,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1335.1999998092651,
+        "target": "right",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1341,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1521.1999998092651,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1539.4000000953674,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1808.5,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1844.5,
+        "target": "nose",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1855.9000000953674,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2039.1999998092651,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2057.4000000953674,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2351.199999809265,
+        "phase": "ready"
+      },
+      {
+        "type": "pointerdown",
+        "time": 3068.5999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "pointerup",
+        "time": 3068.5999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "touchend",
+        "time": 3068.5999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "state",
+        "time": 3086.9000000953674,
+        "phase": "parade"
+      }
+    ]
+  },
+  {
+    "ms": 0,
+    "entry": "harbour",
+    "kind": "cancel",
+    "rect": {
+      "x": 20.390625,
+      "y": 463.375,
+      "width": 172.734375,
+      "height": 44
+    },
+    "outcome": "ready",
+    "events": [
+      {
+        "type": "pointerdown",
+        "time": 813.1999998092651,
+        "target": "left",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 833,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1015,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1031.0999999046326,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1227.5999999046326,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1250.5,
+        "target": "right",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1263.9000000953674,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1448.2999997138977,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1466.6999998092651,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1736.7999997138977,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1804.5,
+        "target": "nose",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1813.0999999046326,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 2026.2999997138977,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 2044.7999997138977,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2335.699999809265,
+        "phase": "ready"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2359,
+        "target": "raise",
+        "phase": "ready"
+      }
+    ]
+  },
+  {
+    "ms": 0,
+    "entry": "saved map",
+    "kind": "outside",
+    "rect": {
+      "x": 20.390625,
+      "y": 463.375,
+      "width": 172.734375,
+      "height": 44
+    },
+    "outcome": "ready",
+    "events": [
+      {
+        "type": "pointerdown",
+        "time": 831.0999999046326,
+        "target": "left",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 841.5999999046326,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1027.5999999046326,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1047.0999999046326,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1246.0999999046326,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1255.2000002861023,
+        "target": "right",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1265.5,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1451.5999999046326,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1469.5,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 1741.3000001907349,
+        "phase": "choose"
+      },
+      {
+        "type": "pointerdown",
+        "time": 1793,
+        "target": "nose",
+        "phase": "choose"
+      },
+      {
+        "type": "state",
+        "time": 1794.7000002861023,
+        "phase": "selected"
+      },
+      {
+        "type": "pointerup",
+        "time": 1969.8000001907349,
+        "target": "DIV",
+        "phase": "selected"
+      },
+      {
+        "type": "state",
+        "time": 1987,
+        "phase": "folding"
+      },
+      {
+        "type": "state",
+        "time": 2287.2000002861023,
+        "phase": "ready"
+      },
+      {
+        "type": "pointerdown",
+        "time": 2386.0999999046326,
+        "target": "raise",
+        "phase": "ready"
+      },
+      {
+        "type": "touchend",
+        "time": 2424.2000002861023,
+        "target": "raise",
+        "phase": "ready"
+      }
+    ]
+  }
+]

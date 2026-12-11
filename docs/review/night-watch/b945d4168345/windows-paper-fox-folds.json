@@ -1,0 +1,773 @@
+{
+  "executableSHA256": "5e6e5f84da8c675f4f10aeb927fbc72c54a46242ccbf4cc343ea80df545c1cbc",
+  "surfaces": [
+    {
+      "surface": "title",
+      "pattern": "leaves",
+      "order": [
+        "right",
+        "left"
+      ],
+      "folds": [
+        {
+          "id": "right",
+          "direction": "in",
+          "drag": true,
+          "frameCount": 10,
+          "intermediateFrames": 9,
+          "observedAngles": [
+            38.4,
+            54.2,
+            67.3,
+            79.2,
+            90.6,
+            102.1,
+            114.1,
+            127.3,
+            143.6,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                438.8790588378906,
+                111.94557189941406
+              ],
+              [
+                444.9533996582031,
+                176.06350708007812
+              ],
+              [
+                349,
+                175
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "right",
+          "direction": "out",
+          "drag": false,
+          "frameCount": 16,
+          "intermediateFrames": 15,
+          "observedAngles": [
+            1.2,
+            6.5,
+            15.2,
+            27,
+            41,
+            56.7,
+            73.6,
+            91.1,
+            108.4,
+            125.7,
+            141,
+            154.9,
+            166.2,
+            174.4,
+            179.2,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                467.29925537109375,
+                124.73466491699219
+              ],
+              [
+                403.30108642578125,
+                184.50653076171875
+              ],
+              [
+                440,
+                51
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "left",
+          "direction": "out",
+          "drag": true,
+          "frameCount": 16,
+          "intermediateFrames": 15,
+          "observedAngles": [
+            37.2,
+            53.3,
+            66.5,
+            78.4,
+            89.8,
+            101.3,
+            113.2,
+            126.3,
+            142.2,
+            171.2,
+            171.9,
+            173.8,
+            176.2,
+            178.5,
+            179.8,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                214.70074462890625,
+                124.73466491699219
+              ],
+              [
+                278.69891357421875,
+                184.50653076171875
+              ],
+              [
+                242,
+                51
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "nose",
+          "direction": "in",
+          "drag": true,
+          "frameCount": 10,
+          "intermediateFrames": 9,
+          "observedAngles": [
+            38.5,
+            54.2,
+            67.3,
+            79.1,
+            90.6,
+            102,
+            114,
+            127.2,
+            143.4,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                269.9603576660156,
+                205.43734741210938
+              ],
+              [
+                362.11212158203125,
+                292.98150634765625
+              ],
+              [
+                398,
+                270
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "nose",
+          "direction": "out",
+          "drag": false,
+          "frameCount": 16,
+          "intermediateFrames": 15,
+          "observedAngles": [
+            1.2,
+            6.4,
+            15.1,
+            26.7,
+            40.7,
+            56.4,
+            73.3,
+            90.7,
+            108.4,
+            125.2,
+            140.7,
+            154.5,
+            165.9,
+            174.3,
+            179.1,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                302.21875,
+                262
+              ],
+              [
+                379.78125,
+                262
+              ],
+              [
+                341,
+                194
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        }
+      ],
+      "bothEars": {
+        "art": 201407,
+        "transform": [
+          1,
+          0,
+          0,
+          1,
+          -5.684341886080802e-14,
+          0
+        ],
+        "motif": {
+          "option": "leaves",
+          "path": "M283 111q28-8 58 8 30-16 58-8l-9 27-25 8-24-11-24 11-25-8Z",
+          "shapes": [
+            [
+              "path",
+              "M5 15Q4 5 15 4q0 10-10 11Z",
+              null,
+              "rgb(64, 110, 107)"
+            ],
+            [
+              "path",
+              "M14 23q-1-7 7-8 0 7-7 8Z",
+              null,
+              "rgb(64, 110, 107)"
+            ]
+          ]
+        },
+        "panels": [
+          {
+            "corner": "left",
+            "face": "back",
+            "angle": 180,
+            "points": "214.7007498295842,124.73466257668711 278.69891910739193,184.50653765690376 242,51"
+          },
+          {
+            "corner": "right",
+            "face": "back",
+            "angle": 180,
+            "points": "467.2992501704158,124.73466257668711 403.30108089260807,184.50653765690376 440,51"
+          },
+          {
+            "corner": "nose",
+            "face": "front",
+            "angle": 0,
+            "points": "302.21875,262 379.78125,262 341,330"
+          }
+        ]
+      },
+      "ready": {
+        "art": 201407,
+        "transform": [
+          1,
+          0,
+          0,
+          1,
+          -5.684341886080802e-14,
+          0
+        ],
+        "motif": {
+          "option": "leaves",
+          "path": "M283 111q28-8 58 8 30-16 58-8l-9 27-25 8-24-11-24 11-25-8Z",
+          "shapes": [
+            [
+              "path",
+              "M5 15Q4 5 15 4q0 10-10 11Z",
+              null,
+              "rgb(64, 110, 107)"
+            ],
+            [
+              "path",
+              "M14 23q-1-7 7-8 0 7-7 8Z",
+              null,
+              "rgb(64, 110, 107)"
+            ]
+          ]
+        },
+        "panels": [
+          {
+            "corner": "left",
+            "face": "back",
+            "angle": 180,
+            "points": "214.7007498295842,124.73466257668711 278.69891910739193,184.50653765690376 242,51"
+          },
+          {
+            "corner": "right",
+            "face": "back",
+            "angle": 180,
+            "points": "467.2992501704158,124.73466257668711 403.30108089260807,184.50653765690376 440,51"
+          },
+          {
+            "corner": "nose",
+            "face": "back",
+            "angle": 180,
+            "points": "302.21875,262 379.78125,262 341,194"
+          }
+        ]
+      },
+      "mounted": {
+        "art": 226275,
+        "transform": [
+          0.7300000190734863,
+          0,
+          0,
+          0.7300000190734863,
+          67.06999206542963,
+          1.239990234375
+        ],
+        "motif": {
+          "option": "leaves",
+          "path": "M283 111q28-8 58 8 30-16 58-8l-9 27-25 8-24-11-24 11-25-8Z",
+          "shapes": [
+            [
+              "path",
+              "M5 15Q4 5 15 4q0 10-10 11Z",
+              null,
+              "rgb(64, 110, 107)"
+            ],
+            [
+              "path",
+              "M14 23q-1-7 7-8 0 7-7 8Z",
+              null,
+              "rgb(64, 110, 107)"
+            ]
+          ]
+        },
+        "panels": [
+          {
+            "corner": "left",
+            "face": "back",
+            "angle": 180,
+            "points": "214.7007498295842,124.73466257668711 278.69891910739193,184.50653765690376 242,51"
+          },
+          {
+            "corner": "right",
+            "face": "back",
+            "angle": 180,
+            "points": "467.2992501704158,124.73466257668711 403.30108089260807,184.50653765690376 440,51"
+          },
+          {
+            "corner": "nose",
+            "face": "back",
+            "angle": 180,
+            "points": "302.21875,262 379.78125,262 341,194"
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true,
+      "cardRefocused": true
+    },
+    {
+      "surface": "map",
+      "pattern": "dots",
+      "order": [
+        "left",
+        "right"
+      ],
+      "folds": [
+        {
+          "id": "left",
+          "direction": "in",
+          "drag": true,
+          "frameCount": 9,
+          "intermediateFrames": 8,
+          "observedAngles": [
+            43,
+            61,
+            76.2,
+            90.5,
+            104.8,
+            120.2,
+            138.5,
+            175,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                243.12094116210938,
+                111.94557189941406
+              ],
+              [
+                237.04661560058594,
+                176.06350708007812
+              ],
+              [
+                333,
+                175
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "left",
+          "direction": "out",
+          "drag": false,
+          "frameCount": 1,
+          "intermediateFrames": 0,
+          "observedAngles": [
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                214.70074462890625,
+                124.73466491699219
+              ],
+              [
+                278.69891357421875,
+                184.50653076171875
+              ],
+              [
+                242,
+                51
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "right",
+          "direction": "out",
+          "drag": true,
+          "frameCount": 9,
+          "intermediateFrames": 8,
+          "observedAngles": [
+            42.8,
+            60.8,
+            76,
+            90.2,
+            104.5,
+            119.8,
+            137.9,
+            171.3,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                467.29925537109375,
+                124.73466491699219
+              ],
+              [
+                403.30108642578125,
+                184.50653076171875
+              ],
+              [
+                440,
+                51
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "nose",
+          "direction": "in",
+          "drag": true,
+          "frameCount": 8,
+          "intermediateFrames": 7,
+          "observedAngles": [
+            43.9,
+            61.7,
+            76.8,
+            91,
+            105.3,
+            120.7,
+            139.1,
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                269.9603576660156,
+                205.43734741210938
+              ],
+              [
+                362.11212158203125,
+                292.98150634765625
+              ],
+              [
+                398,
+                270
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        },
+        {
+          "id": "nose",
+          "direction": "out",
+          "drag": false,
+          "frameCount": 1,
+          "intermediateFrames": 0,
+          "observedAngles": [
+            180
+          ],
+          "after": {
+            "points": [
+              [
+                302.21875,
+                262
+              ],
+              [
+                379.78125,
+                262
+              ],
+              [
+                341,
+                194
+              ]
+            ],
+            "angle": 180,
+            "face": "back"
+          }
+        }
+      ],
+      "bothEars": {
+        "art": 201407,
+        "transform": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "motif": {
+          "option": "dots",
+          "path": "M283 111q28-8 58 8 30-16 58-8l-9 27-25 8-24-11-24 11-25-8Z",
+          "shapes": [
+            [
+              "circle",
+              null,
+              "7",
+              "rgb(255, 241, 205)"
+            ],
+            [
+              "circle",
+              null,
+              "18",
+              "rgb(255, 241, 205)"
+            ]
+          ]
+        },
+        "panels": [
+          {
+            "corner": "left",
+            "face": "back",
+            "angle": 180,
+            "points": "214.7007498295842,124.73466257668711 278.69891910739193,184.50653765690376 242,51"
+          },
+          {
+            "corner": "right",
+            "face": "back",
+            "angle": 180,
+            "points": "467.2992501704158,124.73466257668711 403.30108089260807,184.50653765690376 440,51"
+          },
+          {
+            "corner": "nose",
+            "face": "front",
+            "angle": 0,
+            "points": "302.21875,262 379.78125,262 341,330"
+          }
+        ]
+      },
+      "ready": {
+        "art": 201407,
+        "transform": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "motif": {
+          "option": "dots",
+          "path": "M283 111q28-8 58 8 30-16 58-8l-9 27-25 8-24-11-24 11-25-8Z",
+          "shapes": [
+            [
+              "circle",
+              null,
+              "7",
+              "rgb(255, 241, 205)"
+            ],
+            [
+              "circle",
+              null,
+              "18",
+              "rgb(255, 241, 205)"
+            ]
+          ]
+        },
+        "panels": [
+          {
+            "corner": "left",
+            "face": "back",
+            "angle": 180,
+            "points": "214.7007498295842,124.73466257668711 278.69891910739193,184.50653765690376 242,51"
+          },
+          {
+            "corner": "right",
+            "face": "back",
+            "angle": 180,
+            "points": "467.2992501704158,124.73466257668711 403.30108089260807,184.50653765690376 440,51"
+          },
+          {
+            "corner": "nose",
+            "face": "back",
+            "angle": 180,
+            "points": "302.21875,262 379.78125,262 341,194"
+          }
+        ]
+      },
+      "slowRaise": {
+        "sheetToRaiseMs": 1062.2000002861023,
+        "actualEvents": [
+          {
+            "type": "touchend",
+            "target": "undo",
+            "t": 11230.900000095367,
+            "phase": "wrong"
+          },
+          {
+            "type": "pointerup",
+            "target": "sheet",
+            "t": 11544.199999809265,
+            "phase": "folding"
+          },
+          {
+            "type": "touchend",
+            "target": "sheet",
+            "t": 11544.199999809265,
+            "phase": "folding"
+          },
+          {
+            "type": "click",
+            "target": "sheet",
+            "t": 11544.199999809265,
+            "phase": "folding"
+          },
+          {
+            "type": "pointerup",
+            "target": "raise",
+            "t": 12606.400000095367,
+            "phase": "ready"
+          },
+          {
+            "type": "touchend",
+            "target": "raise",
+            "t": 12606.400000095367,
+            "phase": "ready"
+          }
+        ],
+        "phase": "parade"
+      },
+      "mounted": {
+        "art": 226275,
+        "transform": [
+          0.7300000190734863,
+          0,
+          0,
+          0.7300000190734863,
+          67.06999206542969,
+          1.2399902343750568
+        ],
+        "motif": {
+          "option": "dots",
+          "path": "M283 111q28-8 58 8 30-16 58-8l-9 27-25 8-24-11-24 11-25-8Z",
+          "shapes": [
+            [
+              "circle",
+              null,
+              "7",
+              "rgb(255, 241, 205)"
+            ],
+            [
+              "circle",
+              null,
+              "18",
+              "rgb(255, 241, 205)"
+            ]
+          ]
+        },
+        "panels": [
+          {
+            "corner": "left",
+            "face": "back",
+            "angle": 180,
+            "points": "214.7007498295842,124.73466257668711 278.69891910739193,184.50653765690376 242,51"
+          },
+          {
+            "corner": "right",
+            "face": "back",
+            "angle": 180,
+            "points": "467.2992501704158,124.73466257668711 403.30108089260807,184.50653765690376 440,51"
+          },
+          {
+            "corner": "nose",
+            "face": "back",
+            "angle": 180,
+            "points": "302.21875,262 379.78125,262 341,194"
+          }
+        ]
+      },
+      "quickRaise": {
+        "sheetToRaiseMs": 249.2000002861023,
+        "actualEvents": [
+          {
+            "type": "click",
+            "target": "sheet",
+            "t": 14107.400000095367,
+            "phase": "selected"
+          },
+          {
+            "type": "pointerup",
+            "target": "sheet",
+            "t": 14232.699999809265,
+            "phase": "folding"
+          },
+          {
+            "type": "touchend",
+            "target": "sheet",
+            "t": 14232.699999809265,
+            "phase": "folding"
+          },
+          {
+            "type": "click",
+            "target": "sheet",
+            "t": 14232.699999809265,
+            "phase": "folding"
+          },
+          {
+            "type": "pointerup",
+            "target": "raise",
+            "t": 14481.900000095367,
+            "phase": "ready"
+          },
+          {
+            "type": "touchend",
+            "target": "raise",
+            "t": 14481.900000095367,
+            "phase": "ready"
+          }
+        ],
+        "phase": "parade"
+      },
+      "rawSlotsUnchanged": true,
+      "cardRefocused": true
+    }
+  ]
+}

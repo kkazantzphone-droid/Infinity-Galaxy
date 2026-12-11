@@ -1,0 +1,832 @@
+{
+  "revision": "b945d4168345bbf07f90d1a7ce4c74aa63589dad",
+  "htmlSha256": "75a54a56a36b2b5a76101a3300799f17f513721e48e8567ca7c90aba5f573442",
+  "completedRoutes": 96,
+  "boards": [
+    {
+      "board": "beaver-ferry",
+      "entry": "ordinary harbour or three-beacon map → The Lantern Ferry",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "Escape after a partial next trip restored the saved map and its original card focus",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "Escape after a partial next trip restored the saved map and its original card focus",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "Escape after a partial next trip restored the saved map and its original card focus",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "choir",
+      "entry": "ordinary harbour or three-beacon map → Firefly Bell Choir picture",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "cloudwhale",
+      "entry": "ordinary harbour or three-beacon map → illustrated Cloudwhale Post Office",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "fossil-beach",
+      "entry": "ordinary harbour or three-beacon map → illustrated Bramble’s Fossil Beach",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "harbour-chimes",
+      "entry": "ordinary harbour or three-beacon map → illustrated Iris’s Harbour Chimes",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "kite-meadow",
+      "entry": "ordinary harbour or three-beacon map → illustrated Nori’s Kite Meadow invitation",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "moon-moth",
+      "entry": "ordinary harbour or three-beacon map → illustrated Moon Moth garden",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "orchard-single-cue",
+      "entry": "ordinary harbour or three-beacon map → illustrated Comet Orchard",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "paper-fox",
+      "entry": "ordinary harbour or three-beacon map → Orla’s Paper Fox",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "picnic-baskets",
+      "entry": "ordinary harbour or three-beacon map → illustrated Hattie’s Picnic Baskets",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "pinecone-alley",
+      "entry": "ordinary harbour or three-beacon map → Rowan’s Pinecone Alley",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "pottery-wheel",
+      "entry": "ordinary harbour or three-beacon map → Mira’s Pottery Wheel",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "rainwheel",
+      "entry": "ordinary harbour or three-beacon map → illustrated Rainwheel invitation",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "sail-loft",
+      "entry": "ordinary harbour or three-beacon map → Tala’s Sail Loft",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "replay reset the board and changed the opening picture",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "shadow-theatre",
+      "entry": "ordinary harbour or three-beacon map → illustrated Pip’s Shadow Theatre invitation",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "switched among Cloudwhale, Orchard and Choir, with one correct dialog at a time",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    },
+    {
+      "board": "woodland-camera",
+      "entry": "ordinary harbour or three-beacon map → illustrated Otto’s Woodland Camera",
+      "savedMap": [
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "height": 740,
+          "input": "touch",
+          "motion": "no-preference",
+          "steps": [
+            "early return restored the entire checkpoint",
+            "closing mid-board and reopening the saved HTML restored the map",
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "height": 800,
+          "input": "mouse",
+          "motion": "no-preference",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "height": 680,
+          "input": "keyboard",
+          "motion": "reduce",
+          "steps": [
+            "incorrect choice and recovery",
+            "completed the board and returned to the original map",
+            "unfinished Numeria reopened on its last leg and lit the fourth beacon"
+          ]
+        }
+      ],
+      "freshHarbour": [
+        "el-GR",
+        "en-GB",
+        "de-DE"
+      ]
+    }
+  ],
+  "chrome": "158.0.8127.108"
+}
