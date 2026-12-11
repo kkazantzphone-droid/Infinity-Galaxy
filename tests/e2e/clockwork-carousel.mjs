@@ -144,6 +144,50 @@ test('Clockwork Carousel is playable from the harbour and the saved map', async 
     });
   }
   assert.equal(titles.size, 3);
+  await t.test(
+    'Tab keeps the next gear focused after a passenger boards',
+    async () => {
+      const page = await offlineFile(pathToFileURL(saved), 'keyboard');
+      const press = carousel.keyboardPress;
+      const hasFocus = (control) =>
+        control.evaluate((element) => element === document.activeElement);
+      try {
+        await page.locator('.portable-language select').selectOption('de-DE');
+        await enter(page, press);
+      await press(page.locator('button[data-carousel-pair="slow"]'));
+        await press(page.locator('button[data-carousel-rider="dolphin"]'));
+        await press(page.locator('button[data-carousel-action="turn"]'));
+        const board = page.locator('button[data-carousel-action="board"]');
+        assert.ok(await hasFocus(board));
+
+        // Separate two genuine keystrokes by a rendering frame.
+        const time = new Date('2026-01-01T12:00:00Z');
+        await page.clock.install({ time });
+        await page.clock.pauseAt(new Date(time.getTime() + 1000));
+        await page.keyboard.press('Enter');
+        assert.ok(
+          await hasFocus(page.locator('button[data-carousel-pair="slow"]')),
+        );
+        await page.keyboard.press('Tab');
+        const reef = page.locator('button[data-carousel-pair="reef"]');
+        assert.ok(await hasFocus(reef));
+        await page.clock.runFor(32);
+        assert.ok(
+          await hasFocus(reef),
+          'the child’s selected gear keeps focus',
+        );
+        await page.keyboard.press('Enter');
+        assert.equal(
+          await page
+            .locator('[data-carousel-rig="seahorse"]')
+            .getAttribute('data-carousel-pair'),
+          'reef',
+        );
+      } finally {
+        await page.context().close();
+      }
+    },
+  );
   assert.deepEqual(errors, []);
   assert.deepEqual(external, []);
 });

@@ -156,17 +156,6 @@ export function ClockworkCarousel({
     }
     anim.current = requestAnimationFrame(paint);
   }
-  function board() {
-    act({ type: 'board' });
-    if (s.order.length === 0)
-      requestAnimationFrame(() =>
-        wrap.current
-          ?.querySelector<HTMLButtonElement>(
-            'button[data-carousel-pair]:not(:disabled)',
-          )
-          ?.focus({ preventScroll: true }),
-      );
-  }
   function rigMatrix(id: Rider) {
     return wrap.current
       ?.querySelector<SVGGElement>('[data-carousel-rig="' + id + '"]')
@@ -382,7 +371,7 @@ export function ClockworkCarousel({
           <Control
             id="board"
             ui={ui}
-            press={board}
+            press={() => act({ type: 'board' })}
             disabled={s.result !== 'hello'}
             cue={s.result === 'hello'}
           />
