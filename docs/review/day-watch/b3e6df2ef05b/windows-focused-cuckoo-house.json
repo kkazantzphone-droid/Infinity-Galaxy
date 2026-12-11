@@ -1,0 +1,529 @@
+{
+  "sourceRevision": "b3e6df2ef05b58b04d803eb2e51e8fc41f6087f7",
+  "executableSHA256": "218d268ecbb448a444505124fde35586076dd0b5e1ac315385c88e3b9e130348",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "configurations": [
+        {
+          "order": [
+            "gold",
+            "blue"
+          ],
+          "expected": {
+            "gold": {
+              "roof": 60,
+              "fork": 28,
+              "perch": -103,
+              "side": "sun",
+              "foot": [
+                247,
+                308.9999999999999
+              ],
+              "song": {
+                "distancePx": 0.5419709320979323,
+                "noteCount": 2
+              }
+            },
+            "blue": {
+              "roof": -60,
+              "fork": 50,
+              "perch": -103,
+              "side": "sun",
+              "foot": [
+                247,
+                308.9999999999999
+              ],
+              "song": {
+                "distancePx": 0.19161430466676282,
+                "noteCount": 3
+              }
+            }
+          }
+        },
+        {
+          "order": [
+            "blue",
+            "gold"
+          ],
+          "expected": {
+            "blue": {
+              "roof": 60,
+              "fork": 28,
+              "perch": 103,
+              "side": "moon",
+              "foot": [
+                453.0000000000001,
+                308.9999999999999
+              ],
+              "song": {
+                "distancePx": 0.19161430466676282,
+                "noteCount": 3
+              }
+            },
+            "gold": {
+              "roof": -60,
+              "fork": 50,
+              "perch": 103,
+              "side": "moon",
+              "foot": [
+                453,
+                308.9999999999999
+              ],
+              "song": {
+                "distancePx": 0.541970932097852,
+                "noteCount": 2
+              }
+            }
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            132
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            378,
+            239
+          ],
+          "occupied": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            104
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            378,
+            225
+          ],
+          "occupied": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            132
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            322,
+            239
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            82
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            104
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            322,
+            225
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            82
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "configurations": [
+        {
+          "order": [
+            "blue",
+            "gold"
+          ],
+          "expected": {
+            "blue": {
+              "roof": -60,
+              "fork": 50,
+              "perch": -103,
+              "side": "sun",
+              "foot": [
+                247,
+                309
+              ],
+              "song": {
+                "distancePx": 0.10507530728066121,
+                "noteCount": 3
+              }
+            },
+            "gold": {
+              "roof": -60,
+              "fork": 50,
+              "perch": 103,
+              "side": "moon",
+              "foot": [
+                453,
+                309
+              ],
+              "song": {
+                "distancePx": 0.2971999524066183,
+                "noteCount": 2
+              }
+            }
+          }
+        },
+        {
+          "order": [
+            "gold",
+            "blue"
+          ],
+          "expected": {
+            "gold": {
+              "roof": 60,
+              "fork": 28,
+              "perch": -103,
+              "side": "sun",
+              "foot": [
+                247,
+                309
+              ],
+              "song": {
+                "distancePx": 0.2971999524066283,
+                "noteCount": 2
+              }
+            },
+            "blue": {
+              "roof": 60,
+              "fork": 28,
+              "perch": 103,
+              "side": "moon",
+              "foot": [
+                453,
+                309
+              ],
+              "song": {
+                "distancePx": 0.10507530728066121,
+                "noteCount": 3
+              }
+            }
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            132
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            322,
+            239
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            82
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            132
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            378,
+            239
+          ],
+          "occupied": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            82
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            104
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            378,
+            225
+          ],
+          "occupied": [
+            [
+              true,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ]
+        },
+        {
+          "moving": "fork",
+          "other": "roof",
+          "at": [
+            350,
+            104
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        },
+        {
+          "moving": "perch",
+          "other": "fork",
+          "at": [
+            322,
+            225
+          ],
+          "occupied": [
+            [
+              false,
+              true
+            ],
+            [
+              true,
+              false
+            ]
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

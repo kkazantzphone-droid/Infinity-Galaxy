@@ -1,0 +1,132 @@
+{
+  "revision": "b3e6df2ef05b58b04d803eb2e51e8fc41f6087f7",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 53,
+      "fullyVisibleAtOpening": [
+        "candle-cottage",
+        "shore-sieves",
+        "snowflake-studio",
+        "cuckoo-house",
+        "canopy-climb"
+      ],
+      "firstCard": "candle-cottage",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 53,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "candle-cottage",
+      "firstCardTopRelativeToViewportPx": -3887,
+      "scrollUpPxToSeeFirstCard": 3887
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 53,
+      "fullyVisibleAtOpening": [
+        "candle-cottage",
+        "shore-sieves",
+        "snowflake-studio",
+        "cuckoo-house",
+        "canopy-climb",
+        "spinning-tops"
+      ],
+      "firstCard": "candle-cottage",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 53,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "candle-cottage",
+      "firstCardTopRelativeToViewportPx": -3837,
+      "scrollUpPxToSeeFirstCard": 3837
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 53,
+      "fullyVisibleAtOpening": [
+        "candle-cottage",
+        "shore-sieves",
+        "snowflake-studio",
+        "cuckoo-house",
+        "canopy-climb",
+        "spinning-tops",
+        "meadow-fences",
+        "star-mobile",
+        "marbling-pond",
+        "compass-meadow",
+        "rain-garden",
+        "sand-pendulum",
+        "acorn-run",
+        "rockpool-printshop",
+        "clockwork-carousel",
+        "bell-tower",
+        "reef-sketcher"
+      ],
+      "firstCard": "candle-cottage",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 53,
+      "fullyVisibleAtOpening": [
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "candle-cottage",
+      "firstCardTopRelativeToViewportPx": -1620,
+      "scrollUpPxToSeeFirstCard": 1621
+    }
+  ]
+}

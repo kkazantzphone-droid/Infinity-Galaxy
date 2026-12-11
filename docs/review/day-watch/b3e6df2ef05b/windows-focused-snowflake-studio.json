@@ -1,0 +1,863 @@
+{
+  "sourceRevision": "b3e6df2ef05b58b04d803eb2e51e8fc41f6087f7",
+  "executableSHA256": "218d268ecbb448a444505124fde35586076dd0b5e1ac315385c88e3b9e130348",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "hitAreas": [
+        {
+          "punch": "80-0",
+          "actual": "80-0",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "80-15",
+          "actual": "80-15",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "80-30",
+          "actual": "80-30",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "55-0",
+          "actual": "55-0",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "55-15",
+          "actual": "55-15",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "55-30",
+          "actual": "55-30",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "30-0",
+          "actual": "30-0",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "30-15",
+          "actual": "30-15",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "30-30",
+          "actual": "30-30",
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "focus": {
+        "unfold": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Wieder falten",
+          "nextTab": {
+            "tag": "BUTTON",
+            "inGame": true,
+            "label": "Ans Fenster hängen"
+          }
+        },
+        "refold": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Stanze das gefaltete Papier 1",
+          "nextTab": {
+            "tag": "BUTTON",
+            "inGame": true,
+            "label": "Stanze das gefaltete Papier 2"
+          }
+        },
+        "hang": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Eine neue Schneeflocke basteln",
+          "nextTab": {
+            "tag": "BUTTON",
+            "inGame": true,
+            "label": "Zur Karte"
+          }
+        },
+        "replay": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Stanze das gefaltete Papier 1",
+          "nextTab": {
+            "tag": "BUTTON",
+            "inGame": true,
+            "label": "Stanze das gefaltete Papier 2"
+          }
+        }
+      },
+      "plan": [
+        [
+          30,
+          0,
+          "circle"
+        ],
+        [
+          55,
+          15,
+          "diamond"
+        ],
+        [
+          80,
+          30,
+          "circle"
+        ]
+      ],
+      "paper": {
+        "creases": 12,
+        "center": 255,
+        "holes": [
+          {
+            "id": [
+              30,
+              0,
+              "circle"
+            ],
+            "center": [
+              0,
+              -30
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              60,
+              "circle"
+            ],
+            "center": [
+              25.980762113533157,
+              -15.000000000000004
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              120,
+              "circle"
+            ],
+            "center": [
+              25.98076211353316,
+              14.999999999999993
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              180,
+              "circle"
+            ],
+            "center": [
+              3.67394039744206e-15,
+              30
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              240,
+              "circle"
+            ],
+            "center": [
+              -25.980762113533153,
+              15.000000000000014
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              300,
+              "circle"
+            ],
+            "center": [
+              -25.980762113533157,
+              -15.000000000000004
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              15,
+              "diamond"
+            ],
+            "center": [
+              14.235047480638642,
+              -53.12592044589876
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              345,
+              "diamond"
+            ],
+            "center": [
+              -14.235047480638638,
+              -53.12592044589876
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              75,
+              "diamond"
+            ],
+            "center": [
+              53.12592044589876,
+              -14.235047480638642
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              45,
+              "diamond"
+            ],
+            "center": [
+              38.890872965260115,
+              -38.890872965260115
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              135,
+              "diamond"
+            ],
+            "center": [
+              38.890872965260115,
+              38.89087296526011
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              105,
+              "diamond"
+            ],
+            "center": [
+              53.12592044589876,
+              14.235047480638647
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              195,
+              "diamond"
+            ],
+            "center": [
+              -14.235047480638643,
+              53.12592044589876
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              165,
+              "diamond"
+            ],
+            "center": [
+              14.235047480638656,
+              53.12592044589875
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              255,
+              "diamond"
+            ],
+            "center": [
+              -53.12592044589876,
+              14.235047480638634
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              225,
+              "diamond"
+            ],
+            "center": [
+              -38.89087296526011,
+              38.89087296526012
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              315,
+              "diamond"
+            ],
+            "center": [
+              -38.89087296526012,
+              -38.8908729652601
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              285,
+              "diamond"
+            ],
+            "center": [
+              -53.125920445898764,
+              -14.235047480638617
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              30,
+              "circle"
+            ],
+            "center": [
+              39.99999999999999,
+              -69.2820323027551
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              330,
+              "circle"
+            ],
+            "center": [
+              -40.000000000000036,
+              -69.28203230275507
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              90,
+              "circle"
+            ],
+            "center": [
+              80,
+              -4.898587196589413e-15
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              150,
+              "circle"
+            ],
+            "center": [
+              39.99999999999999,
+              69.2820323027551
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              210,
+              "circle"
+            ],
+            "center": [
+              -40.00000000000001,
+              69.28203230275508
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              270,
+              "circle"
+            ],
+            "center": [
+              -80,
+              1.4695761589768237e-14
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "hitAreas": [
+        {
+          "punch": "80-0",
+          "actual": "80-0",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "80-15",
+          "actual": "80-15",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "80-30",
+          "actual": "80-30",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "55-0",
+          "actual": "55-0",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "55-15",
+          "actual": "55-15",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "55-30",
+          "actual": "55-30",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "30-0",
+          "actual": "30-0",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "30-15",
+          "actual": "30-15",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "punch": "30-30",
+          "actual": "30-30",
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "focus": {
+        "unfold": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Δίπλωσε ξανά"
+        },
+        "refold": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Τρύπησε το διπλωμένο χαρτί 1"
+        },
+        "hang": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Φτιάξε άλλη μια χιονονιφάδα"
+        },
+        "replay": {
+          "tag": "BUTTON",
+          "inGame": true,
+          "label": "Τρύπησε το διπλωμένο χαρτί 1"
+        }
+      },
+      "plan": [
+        [
+          80,
+          0,
+          "diamond"
+        ],
+        [
+          30,
+          15,
+          "circle"
+        ],
+        [
+          55,
+          30,
+          "diamond"
+        ]
+      ],
+      "paper": {
+        "creases": 12,
+        "center": 255,
+        "holes": [
+          {
+            "id": [
+              80,
+              0,
+              "diamond"
+            ],
+            "center": [
+              0,
+              -80
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              60,
+              "diamond"
+            ],
+            "center": [
+              69.28203230275508,
+              -40.00000000000001
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              120,
+              "diamond"
+            ],
+            "center": [
+              69.2820323027551,
+              39.999999999999986
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              180,
+              "diamond"
+            ],
+            "center": [
+              9.797174393178826e-15,
+              80
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              240,
+              "diamond"
+            ],
+            "center": [
+              -69.28203230275508,
+              40.000000000000036
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              80,
+              300,
+              "diamond"
+            ],
+            "center": [
+              -69.28203230275508,
+              -40.00000000000001
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              15,
+              "circle"
+            ],
+            "center": [
+              7.764571353075622,
+              -28.97777478867205
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              345,
+              "circle"
+            ],
+            "center": [
+              -7.76457135307562,
+              -28.97777478867205
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              75,
+              "circle"
+            ],
+            "center": [
+              28.97777478867205,
+              -7.764571353075622
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              45,
+              "circle"
+            ],
+            "center": [
+              21.213203435596427,
+              -21.213203435596427
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              135,
+              "circle"
+            ],
+            "center": [
+              21.213203435596427,
+              21.213203435596423
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              105,
+              "circle"
+            ],
+            "center": [
+              28.97777478867205,
+              7.764571353075626
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              195,
+              "circle"
+            ],
+            "center": [
+              -7.764571353075624,
+              28.97777478867205
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              165,
+              "circle"
+            ],
+            "center": [
+              7.76457135307563,
+              28.977774788672047
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              255,
+              "circle"
+            ],
+            "center": [
+              -28.97777478867205,
+              7.764571353075619
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              225,
+              "circle"
+            ],
+            "center": [
+              -21.213203435596423,
+              21.21320343559643
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              315,
+              "circle"
+            ],
+            "center": [
+              -21.21320343559643,
+              -21.21320343559642
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              30,
+              285,
+              "circle"
+            ],
+            "center": [
+              -28.977774788672054,
+              -7.764571353075609
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              30,
+              "diamond"
+            ],
+            "center": [
+              27.499999999999996,
+              -47.63139720814413
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              330,
+              "diamond"
+            ],
+            "center": [
+              -27.500000000000025,
+              -47.63139720814411
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              90,
+              "diamond"
+            ],
+            "center": [
+              55,
+              -3.3677786976552213e-15
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              150,
+              "diamond"
+            ],
+            "center": [
+              27.499999999999996,
+              47.63139720814413
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              210,
+              "diamond"
+            ],
+            "center": [
+              -27.500000000000007,
+              47.63139720814412
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          },
+          {
+            "id": [
+              55,
+              270,
+              "diamond"
+            ],
+            "center": [
+              -55,
+              1.0103336092965664e-14
+            ],
+            "holeAlpha": 0,
+            "paperAlpha": 255
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

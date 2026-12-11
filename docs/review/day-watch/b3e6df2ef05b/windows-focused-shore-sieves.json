@@ -1,0 +1,769 @@
+{
+  "sourceRevision": "b3e6df2ef05b58b04d803eb2e51e8fc41f6087f7",
+  "executableSHA256": "218d268ecbb448a444505124fde35586076dd0b5e1ac315385c88e3b9e130348",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "catchOrder": [
+        "pearl",
+        "coral"
+      ],
+      "falls": [
+        {
+          "name": "pearl",
+          "id": 1,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 1,
+          "size": 16,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 2,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 2,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 6,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 5,
+          "size": 5,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 6,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 5,
+          "size": 5,
+          "width": 12
+        },
+        {
+          "name": "pearl",
+          "id": 7,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 6,
+          "size": 16,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 8,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 7,
+          "size": 7,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 3,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 3,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 8,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 7,
+          "size": 7,
+          "width": 12
+        },
+        {
+          "name": "pearl",
+          "id": 2,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 2,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "pearl",
+          "id": 4,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 4,
+          "size": 18,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 3,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 3,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 0,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 0,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 7,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 6,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 0,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 0,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 8,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 7,
+          "size": 18,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 2,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 2,
+          "size": 18,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 3,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 3,
+          "size": 7,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 7,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 6,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 4,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 4,
+          "size": 5,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 3,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 3,
+          "size": 7,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 4,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 3,
+          "size": 5,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 5,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 4,
+          "size": 16,
+          "width": 24
+        }
+      ],
+      "final": {
+        "pearl": [
+          {
+            "id": 0,
+            "size": 32,
+            "kind": "shell",
+            "level": 0,
+            "x": 138.1199951171875,
+            "y": 125.5
+          },
+          {
+            "id": 1,
+            "size": 16,
+            "kind": "glass",
+            "level": 1,
+            "x": 184.5800018310547,
+            "y": 228.5
+          },
+          {
+            "id": 2,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 228.40615844726562,
+            "y": 322.5
+          },
+          {
+            "id": 3,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 267.8084716796875,
+            "y": 322.5
+          },
+          {
+            "id": 4,
+            "size": 18,
+            "kind": "glass",
+            "level": 1,
+            "x": 307.5799865722656,
+            "y": 227.5
+          },
+          {
+            "id": 5,
+            "size": 32,
+            "kind": "shell",
+            "level": 0,
+            "x": 340.1199951171875,
+            "y": 125.5
+          },
+          {
+            "id": 6,
+            "size": 5,
+            "kind": "sand",
+            "level": 2,
+            "x": 390.7343444824219,
+            "y": 322.5
+          },
+          {
+            "id": 7,
+            "size": 16,
+            "kind": "glass",
+            "level": 1,
+            "x": 427.5799865722656,
+            "y": 228.5
+          },
+          {
+            "id": 8,
+            "size": 7,
+            "kind": "sand",
+            "level": 2,
+            "x": 471.6053771972656,
+            "y": 322.5
+          }
+        ],
+        "coral": [
+          {
+            "id": 0,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 148.53512573242188,
+            "y": 322.5
+          },
+          {
+            "id": 1,
+            "size": 33,
+            "kind": "shell",
+            "level": 0,
+            "x": 178.1199951171875,
+            "y": 125
+          },
+          {
+            "id": 2,
+            "size": 18,
+            "kind": "glass",
+            "level": 1,
+            "x": 225.5800018310547,
+            "y": 227.5
+          },
+          {
+            "id": 3,
+            "size": 7,
+            "kind": "sand",
+            "level": 2,
+            "x": 267.7456359863281,
+            "y": 322.5
+          },
+          {
+            "id": 4,
+            "size": 5,
+            "kind": "sand",
+            "level": 2,
+            "x": 312.5191650390625,
+            "y": 322.5
+          },
+          {
+            "id": 5,
+            "size": 16,
+            "kind": "glass",
+            "level": 1,
+            "x": 346.5799865722656,
+            "y": 228.5
+          },
+          {
+            "id": 6,
+            "size": 34,
+            "kind": "shell",
+            "level": 0,
+            "x": 380.1199951171875,
+            "y": 124.5
+          },
+          {
+            "id": 7,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 431.13665771484375,
+            "y": 322.5
+          },
+          {
+            "id": 8,
+            "size": 18,
+            "kind": "glass",
+            "level": 1,
+            "x": 465,
+            "y": 227.5
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "catchOrder": [
+        "coral",
+        "pearl"
+      ],
+      "falls": [
+        {
+          "name": "coral",
+          "id": 0,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 0,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 7,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 6,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 5,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 4,
+          "size": 16,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 4,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 3,
+          "size": 5,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 3,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 2,
+          "size": 7,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 7,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 5,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 3,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 2,
+          "size": 7,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 4,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 3,
+          "size": 5,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 0,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 0,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "coral",
+          "id": 8,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 7,
+          "size": 18,
+          "width": 24
+        },
+        {
+          "name": "coral",
+          "id": 2,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 2,
+          "size": 18,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 6,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 5,
+          "size": 5,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 7,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 6,
+          "size": 16,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 3,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 2,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 4,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 3,
+          "size": 18,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 2,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 1,
+          "size": 6,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 8,
+          "kind": "sand",
+          "from": 0,
+          "to": 1,
+          "gap": 6,
+          "size": 7,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 2,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 1,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "pearl",
+          "id": 8,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 6,
+          "size": 7,
+          "width": 12
+        },
+        {
+          "name": "pearl",
+          "id": 3,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 2,
+          "size": 6,
+          "width": 12
+        },
+        {
+          "name": "pearl",
+          "id": 1,
+          "kind": "glass",
+          "from": 0,
+          "to": 1,
+          "gap": 1,
+          "size": 16,
+          "width": 24
+        },
+        {
+          "name": "pearl",
+          "id": 6,
+          "kind": "sand",
+          "from": 1,
+          "to": 2,
+          "gap": 5,
+          "size": 5,
+          "width": 12
+        }
+      ],
+      "final": {
+        "coral": [
+          {
+            "id": 0,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 152.37693786621094,
+            "y": 322.5
+          },
+          {
+            "id": 1,
+            "size": 33,
+            "kind": "shell",
+            "level": 0,
+            "x": 199.8800048828125,
+            "y": 125
+          },
+          {
+            "id": 2,
+            "size": 18,
+            "kind": "glass",
+            "level": 1,
+            "x": 234.4199981689453,
+            "y": 227.5
+          },
+          {
+            "id": 3,
+            "size": 7,
+            "kind": "sand",
+            "level": 2,
+            "x": 271.3445739746094,
+            "y": 322.5
+          },
+          {
+            "id": 4,
+            "size": 5,
+            "kind": "sand",
+            "level": 2,
+            "x": 312.99945068359375,
+            "y": 322.5
+          },
+          {
+            "id": 5,
+            "size": 16,
+            "kind": "glass",
+            "level": 1,
+            "x": 355.4200134277344,
+            "y": 228.5
+          },
+          {
+            "id": 6,
+            "size": 34,
+            "kind": "shell",
+            "level": 0,
+            "x": 401.8800048828125,
+            "y": 124.5
+          },
+          {
+            "id": 7,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 434.3800048828125,
+            "y": 322.5
+          },
+          {
+            "id": 8,
+            "size": 18,
+            "kind": "glass",
+            "level": 1,
+            "x": 473.8399963378906,
+            "y": 227.5
+          }
+        ],
+        "pearl": [
+          {
+            "id": 0,
+            "size": 32,
+            "kind": "shell",
+            "level": 0,
+            "x": 159.8800048828125,
+            "y": 125.5
+          },
+          {
+            "id": 1,
+            "size": 16,
+            "kind": "glass",
+            "level": 1,
+            "x": 193.4199981689453,
+            "y": 228.5
+          },
+          {
+            "id": 2,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 231.96583557128906,
+            "y": 322.5
+          },
+          {
+            "id": 3,
+            "size": 6,
+            "kind": "sand",
+            "level": 2,
+            "x": 271.4136047363281,
+            "y": 322.5
+          },
+          {
+            "id": 4,
+            "size": 18,
+            "kind": "glass",
+            "level": 1,
+            "x": 316.4200134277344,
+            "y": 227.5
+          },
+          {
+            "id": 5,
+            "size": 32,
+            "kind": "shell",
+            "level": 0,
+            "x": 361.8800048828125,
+            "y": 125.5
+          },
+          {
+            "id": 6,
+            "size": 5,
+            "kind": "sand",
+            "level": 2,
+            "x": 390.68792724609375,
+            "y": 322.5
+          },
+          {
+            "id": 7,
+            "size": 16,
+            "kind": "glass",
+            "level": 1,
+            "x": 436.4200134277344,
+            "y": 228.5
+          },
+          {
+            "id": 8,
+            "size": 7,
+            "kind": "sand",
+            "level": 2,
+            "x": 475.17291259765625,
+            "y": 322.5
+          }
+        ]
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}
