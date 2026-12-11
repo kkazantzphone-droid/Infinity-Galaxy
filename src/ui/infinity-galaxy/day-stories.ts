@@ -191,7 +191,17 @@ import { PumpkinWagon } from './pumpkin-wagon/PumpkinWagon';
 import { wagonCopy } from './pumpkin-wagon/copy';
 import wagonCopyInvitation from './pumpkin-wagon/invitation.webp';
 
+import { PatchworkQuilt } from './patchwork-quilt/PatchworkQuilt';
+import { quiltCopy } from './patchwork-quilt/copy';
+import quiltCopyInvitation from './patchwork-quilt/workshop.webp';
+
 export const dayStories = [
+  {
+    id: 'patchwork-quilt',
+    Board: PatchworkQuilt,
+    copy: quiltCopy,
+    image: quiltCopyInvitation,
+  },
   {
     id: 'pumpkin-wagon',
     Board: PumpkinWagon,
