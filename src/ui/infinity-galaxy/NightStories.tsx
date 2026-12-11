@@ -1,7 +1,11 @@
+import { SailLoft } from './sail-loft/SailLoft';
+import { sailCopy } from './sail-loft/copy';
+import fleet from './sail-loft/fleet.webp';
+import { ferryTitle } from './beaver-ferry/copy';
 import { HarbourChimes } from './harbour-chimes/HarbourChimes';
 import { chimesCopy } from './harbour-chimes/copy';
 import sunrise from './harbour-chimes/sunrise.webp';
-import { BeaverFerry, ferryTitle } from './beaver-ferry/BeaverFerry';
+import { BeaverFerry } from './beaver-ferry/BeaverFerry';
 import ferryDock from './beaver-ferry/dock.webp';
 import { PicnicBaskets } from './picnic-baskets/PicnicBaskets';
 import { picnicCopy } from './picnic-baskets/copy';
@@ -54,6 +58,7 @@ export function NightStories({
     | 'picnic-baskets'
     | 'harbour-chimes'
     | 'beaver-ferry'
+    | 'sail-loft'
     | 'woodland-camera'
     | 'rainwheel'
     | 'kite-meadow'
@@ -73,7 +78,14 @@ export function NightStories({
   const picnic = picnicCopy(locale);
   const chimes = chimesCopy(locale);
   const ferry = ferryTitle(locale);
+  const sail = sailCopy(locale);
   const stories = [
+    {
+      id: 'sail-loft',
+      invitation: sail.title,
+      title: sail.title,
+      image: fleet,
+    },
     {
       id: 'harbour-chimes',
       invitation: chimes.title,
@@ -200,6 +212,7 @@ export function NightStories({
         {active === 'harbour-chimes' && (
           <HarbourChimes locale={locale} onHome={close} />
         )}
+        {active === 'sail-loft' && <SailLoft locale={locale} onHome={close} />}
         {active === 'kite-meadow' && (
           <KiteMeadow locale={locale} onHome={close} />
         )}
