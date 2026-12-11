@@ -1,0 +1,16 @@
+▶ the marbled print dries offline from the title and saved map
+  ✔ harbour · el-GR · touch (4371.234171ms)
+  ✔ saved map · el-GR · touch (4228.186801ms)
+  ✔ harbour · de-DE · keyboard (2695.356142ms)
+  ✔ saved map · de-DE · keyboard (2731.809684ms)
+  ✔ harbour · en-GB · mouse (2542.685377ms)
+  ✔ saved map · en-GB · mouse (2535.94959ms)
+✔ the marbled print dries offline from the title and saved map (19943.284192ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20187.701884
