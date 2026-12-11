@@ -1,3 +1,6 @@
+import { PineconeAlley } from './pinecone-alley/PineconeAlley';
+import { pineconeCopy } from './pinecone-alley/copy';
+import fair from './pinecone-alley/festival.webp';
 import { SailLoft } from './sail-loft/SailLoft';
 import { sailCopy } from './sail-loft/copy';
 import fleet from './sail-loft/fleet.webp';
@@ -59,6 +62,7 @@ export function NightStories({
     | 'harbour-chimes'
     | 'beaver-ferry'
     | 'sail-loft'
+    | 'pinecone-alley'
     | 'woodland-camera'
     | 'rainwheel'
     | 'kite-meadow'
@@ -79,7 +83,14 @@ export function NightStories({
   const chimes = chimesCopy(locale);
   const ferry = ferryTitle(locale);
   const sail = sailCopy(locale);
+  const pinecone = pineconeCopy(locale);
   const stories = [
+    {
+      id: 'pinecone-alley',
+      invitation: pinecone.title,
+      title: pinecone.title,
+      image: fair,
+    },
     {
       id: 'sail-loft',
       invitation: sail.title,
@@ -213,6 +224,9 @@ export function NightStories({
           <HarbourChimes locale={locale} onHome={close} />
         )}
         {active === 'sail-loft' && <SailLoft locale={locale} onHome={close} />}
+        {active === 'pinecone-alley' && (
+          <PineconeAlley locale={locale} onHome={close} />
+        )}
         {active === 'kite-meadow' && (
           <KiteMeadow locale={locale} onHome={close} />
         )}
