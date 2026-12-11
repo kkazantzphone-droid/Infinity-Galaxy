@@ -71,6 +71,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Jori beside a wooden cylinder and tiny dancers           | Place pegs on the cylinder and turn its crank. Give the bird a hop and a rest, and the rabbit two taps. Turn your finished music box to replay both tunes.                            |
 | Pru the mouse with a glass lens and a glowing sea turtle | Slide the lens to make the picture sharp, then turn the painted slide so the animal stands upright. Light the nursery with the two pictures you focused.                              |
 | Crow beside a narrow spring pitcher and a water flower   | Drop stones to lift the floating flower to its gate. Try the wider vessel, take stones back out, or refill after a spill. Your two finished vessels keep the stones you used.         |
+| Marnie the mountain goat beside a wooden arch support    | Fit wedge stones around the wooden support and slide a keystone into the gap. Lower the support and open both arches for the duck family and the heron.                               |
 
 ## Night Watch stories
 

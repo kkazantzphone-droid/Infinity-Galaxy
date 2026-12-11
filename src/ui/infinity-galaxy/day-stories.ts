@@ -167,7 +167,17 @@ import { PebbleSpring } from './pebble-spring/PebbleSpring';
 import { springCopy } from './pebble-spring/copy';
 import springCopyInvitation from './pebble-spring/spring.webp';
 
+import { KeystoneCrossing } from './keystone-crossing/KeystoneCrossing';
+import { archCopy } from './keystone-crossing/copy';
+import archCopyInvitation from './keystone-crossing/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'keystone-crossing',
+    Board: KeystoneCrossing,
+    copy: archCopy,
+    image: archCopyInvitation,
+  },
   {
     id: 'pebble-spring',
     Board: PebbleSpring,
