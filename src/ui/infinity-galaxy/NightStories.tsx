@@ -1,3 +1,6 @@
+import { FossilBeach } from './fossil-beach/FossilBeach';
+import { fossilCopy } from './fossil-beach/copy';
+import shore from './fossil-beach/shore.webp';
 import { WoodlandCamera } from './woodland-camera/WoodlandCamera';
 import { cameraCopy } from './woodland-camera/copy';
 import portrait from './woodland-camera/portrait.webp';
@@ -39,6 +42,7 @@ export function NightStories({
     | 'comet-orchard'
     | 'firefly-choir'
     | 'moon-moth'
+    | 'fossil-beach'
     | 'woodland-camera'
     | 'rainwheel'
     | 'kite-meadow'
@@ -54,7 +58,14 @@ export function NightStories({
   const kite = kiteCopy(locale);
   const rain = rainwheelCopy(locale);
   const camera = cameraCopy(locale);
+  const fossil = fossilCopy(locale);
   const stories = [
+    {
+      id: 'fossil-beach',
+      invitation: fossil.title,
+      title: fossil.title,
+      image: shore,
+    },
     {
       id: 'woodland-camera',
       invitation: camera.title,
@@ -149,6 +160,9 @@ export function NightStories({
         {active === 'rainwheel' && <Rainwheel locale={locale} onHome={close} />}
         {active === 'woodland-camera' && (
           <WoodlandCamera locale={locale} onHome={close} />
+        )}
+        {active === 'fossil-beach' && (
+          <FossilBeach locale={locale} onHome={close} />
         )}
         {active === 'kite-meadow' && (
           <KiteMeadow locale={locale} onHome={close} />
