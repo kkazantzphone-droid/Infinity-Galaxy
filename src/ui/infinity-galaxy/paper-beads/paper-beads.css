@@ -1,0 +1,129 @@
+.paper-beads {
+  max-width: 760px;
+  margin: auto;
+  color: #fff2d6;
+  font-family: inherit;
+}
+.paper-beads header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 5px;
+}
+.paper-beads h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  line-height: 1.04;
+  overflow-wrap: break-word;
+}
+.paper-beads [data-bead-field] {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #496448;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.paper-beads .bead-grip {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  touch-action: none;
+  cursor: grab;
+}
+.paper-beads .bead-clear {
+  width: 100%;
+  height: 100%;
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  cursor: pointer;
+}
+.paper-beads .bead-note {
+  margin: 5px 0;
+  height: 2.5em;
+  line-height: 1.15;
+  font-size: clamp(0.88rem, 2.6vw, 1.05rem);
+}
+.paper-beads .bead-tools,
+.paper-beads .bead-palette,
+.paper-beads .bead-choices {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 5px;
+  margin: 4px 0;
+}
+.paper-beads header button,
+.paper-beads .bead-tools button,
+.paper-beads .bead-palette button,
+.paper-beads .bead-choices button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 1px solid #bbab89;
+  border-radius: 9px;
+  color: #392e31;
+  background: #efdfb9;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.04;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.paper-beads .bead-tools [data-bead-action='wind'],
+.paper-beads .bead-tools [data-bead-action='parade'] {
+  background: #ffe5a0;
+}
+.paper-beads button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #8e5238;
+  background: #ffdc91;
+}
+.paper-beads button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.paper-beads :focus-visible {
+  outline: 3px solid #fff3a6;
+  outline-offset: 2px;
+}
+.paper-beads button i {
+  display: flex;
+  align-items: center;
+  font-size: 1.35em;
+  font-style: normal;
+  line-height: 1;
+}
+.paper-beads button i svg {
+  width: 23px;
+  height: 24px;
+}
+.paper-beads .bead-inspect {
+  display: block;
+  width: min(210px, 60%);
+  margin: 5px auto;
+}
+@media (max-width: 540px) {
+  .paper-beads .bead-note {
+    height: 3.55em;
+  }
+  .paper-beads .bead-tools button,
+  .paper-beads .bead-palette button,
+  .paper-beads .bead-choices button {
+    padding: 3px 4px;
+    gap: 3px;
+    font-size: 0.81rem;
+  }
+  .paper-beads .bead-choices button,
+  .paper-beads .bead-tools button {
+    flex-direction: column;
+  }
+}
