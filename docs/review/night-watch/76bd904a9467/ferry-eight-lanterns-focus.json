@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "side": "left",
+      "immediate": {
+        "tag": "BODY",
+        "label": "SpracheΕλληνικάEnglishDeutschGalaxie der",
+        "inside": false
+      },
+      "current": {
+        "tag": "BODY",
+        "label": "SpracheΕλληνικάEnglishDeutschGalaxie der",
+        "inside": false
+      },
+      "afterTab": {
+        "tag": "BUTTON",
+        "label": "Über den Fluss fahren",
+        "inside": true
+      }
+    },
+    {
+      "side": "right",
+      "immediate": {
+        "tag": "BUTTON",
+        "label": "Eine Laterne nach rechts",
+        "inside": true
+      },
+      "current": {
+        "tag": "BODY",
+        "label": "SpracheΕλληνικάEnglishDeutschGalaxie der",
+        "inside": false
+      },
+      "afterTab": {
+        "tag": "BUTTON",
+        "label": "🗺️ Zurück zur Karte",
+        "inside": true
+      }
+    }
+  ],
+  "mapFocus": true
+}

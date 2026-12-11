@@ -1,0 +1,302 @@
+{
+  "executableSHA256": "2cada0257f4855dca6164d8a0311e4f6ce26d01f314a5d3c3fc00ff48ee06937",
+  "cases": [
+    {
+      "surface": "title",
+      "opening": {
+        "yaw": -4,
+        "load": [
+          3,
+          1
+        ],
+        "trip": "0",
+        "status": "Μετακίνησε ένα φαναράκι δεξιά"
+      },
+      "workshopSHA256": "0b273bc1b5aed08088f0abf56d5a8796dfca2ce0f48c266b6e43d6bc8fd50619",
+      "openingFocus": {
+        "node": "DIALOG",
+        "name": "Η σχεδία με τα φαναράκια",
+        "visible": true,
+        "inside": false
+      },
+      "frames": [
+        {
+          "label": "uneven crossing",
+          "yaw": -4,
+          "load": [
+            3,
+            1
+          ],
+          "trip": "0",
+          "status": "Ισορρόπησε πρώτα τη σχεδία"
+        },
+        {
+          "label": "first balance",
+          "yaw": 0,
+          "load": [
+            2,
+            2
+          ],
+          "trip": "0",
+          "status": "Πέρασε το ποτάμι"
+        },
+        {
+          "label": "second load",
+          "yaw": 8,
+          "load": [
+            1,
+            5
+          ],
+          "trip": "1",
+          "status": "Μετακίνησε ένα φαναράκι αριστερά"
+        },
+        {
+          "label": "second move 1",
+          "yaw": 4,
+          "load": [
+            2,
+            4
+          ],
+          "trip": "1",
+          "status": "Μετακίνησε ένα φαναράκι αριστερά"
+        },
+        {
+          "label": "second balance",
+          "yaw": 0,
+          "load": [
+            3,
+            3
+          ],
+          "trip": "1",
+          "status": "Πέρασε το ποτάμι"
+        },
+        {
+          "label": "third load",
+          "yaw": -8,
+          "load": [
+            6,
+            2
+          ],
+          "trip": "2",
+          "status": "Μετακίνησε ένα φαναράκι δεξιά"
+        },
+        {
+          "label": "third move 1",
+          "yaw": -4,
+          "load": [
+            5,
+            3
+          ],
+          "trip": "2",
+          "status": "Μετακίνησε ένα φαναράκι δεξιά"
+        },
+        {
+          "label": "third balance",
+          "yaw": 0,
+          "load": [
+            4,
+            4
+          ],
+          "trip": "2",
+          "status": "Πέρασε το ποτάμι"
+        },
+        {
+          "label": "landed",
+          "yaw": null,
+          "load": null,
+          "trip": "3",
+          "status": "Η γιορτή με τα φαναράκια ξεκινά!"
+        }
+      ],
+      "tilt": {
+        "matrices": [
+          "matrix(1, 0, 0, 1, 0, 0)"
+        ],
+        "transition": "all",
+        "animation": "none"
+      },
+      "beforeFinal": {
+        "node": "BUTTON",
+        "name": "Μετακίνησε ένα φαναράκι δεξιά",
+        "visible": true,
+        "inside": true
+      },
+      "finalFocus": {
+        "node": "BODY",
+        "name": null,
+        "visible": false,
+        "inside": false
+      },
+      "festivalSHA256": "8d648969e510856708f33c6271995fe721cedb3cbcafca3dfba2b2127e83a66a",
+      "firstTabAfterFinal": {
+        "node": "BUTTON",
+        "name": "Παίξε ξανά",
+        "visible": true,
+        "inside": true
+      },
+      "replay": {
+        "yaw": -4,
+        "load": [
+          3,
+          1
+        ],
+        "trip": "0",
+        "status": "Μετακίνησε ένα φαναράκι δεξιά"
+      },
+      "replayFocus": {
+        "node": "BODY",
+        "name": null,
+        "visible": false,
+        "inside": false
+      },
+      "originRestored": true,
+      "rawSlotsIntact": true
+    },
+    {
+      "surface": "map",
+      "opening": {
+        "yaw": -4,
+        "load": [
+          3,
+          1
+        ],
+        "trip": "0",
+        "status": "Μετακίνησε ένα φαναράκι δεξιά"
+      },
+      "workshopSHA256": "0b273bc1b5aed08088f0abf56d5a8796dfca2ce0f48c266b6e43d6bc8fd50619",
+      "openingFocus": {
+        "node": "DIALOG",
+        "name": "Η σχεδία με τα φαναράκια",
+        "visible": false,
+        "inside": false
+      },
+      "frames": [
+        {
+          "label": "uneven crossing",
+          "yaw": -4,
+          "load": [
+            3,
+            1
+          ],
+          "trip": "0",
+          "status": "Ισορρόπησε πρώτα τη σχεδία"
+        },
+        {
+          "label": "first balance",
+          "yaw": 0,
+          "load": [
+            2,
+            2
+          ],
+          "trip": "0",
+          "status": "Πέρασε το ποτάμι"
+        },
+        {
+          "label": "second load",
+          "yaw": 8,
+          "load": [
+            1,
+            5
+          ],
+          "trip": "1",
+          "status": "Μετακίνησε ένα φαναράκι αριστερά"
+        },
+        {
+          "label": "second move 1",
+          "yaw": 4,
+          "load": [
+            2,
+            4
+          ],
+          "trip": "1",
+          "status": "Μετακίνησε ένα φαναράκι αριστερά"
+        },
+        {
+          "label": "second balance",
+          "yaw": 0,
+          "load": [
+            3,
+            3
+          ],
+          "trip": "1",
+          "status": "Πέρασε το ποτάμι"
+        },
+        {
+          "label": "third load",
+          "yaw": -8,
+          "load": [
+            6,
+            2
+          ],
+          "trip": "2",
+          "status": "Μετακίνησε ένα φαναράκι δεξιά"
+        },
+        {
+          "label": "third move 1",
+          "yaw": -4,
+          "load": [
+            5,
+            3
+          ],
+          "trip": "2",
+          "status": "Μετακίνησε ένα φαναράκι δεξιά"
+        },
+        {
+          "label": "third balance",
+          "yaw": 0,
+          "load": [
+            4,
+            4
+          ],
+          "trip": "2",
+          "status": "Πέρασε το ποτάμι"
+        },
+        {
+          "label": "landed",
+          "yaw": null,
+          "load": null,
+          "trip": "3",
+          "status": "Η γιορτή με τα φαναράκια ξεκινά!"
+        }
+      ],
+      "tilt": {
+        "matrices": [
+          "matrix(0.997564, -0.0697565, 0.0697565, 0.997564, 0, 0)",
+          "matrix(1, 0, 0, 1, 0, 0)"
+        ],
+        "transition": "none",
+        "animation": "none"
+      },
+      "beforeFinal": {
+        "node": "BUTTON",
+        "name": "Μετακίνησε ένα φαναράκι δεξιά",
+        "visible": false,
+        "inside": true
+      },
+      "finalFocus": {
+        "node": "BODY",
+        "name": null,
+        "visible": false,
+        "inside": false
+      },
+      "festivalSHA256": "8d648969e510856708f33c6271995fe721cedb3cbcafca3dfba2b2127e83a66a",
+      "replay": {
+        "yaw": -4,
+        "load": [
+          3,
+          1
+        ],
+        "trip": "0",
+        "status": "Μετακίνησε ένα φαναράκι δεξιά"
+      },
+      "replayFocus": {
+        "node": "BODY",
+        "name": null,
+        "visible": false,
+        "inside": false
+      },
+      "originRestored": true,
+      "rawSlotsIntact": true
+    }
+  ]
+}
