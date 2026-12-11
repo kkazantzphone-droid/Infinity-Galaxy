@@ -36,6 +36,52 @@ async function keyboardPress(control) {
   assert.fail('Tab could not reach ' + control);
 }
 
+async function checkFingerSlides(page) {
+  const board = page.locator('[data-starlight-window]');
+  const layout = () => board.getAttribute('data-layout');
+  const pane = (place) => board.locator('[data-pane="' + place + '"]');
+  await pane(0).scrollIntoViewIfNeeded();
+  const bounds = await pane(0).boundingBox();
+  const x = bounds.x + bounds.width / 2,
+    y = bounds.y + bounds.height / 2;
+  const cdp = await page.context().newCDPSession(page);
+  const touch = (type, px, py) =>
+    cdp.send('Input.dispatchTouchEvent', {
+      type,
+      touchPoints: px === undefined ? [] : [{ x: px, y: py, id: 1 }],
+    });
+  try {
+    // Both an incorrect direction and a canceled valid drag leave the pane
+    // available. During a valid drag the painted pane follows the finger.
+    await touch('touchStart', x, y);
+    await touch('touchMove', x + 28, y);
+    await touch('touchEnd');
+    assert.equal(await layout(), '302514');
+    const resting = await pane(0).boundingBox();
+    await touch('touchStart', x, y);
+    for (const dy of [7, 14, 21, 28]) await touch('touchMove', x, y + dy);
+    await page.waitForFunction(
+      (top) =>
+        window.document.querySelector('[data-pane="0"]').getBoundingClientRect()
+          .y >
+        top + 20,
+      resting.y,
+    );
+    assert.equal(await layout(), '302514');
+    await touch('touchCancel');
+    assert.equal(await layout(), '302514');
+    assert.ok(Math.abs((await pane(0).boundingBox()).y - resting.y) < 1);
+    await touch('touchStart', x, y);
+    await touch('touchMove', x, y + 28);
+    await touch('touchEnd');
+    assert.equal(await layout(), '502314');
+    await pane(3).tap();
+    assert.equal(await layout(), '302514');
+  } finally {
+    await cdp.detach();
+  }
+}
+
 test('the painted window shines offline from the title and saved map', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'infinity-window-'));
   const saved = join(dir, 'three-beacon-flight.html');
@@ -118,6 +164,8 @@ test('the painted window shines offline from the title and saved map', async (t)
         }
         try {
           await enter();
+          if (input === 'touch' && route === 'harbour')
+            await checkFingerSlides(page);
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
             await page
               .locator('[data-starlight-window]')

@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from 'react';
+import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 import { firstLayout, guide, openSpace, slide } from './panes';
 import { windowCopy } from './copy';
@@ -11,6 +11,15 @@ const arrows: Readonly<Record<number, string>> = {
   3: '↓',
 };
 const lights = ['☀️', '🌙', '🌸'];
+type PaneGesture = {
+  id: number;
+  x: number;
+  y: number;
+  column: number;
+  row: number;
+  extent: number;
+  dragged: boolean;
+};
 export function StarlightWindow({
   locale,
   onHome,
@@ -25,7 +34,8 @@ export function StarlightWindow({
   const cue = guide.get(layout.join(''));
   const aligned = cue === -1;
   const gap = layout.indexOf(openSpace);
-  const grip = useRef<{ x: number; y: number } | null>(null);
+  const grip = useRef<PaneGesture | null>(null);
+  const ignorePointerClick = useRef(false);
   const first = useRef<HTMLButtonElement>(null);
   const lantern = useRef<HTMLButtonElement>(null);
   const replay = useRef<HTMLButtonElement>(null);
@@ -39,6 +49,69 @@ export function StarlightWindow({
     setRetry(next === layout);
     setLayout(next);
   }
+  function startPane(event: PointerEvent<HTMLButtonElement>, place: number) {
+    if (!event.isPrimary || event.button !== 0 || grip.current) return;
+    const column = (gap % 3) - (place % 3);
+    const row = Math.floor(gap / 3) - Math.floor(place / 3);
+    const pane = event.currentTarget;
+    grip.current = {
+      id: event.pointerId,
+      x: event.clientX,
+      y: event.clientY,
+      column,
+      row,
+      extent: column ? pane.offsetWidth : pane.offsetHeight,
+      dragged: false,
+    };
+    pane.setPointerCapture(event.pointerId);
+  }
+  function dragPane(event: PointerEvent<HTMLButtonElement>) {
+    const g = grip.current;
+    if (!g || g.id !== event.pointerId) return;
+    const dx = event.clientX - g.x,
+      dy = event.clientY - g.y;
+    g.dragged ||= Math.max(Math.abs(dx), Math.abs(dy)) > 16;
+    if (Math.abs(g.column) + Math.abs(g.row) !== 1) return;
+    const travel = Math.max(0, Math.min(g.extent, dx * g.column + dy * g.row));
+    event.currentTarget.style.translate = `${travel * g.column}px ${travel * g.row}px`;
+    event.currentTarget.style.zIndex = '1';
+  }
+  function clearPane(event: PointerEvent<HTMLButtonElement>) {
+    if (grip.current?.id !== event.pointerId) return;
+    grip.current = null;
+    event.currentTarget.style.translate = '';
+    event.currentTarget.style.zIndex = '';
+    ignorePointerClick.current = true;
+  }
+  function releasePane(event: PointerEvent<HTMLButtonElement>, place: number) {
+    const g = grip.current;
+    if (!g || g.id !== event.pointerId) return;
+    const dx = event.clientX - g.x,
+      dy = event.clientY - g.y;
+    clearPane(event);
+    const area = event.currentTarget.parentElement?.getBoundingClientRect();
+    if (
+      !area ||
+      event.clientX < area.left ||
+      event.clientX > area.right ||
+      event.clientY < area.top ||
+      event.clientY > area.bottom
+    )
+      return;
+    if (g.dragged || Math.max(Math.abs(dx), Math.abs(dy)) > 16) {
+      const along = dx * g.column + dy * g.row;
+      const across = Math.abs(dx * g.row - dy * g.column);
+      if (
+        Math.abs(g.column) + Math.abs(g.row) !== 1 ||
+        along <= 16 ||
+        along < across
+      ) {
+        setRetry(true);
+        return;
+      }
+    }
+    move(place);
+  }
   function reset() {
     setLayout(firstLayout);
     setLight(null);
@@ -51,6 +124,18 @@ export function StarlightWindow({
       data-layout={layout.join('')}
       data-light={light ?? ''}
       lang={locale}
+      onPointerDownCapture={() => {
+        ignorePointerClick.current = false;
+      }}
+      onClickCapture={(event) => {
+        // A completed pointer gesture may also produce a compatibility click,
+        // including after the last pane is replaced by the lantern choices.
+        if (event.detail > 0 && ignorePointerClick.current) {
+          ignorePointerClick.current = false;
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      }}
     >
       <header>
         <h2>{c.title}</h2>
@@ -74,32 +159,12 @@ export function StarlightWindow({
                   ref={tile === firstLayout[0] ? first : undefined}
                   data-pane={place}
                   aria-label={c.pieces[tile]}
-                  onPointerDown={(event) => {
-                    grip.current = { x: event.clientX, y: event.clientY };
-                    event.currentTarget.setPointerCapture(event.pointerId);
-                  }}
-                  onPointerCancel={() => {
-                    grip.current = null;
-                  }}
-                  onClick={(event) => {
-                    const start = grip.current;
-                    grip.current = null;
-                    if (start && event.detail > 0) {
-                      const dx = event.clientX - start.x,
-                        dy = event.clientY - start.y;
-                      if (Math.max(Math.abs(dx), Math.abs(dy)) > 16) {
-                        const step =
-                          Math.abs(dx) > Math.abs(dy)
-                            ? Math.sign(dx)
-                            : 3 * Math.sign(dy);
-                        if (place + step !== gap) {
-                          setRetry(true);
-                          return;
-                        }
-                      }
-                    }
-                    move(place);
-                  }}
+                  onPointerDown={(event) => startPane(event, place)}
+                  onPointerMove={dragPane}
+                  onPointerUp={(event) => releasePane(event, place)}
+                  onPointerCancel={clearPane}
+                  onLostPointerCapture={clearPane}
+                  onClick={() => move(place)}
                   style={{
                     backgroundImage: 'url(' + art + ')',
                     backgroundPosition:

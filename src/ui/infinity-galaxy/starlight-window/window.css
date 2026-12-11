@@ -16,6 +16,9 @@
     serif;
   margin: 0;
 }
+.starlight-window [role='status'] {
+  min-block-size: 2lh;
+}
 .starlight-window button {
   min-width: 44px;
   min-height: 44px;
@@ -106,4 +109,5 @@
 
 .window-panes button {
   touch-action: none;
+  user-select: none;
 }
