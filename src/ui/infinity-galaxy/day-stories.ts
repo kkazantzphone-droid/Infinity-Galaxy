@@ -203,7 +203,17 @@ import { LilyFountain } from './lily-fountain/LilyFountain';
 import { fountainCopy } from './lily-fountain/copy';
 import fountainCopyInvitation from './lily-fountain/invitation.webp';
 
+import { ParcelParachutes } from './parcel-parachutes/ParcelParachutes';
+import { parachuteCopy } from './parcel-parachutes/copy';
+import parachuteCopyInvitation from './parcel-parachutes/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'parcel-parachutes',
+    Board: ParcelParachutes,
+    copy: parachuteCopy,
+    image: parachuteCopyInvitation,
+  },
   {
     id: 'lily-fountain',
     Board: LilyFountain,
