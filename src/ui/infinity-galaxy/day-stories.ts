@@ -35,7 +35,17 @@ import { WaggleDance } from './waggle-dance/WaggleDance';
 import { waggleCopy } from './waggle-dance/copy';
 import waggleCopyInvitation from './waggle-dance/invitation.webp';
 
+import { MoonBakery } from './moon-bakery/MoonBakery';
+import { bakeryCopy } from './moon-bakery/copy';
+import bakeryCopyInvitation from './moon-bakery/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'moon-bakery',
+    Board: MoonBakery,
+    copy: bakeryCopy,
+    image: bakeryCopyInvitation,
+  },
   {
     id: 'waggle-dance',
     Board: WaggleDance,

@@ -1,0 +1,181 @@
+.moon-bakery {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(0.65rem, 2.4vw, 1.12rem);
+  color: #fff3dc;
+  background: linear-gradient(145deg, #594c4c, #373c4c);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+}
+.bake-head,
+.bake-actions,
+.bake-shapes,
+.bake-spots,
+.bake-selectors {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.bake-head {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.bake-head h2 {
+  min-width: 0;
+  margin: 0;
+  color: #ffe4a0;
+  font:
+    700 clamp(1.33rem, 3.8vw, 2.05rem)/1.07 Georgia,
+    serif;
+}
+.bake-head h2:focus {
+  outline: 0;
+}
+.moon-bakery button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #c5b69d;
+  border-radius: 0.64rem;
+  background: #56535b;
+  color: #fff4dc;
+  font:
+    650 0.96rem/1.12 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.moon-bakery button:disabled {
+  opacity: 0.52;
+  cursor: default;
+}
+.moon-bakery button:focus-visible {
+  position: relative;
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 2;
+}
+.bake-home {
+  max-width: 42%;
+  flex: none;
+}
+.moon-bakery button svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+}
+.bake-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c5b28a;
+  border-radius: 0.78rem;
+  overflow: hidden;
+}
+.bake-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.bake-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.moon-bakery .bake-control,
+.moon-bakery .bake-control:focus-visible {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  touch-action: none;
+  cursor: grab;
+}
+.moon-bakery .bake-control:focus-visible {
+  outline-offset: -4px;
+}
+.moon-bakery .bake-control:active {
+  cursor: grabbing;
+}
+.bake-selectors {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 0.4rem;
+}
+.bake-spots,
+.bake-shapes {
+  gap: 0.22rem;
+}
+.bake-shapes button[aria-pressed='true'] {
+  border-color: #f0d7a4;
+  box-shadow: inset 0 0 0 1px #eac884;
+}
+.bake-note {
+  display: grid;
+  align-items: start;
+  margin: 0.45rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.04rem)/1.25 system-ui,
+    sans-serif;
+}
+.bake-note > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.bake-note > [aria-hidden] {
+  visibility: hidden;
+}
+.bake-actions {
+  flex-wrap: wrap;
+}
+.bake-actions button[data-bake-cue='true'] {
+  background: #efd397;
+  color: #3a3125;
+  border-color: #ffe9b7;
+}
+@media (max-width: 520px) {
+  .bake-head .bake-home {
+    max-width: none;
+    padding: 0.25rem;
+  }
+  .bake-home span {
+    display: none;
+  }
+  .bake-selectors {
+    gap: 0.22rem;
+  }
+  .moon-bakery .bake-selectors button,
+  .moon-bakery .bake-actions button {
+    padding: 0.2rem 0.28rem;
+    font-size: 0.94rem;
+    overflow-wrap: normal;
+  }
+  .moon-bakery .bake-shapes button {
+    flex-direction: column;
+    gap: 0;
+    min-width: 60px;
+  }
+  .bake-selectors .bake-spots button svg {
+    width: 1.6rem;
+  }
+  .bake-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem;
+  }
+  .bake-actions:has(> button:only-child) {
+    display: flex;
+  }
+}
