@@ -1,0 +1,115 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Suki’s Spinning Tops',
+  ending: 'Suki’s lantern fair',
+  home: 'Back to the map',
+  daisy: 'Daisy wreath',
+  lantern: 'Two lanterns',
+  field:
+    'Drag the top to place it. Slide the bead along its spoke. Pull the cord to the right and let go.',
+  startDaisy:
+    'Keep the spinning tip inside the daisy wreath. Slide the bead toward the middle and pull the cord.',
+  startLantern:
+    'Can the tip visit both lanterns? Slide the bead toward the rim and give the cord a long pull.',
+  short: 'A little twirl! Wind it again and pull out more cord.',
+  out: 'The tip wandered out. Slide the bead closer to the middle or start inside the wreath.',
+  still:
+    'The lanterns are waiting. Try the bead farther out or move the top closer.',
+  spinning: 'Follow the tip. It draws its own trail.',
+  winDaisy: 'Round and round inside the wreath!',
+  winLantern: 'Your top lit both lanterns!',
+  ready: 'Both tops are ready. Open Suki’s fair!',
+  fair: 'Choose a top to see your spin again.',
+  inner: 'Bead inward',
+  outer: 'Bead outward',
+  less: 'Shorter cord',
+  more: 'Longer cord',
+  left: 'Move left',
+  right: 'Move right',
+  up: 'Move up',
+  down: 'Move down',
+  launch: 'Let it spin',
+  step: 'Watch a little',
+  keep: 'Keep this spin',
+  rewrap: 'Wind it again',
+  show: 'Open the fair',
+  replay: 'Make new spins',
+  encore: 'Watch this top',
+};
+const el: typeof en = {
+  title: 'Οι σβούρες της Σούκι',
+  ending: 'Το πανηγύρι της Σούκι',
+  home: 'Πίσω στον χάρτη',
+  daisy: 'Στεφάνι με μαργαρίτες',
+  lantern: 'Δύο φαναράκια',
+  field:
+    'Σύρε τη σβούρα για να τη βάλεις στη θέση της. Σύρε τη χάντρα πάνω στην ακτίνα. Τράβηξε το κορδόνι δεξιά και άφησέ το.',
+  startDaisy:
+    'Κράτα τη μύτη της σβούρας μέσα στο στεφάνι. Σύρε τη χάντρα προς τη μέση και τράβηξε το κορδόνι.',
+  startLantern:
+    'Θα περάσει η μύτη και από τα δύο φαναράκια; Σύρε τη χάντρα προς την άκρη και τράβηξε πολύ το κορδόνι.',
+  short: 'Μια μικρή στροφή! Τύλιξε πάλι και τράβηξε περισσότερο κορδόνι.',
+  out: 'Η μύτη βγήκε έξω. Φέρε τη χάντρα προς τη μέση ή ξεκίνα μέσα στο στεφάνι.',
+  still:
+    'Τα φαναράκια σε περιμένουν. Φέρε τη χάντρα πιο έξω ή τη σβούρα πιο κοντά.',
+  spinning: 'Δες τη μύτη που αφήνει το δικό της ίχνος.',
+  winDaisy: 'Γύρω γύρω μέσα στις μαργαρίτες!',
+  winLantern: 'Η σβούρα σου άναψε και τα δύο φαναράκια!',
+  ready: 'Οι σβούρες είναι έτοιμες. Άνοιξε το πανηγύρι!',
+  fair: 'Διάλεξε μια σβούρα για να τη δεις πάλι να γυρίζει.',
+  inner: 'Χάντρα προς τα μέσα',
+  outer: 'Χάντρα προς τα έξω',
+  less: 'Πιο κοντό κορδόνι',
+  more: 'Πιο μακρύ κορδόνι',
+  left: 'Πιο αριστερά',
+  right: 'Πιο δεξιά',
+  up: 'Πιο πάνω',
+  down: 'Πιο κάτω',
+  launch: 'Γύρισε τη σβούρα',
+  step: 'Λίγο ακόμα',
+  keep: 'Κράτα τη διαδρομή',
+  rewrap: 'Τύλιξε πάλι',
+  show: 'Άνοιξε το πανηγύρι',
+  replay: 'Παίξε ξανά',
+  encore: 'Δες τη σβούρα',
+};
+const de: typeof en = {
+  title: 'Sukis Kreisel',
+  ending: 'Sukis Laternenfest',
+  home: 'Zurück zur Karte',
+  daisy: 'Blumenkranz',
+  lantern: 'Zwei Laternen',
+  field:
+    'Verschiebe den Kreisel. Schiebe die Perle auf der Speiche. Zieh die Schnur nach rechts und lass sie los.',
+  startDaisy:
+    'Bleibt die Spitze im Blumenkranz? Schieb die Perle zur Mitte und zieh an der Schnur.',
+  startLantern:
+    'Besucht die Spitze beide Laternen? Schieb die Perle nach außen und zieh die Schnur weit heraus.',
+  short:
+    'Ein kurzer Dreh! Wickle die Schnur wieder auf und zieh sie weiter heraus.',
+  out: 'Die Spitze ist draußen. Schieb die Perle zur Mitte oder starte im Kranz.',
+  still:
+    'Die Laternen warten. Schieb die Perle weiter nach außen oder den Kreisel näher heran.',
+  spinning: 'Schau auf die Spitze. Sie zeichnet ihre eigene Spur.',
+  winDaisy: 'Immer im Kreis, mitten im Blumenkranz!',
+  winLantern: 'Dein Kreisel hat beide Laternen angezündet!',
+  ready: 'Beide Kreisel sind bereit. Öffne das Fest!',
+  fair: 'Wähle einen Kreisel für eine weitere Runde.',
+  inner: 'Perle nach innen',
+  outer: 'Perle nach außen',
+  less: 'Kürzere Schnur',
+  more: 'Längere Schnur',
+  left: 'Nach links',
+  right: 'Nach rechts',
+  up: 'Nach oben',
+  down: 'Nach unten',
+  launch: 'Kreisel loslassen',
+  step: 'Ein Stück weiter',
+  keep: 'Spur behalten',
+  rewrap: 'Wieder aufwickeln',
+  show: 'Fest eröffnen',
+  replay: 'Neue Kreiselrunden',
+  encore: 'Kreisel ansehen',
+};
+export const topCopy = (locale: PrototypeLocale) =>
+  locale === 'de-DE' ? de : locale === 'el-GR' ? el : en;
