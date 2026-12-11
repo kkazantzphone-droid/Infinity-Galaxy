@@ -1,0 +1,891 @@
+{
+  "sourceRevision": "1fcf74e8147570753945f19798bcbcc112769493",
+  "executableSHA256": "fcdbec23dea114e963aaef7808af4c237fa7f0652e9936b86c4abc5948aa3948",
+  "boards": [
+    {
+      "name": "paper-fox",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "paper-fox-desktop-start.png",
+        "paper-fox-ending.png",
+        "paper-fox-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1337,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1437,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 2296,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "pinecone-alley",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "pinecone-alley-desktop-start.png",
+        "pinecone-alley-ending.png",
+        "pinecone-alley-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1294,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1417,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1540,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 6,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "sail-loft",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "sail-loft-desktop-start.png",
+        "sail-loft-ending.png",
+        "sail-loft-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1102,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1298,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1136,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 7,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "beaver-ferry",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "beaver-ferry-desktop-start.png",
+        "beaver-ferry-ending.png",
+        "beaver-ferry-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1235,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1778,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1284,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 9,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "harbour-chimes",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "harbour-chimes-desktop-start.png",
+        "harbour-chimes-ending.png",
+        "harbour-chimes-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1010,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1331,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1370,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "picnic-baskets",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "picnic-baskets-desktop-start.png",
+        "picnic-baskets-ending.png",
+        "picnic-baskets-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 875,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1102,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 982,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "fossil-beach",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "fossil-beach-desktop-start.png",
+        "fossil-beach-ending.png",
+        "fossil-beach-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1084,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1307,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1391,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 11,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "woodland-camera",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "woodland-camera-desktop-start.png",
+        "woodland-camera-ending.png",
+        "woodland-camera-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1133,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1191,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1565,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 12,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "rainwheel",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "rainwheel-desktop-start.png",
+        "rainwheel-ending.png",
+        "rainwheel-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1249,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1150,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1137,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 13,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "kite-meadow",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "kite-meadow-desktop-start.png",
+        "kite-meadow-ending.png",
+        "kite-meadow-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1186,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1436,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1250,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 14,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "shadow-theatre",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "shadow-theatre-desktop-start.png",
+        "shadow-theatre-ending.png",
+        "shadow-theatre-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 857,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1073,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1040,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 15,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "moon-moth",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "moon-moth-desktop-start.png",
+        "moon-moth-ending.png",
+        "moon-moth-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1010,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1128,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1480,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 16,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "cloudwhale-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "cloudwhale-post-desktop-start.png",
+        "cloudwhale-post-ending.png",
+        "cloudwhale-post-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1043,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1331,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1482,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 17,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth",
+          "cloudwhale-post"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "comet-orchard",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "comet-orchard-desktop-start.png",
+        "comet-orchard-ending.png",
+        "comet-orchard-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1143,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1343,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1599,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 18,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth",
+          "cloudwhale-post",
+          "comet-orchard"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "firefly-choir",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "firefly-choir-desktop-start.png",
+        "firefly-choir-ending.png",
+        "firefly-choir-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1356,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1383,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1519,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 19,
+        "visibleControls": 22,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "paper-fox",
+          "pinecone-alley",
+          "sail-loft",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth",
+          "cloudwhale-post",
+          "comet-orchard",
+          "firefly-choir"
+        ]
+      },
+      "status": "pass"
+    }
+  ]
+}

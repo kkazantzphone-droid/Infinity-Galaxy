@@ -1,0 +1,630 @@
+{
+  "role": "official integrated repair",
+  "file": ".cache/night-watch-browser-review/runs/1fcf74e81475/paper-fox/2026-12-11T07-11-16.617Z/Infinity-Galaxy.html",
+  "sha256": "340084cc74d0fbb5232c27f65326a6318641bdd45e9da3eed79bcbbf7a784628",
+  "legacy": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+  "runs": [
+    {
+      "type": "quick",
+      "entry": "harbour",
+      "phase": "shore",
+      "gapMs": 33.80000019073486,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1697.6000003814697,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1954.8000001907349,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1983.6000003814697,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2278.5,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2305.7000002861023,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2499.1000003814697,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2632.1000003814697,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2829,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2862.800000190735,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2862.9000000953674,
+          "type": "pointerup",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        }
+      ]
+    },
+    {
+      "type": "quick",
+      "entry": "saved map",
+      "phase": "shore",
+      "gapMs": 28,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1375.4000000953674,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1567.1999998092651,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1592.7999997138977,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1801.9000000953674,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1828.4000000953674,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 2211.9000000953674,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 2239.5,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 2448.2999997138977,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2476.2999997138977,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2476.4000000953674,
+          "type": "pointerup",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        }
+      ]
+    },
+    {
+      "type": "quick",
+      "entry": "harbour",
+      "phase": "shore",
+      "gapMs": 29.40000009536743,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1210.0999999046326,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1421.6999998092651,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1458.6999998092651,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1698.5,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1724.7999997138977,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1918.8999996185303,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1945.8999996185303,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2166.5999999046326,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2196,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2196,
+          "type": "pointerup",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        }
+      ]
+    },
+    {
+      "type": "slow",
+      "entry": "saved map",
+      "phase": "shore",
+      "gapMs": 680.3000001907349,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1180,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1370.5,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1393.2999997138977,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1604,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1628.5999999046326,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1839,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1862.0999999046326,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 2099.199999809265,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2779.5,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2896.3999996185303,
+          "type": "pointerup",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        }
+      ]
+    },
+    {
+      "type": "slow",
+      "entry": "harbour",
+      "phase": "shore",
+      "gapMs": 687.2000002861023,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1286.0999999046326,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1491.3000001907349,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1516.9000000953674,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1715.3000001907349,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1741.8000001907349,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1938,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1967,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2157.0999999046326,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2844.300000190735,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2953.300000190735,
+          "type": "pointerup",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        }
+      ]
+    },
+    {
+      "type": "cancel",
+      "entry": "saved map",
+      "phase": "ready",
+      "gapMs": 25.09999990463257,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1128.2999997138977,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1320.6999998092651,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1343.7999997138977,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1553.7999997138977,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1577.5,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1788.4000000953674,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 1811.6999998092651,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 352
+        },
+        {
+          "stamp": 2019.0999999046326,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2044.1999998092651,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2055.5,
+          "type": "pointercancel",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 352,
+          "focus": "shore"
+        }
+      ]
+    },
+    {
+      "type": "outside",
+      "entry": "harbour",
+      "phase": "ready",
+      "gapMs": 28.799999713897705,
+      "click": false,
+      "rect": {
+        "x": 20.390625,
+        "y": 526.34375,
+        "width": 196.5625,
+        "height": 48.78125
+      },
+      "events": [
+        {
+          "stamp": 1213.9000000953674,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1422.2999997138977,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1448.1999998092651,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "found",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1641.5,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1664,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1858.2999997138977,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 1882.5,
+          "type": "pointerdown",
+          "target": "brush",
+          "phase": "brushing",
+          "scrollY": 18
+        },
+        {
+          "stamp": 2074.4000000953674,
+          "type": "pointerup",
+          "target": "brush",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2103.199999809265,
+          "type": "pointerdown",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        },
+        {
+          "stamp": 2145.199999809265,
+          "type": "pointercancel",
+          "target": "shore",
+          "phase": "ready",
+          "scrollY": 18,
+          "focus": "shore"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "savedHash": "919dbe00f4673b3b6f17aa32c5dffdae6363d99daa546f669220372d23d921f3",
+  "keyboard": true,
+  "mouse": true,
+  "passed": true
+}

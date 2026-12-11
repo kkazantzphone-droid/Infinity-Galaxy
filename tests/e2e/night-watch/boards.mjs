@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { chimes } from '../chimes-route.mjs';
+import { fox } from '../paper-fox-route.mjs';
 import { pinecones } from '../pinecone-route.mjs';
 import { sails } from '../sail-route.mjs';
 import { beaverFerry } from './beaver-ferry.mjs';
@@ -22,6 +23,7 @@ const choir = (page, round, matched) =>
   );
 
 export const boards = {
+  'paper-fox': fox,
   'pinecone-alley': pinecones,
   'sail-loft': sails,
   'beaver-ferry': beaverFerry,
