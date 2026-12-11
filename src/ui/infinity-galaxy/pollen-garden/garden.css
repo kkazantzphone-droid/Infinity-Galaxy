@@ -1,0 +1,128 @@
+.aya-pollen {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4db;
+}
+.aya-pollen header,
+.pollen-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.aya-pollen header {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.aya-pollen h2 {
+  margin: 0;
+  text-align: left;
+  color: #ffe1a0;
+  font:
+    700 clamp(1.25rem, 3.8vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.pollen-stage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 620/365;
+  border: 1px solid #aa956d;
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #d6dfb0;
+}
+.pollen-stage > img,
+.pollen-stage > svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.pollen-stage > img {
+  object-fit: fill;
+  pointer-events: none;
+}
+.pollen-stage > svg {
+  touch-action: none;
+}
+.pollen-status {
+  display: grid;
+  margin: 0.4rem auto;
+  line-height: 1.28;
+  max-width: 52ch;
+}
+.pollen-status > * {
+  grid-area: 1/1;
+  align-self: center;
+  margin: 0;
+}
+.pollen-status > [aria-hidden] {
+  visibility: hidden;
+}
+.pollen-row {
+  flex-wrap: wrap;
+  margin: 0.4rem 0;
+}
+.aya-pollen button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.38rem;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  border: 1.75px solid #aeb8a1;
+  border-radius: 0.72rem;
+  background: #3d5745;
+  color: #fff4d9;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.aya-pollen button:hover {
+  background: #506e55;
+}
+.aya-pollen button[aria-pressed='true'] {
+  background: #53644a;
+  border-color: #ffe69a;
+}
+.aya-pollen button.pollen-lead {
+  background: #ffe5a9;
+  color: #3b4034;
+  border-color: #fff1cf;
+}
+.aya-pollen button.pollen-lead:hover {
+  background: #fff0d0;
+}
+.aya-pollen button svg {
+  width: 29px;
+  height: 29px;
+}
+.aya-pollen :focus-visible {
+  outline: 3px solid #ffe6aa;
+  outline-offset: 2px;
+}
+.pollen-stage svg:focus-visible {
+  outline-offset: -4px;
+}
+.pollen-stage [data-pollen-pod],
+.pollen-stage [data-pollen-station] {
+  cursor: pointer;
+}
+.pollen-stage [data-pollen-bee] {
+  cursor: grab;
+}
+@media (max-width: 420px) {
+  .pollen-row {
+    gap: 0.25rem;
+  }
+  .aya-pollen button {
+    padding: 0.25rem 0.4rem;
+  }
+}
