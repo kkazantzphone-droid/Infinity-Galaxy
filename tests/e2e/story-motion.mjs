@@ -100,6 +100,24 @@ test('three story actions respect the saved flight and device motion settings', 
           await page.keyboard.press('Escape');
           assert.ok(await card.evaluate((el) => document.activeElement === el));
         }
+        await page.locator('[data-night-story="curling-pond"]:visible').click();
+        await page.locator('[data-curl-action="send"]').click();
+        const stone = page.locator('[data-curl]');
+        assert.equal(
+          await stone.getAttribute('data-curl-moving'),
+          String(mode === 'on'),
+        );
+        if (mode === 'on')
+          await page.locator('[data-curl-moving="false"]').waitFor();
+        assert.equal(
+          (
+            await stone
+              .locator('[data-curl-trail="current"]')
+              .getAttribute('points')
+          ).split(' ').length,
+          23,
+        );
+        await page.keyboard.press('Escape');
         await assertThreeBeacons(page);
         assert.equal(
           await page.locator('[data-flight-code]').textContent(),

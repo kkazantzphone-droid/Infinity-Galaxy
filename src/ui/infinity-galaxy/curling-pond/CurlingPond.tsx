@@ -7,6 +7,7 @@ import {
 } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 import { StoryButton } from '../StoryButton';
+import { useStoryMotion } from '../useStoryMotion';
 import {
   advance,
   begin,
@@ -93,6 +94,7 @@ export function CurlingPond({
   const root = useRef<HTMLElement>(null),
     grip = useRef<Grab | null>(null);
   const w = curlCopy(locale),
+    motionAllowed = useStoryMotion(),
     moving = film !== null,
     final = s.phase === 'lodge',
     hit = inHouse(s),
@@ -103,6 +105,12 @@ export function CurlingPond({
       last = 0,
       handle = 0;
     const tick = (now: number) => {
+      if (!motionAllowed) {
+        const resting = film.at(-1);
+        if (resting) set(resting);
+        play(null);
+        return;
+      }
       if (now - last >= 20) {
         last = now;
         const picture = film[frame++];
@@ -113,7 +121,7 @@ export function CurlingPond({
     };
     handle = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(handle);
-  }, [film]);
+  }, [film, motionAllowed]);
   useLayoutEffect(() => {
     root.current
       ?.querySelector<HTMLButtonElement>(
@@ -144,11 +152,7 @@ export function CurlingPond({
       a = step(a);
       pictures.push(a);
     }
-    if (
-      !pictures.length ||
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    )
-      set(a);
+    if (!pictures.length || !motionAllowed) set(a);
     else play(pictures);
   }
   function slide(state = s) {
