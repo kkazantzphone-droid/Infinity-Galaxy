@@ -371,7 +371,17 @@ import { TinCanWalk } from './tin-can-walk/TinCanWalk';
 import { tinCanCopy } from './tin-can-walk/copy';
 import tinCanCopyInvitation from './tin-can-walk/invitation.webp';
 
+import { WobblyTables } from './wobbly-tables/WobblyTables';
+import { tablesCopy } from './wobbly-tables/copy';
+import tablesCopyInvitation from './wobbly-tables/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'wobbly-tables',
+    Board: WobblyTables,
+    copy: tablesCopy,
+    image: tablesCopyInvitation,
+  },
   {
     id: 'tin-can-walk',
     Board: TinCanWalk,

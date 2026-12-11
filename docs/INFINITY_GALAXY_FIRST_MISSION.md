@@ -122,6 +122,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Cora crossing three ribbons to hang two small swings                   | Lift an outside ribbon over the middle, then reach from the other side. You can loosen a crossing. Braid a swing for each friend and visit them both.                                         |
 | Elva the donkey steering a little cart with a flower trailer           | Turn the wheels and pedal backwards to bring a pot to each flower bed. If the trailer folds too tightly, pedal forward and steer again. Look at the two sets of wheel tracks you left.        |
 | Kiki the raccoon standing on two painted tin cans                      | Lean onto one can and lift the other by its string. Put it on a stepping stone or bring it back. Follow the prints you made to the bandstand and flower arch.                                 |
+| Uma beside a picnic table and painted wooden wedges                    | Press a corner to see which foot lifts. Slide a wedge under that foot and try again. Serve tea and cake on the tables you steadied, then visit the places you set.                            |
 
 ## Night Watch stories
 
