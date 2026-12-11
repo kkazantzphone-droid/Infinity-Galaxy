@@ -1,0 +1,40 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const words = {
+  'en-GB': {
+    title: 'Wren’s Snowflake Studio',
+    cut: 'Punch the folded paper',
+    open: 'Unfold the paper',
+    fold: 'Fold again',
+    hang: 'Hang in the window',
+    home: 'Back to the map',
+    undo: 'Undo the last punch',
+    again: 'Make another snowflake',
+    empty: 'Choose a dotted spot on the paper.',
+    end: 'Your snowflake catches the winter light.',
+  },
+  'el-GR': {
+    title: 'Οι χιονονιφάδες του τρυποφράχτη',
+    cut: 'Τρύπησε το διπλωμένο χαρτί',
+    open: 'Ξεδίπλωσε το χαρτί',
+    fold: 'Δίπλωσε ξανά',
+    hang: 'Κρέμασέ το στο παράθυρο',
+    home: 'Πίσω στον χάρτη',
+    undo: 'Αναίρεσε την τελευταία τρύπα',
+    again: 'Φτιάξε άλλη μια χιονονιφάδα',
+    empty: 'Διάλεξε ένα σημαδάκι πάνω στο χαρτί.',
+    end: 'Η χιονονιφάδα σου λάμπει στο χειμωνιάτικο φως.',
+  },
+  'de-DE': {
+    title: 'Die Schneeflockenwerkstatt des Zaunkönigs',
+    cut: 'Stanze das gefaltete Papier',
+    open: 'Papier auffalten',
+    fold: 'Wieder falten',
+    hang: 'Ans Fenster hängen',
+    home: 'Zur Karte',
+    undo: 'Letztes Loch rückgängig machen',
+    again: 'Eine neue Schneeflocke basteln',
+    empty: 'Wähle eine markierte Stelle auf dem Papier.',
+    end: 'Deine Schneeflocke leuchtet im Winterlicht.',
+  },
+};
+export const snowCopy = (locale: PrototypeLocale) => words[locale];

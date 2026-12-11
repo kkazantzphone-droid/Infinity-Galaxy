@@ -131,7 +131,17 @@ import { CuckooHouse } from './cuckoo-house/CuckooHouse';
 import { cuckooCopy } from './cuckoo-house/copy';
 import cuckooCopyInvitation from './cuckoo-house/invitation.webp';
 
+import { SnowflakeStudio } from './snowflake-studio/SnowflakeStudio';
+import { snowCopy } from './snowflake-studio/copy';
+import snowCopyInvitation from './snowflake-studio/studio.webp';
+
 export const dayStories = [
+  {
+    id: 'snowflake-studio',
+    Board: SnowflakeStudio,
+    copy: snowCopy,
+    image: snowCopyInvitation,
+  },
   {
     id: 'cuckoo-house',
     Board: CuckooHouse,
