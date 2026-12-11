@@ -248,8 +248,8 @@ import { balloonCopy } from './balloon-animals/copy';
 import balloonCopyInvitation from './balloon-animals/invitation.webp';
 
 import { SundialPicnic } from './sundial-picnic/SundialPicnic';
-import { picnicCopy } from './sundial-picnic/copy';
-import picnicCopyInvitation from './sundial-picnic/picnic.webp';
+import { picnicCopy as picnicDialCopy } from './sundial-picnic/copy';
+import picnicDialInvitation from './sundial-picnic/picnic.webp';
 
 import { LeafRubbings } from './leaf-rubbings/LeafRubbings';
 import { leafCopy } from './leaf-rubbings/copy';
@@ -265,8 +265,8 @@ export const dayStories = [
   {
     id: 'sundial-picnic',
     Board: SundialPicnic,
-    copy: picnicCopy,
-    image: picnicCopyInvitation,
+    copy: picnicDialCopy,
+    image: picnicDialInvitation,
   },
   {
     id: 'balloon-animals',
