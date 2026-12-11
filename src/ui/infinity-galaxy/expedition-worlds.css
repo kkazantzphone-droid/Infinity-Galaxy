@@ -50,7 +50,7 @@
   color: #dce8f4;
 }
 .infinity-galaxy .exp-picture-stories,
-.infinity-galaxy .night-stories-map button {
+.infinity-galaxy .night-stories-map > [data-stories-back] {
   display: inline-flex;
   align-items: center;
   justify-content: center;

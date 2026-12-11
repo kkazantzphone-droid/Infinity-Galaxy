@@ -52,6 +52,7 @@ import cloudwhalePost from './art/cloudwhale-post.webp';
 import { dayStories, type DayStoryId } from './day-stories';
 import { pictureStoriesCopy } from '../../presentation/localisation/picture-stories-copy';
 import { StoryButton } from './StoryButton';
+import { PictureBook } from './PictureBook';
 
 export function NightStories({
   locale,
@@ -202,10 +203,26 @@ export function NightStories({
     setActive(null);
     dialog.current?.close();
   }
+  function openStory(id: (typeof stories)[number]['id']) {
+    setActive(id);
+    dialog.current?.showModal();
+  }
   return (
     <div className="night-stories">
-      {onBackToMap && (
-        <div className="night-stories-map">
+      <div
+        className={
+          onBackToMap
+            ? 'picture-book-tools night-stories-map'
+            : 'picture-book-tools'
+        }
+      >
+        <PictureBook
+          stories={stories}
+          locale={locale}
+          disabled={disabled}
+          openStory={openStory}
+        />
+        {onBackToMap && (
           <StoryButton
             data-stories-back=""
             disabled={disabled}
@@ -213,8 +230,8 @@ export function NightStories({
           >
             <span aria-hidden="true">←</span> {pictureStoriesCopy(locale).map}
           </StoryButton>
-        </div>
-      )}
+        )}
+      </div>
       {stories.map((story) => (
         <button
           key={story.id}
@@ -222,10 +239,7 @@ export function NightStories({
           className="night-story-card"
           data-night-story={story.id}
           disabled={disabled}
-          onClick={() => {
-            setActive(story.id);
-            dialog.current?.showModal();
-          }}
+          onClick={() => openStory(story.id)}
         >
           <img src={story.image} alt="" draggable={false} />
           <strong>{story.invitation}</strong>
