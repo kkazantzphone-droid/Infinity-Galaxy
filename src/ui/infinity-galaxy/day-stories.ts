@@ -199,7 +199,17 @@ import { GlowingPostcards } from './glowing-postcards/GlowingPostcards';
 import { postcardCopy } from './glowing-postcards/copy';
 import postcardCopyInvitation from './glowing-postcards/invitation.webp';
 
+import { LilyFountain } from './lily-fountain/LilyFountain';
+import { fountainCopy } from './lily-fountain/copy';
+import fountainCopyInvitation from './lily-fountain/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'lily-fountain',
+    Board: LilyFountain,
+    copy: fountainCopy,
+    image: fountainCopyInvitation,
+  },
   {
     id: 'glowing-postcards',
     Board: GlowingPostcards,

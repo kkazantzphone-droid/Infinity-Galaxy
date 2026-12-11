@@ -79,6 +79,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Pippa and a pony with a two-wheeled orchard wagon          | Lead the pony around the gates and give the wagon room to turn. Collect both crates and watch your wheel tracks lead all the way to the picnic.                                       |
 | Ivy with a basket of colourful patchwork cloth             | Turn the cloth pieces and lay them on each little quilt. Lift a piece to try a different fit. Tuck both cradles in with the patterns you stitched.                                    |
 | Kiko the red panda holding a glowing paper window          | Lay copper ribbon between the shiny dots. Turn the lamp and press the folded corner to light the window. Try both finished cards in the shop.                                         |
+| Lulu the water vole beside a bellows and a brass fountain  | Squeeze the bellows, tip the spout and open the tap to water the flowers. See each blossom open under the curve of water you aimed.                                                   |
 
 ## Night Watch stories
 
