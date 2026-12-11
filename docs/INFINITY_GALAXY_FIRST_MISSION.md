@@ -67,6 +67,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Effie the bat with three patterned wax bowls            | Lower the wick into a bowl, lift it and fan the coat. Dip to different depths to build stripes. Light both birthday windows with your candles.                                        |
 | Nix with a letter beside a blue star mailbox            | Pull a letter’s arrow and let go. Watch the moon bend its path, deliver post to the star and the flower, then open your album to replay both flights.                                 |
 | Moss in a canoe beside two ducklings                    | Paddle on either side to turn, or paddle on both sides to go straight. Visit both coves and bring the ducklings home along the wake you made.                                         |
+| Poppy the snail beside falling wooden tiles             | Slide a loose tile along the shelf, then tap the first standing tile. Close the gaps to raise both village flags and replay the tumbling rows you made.                               |
 
 ## Night Watch stories
 

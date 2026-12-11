@@ -151,7 +151,17 @@ import { DucklingCanoe } from './duckling-canoe/DucklingCanoe';
 import { canoeCopy } from './duckling-canoe/copy';
 import canoeCopyInvitation from './duckling-canoe/invitation.webp';
 
+import { TumblingTiles } from './tumbling-tiles/TumblingTiles';
+import { tilesCopy } from './tumbling-tiles/copy';
+import tilesCopyInvitation from './tumbling-tiles/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'tumbling-tiles',
+    Board: TumblingTiles,
+    copy: tilesCopy,
+    image: tilesCopyInvitation,
+  },
   {
     id: 'duckling-canoe',
     Board: DucklingCanoe,
