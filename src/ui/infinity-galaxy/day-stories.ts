@@ -155,7 +155,17 @@ import { TumblingTiles } from './tumbling-tiles/TumblingTiles';
 import { tilesCopy } from './tumbling-tiles/copy';
 import tilesCopyInvitation from './tumbling-tiles/invitation.webp';
 
+import { MusicBox } from './music-box/MusicBox';
+import { musicBoxCopy } from './music-box/copy';
+import musicBoxCopyInvitation from './music-box/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'music-box',
+    Board: MusicBox,
+    copy: musicBoxCopy,
+    image: musicBoxCopyInvitation,
+  },
   {
     id: 'tumbling-tiles',
     Board: TumblingTiles,
