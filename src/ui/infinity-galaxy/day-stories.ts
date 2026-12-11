@@ -175,7 +175,17 @@ import { RainbowWings } from './rainbow-wings/RainbowWings';
 import { wingCopy } from './rainbow-wings/copy';
 import wingCopyInvitation from './rainbow-wings/invitation.webp';
 
+import { WoolSpindle } from './wool-spindle/WoolSpindle';
+import { woolCopy } from './wool-spindle/copy';
+import woolCopyInvitation from './wool-spindle/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'wool-spindle',
+    Board: WoolSpindle,
+    copy: woolCopy,
+    image: woolCopyInvitation,
+  },
   {
     id: 'rainbow-wings',
     Board: RainbowWings,
