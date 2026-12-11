@@ -215,7 +215,17 @@ import { ConfettiParade } from './confetti-parade/ConfettiParade';
 import { confettiCopy } from './confetti-parade/copy';
 import confettiCopyInvitation from './confetti-parade/invitation.webp';
 
+import { SnowshoeTrail } from './snowshoe-trail/SnowshoeTrail';
+import { snowshoeCopy } from './snowshoe-trail/copy';
+import snowshoeCopyInvitation from './snowshoe-trail/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'snowshoe-trail',
+    Board: SnowshoeTrail,
+    copy: snowshoeCopy,
+    image: snowshoeCopyInvitation,
+  },
   {
     id: 'confetti-parade',
     Board: ConfettiParade,

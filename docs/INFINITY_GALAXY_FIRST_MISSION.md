@@ -83,6 +83,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Zoya the flying squirrel holding a patchwork parachute     | Slide a parcel above the meadow, let go and pull the golden ring. Open the canopy earlier to slow down or move your starting spot to land on the picnic blanket.                      |
 | Aya the fuzzy bumblebee between two bell flowers           | Brush against the dusty tips and carry the pollen to the centre of the other flower. Open the two seedpods to see the seeds your visits helped grow.                                  |
 | Nori holding a balloon beside felt and paper stars         | Rub the balloon on felt and use it to pick up tissue stars. Bring the stars to a parade banner and touch the brass leaf to let them drift onto the cloth.                             |
+| Lio the hare in willow snowshoes with a basket of buns     | Spread the willow shoes to walk on soft snow. Fold them between the trunks. Bring a bun to each friend and follow the footprints you left on your fireside map.                       |
 
 ## Night Watch stories
 
