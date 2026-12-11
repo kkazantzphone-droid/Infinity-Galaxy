@@ -78,3 +78,17 @@
 .luma-stage svg {
   touch-action: none;
 }
+
+@media (max-width: 480px) {
+  .luma {
+    background-size: 0 0;
+    background-repeat: no-repeat;
+  }
+  .luma-stage,
+  .luma-ending {
+    background-image: inherit;
+    background-size: cover;
+    background-position: center;
+    border-radius: 0.65rem;
+  }
+}
