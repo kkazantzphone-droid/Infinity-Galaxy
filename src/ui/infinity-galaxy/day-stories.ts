@@ -383,7 +383,17 @@ import { WhiskerTunnel } from './whisker-tunnel/WhiskerTunnel';
 import { whiskersCopy } from './whisker-tunnel/copy';
 import whiskersCopyInvitation from './whisker-tunnel/invitation.webp';
 
+import { RisingStage } from './rising-stage/RisingStage';
+import { stageCopy } from './rising-stage/copy';
+import stageCopyInvitation from './rising-stage/theatre.webp';
+
 export const dayStories = [
+  {
+    id: 'rising-stage',
+    Board: RisingStage,
+    copy: stageCopy,
+    image: stageCopyInvitation,
+  },
   {
     id: 'whisker-tunnel',
     Board: WhiskerTunnel,
