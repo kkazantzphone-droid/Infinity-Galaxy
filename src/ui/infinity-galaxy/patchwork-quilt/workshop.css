@@ -128,3 +128,9 @@
 .ivy-ghost {
   opacity: 0.42;
 }
+
+@media (max-width: 420px) {
+  .ivy:not([data-stage='2']) {
+    background-position-x: calc(28% + 10px);
+  }
+}
