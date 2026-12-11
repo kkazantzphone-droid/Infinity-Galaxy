@@ -1,0 +1,16 @@
+▶ the snowflakes unfold offline from the title and saved map
+  ✔ harbour · el-GR · touch (3901.78427ms)
+  ✔ saved map · el-GR · touch (3436.579117ms)
+  ✔ harbour · de-DE · keyboard (3190.095142ms)
+  ✔ saved map · de-DE · keyboard (3501.122747ms)
+  ✔ harbour · en-GB · mouse (3122.941381ms)
+  ✔ saved map · en-GB · mouse (2963.6037ms)
+✔ the snowflakes unfold offline from the title and saved map (22108.652036ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 22350.861401
