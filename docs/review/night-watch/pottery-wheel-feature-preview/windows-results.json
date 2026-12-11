@@ -1,0 +1,58 @@
+{
+  "sourceRevision": null,
+  "executableSHA256": "86cf394cb8142af60c2f620a23bd4120344dbc04cd66c596e09d9f6abc0fdf3c",
+  "boards": [
+    {
+      "name": "pottery-wheel",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "pottery-wheel-desktop-start.png",
+        "pottery-wheel-ending.png",
+        "pottery-wheel-narrow-start.png"
+      ],
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 891,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1071,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "menuMs": 1093,
+          "menuOnInheritedEndpoint": false,
+          "hostExit": 0
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 23,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pottery-wheel"
+        ]
+      },
+      "status": "pass"
+    }
+  ]
+}
