@@ -267,7 +267,17 @@ import { BalancingStones } from './balancing-stones/BalancingStones';
 import { stonesCopy } from './balancing-stones/copy';
 import stonesCopyInvitation from './balancing-stones/invitation.webp';
 
+import { MeadowRoundup } from './meadow-roundup/MeadowRoundup';
+import { roundupCopy } from './meadow-roundup/copy';
+import roundupCopyInvitation from './meadow-roundup/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'meadow-roundup',
+    Board: MeadowRoundup,
+    copy: roundupCopy,
+    image: roundupCopyInvitation,
+  },
   {
     id: 'balancing-stones',
     Board: BalancingStones,
