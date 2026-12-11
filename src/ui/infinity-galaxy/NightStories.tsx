@@ -1,3 +1,6 @@
+import { CanalBookshop } from './canal-bookshop/CanalBookshop';
+import { canalCopy } from './canal-bookshop/copy';
+import canalArt from './canal-bookshop/bookshop-canal.webp';
 import { PotteryWheel } from './pottery-wheel/PotteryWheel';
 import { potteryCopy } from './pottery-wheel/copy';
 import potteryArt from './pottery-wheel/invitation.webp';
@@ -59,6 +62,7 @@ export function NightStories({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
+    | 'canal-bookshop'
     | 'cloudwhale-post'
     | 'comet-orchard'
     | 'firefly-choir'
@@ -95,6 +99,12 @@ export function NightStories({
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
   const stories = [
+    {
+      id: 'canal-bookshop',
+      title: canalCopy(locale).title,
+      invitation: canalCopy(locale).title,
+      image: canalArt,
+    },
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -219,6 +229,9 @@ export function NightStories({
           close();
         }}
       >
+        {active === 'canal-bookshop' && (
+          <CanalBookshop locale={locale} onHome={close} />
+        )}
         {active === 'cloudwhale-post' && (
           <CloudwhalePostOffice locale={locale} onHome={close} />
         )}
