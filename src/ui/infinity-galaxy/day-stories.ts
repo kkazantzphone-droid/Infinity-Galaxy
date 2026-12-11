@@ -275,7 +275,17 @@ import { SiphonPools } from './siphon-pools/SiphonPools';
 import { poolCopy } from './siphon-pools/copy';
 import poolCopyInvitation from './siphon-pools/pools.webp';
 
+import { PeekabooPicnic } from './peekaboo-picnic/PeekabooPicnic';
+import { peekabooCopy } from './peekaboo-picnic/copy';
+import peekabooCopyInvitation from './peekaboo-picnic/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'peekaboo-picnic',
+    Board: PeekabooPicnic,
+    copy: peekabooCopy,
+    image: peekabooCopyInvitation,
+  },
   {
     id: 'siphon-pools',
     Board: SiphonPools,
