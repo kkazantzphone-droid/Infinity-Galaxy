@@ -343,7 +343,17 @@ import { CurlingPond } from './curling-pond/CurlingPond';
 import { curlCopy } from './curling-pond/copy';
 import curlCopyInvitation from './curling-pond/invitation.webp';
 
+import { TangramParade } from './tangram-parade/TangramParade';
+import { tangramCopy } from './tangram-parade/copy';
+import tangramCopyInvitation from './tangram-parade/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'tangram-parade',
+    Board: TangramParade,
+    copy: tangramCopy,
+    image: tangramCopyInvitation,
+  },
   {
     id: 'curling-pond',
     Board: CurlingPond,

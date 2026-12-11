@@ -115,6 +115,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Linnea the hare at a drawing table with two linked pencils             | Put the nib down and guide the tracer through the stars. A second pencil draws your path bigger. Lift the nib for gaps, change the pins to choose a size, then hang both signs.               |
 | Myra the sandpiper with a carved shell and a board of brass pins       | Slide a carving under the board and press the handle. Lift it to see the picture in the pins. Smooth the bits you want to change, then look closely at both pictures in the beach gallery.    |
 | Demi the stoat holding a broom beside a curling stone                  | Brush a patch of ice, then send the stone towards the ring. Brush ahead between glides to help it travel farther. Look back at both trails at the lodge.                                      |
+| Farah arranging painted wooden shapes for a duck and a boat            | Slide a wooden piece onto its outline. Turn it, or flip the slanted piece over. You can lift the pieces again. Take the duck and boat you made to the pond parade.                            |
 
 ## Night Watch stories
 
