@@ -287,7 +287,17 @@ import { SnowHares } from './snow-hares/SnowHares';
 import { snowHareCopy } from './snow-hares/copy';
 import snowHareCopyInvitation from './snow-hares/invitation.webp';
 
+import { PonyBrushes } from './pony-brushes/PonyBrushes';
+import { brushCopy } from './pony-brushes/copy';
+import brushCopyInvitation from './pony-brushes/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'pony-brushes',
+    Board: PonyBrushes,
+    copy: brushCopy,
+    image: brushCopyInvitation,
+  },
   {
     id: 'snow-hares',
     Board: SnowHares,

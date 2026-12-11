@@ -101,6 +101,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Posy the squirrel lifting a teacup above two wooden bugs   | Hide a toy under a cup, then pull two ribbons to exchange the cups. Lift a cup to find your guest or watch the swaps again. Take both toys to tea.                                    |
 | Milly holding a smooth pebble beside a floating shell      | Tilt the pebble and draw back your sweep. Skim it across the pond to ring the two shell chimes. Watch the ripples from each of your throws again at dusk.                             |
 | Alma rolling a snowball beside a snow hare                 | Roll your ball through fresh powder. Return to the scarf and try on ears. Make two hares and look for the wide and narrow tracks each snowball left behind.                           |
+| Margot holding a wooden brush beside two woolly toy ponies | Brush each yarn mane gently from its free ends. Sweep the loose strands to the side and add a flower. Watch both ponies wear their new manes as they bow.                             |
 
 ## Night Watch stories
 
