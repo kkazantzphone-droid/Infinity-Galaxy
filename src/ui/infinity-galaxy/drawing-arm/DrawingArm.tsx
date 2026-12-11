@@ -129,25 +129,25 @@ export function DrawingArm({
           style={{ backgroundImage: `url(${art})` }}
         >
           {saved.map((strokes, i) => (
-            <svg key={i} viewBox="11 -12 25 24" aria-hidden="true">
+            <svg key={i} viewBox="11 -15 25 27" aria-hidden="true">
               <path
-                d="M13 -8 L23 -11 L34 -8"
+                d="M13 -10.8 L23 -14 L34 -10.8"
                 fill="none"
                 stroke="#67472d"
                 strokeWidth=".45"
               />
               <rect
                 x="11.4"
-                y="-8"
+                y="-11"
                 width="24"
-                height="19"
+                height="22"
                 rx="1"
                 fill="#ffefca"
                 stroke="#ae7443"
                 strokeWidth=".65"
               />
-              <circle cx="13" cy="-7.7" r=".4" fill="#725136" />
-              <circle cx="34" cy="-7.7" r=".4" fill="#725136" />
+              <circle cx="13" cy="-10.6" r=".4" fill="#725136" />
+              <circle cx="34" cy="-10.6" r=".4" fill="#725136" />
               <Ink strokes={strokes} copy />
             </svg>
           ))}
@@ -164,6 +164,7 @@ export function DrawingArm({
               if (drag.current || e.button !== 0) return;
               const q = coords(e);
               if (q.x < 8 || q.x > 18 || Math.abs(q.y) > 6) return;
+              e.preventDefault();
               e.currentTarget.setPointerCapture(e.pointerId);
               drag.current = { id: e.pointerId, base: p };
               set(lower(move({ ...p, down: false }, q.x, q.y)));

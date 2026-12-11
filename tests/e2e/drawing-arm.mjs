@@ -83,6 +83,38 @@ async function drawStroke(page, input, press) {
   assert.ok(Math.abs(Number(ink.split(' ').at(-1).split(',')[0]) - 26) < 0.5);
   await press(page.locator('[data-undo]'));
   assert.equal(await sheet.getAttribute('data-strokes'), '0');
+  if (input === 'mouse') {
+    // Both strokes cross printed stars. The second must stay on the paper.
+    for (const stroke of [
+      [
+        [10.14, -0.12],
+        [11.32, -0.55],
+        [12.47, -2.15],
+        [13.03, -3.02],
+      ],
+      [
+        [15.07, -1.33],
+        [15.45, -0.8],
+        [16.03, 0.15],
+      ],
+    ]) {
+      const points = await sheet.evaluate(
+        (el, path) =>
+          path.map(([x, y]) => {
+            const p = new DOMPoint(x, y).matrixTransform(el.getScreenCTM());
+            return { x: p.x, y: p.y };
+          }),
+        stroke,
+      );
+      await page.mouse.move(points[0].x, points[0].y);
+      await page.mouse.down();
+      for (const p of points.slice(1))
+        await page.mouse.move(p.x, p.y, { steps: 3 });
+      await page.mouse.up();
+    }
+    assert.equal(await sheet.getAttribute('data-strokes'), '2');
+    assert.equal(await page.evaluate(() => getSelection().toString()), '');
+  }
   await leaveArm(page, press);
   await enterArm(page, press);
 }
@@ -189,6 +221,22 @@ test('the two enlarged signs are drawn offline from the title and saved map', as
           await firstStroke(page, press);
 
           await finishArm(page, press, route === 'saved map');
+          const paperContainsAllAllowedInk = await page
+            .locator('.linnea-signs svg rect')
+            .evaluateAll((rects) =>
+              rects.map((rect) => {
+                const { x, y, width, height } = rect.getBBox();
+                // The tracer travels x=9..17, y=-5..5 at either 1.5x or 2x enlargement.
+                const radius = 0.21;
+                return (
+                  x < 13.5 - radius &&
+                  x + width > 34 + radius &&
+                  y < -10 - radius &&
+                  y + height > 10 + radius
+                );
+              }),
+            );
+          assert.deepEqual(paperContainsAllAllowedInk, [true, true]);
           if (screenshots) {
             await page.locator('[data-drawing-arm]').screenshot({
               path: join(
