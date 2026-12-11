@@ -111,7 +111,17 @@ import { MarblingPond } from './marbling-pond/MarblingPond';
 import { marbleCopy } from './marbling-pond/copy';
 import marbleCopyInvitation from './marbling-pond/studio.webp';
 
+import { StarMobile } from './star-mobile/StarMobile';
+import { mobileCopy } from './star-mobile/copy';
+import mobileCopyInvitation from './star-mobile/nursery.webp';
+
 export const dayStories = [
+  {
+    id: 'star-mobile',
+    Board: StarMobile,
+    copy: mobileCopy,
+    image: mobileCopyInvitation,
+  },
   {
     id: 'marbling-pond',
     Board: MarblingPond,

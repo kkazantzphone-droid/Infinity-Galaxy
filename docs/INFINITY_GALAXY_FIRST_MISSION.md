@@ -57,6 +57,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Kiri the water vole with a little wheelbarrow           | Scoop a patch of earth and tip it somewhere else. Give the spring some rain. Lower a bank to help water reach both little trees.                                                      |
 | Fenn the fennec fox with two compass beetles            | Slide the magnet and turn it around. Watch where the beetles point. Aim both at the flowers, then light the two meadow arrangements you discovered.                                   |
 | Petra beside a tray of floating paint                   | Drop colour on the water and pull a comb through it. Lay paper on the paint and lift your own marbled print.                                                                          |
+| Luma the owl with a moon and stars                      | Hang the charms and slide them along the beam until it sits level. Hang both balanced mobiles in the nursery.                                                                         |
 
 ## Night Watch stories
 
