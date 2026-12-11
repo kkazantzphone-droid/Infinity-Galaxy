@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
 import { mkdtemp, readFile, rmdir, unlink } from 'node:fs/promises';
@@ -19,7 +20,8 @@ async function choose(target, input) {
   if (input === 'touch') return target.tap();
   if (input === 'keyboard') {
     const keyboard = target.page().keyboard;
-    for (let steps = 0; steps < 80; steps++) {
+    const limit = await tabBudget(target.page());
+    for (let steps = 0; steps < limit; steps++) {
       if (
         await target.evaluate((button) => button === document.activeElement)
       ) {

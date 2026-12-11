@@ -4,7 +4,6 @@ import { atStoryHarbour } from './story-entry.mjs';
 const root = '[data-band-root]',
   field = '[data-band-field]',
   action = (k) => '[data-band-action="' + k + '"]',
-  slot = (i) => '[data-band-slot="' + i + '"]',
   baton = '[data-band-baton]';
 const val = (p, k) => p.locator(root).getAttribute('data-' + k),
   btn = (p, f, k) => f(p.locator(action(k)));
@@ -120,6 +119,9 @@ async function display(p, b) {
     ),
     quiet: !!el.querySelector('[data-band-silence]'),
   }));
+  checkDisplay(got, b);
+}
+function checkDisplay(got, b) {
   assert.equal(got.quiet, b.voice === 'rest');
   for (const name of ['frog', 'bird'])
     assert.equal(got[name], b.voice === name || b.voice === 'both' ? b.a : 0);
@@ -198,6 +200,35 @@ async function finish(p, f) {
       !!document.querySelector('.infinity-galaxy[data-motion="off"]'),
   );
   for (const lead of [l, old]) {
+    // Sample the players and highlighted note in the same rendered beat.
+    // The automatic concert keeps playing while the test driver reads it.
+    const recording = await p.locator(root).evaluateHandle((board, lead) => {
+      const frames = new Map();
+      const observer = new MutationObserver(() => {
+        const index = Number(board.dataset.index);
+        if (board.dataset.playing !== lead || index < 0 || frames.has(index))
+          return;
+        const strength = (name) =>
+          Number(
+            board.querySelector('[data-band-player="' + name + '"]').dataset
+              .strength,
+          );
+        const lit = board.querySelector('[data-band-slot="' + index + '"]')
+          ?.dataset.lit;
+        frames.set(index, {
+          frog: strength('frog'),
+          bird: strength('bird'),
+          quiet: !!board.querySelector('[data-band-silence]'),
+          lit,
+        });
+      });
+      observer.observe(board, {
+        attributes: true,
+        childList: true,
+        subtree: true,
+      });
+      return { observer, frames };
+    }, lead);
     await btn(p, f, lead + '-song');
     const actual = await score(p);
     if (lead === l) assert.deepEqual(actual, second);
@@ -206,14 +237,26 @@ async function finish(p, f) {
         actual.map((b) => b.voice),
         [old, 'both', 'rest'],
       );
-    for (let i = 0; i < actual.length; i++) {
-      if (i && reduced) await btn(p, f, 'next');
-      await p.locator(root + '[data-index="' + i + '"]').waitFor();
-      await display(p, actual[i]);
-      assert.equal(await p.locator(slot(i)).getAttribute('data-lit'), 'true');
+    if (reduced) {
+      for (let i = 0; i < actual.length; i++) {
+        await p.locator(root + '[data-index="' + i + '"]').waitFor();
+        await btn(p, f, 'next');
+      }
     }
-    if (reduced) await btn(p, f, 'next');
     await p.locator(root + '[data-playing=""]').waitFor();
+    const frames = await recording.evaluate(({ observer, frames }) => {
+      observer.disconnect();
+      return Array.from(frames.entries());
+    });
+    await recording.dispose();
+    assert.deepEqual(
+      frames.map(([i]) => i),
+      actual.map((_, i) => i),
+    );
+    for (const [i, frame] of frames) {
+      checkDisplay(frame, actual[i]);
+      assert.equal(frame.lit, 'true');
+    }
   }
 }
 export const band = {

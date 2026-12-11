@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { setTimeout as sleep } from 'node:timers/promises';
 
@@ -18,7 +19,8 @@ const centers = [
 ];
 const clients = new WeakMap();
 async function keyboardPress(button) {
-  for (let i = 0; i < 80; i++) {
+  const limit = await tabBudget(button.page());
+  for (let i = 0; i < limit; i++) {
     if (await button.evaluate((el) => el === el.ownerDocument.activeElement)) {
       await button.page().keyboard.press('Space');
       return;

@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
 import { mkdtemp, readFile, rm, rmdir } from 'node:fs/promises';
@@ -23,7 +24,8 @@ async function activate(control, input) {
   if (input === 'touch') return control.tap();
   if (input === 'mouse') return control.click();
   const keys = control.page().keyboard;
-  for (let steps = 0; steps < 80; steps++) {
+  const limit = await tabBudget(control.page());
+  for (let steps = 0; steps < limit; steps++) {
     if (
       await control.evaluate((element) => element === document.activeElement)
     ) {
