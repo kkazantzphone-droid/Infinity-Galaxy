@@ -101,7 +101,7 @@ export const tinCan = {
       } finally {
         await touch.detach();
       }
-      await lower.tap();
+      await press(lower);
       assert.equal(await p.locator(root).getAttribute('data-tin-which'), '1');
       assert.equal(await p.locator('[data-tin-postcard]').count(), 1);
       await hit(p, press, 'zoom');
