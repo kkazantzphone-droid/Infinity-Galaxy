@@ -39,7 +39,17 @@ import { MoonBakery } from './moon-bakery/MoonBakery';
 import { bakeryCopy } from './moon-bakery/copy';
 import bakeryCopyInvitation from './moon-bakery/invitation.webp';
 
+import { StarHarp } from './star-harp/StarHarp';
+import { harpCopy } from './star-harp/copy';
+import harpCopyInvitation from './star-harp/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'star-harp',
+    Board: StarHarp,
+    copy: harpCopy,
+    image: harpCopyInvitation,
+  },
   {
     id: 'moon-bakery',
     Board: MoonBakery,
