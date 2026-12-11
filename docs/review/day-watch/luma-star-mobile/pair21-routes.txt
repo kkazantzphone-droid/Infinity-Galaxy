@@ -1,0 +1,20 @@
+▶ Pop-Up Book is playable from the harbour and the saved map
+  ✔ el-GR / touch (11861.181776ms)
+  ✔ de-DE / touch (11746.152486ms)
+  ✔ de-DE / keyboard (2462.910547ms)
+  ✔ en-GB / mouse (10793.166327ms)
+✔ Pop-Up Book is playable from the harbour and the saved map (47813.240414ms)
+▶ Reef Sketcher is playable from the harbour and the saved map
+  ✔ el-GR / touch (9634.332648ms)
+  ✔ de-DE / touch (9545.13227ms)
+  ✔ de-DE / keyboard (2903.299169ms)
+  ✔ en-GB / mouse (8346.844316ms)
+✔ Reef Sketcher is playable from the harbour and the saved map (38639.66199ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 48358.015371

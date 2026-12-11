@@ -1,0 +1,16 @@
+▶ the star mobiles hang offline from the title and saved map
+  ✔ harbour · el-GR · touch (2583.461046ms)
+  ✔ saved map · el-GR · touch (2500.93781ms)
+  ✔ harbour · de-DE · keyboard (1708.600748ms)
+  ✔ saved map · de-DE · keyboard (1872.899744ms)
+  ✔ harbour · en-GB · mouse (2111.06863ms)
+  ✔ saved map · en-GB · mouse (2175.767057ms)
+✔ the star mobiles hang offline from the title and saved map (13853.151034ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14086.818471
