@@ -23,7 +23,17 @@ import { CanalBookshop } from './canal-bookshop/CanalBookshop';
 import { canalCopy } from './canal-bookshop/copy';
 import canalCopyInvitation from './canal-bookshop/bookshop-canal.webp';
 
+import { DewGarden } from './dew-garden/DewGarden';
+import { dewCopy } from './dew-garden/copy';
+import dewCopyInvitation from './dew-garden/greenhouse.webp';
+
 export const dayStories = [
+  {
+    id: 'dew-garden',
+    Board: DewGarden,
+    copy: dewCopy,
+    image: dewCopyInvitation,
+  },
   {
     id: 'canal-bookshop',
     Board: CanalBookshop,
