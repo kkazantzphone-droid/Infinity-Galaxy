@@ -27,7 +27,17 @@ import { DewGarden } from './dew-garden/DewGarden';
 import { dewCopy } from './dew-garden/copy';
 import dewCopyInvitation from './dew-garden/greenhouse.webp';
 
+import { BubbleGarden } from './bubble-garden/BubbleGarden';
+import { bubbleCopy } from './bubble-garden/copy';
+import bubbleCopyInvitation from './bubble-garden/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'bubble-garden',
+    Board: BubbleGarden,
+    copy: bubbleCopy,
+    image: bubbleCopyInvitation,
+  },
   {
     id: 'dew-garden',
     Board: DewGarden,

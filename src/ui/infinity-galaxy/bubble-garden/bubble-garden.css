@@ -1,0 +1,186 @@
+.bubble-garden {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(0.65rem, 2.4vw, 1.12rem);
+  color: #fff3dc;
+  background: linear-gradient(145deg, #465b52, #294c4b 85%);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+}
+.bubble-head,
+.bubble-tools,
+.bubble-pair,
+.bubble-directions,
+.bubble-seeds,
+.bubble-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.44rem;
+}
+.bubble-head {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.bubble-head h2 {
+  min-width: 0;
+  margin: 0;
+  color: #ffe4a0;
+  font:
+    700 clamp(1.33rem, 3.8vw, 2.04rem)/1.07 Georgia,
+    serif;
+}
+.bubble-head h2:focus {
+  outline: 0;
+}
+.bubble-garden button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #acc1b1;
+  border-radius: 0.64rem;
+  background: #3d5e57;
+  color: #fff4dc;
+  font:
+    650 0.96rem/1.12 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.bubble-garden button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.bubble-garden button:focus-visible {
+  position: relative;
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 2;
+}
+.bubble-home {
+  max-width: 42%;
+  flex: none;
+}
+.bubble-garden button svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+}
+.bubble-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #b5c3a6;
+  border-radius: 0.8rem;
+  overflow: hidden;
+}
+.bubble-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.bubble-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.bubble-garden .bubble-control,
+.bubble-garden .bubble-control:focus-visible {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  touch-action: none;
+  cursor: grab;
+}
+.bubble-garden .bubble-control:focus-visible {
+  outline-offset: -4px;
+}
+.bubble-garden .bubble-control:active {
+  cursor: grabbing;
+}
+.bubble-note {
+  display: grid;
+  align-items: start;
+  margin: 0.45rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.04rem)/1.25 system-ui,
+    sans-serif;
+}
+.bubble-note > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.bubble-note > [aria-hidden] {
+  visibility: hidden;
+}
+.bubble-tools,
+.bubble-seeds,
+.bubble-actions {
+  flex-wrap: wrap;
+}
+.bubble-directions,
+.bubble-pair {
+  gap: 0.22rem;
+}
+.bubble-garden .bubble-directions button {
+  width: 44px;
+  padding: 0.12rem;
+}
+.bubble-tools button[aria-pressed='true'] {
+  border-color: #f0d7a4;
+  box-shadow: inset 0 0 0 1px #eac884;
+}
+.bubble-actions {
+  margin-top: 0.34rem;
+}
+.bubble-actions button[data-bubble-cue='true'] {
+  background: #efd397;
+  color: #3a3125;
+  border-color: #ffe9b7;
+}
+.bubble-seeds button svg {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+@media (max-width: 510px) {
+  .bubble-head .bubble-home {
+    max-width: none;
+    padding: 0.25rem;
+  }
+  .bubble-home span {
+    display: none;
+  }
+  .bubble-tools,
+  .bubble-seeds {
+    gap: 0.23rem;
+  }
+  .bubble-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .bubble-garden .bubble-tools .bubble-pair button,
+  .bubble-garden .bubble-seeds button {
+    min-width: 44px;
+    padding: 0.22rem 0.27rem;
+    font-size: 0.94rem;
+    overflow-wrap: normal;
+  }
+  .bubble-directions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
