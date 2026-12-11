@@ -43,7 +43,17 @@ import { StarHarp } from './star-harp/StarHarp';
 import { harpCopy } from './star-harp/copy';
 import harpCopyInvitation from './star-harp/invitation.webp';
 
+import { StarlightWindow } from './starlight-window/StarlightWindow';
+import { windowCopy } from './starlight-window/copy';
+import windowCopyInvitation from './starlight-window/window.webp';
+
 export const dayStories = [
+  {
+    id: 'starlight-window',
+    Board: StarlightWindow,
+    copy: windowCopy,
+    image: windowCopyInvitation,
+  },
   {
     id: 'star-harp',
     Board: StarHarp,

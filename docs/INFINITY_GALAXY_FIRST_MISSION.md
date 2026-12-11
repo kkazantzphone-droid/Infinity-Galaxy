@@ -40,6 +40,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Rumi the honeybee at the hive             | Draw a run on the wax to show the other bees which way to fly. A longer run sends them farther. If they reach the grass, change your dance and try again.                  |
 | Alba the snowy owl at the oven            | Bake a little at a time and turn the tray to warm both sides. Take each golden biscuit out for the shop window. A dark biscuit makes crumb stars and you can bake another. |
 | Linn the pangolin with a harp             | Turn a peg, pluck its string and match the pictured vibrations. Pick four notes in your own order and play your lullaby for the sleepy fox cub.                            |
+| Sorrel the squirrel with a painted window | Slide a pane next to the empty space. Fit the picture back together, then choose the colour of the lantern that lights the cottage.                                        |
 
 ## Night Watch stories
 
