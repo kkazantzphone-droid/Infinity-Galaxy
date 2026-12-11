@@ -1,9 +1,15 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+import { StoryButton } from '../StoryButton';
 import { axle } from './tow';
 import { bays, docked, fresh, lastPose, step, type Trip } from './lane';
 import { trailerCopy } from './copy';
 import art from './lane.webp';
+import courtyard from './courtyard.webp';
+import cart from './elva-cart.webp';
+import wagon from './wagon.webp';
+import hibiscus from './hibiscus.webp';
+import violets from './violets.webp';
 import './trailer.css';
 const deg = (a: number) => (a * 180) / Math.PI;
 function Lane({
@@ -11,16 +17,19 @@ function Lane({
   round,
   steer,
   planted = false,
+  showTracks = false,
 }: {
   trip: Trip;
   round: number;
   steer: number;
   planted?: boolean;
+  showTracks?: boolean;
 }) {
   const p = lastPose(trip),
     a = axle(p),
     b = bays[round === 0 ? 0 : 1],
-    flower = round ? '🪻' : '🌺';
+    flower = round ? violets : hibiscus,
+    species = round ? 'violets' : 'hibiscus';
   const preview = [];
   let predicted: Trip = { poses: [p], reverse: false };
   if (!planted)
@@ -40,43 +49,31 @@ function Lane({
   return (
     <svg
       aria-hidden="true"
-      viewBox="0 4 32 19"
+      viewBox={planted ? '6 6 22 14' : '0 4 32 19'}
       data-rig={trip.poses.length}
       data-angle={p.trailer.toFixed(3)}
+      data-elva-tracks-shown={showTracks}
     >
       <image
-        href={art}
+        href={courtyard}
         x="0"
-        y="2"
+        y="4"
         width="32"
-        height="23"
-        preserveAspectRatio="xMidYMid slice"
+        height="19"
+        preserveAspectRatio="none"
       />
-      <rect
-        x="1"
-        y="5"
-        width="30"
-        height="17"
-        rx="3"
-        fill="#f3deb9"
-        stroke="#ad8b65"
-        strokeWidth=".2"
-      />
-      <path
-        d="M2 7Q5 4 9 6L10 8L7 9L3 9Z M2 18Q6 16 9 18L9 21L3 21Z"
-        fill="#98a873"
-      />
-      <text x="4" y={round ? 20 : 9} fontSize="3.3">
-        {round ? '🌿' : '🥖'}
-      </text>
-      <g transform={`translate(${b.x} ${b.y}) rotate(${deg(b.angle)})`}>
+      <g
+        data-elva-bay=""
+        transform={`translate(${b.x} ${b.y}) rotate(${deg(b.angle)})`}
+      >
         <rect
           x="-2.1"
           y="-1.45"
           width="4.2"
           height="2.9"
           rx=".45"
-          fill="#c6d8a2"
+          fill="#ddedbd"
+          fillOpacity=".78"
           stroke="#536437"
           strokeWidth=".2"
           strokeDasharray=".5 .3"
@@ -93,48 +90,66 @@ function Lane({
           key={i}
           cx={q.x}
           cy={q.y}
-          r=".18"
-          fill="#795887"
-          opacity={1 - i * 0.11}
+          r=".29"
+          fill="#632c68"
+          stroke="#fff1cd"
+          strokeWidth=".13"
+          paintOrder="stroke"
         />
       ))}
       <polyline
         points={tracks(true)}
         fill="none"
-        stroke="#b48b55"
-        strokeDasharray=".35 .22"
-        strokeWidth=".21"
+        data-elva-track="cart"
+        stroke="#704622"
+        strokeDasharray=".35 .28"
+        strokeLinecap="round"
+        strokeWidth={showTracks ? '.32' : '.24'}
       />
       <polyline
         points={tracks(false)}
         fill="none"
-        stroke="#965681"
-        strokeWidth=".2"
+        data-elva-track="trailer"
+        stroke="#762956"
+        strokeWidth={showTracks ? '.29' : '.23'}
       />
       <path
         d={`M${a.x} ${a.y}L${p.x} ${p.y}`}
         stroke="#816548"
         strokeWidth=".4"
+        data-elva-hitch=""
+        opacity={showTracks ? 0.18 : 1}
       />
-      <g transform={`translate(${a.x} ${a.y}) rotate(${deg(p.trailer)})`}>
+      <g
+        data-elva-wagon=""
+        opacity={showTracks ? 0.16 : 1}
+        transform={`translate(${a.x} ${a.y}) rotate(${deg(p.trailer)})`}
+      >
         <rect x="-1" y="-1.4" width="1.8" height="2.8" rx=".3" fill="#4a423b" />
-        <rect
-          x="-1.7"
-          y="-1.13"
-          width="3.5"
-          height="2.26"
-          rx=".24"
-          fill="#be915d"
-          stroke="#654c34"
-          strokeWidth=".18"
+        <image
+          href={wagon}
+          x="-1.78"
+          y="-1.18"
+          width="3.56"
+          height="2.36"
+          preserveAspectRatio="none"
         />
         {!planted && (
-          <text x="0" y=".72" fontSize="1.8" textAnchor="middle">
-            {flower}
-          </text>
+          <image
+            data-elva-cargo={species}
+            href={flower}
+            x="-1.32"
+            y="-1.36"
+            width="2.64"
+            height="2.64"
+          />
         )}
       </g>
-      <g transform={`translate(${p.x} ${p.y}) rotate(${deg(p.heading)})`}>
+      <g
+        data-elva-cart=""
+        opacity={showTracks ? 0.16 : 1}
+        transform={`translate(${p.x} ${p.y}) rotate(${deg(p.heading)})`}
+      >
         <rect
           x="-.7"
           y="-1.48"
@@ -155,33 +170,36 @@ function Lane({
             transform={`rotate(${deg(steer)} 3 ${y})`}
           />
         ))}
-        <rect
-          x="-.7"
-          y="-1.09"
-          width="3.95"
-          height="2.18"
-          rx=".5"
-          fill="#628975"
-          stroke="#374d42"
-          strokeWidth=".19"
-        />
-        <text x="-.4" y=".72" fontSize="1.8">
-          🫏
-        </text>
-        <path
-          d="M2 -.52L2.65 0L2 .52"
-          stroke="ivory"
-          fill="none"
-          strokeWidth=".23"
+        <image
+          href={cart}
+          x="-1.15"
+          y="-2.7"
+          width="5.05"
+          height="3.85"
+          preserveAspectRatio="none"
         />
       </g>
-      <text
-        x={b.x - 4}
-        y={b.y + (round ? 2 : -1.6)}
-        fontSize={planted ? '2.6' : '1.5'}
-      >
-        {planted ? flower : '🪴'}
-      </text>
+      {planted ? (
+        <image
+          data-elva-planted={species}
+          href={flower}
+          x={b.x - 5.8}
+          y={b.y + (round ? 0.45 : -4.25)}
+          width="3.9"
+          height="3.9"
+        />
+      ) : (
+        <ellipse
+          data-elva-soil=""
+          cx={b.x - 3.85}
+          cy={b.y + (round ? 2.45 : -2.3)}
+          rx="1.45"
+          ry="1.05"
+          fill="#795438"
+          stroke="#ad8053"
+          strokeWidth=".25"
+        />
+      )}
     </svg>
   );
 }
@@ -196,6 +214,7 @@ export function FlowerTrailer({
     [trip, drive] = useState(fresh),
     [steer, turn] = useState(0),
     [saved, save] = useState<Trip[]>([]),
+    [showTracks, toggleTracks] = useState(false),
     [hint, say] = useState<'start' | 'miss' | 'blocked'>('start');
   const first = useRef<HTMLButtonElement>(null),
     again = useRef<HTMLButtonElement>(null),
@@ -242,7 +261,14 @@ export function FlowerTrailer({
       {done ? (
         <div className="elva-views">
           {saved.map((t, i) => (
-            <Lane key={i} trip={t} round={i} steer={0} planted />
+            <Lane
+              key={i}
+              trip={t}
+              round={i}
+              steer={0}
+              planted
+              showTracks={showTracks}
+            />
           ))}
         </div>
       ) : (
@@ -293,17 +319,28 @@ export function FlowerTrailer({
       )}
       <p role="status">{done ? c.end : ready ? c.ready : c[hint]}</p>
       {done && (
-        <button
-          ref={again}
-          data-elva-replay=""
-          aria-label={c.again}
-          onClick={() => {
-            save([]);
-            reset();
-          }}
-        >
-          ↻
-        </button>
+        <div className="elva-finale">
+          <StoryButton
+            data-elva-traces=""
+            aria-pressed={showTracks}
+            press={() => toggleTracks(!showTracks)}
+          >
+            <span aria-hidden="true" className="elva-track-icon" />
+            {showTracks ? c.showCart : c.showTracks}
+          </StoryButton>
+          <button
+            ref={again}
+            data-elva-replay=""
+            aria-label={c.again}
+            onClick={() => {
+              save([]);
+              toggleTracks(false);
+              reset();
+            }}
+          >
+            ↻
+          </button>
+        </div>
       )}
     </section>
   );
