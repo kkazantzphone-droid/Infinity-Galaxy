@@ -1,0 +1,67 @@
+.tilda {
+  max-width: 45rem;
+  margin: auto;
+  padding: 0.65rem;
+  background: #504143;
+  border-radius: 1rem;
+  text-align: center;
+  color: #fff4db;
+}
+.tilda header,
+.tilda-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.tilda header {
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+.tilda h2 {
+  margin: 0;
+  font-size: clamp(1.05rem, 3vw, 1.7rem);
+}
+.tilda svg {
+  width: 100%;
+  display: block;
+  border-radius: 0.65rem;
+  background: #dfc4a0;
+  touch-action: none;
+}
+.tilda-controls {
+  margin-top: 0.4rem;
+  flex-wrap: wrap;
+}
+.tilda button {
+  min-width: 42px;
+  min-height: 44px;
+  background: #57495d;
+  color: white;
+  border: 2px solid #d6b780;
+  border-radius: 0.6rem;
+  font-size: 1rem;
+}
+.tilda [aria-pressed='true'] {
+  background: #326974;
+  border-color: #ffe8a5;
+}
+.tilda-barrel {
+  display: inline-block;
+  background: linear-gradient(to bottom, #cae4e6 22%, #649fac 23%);
+  border: 2px solid #c5dcd5;
+  height: 17px;
+  border-radius: 3px;
+}
+.tilda button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.tilda p {
+  margin: 0.5rem 0;
+}
+.tilda-bows {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  gap: 0.35rem;
+}
