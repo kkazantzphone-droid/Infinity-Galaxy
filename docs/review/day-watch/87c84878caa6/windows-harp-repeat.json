@@ -1,0 +1,83 @@
+{
+  "sourceRevision": "87c84878caa69344bd6efd99765775de9b23acf6",
+  "executableSHA256": "4596fd55303017ddc424d711758970b82fd8fbe09d15c1f3d421239aa99aaccd",
+  "boards": [
+    {
+      "name": "star-harp",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "star-harp-desktop-start.png",
+        "star-harp-ending.png",
+        "star-harp-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:02:31.750Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1502,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 589
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1630,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 625
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1345,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 530
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 35,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "star-harp"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 51.5
+    }
+  ]
+}
