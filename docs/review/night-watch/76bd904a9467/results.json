@@ -1,0 +1,384 @@
+{
+  "sourceRevision": "76bd904a946791ab907c1602d184c7d3c15f825d",
+  "executableSHA256": "2cada0257f4855dca6164d8a0311e4f6ce26d01f314a5d3c3fc00ff48ee06937",
+  "boards": [
+    {
+      "name": "shadow-theatre",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "shadow-theatre-desktop-start.png",
+        "shadow-theatre-ending.png",
+        "shadow-theatre-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 12,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "firefly-choir",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "firefly-choir-desktop-start.png",
+        "firefly-choir-ending.png",
+        "firefly-choir-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 16,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth",
+          "cloudwhale-post",
+          "comet-orchard",
+          "firefly-choir"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "beaver-ferry",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "beaver-ferry-desktop-start.png",
+        "beaver-ferry-ending.png",
+        "beaver-ferry-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 6,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "harbour-chimes",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "harbour-chimes-desktop-start.png",
+        "harbour-chimes-ending.png",
+        "harbour-chimes-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "picnic-baskets",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "picnic-baskets-desktop-start.png",
+        "picnic-baskets-ending.png",
+        "picnic-baskets-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 7,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "fossil-beach",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "fossil-beach-desktop-start.png",
+        "fossil-beach-ending.png",
+        "fossil-beach-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "woodland-camera",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "woodland-camera-desktop-start.png",
+        "woodland-camera-ending.png",
+        "woodland-camera-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 9,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "rainwheel",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "rainwheel-desktop-start.png",
+        "rainwheel-ending.png",
+        "rainwheel-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "kite-meadow",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "kite-meadow-desktop-start.png",
+        "kite-meadow-ending.png",
+        "kite-meadow-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 11,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "moon-moth",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "moon-moth-desktop-start.png",
+        "moon-moth-ending.png",
+        "moon-moth-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 13,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "cloudwhale-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "cloudwhale-post-desktop-start.png",
+        "cloudwhale-post-ending.png",
+        "cloudwhale-post-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 14,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth",
+          "cloudwhale-post"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "name": "comet-orchard",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "comet-orchard-desktop-start.png",
+        "comet-orchard-ending.png",
+        "comet-orchard-narrow-start.png"
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 15,
+        "visibleControls": 19,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "harbour-chimes",
+          "beaver-ferry",
+          "picnic-baskets",
+          "fossil-beach",
+          "woodland-camera",
+          "rainwheel",
+          "kite-meadow",
+          "shadow-theatre",
+          "moon-moth",
+          "cloudwhale-post",
+          "comet-orchard"
+        ]
+      },
+      "status": "pass"
+    }
+  ]
+}

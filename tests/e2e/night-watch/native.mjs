@@ -78,12 +78,38 @@ async function openMap(page) {
   await assertThreeBeacons(page);
 }
 async function tabTo(page, control) {
-  for (let i = 0; i < 40; i++) {
+  const count = await control.evaluate(
+    (target) =>
+      [
+        ...target.ownerDocument.querySelectorAll(
+          'button, input, select, textarea, a[href], [tabindex]',
+        ),
+      ].filter(
+        (el) =>
+          el.tabIndex >= 0 &&
+          !el.matches(':disabled') &&
+          el.getClientRects().length > 0,
+      ).length,
+  );
+  const visited = new Set();
+  // WebView2 can hand focus across its native window boundary at the end of a lap.
+  for (let i = 0; i <= 2 * count + 4; i++) {
     if (await control.evaluate((el) => el === el.ownerDocument.activeElement))
-      return;
-    await page.keyboard.press('Tab');
+      return { presses: i, visibleControls: count, visited: [...visited] };
+    await page.keyboard.press('Tab', { delay: 35 });
+    const active = await control.evaluate(async (target) => {
+      await new Promise((resolve) => globalThis.requestAnimationFrame(resolve));
+      const el = target.ownerDocument.activeElement;
+      return (
+        el.dataset.nightStory ?? el.getAttribute('aria-label') ?? el.tagName
+      );
+    });
+    visited.add(active);
   }
-  throw new Error('Tab did not reach the pictured invitation.');
+  throw new Error(
+    'Tab did not reach the pictured invitation. Focus visited ' +
+      [...visited].join(', '),
+  );
 }
 
 async function checkBoard(name, game, result) {
@@ -131,7 +157,7 @@ async function checkBoard(name, game, result) {
   await game.close();
   page = await menu();
   await assertShips(page);
-  await tabTo(page, card(page));
+  result.titleKeyboard = await tabTo(page, card(page));
   await page.keyboard.press('Enter');
   await board.start(page);
   const keyboardPress = board.keyboardPress ?? enter;
@@ -181,7 +207,10 @@ async function checkBoard(name, game, result) {
     await tap(card(page));
     await board.start(page);
     const content = page.locator(board.root);
-    assert.equal(await content.getAttribute('lang'), locale);
+    assert.equal(
+      await content.evaluate((el) => el.closest('[lang]')?.lang),
+      locale,
+    );
     titles.push(await content.getByRole('heading', { level: 2 }).innerText());
     assert.ok(
       await content.evaluate((el) => el.scrollWidth <= el.clientWidth + 1),

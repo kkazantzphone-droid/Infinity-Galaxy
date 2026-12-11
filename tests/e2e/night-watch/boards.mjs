@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { chimes } from '../chimes-route.mjs';
+import { beaverFerry } from './beaver-ferry.mjs';
 import { fossilBeach } from './fossil-beach.mjs';
 import { kites } from './kite-meadow.mjs';
 import { picnicBaskets } from './picnic-baskets.mjs';
@@ -18,6 +20,8 @@ const choir = (page, round, matched) =>
   );
 
 export const boards = {
+  'beaver-ferry': beaverFerry,
+  'harbour-chimes': chimes,
   'picnic-baskets': picnicBaskets,
   'fossil-beach': fossilBeach,
   'woodland-camera': woodlandCamera,
