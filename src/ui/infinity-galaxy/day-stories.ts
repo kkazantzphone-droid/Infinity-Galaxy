@@ -303,7 +303,17 @@ import { BirdwatchingPerch } from './parallax-perch/BirdwatchingPerch';
 import { perchCopy } from './parallax-perch/copy';
 import perchCopyInvitation from './parallax-perch/perch.webp';
 
+import { StarPockets } from './star-pockets/StarPockets';
+import { pocketsCopy } from './star-pockets/copy';
+import pocketsCopyInvitation from './star-pockets/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'star-pockets',
+    Board: StarPockets,
+    copy: pocketsCopy,
+    image: pocketsCopyInvitation,
+  },
   {
     id: 'parallax-perch',
     Board: BirdwatchingPerch,
