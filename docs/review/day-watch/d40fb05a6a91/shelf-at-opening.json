@@ -1,0 +1,134 @@
+{
+  "revision": "d40fb05a6a91f383430066cd19ae1b1b3876e583",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 48,
+      "fullyVisibleAtOpening": [
+        "spinning-tops",
+        "meadow-fences",
+        "star-mobile",
+        "marbling-pond",
+        "compass-meadow"
+      ],
+      "firstCard": "spinning-tops",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 48,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "spinning-tops",
+      "firstCardTopRelativeToViewportPx": -3484,
+      "scrollUpPxToSeeFirstCard": 3484
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 48,
+      "fullyVisibleAtOpening": [
+        "spinning-tops",
+        "meadow-fences",
+        "star-mobile",
+        "marbling-pond",
+        "compass-meadow",
+        "rain-garden"
+      ],
+      "firstCard": "spinning-tops",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 48,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "spinning-tops",
+      "firstCardTopRelativeToViewportPx": -3443,
+      "scrollUpPxToSeeFirstCard": 3443
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 48,
+      "fullyVisibleAtOpening": [
+        "spinning-tops",
+        "meadow-fences",
+        "star-mobile",
+        "marbling-pond",
+        "compass-meadow",
+        "rain-garden",
+        "sand-pendulum",
+        "acorn-run",
+        "rockpool-printshop",
+        "clockwork-carousel",
+        "bell-tower",
+        "reef-sketcher",
+        "popup-book",
+        "button-market",
+        "glider-fair",
+        "echo-canyon",
+        "pocket-planetarium"
+      ],
+      "firstCard": "spinning-tops",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 48,
+      "fullyVisibleAtOpening": [
+        "fossil-beach",
+        "woodland-camera",
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "spinning-tops",
+      "firstCardTopRelativeToViewportPx": -1385,
+      "scrollUpPxToSeeFirstCard": 1386
+    }
+  ]
+}

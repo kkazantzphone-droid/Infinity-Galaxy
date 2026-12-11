@@ -1,0 +1,30 @@
+[
+  {
+    "input": "touch",
+    "before": "0,10",
+    "atShownTip": "0,10",
+    "atActualPeg": "0,10,1",
+    "cueTip": [
+      155,
+      140
+    ],
+    "nearestPeg": [
+      180,
+      94
+    ]
+  },
+  {
+    "input": "mouse",
+    "before": "0,10",
+    "atShownTip": "0,10",
+    "atActualPeg": "0,10,1",
+    "cueTip": [
+      155,
+      140
+    ],
+    "nearestPeg": [
+      180,
+      94
+    ]
+  }
+]
