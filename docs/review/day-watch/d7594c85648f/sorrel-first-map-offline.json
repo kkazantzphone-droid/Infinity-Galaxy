@@ -1,0 +1,2597 @@
+{
+  "sha256": "ad62021fae71da4c2b7c265f66b65c9af157ff0519a659d831d0428735b13843",
+  "savedSha256": "7a8ae2af5fa18446e76da62f561dbac10d009abcf9682198fc5c9e941db21a26",
+  "profiles": [
+    {
+      "entry": "harbour",
+      "device": "touch",
+      "flight": "IG1-H-0-D",
+      "gestures": [
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 1647.7999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 1648,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 1682.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 1718.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 1751.2999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 1769.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 1788,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 1806.1999998092651,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 1824.2999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 1842.0999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 1842.6999998092651,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 1843.2999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 1933.3999996185303,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 1933.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 1933.6999998092651,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 1933.7999997138977,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 90.09999990463257
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 2150.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 2150.5999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2185.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2220.7999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2239.2999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 2257.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2275.7999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 2293.3999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 2310.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2328.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 2330,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 2330.3999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 2474.0999999046326,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 2474.199999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 2474.199999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 2474.2999997138977,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 143.7000002861023
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 2725.0999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 2725.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2760.3999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2796.7999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2815.3999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 2833.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2851.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 2870,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 2887.8999996185303,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2906,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 2906.7999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 2907.0999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 3134,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 3134.199999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 3134.3999996185303,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 3134.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 226.90000009536743
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 3427.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 3427.699999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 3463.5999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 3499.7999997138977,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 3517.5999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 3535.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 3553.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 3571.699999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 3589.5999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 3608.0999999046326,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 3609.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 3610,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 3903.199999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 3903.3999996185303,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 3903.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 3903.699999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 293.19999980926514
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 4175.699999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 4175.89999961853,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4211.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4248.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4293.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 4302.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4320.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 4338.89999961853,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 4357.299999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4375.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 4376.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 4377.39999961853,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 4469.39999961853,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 4469.699999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 4469.799999713898,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 4470,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 92
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 4746.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 4746.299999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4781.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4817.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4835.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 4855.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4872.599999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 4890.699999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 4909.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4927.699999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 4931.299999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 4932.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 5077.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 5077.599999904633,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 5077.89999961853,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 5078,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 145.40000009536743
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 5334.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 5335,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 5370.39999961853,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 5408.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 5427.299999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 5445.299999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 5463.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 5482,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 5500.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 5518.799999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 5520.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 5520.599999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 5721.89999961853,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 5722,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 5722.199999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 5722.299999713898,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 201.2999997138977
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 5996.199999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 5996.299999713898,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 6031,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 6067.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 6085.39999961853,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 6103.599999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 6122.099999904633,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 6140.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 6159.699999809265,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 6177,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 6178.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 6179,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 6930.699999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 6930.699999809265,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 6930.799999713898,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 6930.799999713898,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 751.6999998092651
+          }
+        }
+      ]
+    },
+    {
+      "entry": "map",
+      "device": "touch",
+      "flight": "IG2-E-0-0-0-E-1-3-2-3-0",
+      "gestures": [
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 1667.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 1667.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 1702.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 1739.6000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 1757.6000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 1775.6000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 1794.2000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 1812.3000001907349,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 1830.2000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 1848.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 1849.2000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 1849.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 1940.9000000953674,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 1941.1000003814697,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 1941.2000002861023,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 1941.2000002861023,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 91.19999980926514
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 2186.6000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 2186.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2222.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2259.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2277.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 2296.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2315,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 2333.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 2351.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2369.9000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 2370.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 2370.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 2516.9000000953674,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 2517.1000003814697,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 2517.2000002861023,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 2517.2000002861023,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 146.09999990463257
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 2776.1000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 2776.1000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2812.1000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2848.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2866.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 2884.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 2902.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 2920.6000003814697,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 2938.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 2957.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 2957.9000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 2958.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 3141.4000000953674,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 3141.6000003814697,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 3141.7000002861023,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 3141.800000190735,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 183.09999990463257
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 3392.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 3393,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 3428.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 3466.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 3484.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 3502.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 3520.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 3538.7000002861023,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 3557.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 3575.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 3576.4000000953674,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 3577,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 3851.2000002861023,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 3851.300000190735,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 3851.4000000953674,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 3851.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 274.2000002861023
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 4171.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 4171.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4208.10000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4244.60000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4262.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 4280.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4299.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 4317.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 4335.400000095367,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4353.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 4354.400000095367,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 4355,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 4463.200000286102,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 4463.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 4463.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 4463.700000286102,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 108.2000002861023
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 4727.10000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 4727.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4763.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4799.900000095367,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4818,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 4836,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 4854,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 4872.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 4890.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 4908.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 4909,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 4909.60000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 5055.5,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 5055.60000038147,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 5055.800000190735,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 5056,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 145.89999961853027
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 5301.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 5301.60000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 5337,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 5374.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 5391.60000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 5463,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 5481.60000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 5499.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 5517.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 5535.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 5536.300000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 5536.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 5700.700000286102,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 5700.900000095367,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 5701,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 5701.10000038147,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 163.90000009536743
+          }
+        },
+        {
+          "mode": "outside",
+          "start": {
+            "x": 61.0390625,
+            "y": 320.78125
+          },
+          "end": {
+            "x": 61.0390625,
+            "y": 447.40625
+          },
+          "expected": "302514",
+          "result": "302514",
+          "events": [
+            {
+              "name": "pointerdown",
+              "ms": 5951.10000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "touchstart",
+              "ms": 5951.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 320.78125
+            },
+            {
+              "name": "pointermove",
+              "ms": 5987.60000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 336.609375
+            },
+            {
+              "name": "pointermove",
+              "ms": 6023.400000095367,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 352.4375
+            },
+            {
+              "name": "pointermove",
+              "ms": 6041.700000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 368.265625
+            },
+            {
+              "name": "pointermove",
+              "ms": 6061,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 384.09375
+            },
+            {
+              "name": "pointermove",
+              "ms": 6078.5,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 399.921875
+            },
+            {
+              "name": "pointermove",
+              "ms": 6097.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 415.75
+            },
+            {
+              "name": "pointermove",
+              "ms": 6115.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 431.578125
+            },
+            {
+              "name": "pointermove",
+              "ms": 6133.10000038147,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "pointerup",
+              "ms": 6133.800000190735,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            },
+            {
+              "name": "touchend",
+              "ms": 6134.200000286102,
+              "isTrusted": true,
+              "who": "0",
+              "x": 61.0390625,
+              "y": 447.40625
+            }
+          ],
+          "home": {
+            "firstClosed": true,
+            "events": [
+              {
+                "type": "pointerdown",
+                "time": 6887.700000286102,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchstart",
+                "time": 6887.800000190735,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              },
+              {
+                "type": "pointerup",
+                "time": 6888,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.57000732421875
+              },
+              {
+                "type": "touchend",
+                "time": 6888.10000038147,
+                "trusted": true,
+                "part": {
+                  "windowHome": ""
+                },
+                "open": true,
+                "x": 316.80999755859375,
+                "y": 244.570068359375
+              }
+            ],
+            "delaySincePaneMs": 753.5
+          }
+        }
+      ]
+    }
+  ],
+  "failed": []
+}

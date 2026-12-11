@@ -1,0 +1,927 @@
+{
+  "sourceRevision": "d7594c85648f5e9adf5c8ed6a605406145742a92",
+  "executableSHA256": "aafae2eb2daf89ae6a53752d3482ae0c2e95f44a3619bfc308111572491693e4",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "surround": {
+        "hit": "DIV",
+        "changed": false,
+        "layout": {
+          "width": 620,
+          "clipped": false,
+          "controls": [
+            {
+              "role": "Zur Karte",
+              "width": 44,
+              "height": 44
+            },
+            {
+              "role": "Kiesel 1",
+              "width": 66,
+              "height": 53.78125
+            },
+            {
+              "role": "Kiesel 2",
+              "width": 66,
+              "height": 53.78125
+            },
+            {
+              "role": "Kiesel 3",
+              "width": 66,
+              "height": 53.78125
+            },
+            {
+              "role": "Kiesel 4",
+              "width": 66,
+              "height": 53.78125
+            },
+            {
+              "role": "Nachfüllen und Kiesel zurücklegen",
+              "width": 55.359375,
+              "height": 44
+            },
+            {
+              "role": "Blume einsammeln",
+              "width": 96.65625,
+              "height": 44
+            }
+          ],
+          "painted": [
+            294.1,
+            340.8128125
+          ],
+          "hit": "DIV"
+        }
+      },
+      "paintedStone": {
+        "x": 625.033879950495,
+        "y": 456.23901608910893,
+        "hit": "BUTTON",
+        "actual": false,
+        "springStone": "4",
+        "flower": false,
+        "lifted": true
+      },
+      "paintedFlower": {
+        "x": 676.8158954027856,
+        "y": 290.790376598292,
+        "hit": "BUTTON",
+        "actual": false,
+        "flower": true,
+        "collected": true
+      },
+      "states": [
+        {
+          "label": "untouched narrow pitcher",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.19620132446289,
+          "stones": []
+        },
+        {
+          "label": "large pebble raises above gate",
+          "level": 7,
+          "water": 54,
+          "gate": 63,
+          "flowerY": 56,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            }
+          ]
+        },
+        {
+          "label": "rim overflow loses one water unit",
+          "level": 8,
+          "water": 36,
+          "gate": 63,
+          "flowerY": 38,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4,
+            3
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "cancel/off stone keeps bed and overflow",
+          "level": 8,
+          "water": 36,
+          "gate": 63,
+          "flowerY": 38,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4,
+            3
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "lift after overflow retains only nine water units",
+          "level": 6,
+          "water": 72,
+          "gate": 63,
+          "flowerY": 74,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            3
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "refill restores original water and inventory",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.19620132446289,
+          "stones": []
+        },
+        {
+          "label": "first flower exactly aligns",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            3
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "cancel/off flower keeps blossom at gate",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            3
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "wider pitcher at same starting water level",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [],
+          "letters": 41.19620132446289,
+          "stones": []
+        },
+        {
+          "label": "wide section displacement",
+          "level": 6,
+          "water": 72,
+          "gate": 63,
+          "flowerY": 74,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            4
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            }
+          ]
+        },
+        {
+          "label": "wide section displacement",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            4,
+            2
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        },
+        {
+          "label": "fresh pitcher after replay",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.19620132446289,
+          "stones": []
+        },
+        {
+          "label": "fresh focused stone works with Space",
+          "level": 5.5,
+          "water": 81,
+          "gate": 63,
+          "flowerY": 83,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            1
+          ],
+          "letters": 41.19620132446289,
+          "stones": [
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            }
+          ]
+        },
+        {
+          "label": "same keyboard stone lifts out",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.19620132446289,
+          "stones": []
+        }
+      ],
+      "final": [
+        {
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            3
+          ],
+          "letters": 41.19563674926758,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            4,
+            2
+          ],
+          "letters": 41.19563674926758,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        }
+      ],
+      "targetChecks": {
+        "[data-spring-stone=\"4\"]": {
+          "x": 625.03125,
+          "y": 456.234375,
+          "w": 34.515625,
+          "h": 36.625,
+          "center": true,
+          "edges": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "[data-spring-flower]": {
+          "x": 676.8125,
+          "y": 294.1875,
+          "w": 52.6875,
+          "h": 51.21875,
+          "center": true,
+          "edges": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "surround": {
+        "hit": "DIV",
+        "changed": false,
+        "layout": {
+          "width": 340,
+          "clipped": false,
+          "controls": [
+            {
+              "role": "Πίσω στον χάρτη",
+              "width": 51.15625,
+              "height": 44
+            },
+            {
+              "role": "Βότσαλο 1",
+              "width": 45.359375,
+              "height": 69.390625
+            },
+            {
+              "role": "Βότσαλο 2",
+              "width": 45.359375,
+              "height": 69.390625
+            },
+            {
+              "role": "Βότσαλο 3",
+              "width": 45.359375,
+              "height": 69.390625
+            },
+            {
+              "role": "Βότσαλο 4",
+              "width": 45.359375,
+              "height": 69.390625
+            },
+            {
+              "role": "Ξαναγέμισε και πάρε πίσω τα βότσαλα",
+              "width": 68.546875,
+              "height": 44
+            },
+            {
+              "role": "Μάζεψε το λουλούδι",
+              "width": 109.84375,
+              "height": 44
+            }
+          ],
+          "painted": [
+            29.7,
+            307.56984375
+          ],
+          "hit": "DIV"
+        }
+      },
+      "paintedStone": {
+        "x": 168.35198793316832,
+        "y": 396.029702970297,
+        "hit": "BUTTON",
+        "actual": false,
+        "springStone": "4",
+        "flower": false,
+        "lifted": true
+      },
+      "paintedFlower": {
+        "x": 206.7905281882475,
+        "y": 285.20528921160366,
+        "hit": "BUTTON",
+        "actual": false,
+        "flower": true,
+        "collected": true
+      },
+      "states": [
+        {
+          "label": "untouched narrow pitcher",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.185768127441406,
+          "stones": []
+        },
+        {
+          "label": "large pebble raises above gate",
+          "level": 7,
+          "water": 54,
+          "gate": 63,
+          "flowerY": 56,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            }
+          ]
+        },
+        {
+          "label": "rim overflow loses one water unit",
+          "level": 8,
+          "water": 36,
+          "gate": 63,
+          "flowerY": 38,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4,
+            3
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "cancel/off stone keeps bed and overflow",
+          "level": 8,
+          "water": 36,
+          "gate": 63,
+          "flowerY": 38,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4,
+            3
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "cancel/off stone keeps bed and overflow",
+          "level": 8,
+          "water": 36,
+          "gate": 63,
+          "flowerY": 38,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            4,
+            3
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 13,
+              "ry": 9,
+              "colour": "#8aa7aa"
+            },
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "lift after overflow retains only nine water units",
+          "level": 6,
+          "water": 72,
+          "gate": 63,
+          "flowerY": 74,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            3
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "refill restores original water and inventory",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.185768127441406,
+          "stones": []
+        },
+        {
+          "label": "first flower exactly aligns",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            1,
+            2
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        },
+        {
+          "label": "cancel/off flower keeps blossom at gate",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            1,
+            2
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        },
+        {
+          "label": "cancel/off flower keeps blossom at gate",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            1,
+            2
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        },
+        {
+          "label": "wider pitcher at same starting water level",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [],
+          "letters": 41.185768127441406,
+          "stones": []
+        },
+        {
+          "label": "wide section displacement",
+          "level": 5.75,
+          "water": 76.5,
+          "gate": 63,
+          "flowerY": 78.5,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            3
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            }
+          ]
+        },
+        {
+          "label": "wide section displacement",
+          "level": 6,
+          "water": 72,
+          "gate": 63,
+          "flowerY": 74,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            3,
+            1
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            },
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            }
+          ]
+        },
+        {
+          "label": "wide section displacement",
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            3,
+            1,
+            2
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            },
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        },
+        {
+          "label": "fresh pitcher after replay",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.185768127441406,
+          "stones": []
+        },
+        {
+          "label": "fresh focused stone works with Space",
+          "level": 5.5,
+          "water": 81,
+          "gate": 63,
+          "flowerY": 83,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            1
+          ],
+          "letters": 41.185768127441406,
+          "stones": [
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            }
+          ]
+        },
+        {
+          "label": "same keyboard stone lifts out",
+          "level": 5,
+          "water": 90,
+          "gate": 63,
+          "flowerY": 92,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [],
+          "letters": 41.185768127441406,
+          "stones": []
+        }
+      ],
+      "final": [
+        {
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 92,
+          "flower": "🌸",
+          "bed": [
+            1,
+            2
+          ],
+          "letters": 41.199676513671875,
+          "stones": [
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        },
+        {
+          "level": 6.5,
+          "water": 63,
+          "gate": 63,
+          "flowerY": 65,
+          "width": 159,
+          "flower": "🌼",
+          "bed": [
+            3,
+            1,
+            2
+          ],
+          "letters": 41.199676513671875,
+          "stones": [
+            {
+              "rx": 11,
+              "ry": 8,
+              "colour": "#daa04d"
+            },
+            {
+              "rx": 7,
+              "ry": 6,
+              "colour": "#efaa75"
+            },
+            {
+              "rx": 9,
+              "ry": 7,
+              "colour": "#a8b7bd"
+            }
+          ]
+        }
+      ],
+      "targetChecks": {
+        "[data-spring-stone=\"4\"]": {
+          "x": 168.34375,
+          "y": 396.015625,
+          "w": 25.625,
+          "h": 27.1875,
+          "center": true,
+          "edges": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "[data-spring-flower]": {
+          "x": 206.78125,
+          "y": 287.734375,
+          "w": 44,
+          "h": 44,
+          "center": true,
+          "edges": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

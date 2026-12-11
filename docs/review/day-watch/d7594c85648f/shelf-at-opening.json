@@ -1,0 +1,131 @@
+{
+  "revision": "d7594c85648f5e9adf5c8ed6a605406145742a92",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 65,
+      "fullyVisibleAtOpening": [
+        "pumpkin-wagon",
+        "bubble-patch",
+        "treetop-telephone",
+        "wool-spindle",
+        "rainbow-wings"
+      ],
+      "firstCard": "pumpkin-wagon",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 65,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "pumpkin-wagon",
+      "firstCardTopRelativeToViewportPx": -4832,
+      "scrollUpPxToSeeFirstCard": 4833
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 65,
+      "fullyVisibleAtOpening": [
+        "pumpkin-wagon",
+        "bubble-patch",
+        "treetop-telephone",
+        "wool-spindle",
+        "rainbow-wings",
+        "keystone-crossing"
+      ],
+      "firstCard": "pumpkin-wagon",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 65,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "pumpkin-wagon",
+      "firstCardTopRelativeToViewportPx": -4783,
+      "scrollUpPxToSeeFirstCard": 4783
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 65,
+      "fullyVisibleAtOpening": [
+        "pumpkin-wagon",
+        "bubble-patch",
+        "treetop-telephone",
+        "wool-spindle",
+        "rainbow-wings",
+        "keystone-crossing",
+        "pebble-spring",
+        "magic-lantern",
+        "music-box",
+        "tumbling-tiles",
+        "duckling-canoe",
+        "moonlight-mail",
+        "candle-cottage",
+        "shore-sieves",
+        "snowflake-studio",
+        "cuckoo-house"
+      ],
+      "firstCard": "pumpkin-wagon",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 65,
+      "fullyVisibleAtOpening": [
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "pumpkin-wagon",
+      "firstCardTopRelativeToViewportPx": -2093,
+      "scrollUpPxToSeeFirstCard": 2094
+    }
+  ]
+}

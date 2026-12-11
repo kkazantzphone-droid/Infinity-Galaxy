@@ -1,0 +1,107 @@
+[
+  {
+    "test": "day-matrix",
+    "exitCode": 0,
+    "seconds": 79.4,
+    "start": "2026-12-11T16:34:56.2179589Z",
+    "finish": "2026-12-11T16:36:15.6589044Z"
+  },
+  {
+    "test": "window-rapid-return",
+    "exitCode": 0,
+    "seconds": 13.7,
+    "start": "2026-12-11T16:36:15.6761092Z",
+    "finish": "2026-12-11T16:36:29.3461794Z"
+  },
+  {
+    "test": "wing-wicking",
+    "exitCode": 0,
+    "seconds": 20.6,
+    "start": "2026-12-11T16:36:29.3493546Z",
+    "finish": "2026-12-11T16:36:49.9941611Z"
+  },
+  {
+    "test": "tyre-bubbles",
+    "exitCode": 0,
+    "seconds": 36.9,
+    "start": "2026-12-11T16:36:49.9959002Z",
+    "finish": "2026-12-11T16:37:26.8662568Z"
+  },
+  {
+    "test": "wagon-ruts",
+    "exitCode": 0,
+    "seconds": 16.6,
+    "start": "2026-12-11T16:37:26.8679051Z",
+    "finish": "2026-12-11T16:37:43.4833126Z"
+  },
+  {
+    "test": "telephone-strings",
+    "exitCode": 0,
+    "seconds": 24.6,
+    "start": "2026-12-11T16:37:43.4950666Z",
+    "finish": "2026-12-11T16:38:08.0906747Z"
+  },
+  {
+    "test": "spindle-yarns",
+    "exitCode": 0,
+    "seconds": 33.1,
+    "start": "2026-12-11T16:38:08.0933089Z",
+    "finish": "2026-12-11T16:38:41.1975096Z"
+  },
+  {
+    "test": "arch-bearings",
+    "exitCode": 0,
+    "seconds": 21.4,
+    "start": "2026-12-11T16:38:41.2018489Z",
+    "finish": "2026-12-11T16:39:02.6145241Z"
+  },
+  {
+    "test": "spring-levels",
+    "exitCode": 0,
+    "seconds": 12.8,
+    "start": "2026-12-11T16:39:02.6179325Z",
+    "finish": "2026-12-11T16:39:15.4310350Z"
+  },
+  {
+    "test": "lantern-optics",
+    "exitCode": 0,
+    "seconds": 16.3,
+    "start": "2026-12-11T16:39:15.4341789Z",
+    "finish": "2026-12-11T16:39:31.6857811Z"
+  },
+  {
+    "test": "snow-mechanics",
+    "exitCode": 0,
+    "seconds": 25.7,
+    "start": "2026-12-11T16:39:31.6889170Z",
+    "finish": "2026-12-11T16:39:57.4102786Z"
+  },
+  {
+    "test": "picture-story-shortcut",
+    "exitCode": 0,
+    "seconds": 23.8,
+    "start": "2026-12-11T16:39:57.4127720Z",
+    "finish": "2026-12-11T16:40:21.2231318Z"
+  },
+  {
+    "test": "title-and-gulls",
+    "exitCode": 0,
+    "seconds": 17.5,
+    "start": "2026-12-11T16:40:21.2295904Z",
+    "finish": "2026-12-11T16:40:38.7224764Z"
+  },
+  {
+    "test": "old-flights",
+    "exitCode": 0,
+    "seconds": 41.3,
+    "start": "2026-12-11T16:40:38.7651651Z",
+    "finish": "2026-12-11T16:41:20.0797796Z"
+  },
+  {
+    "test": "owner-map",
+    "exitCode": 0,
+    "seconds": 28.9,
+    "start": "2026-12-11T16:41:20.0857972Z",
+    "finish": "2026-12-11T16:41:48.9808751Z"
+  }
+]
