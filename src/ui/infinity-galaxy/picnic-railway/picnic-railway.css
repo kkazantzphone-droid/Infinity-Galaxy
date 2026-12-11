@@ -1,0 +1,184 @@
+.picnic-railway {
+  min-width: 0;
+  box-sizing: border-box;
+  padding: clamp(0.65rem, 2.4vw, 1.12rem);
+  color: #fff3dc;
+  background: linear-gradient(145deg, #475b4a, #2c4844);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+}
+.rail-head,
+.rail-tools,
+.rail-driving,
+.rail-hooks,
+.rail-switches {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.rail-head {
+  justify-content: space-between;
+  margin-bottom: 0.56rem;
+}
+.rail-head h2 {
+  min-width: 0;
+  margin: 0;
+  color: #ffe4a0;
+  font:
+    700 clamp(1.34rem, 3.8vw, 2.05rem)/1.07 Georgia,
+    serif;
+}
+.rail-head h2:focus {
+  outline: 0;
+}
+.picnic-railway button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.33rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #aebca4;
+  border-radius: 0.65rem;
+  background: #3d5c51;
+  color: #fff4d8;
+  font:
+    650 0.96rem/1.12 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.picnic-railway button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.picnic-railway button:focus-visible {
+  position: relative;
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 2;
+}
+.rail-home {
+  max-width: 42%;
+  flex: none;
+}
+.picnic-railway button svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+}
+.rail-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c7b78e;
+  border-radius: 0.8rem;
+  overflow: hidden;
+}
+.rail-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.rail-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.picnic-railway .rail-touch,
+.picnic-railway .rail-touch:focus-visible {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  touch-action: none;
+  cursor: grab;
+}
+.picnic-railway .rail-touch:focus-visible {
+  outline-offset: -4px;
+}
+.picnic-railway .rail-touch:active {
+  cursor: grabbing;
+}
+.rail-note {
+  display: grid;
+  align-items: start;
+  margin: 0.47rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.05rem)/1.28 system-ui,
+    sans-serif;
+}
+.rail-note > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.rail-note > [aria-hidden] {
+  visibility: hidden;
+}
+.rail-tools {
+  flex-wrap: wrap;
+}
+.rail-driving,
+.rail-hooks,
+.rail-switches {
+  gap: 0.22rem;
+}
+.rail-switches {
+  padding: 0.1rem;
+  border: 2px solid transparent;
+  border-radius: 0.8rem;
+}
+.rail-switches[data-rail-cue='true'] {
+  border-color: #f1ce7b;
+}
+.rail-switches button {
+  background: #dce1cb;
+  color: #3d4c3e;
+  border: 2px solid #95ab91;
+}
+.rail-switches button[aria-pressed='true'] {
+  border-color: #eed5a0;
+  box-shadow: inset 0 0 0 2px #8f9477;
+}
+.rail-tools button[data-rail-cue='true'] {
+  background: #efd198;
+  color: #3a3127;
+  border-color: #ffe8b5;
+}
+@media (max-width: 510px) {
+  .rail-head .rail-home {
+    max-width: none;
+    padding: 0.25rem;
+  }
+  .rail-home span {
+    display: none;
+  }
+  .rail-tools {
+    gap: 0.28rem;
+  }
+  .rail-switches,
+  .rail-driving,
+  .rail-hooks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .picnic-railway .rail-tools .rail-switches button,
+  .picnic-railway .rail-tools .rail-hooks button,
+  .picnic-railway .rail-tools .rail-driving button {
+    min-width: 0;
+    padding: 0.24rem 0.28rem;
+    overflow-wrap: normal;
+    font-size: 0.94rem;
+  }
+}
