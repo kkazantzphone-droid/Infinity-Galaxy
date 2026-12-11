@@ -1,0 +1,157 @@
+.nori-confetti {
+  width: min(100%, 43rem);
+  min-width: 0;
+  margin: auto;
+  display: grid;
+  gap: 0.32rem;
+  color: #fcf2d9;
+}
+.nori-confetti header,
+.confetti-tools,
+.confetti-picks,
+.confetti-deck {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.nori-confetti h2 {
+  flex: 1;
+  margin: 0;
+  color: #ffdfa8;
+  font:
+    700 clamp(1.05rem, 3.8vw, 1.58rem)/1.12 Georgia,
+    serif;
+}
+.confetti-field {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 47dvh;
+  aspect-ratio: 3/2;
+  border-radius: 12px;
+  touch-action: none;
+  user-select: none;
+  background: #d9aa67;
+}
+.confetti-field [data-confetti-balloon],
+.confetti-field [data-confetti-ground] {
+  cursor: grab;
+}
+.confetti-field [data-confetti-piece],
+.confetti-field [data-confetti-flag] {
+  cursor: pointer;
+}
+.confetti-instruction {
+  margin: 0;
+  min-height: 3.85em;
+  font-size: 0.88rem;
+  line-height: 1.24;
+}
+.confetti-picks,
+.confetti-tools,
+.confetti-deck {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.confetti-picks {
+  min-height: 44px;
+}
+.confetti-deck {
+  align-items: center;
+}
+.night-story-dialog .nori-confetti button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.24rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.18rem 0.45rem;
+  border: 1.5px solid #ac9f85;
+  border-radius: 9px;
+  background: #514858;
+  color: #fff4d5;
+  font: inherit;
+  font-weight: 650;
+  font-size: 0.9rem;
+  line-height: 1.11;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.nori-confetti button svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+.night-story-dialog .nori-confetti button[data-confetti-action='rub'],
+.night-story-dialog .nori-confetti button[data-confetti-action='parade'] {
+  background: #49624e;
+  border-color: #cddda3;
+}
+.night-story-dialog .nori-confetti button[data-confetti-aim] {
+  background: #5b4753;
+}
+.night-story-dialog .nori-confetti button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.night-story-dialog .nori-confetti button:focus-visible,
+.confetti-field:focus-visible {
+  outline: 3px solid #ffe999;
+  outline-offset: 1px;
+}
+.confetti-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  grid-template-rows: repeat(2, 44px);
+  gap: 2px;
+}
+.confetti-pad [data-confetti-action='up'] {
+  grid-column: 2;
+}
+.confetti-pad [data-confetti-action='left'] {
+  grid-column: 1;
+  grid-row: 2;
+}
+.confetti-pad [data-confetti-action='down'] {
+  grid-column: 2;
+  grid-row: 2;
+}
+.confetti-pad [data-confetti-action='right'] {
+  grid-column: 3;
+  grid-row: 2;
+}
+@media (max-width: 500px) {
+  .nori-confetti {
+    gap: 0.22rem;
+  }
+  .confetti-deck {
+    display: grid;
+    grid-template-columns: 136px minmax(0, 1fr);
+    align-items: center;
+  }
+  .confetti-deck .confetti-tools {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.15rem;
+  }
+  .night-story-dialog .confetti-deck .confetti-tools button {
+    flex-direction: column;
+    padding: 0.16rem 0.1rem;
+    font-size: 0.78rem;
+  }
+  .confetti-deck .confetti-tools svg {
+    width: 19px;
+    height: 19px;
+  }
+  .confetti-instruction {
+    min-height: 3.85em;
+  }
+  .confetti-field {
+    max-height: 43dvh;
+  }
+  .night-story-dialog .confetti-picks button {
+    padding: 0.1rem 0.32rem;
+    font-size: 0.82rem;
+  }
+}
