@@ -163,7 +163,17 @@ import { MagicLantern } from './magic-lantern/MagicLantern';
 import { lensCopy } from './magic-lantern/copy';
 import lensCopyInvitation from './magic-lantern/invitation.webp';
 
+import { PebbleSpring } from './pebble-spring/PebbleSpring';
+import { springCopy } from './pebble-spring/copy';
+import springCopyInvitation from './pebble-spring/spring.webp';
+
 export const dayStories = [
+  {
+    id: 'pebble-spring',
+    Board: PebbleSpring,
+    copy: springCopy,
+    image: springCopyInvitation,
+  },
   {
     id: 'magic-lantern',
     Board: MagicLantern,

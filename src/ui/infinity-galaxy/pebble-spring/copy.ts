@@ -1,0 +1,43 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const words = {
+  'en-GB': {
+    title: 'Crow’s Pebble Spring',
+    play: 'Raise the flower to the little gate.',
+    low: 'Still below the gate. Add a pebble.',
+    high: 'Above the gate! Lift a pebble out.',
+    spill: 'Some water spilled. The spring can refill the jar.',
+    stone: 'Pebble',
+    pick: 'Gather the flower',
+    refill: 'Refill and return the pebbles',
+    end: 'Two flowers for Crow’s spring.',
+    home: 'Back to the map',
+    again: 'Play again',
+  },
+  'el-GR': {
+    title: 'Η πηγή του κόρακα',
+    play: 'Σήκωσε το λουλούδι ως το πορτάκι.',
+    low: 'Είναι χαμηλά. Ρίξε ένα βότσαλο.',
+    high: 'Είναι ψηλά! Βγάλε ένα βότσαλο.',
+    spill: 'Χύθηκε λίγο νερό. Η πηγή μπορεί να ξαναγεμίσει το δοχείο.',
+    stone: 'Βότσαλο',
+    pick: 'Μάζεψε το λουλούδι',
+    refill: 'Ξαναγέμισε και πάρε πίσω τα βότσαλα',
+    end: 'Δύο λουλούδια για την πηγή του κόρακα.',
+    home: 'Πίσω στον χάρτη',
+    again: 'Παίξε ξανά',
+  },
+  'de-DE': {
+    title: 'Die Kieselquelle des Raben',
+    play: 'Hebe die Blume bis zum kleinen Tor.',
+    low: 'Noch zu tief. Lege einen Kiesel hinein.',
+    high: 'Zu hoch! Nimm einen Kiesel heraus.',
+    spill: 'Wasser ist übergelaufen. An der Quelle kannst du nachfüllen.',
+    stone: 'Kiesel',
+    pick: 'Blume einsammeln',
+    refill: 'Nachfüllen und Kiesel zurücklegen',
+    end: 'Zwei Blumen für die Quelle des Raben.',
+    home: 'Zur Karte',
+    again: 'Noch einmal',
+  },
+};
+export const springCopy = (locale: PrototypeLocale) => words[locale];

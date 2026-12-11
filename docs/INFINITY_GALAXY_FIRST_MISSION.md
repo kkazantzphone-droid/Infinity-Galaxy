@@ -70,6 +70,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Poppy the snail beside falling wooden tiles              | Slide a loose tile along the shelf, then tap the first standing tile. Close the gaps to raise both village flags and replay the tumbling rows you made.                               |
 | Jori beside a wooden cylinder and tiny dancers           | Place pegs on the cylinder and turn its crank. Give the bird a hop and a rest, and the rabbit two taps. Turn your finished music box to replay both tunes.                            |
 | Pru the mouse with a glass lens and a glowing sea turtle | Slide the lens to make the picture sharp, then turn the painted slide so the animal stands upright. Light the nursery with the two pictures you focused.                              |
+| Crow beside a narrow spring pitcher and a water flower   | Drop stones to lift the floating flower to its gate. Try the wider vessel, take stones back out, or refill after a spill. Your two finished vessels keep the stones you used.         |
 
 ## Night Watch stories
 
