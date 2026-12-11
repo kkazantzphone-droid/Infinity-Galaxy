@@ -71,7 +71,17 @@ import { ButtonMarket } from './button-market/ButtonMarket';
 import { marketCopy } from './button-market/copy';
 import marketCopyInvitation from './button-market/invitation.webp';
 
+import { PopupBook } from './popup-book/PopupBook';
+import { popupCopy } from './popup-book/copy';
+import popupCopyInvitation from './popup-book/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'popup-book',
+    Board: PopupBook,
+    copy: popupCopy,
+    image: popupCopyInvitation,
+  },
   {
     id: 'button-market',
     Board: ButtonMarket,
