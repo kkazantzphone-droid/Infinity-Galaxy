@@ -1,0 +1,6 @@
+# Fern’s Pulley Loft
+Tested source 2fd27f491cba7dcea674d48c8c76beac53a7ed27, tree 2b315d65563ea1eec93d4a0a309ae6ed9f5840f8. Node 24.21.0 and pnpm 12.9.1. All 131 unit tests passed.
+
+The offline HTML opened with networking disabled. Both the title and saved three-beacon map reached the two illuminated balconies in Greek touch, German keyboard and British English mouse. The exact rope lengths for the two alternate endings were 4/12 and 8/6. Checks covered a stalled basket, premature unloading, blocked rethreading while suspended, lowering to the cushion, touch cancellation, real mouse and touch hauling, first tap after the gesture, replay, focus return and cold reopening. The desktop web payload was played separately from the title and saved map with all three synthetic ship slots and unfinished Numeria retained. Native host acceptance of Fern is pending Local’s integration.
+
+The separate 49-story integration build at d7594c85648f5e9adf5c8ed6a605406145742a92 was downloaded from evidence revision fa3bc61064adcb23d0133d2103a5306756d03d65. Its HTML, ZIP and extracted EXE matched Local’s manifest. All six Crow routes passed on the exact downloaded HTML. Local’s windows-results.json records a Crow pass for the same executable SHA-256. Work checked the extracted bytes. Local performed the native playthrough.

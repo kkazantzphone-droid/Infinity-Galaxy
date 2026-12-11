@@ -1,0 +1,16 @@
+▶ the flowers float offline from the title and saved map
+  ✔ harbour · el-GR · touch (4411.332119ms)
+  ✔ saved map · el-GR · touch (4984.912081ms)
+  ✔ harbour · de-DE · keyboard (3159.977426ms)
+  ✔ saved map · de-DE · keyboard (3105.849119ms)
+  ✔ harbour · en-GB · mouse (3765.124884ms)
+  ✔ saved map · en-GB · mouse (3957.702671ms)
+✔ the flowers float offline from the title and saved map (26551.442375ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26986.147634
