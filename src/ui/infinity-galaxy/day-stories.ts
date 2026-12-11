@@ -135,7 +135,17 @@ import { SnowflakeStudio } from './snowflake-studio/SnowflakeStudio';
 import { snowCopy } from './snowflake-studio/copy';
 import snowCopyInvitation from './snowflake-studio/studio.webp';
 
+import { ShoreSieves } from './shore-sieves/ShoreSieves';
+import { sieveCopy } from './shore-sieves/copy';
+import sieveCopyInvitation from './shore-sieves/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'shore-sieves',
+    Board: ShoreSieves,
+    copy: sieveCopy,
+    image: sieveCopyInvitation,
+  },
   {
     id: 'snowflake-studio',
     Board: SnowflakeStudio,

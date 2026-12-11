@@ -63,6 +63,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Esme the sloth reaching for an orchid                   | Keep one paw hooked while you reach with the other. Carry an orchid to your friend. See which branches helped you cross the canopy.                                                   |
 | Tansy the woodpecker with two wooden birds              | Slide the notched roof, lift the fork and guide a bird through the open window. Listen or watch when your two birds sing at dusk.                                                     |
 | Wren beside a window with a folded paper packet         | Punch a crease or a spot inside the folded paper. Unfold it to see the openings. Hang the snowflake you made in the window.                                                           |
+| Cleo the hermit crab beside two beach sieves            | Pick a handful of beach treasures. Shake the two meshes to catch shells above sea glass and let the sand through. Decorate both castle turrets with your finds.                       |
 
 ## Night Watch stories
 
