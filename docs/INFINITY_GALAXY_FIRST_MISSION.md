@@ -58,6 +58,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Fenn the fennec fox with two compass beetles            | Slide the magnet and turn it around. Watch where the beetles point. Aim both at the flowers, then light the two meadow arrangements you discovered.                                   |
 | Petra beside a tray of floating paint                   | Drop colour on the water and pull a comb through it. Lay paper on the paint and lift your own marbled print.                                                                          |
 | Luma the owl with a moon and stars                      | Hang the charms and slide them along the beam until it sits level. Hang both balanced mobiles in the nursery.                                                                         |
+| Bess the sheepdog with a meadow ribbon                  | Hook the ribbon around the posts to give each lamb a patch of clover. Leave the duck pond outside. See the lambs graze inside your two fences.                                        |
 
 ## Night Watch stories
 

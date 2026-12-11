@@ -115,7 +115,17 @@ import { StarMobile } from './star-mobile/StarMobile';
 import { mobileCopy } from './star-mobile/copy';
 import mobileCopyInvitation from './star-mobile/nursery.webp';
 
+import { MeadowFences } from './meadow-fences/MeadowFences';
+import { fenceCopy } from './meadow-fences/copy';
+import fenceCopyInvitation from './meadow-fences/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'meadow-fences',
+    Board: MeadowFences,
+    copy: fenceCopy,
+    image: fenceCopyInvitation,
+  },
   {
     id: 'star-mobile',
     Board: StarMobile,
