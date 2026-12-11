@@ -1,0 +1,96 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Hattie’s Picnic Baskets',
+  ending: 'Picnic in the meadow',
+  home: 'Back to the map',
+  replay: 'Play again',
+  pear: 'Pear',
+  raspberry: 'Raspberries',
+  'honey-cake': 'Honey cake',
+  places: [
+    'Top left',
+    'Top middle',
+    'Top right',
+    'Bottom left',
+    'Bottom middle',
+    'Bottom right',
+  ] satisfies [string, string, string, string, string, string],
+  closed: (place: string) => `${place}: closed basket`,
+  opened: (place: string, food: string) => `${place}: open basket, ${food}`,
+  matched: (place: string, food: string) => `${place}: matched basket, ${food}`,
+  feast: 'Treats on the blanket',
+  close: 'Close both lids',
+  serve: 'Have a picnic',
+  start: 'Lift a lid. Can you find two baskets with the same treat?',
+  one: 'What’s in another basket? Lift a second lid.',
+  mismatch:
+    'Two different treats. Look as long as you like, then close the lids or open another basket.',
+  pair: (food: string) => `${food} for the picnic! Find another pair.`,
+  ready: 'All three treats are on the blanket. Picnic time!',
+  picnic:
+    'Hattie shares pears, raspberries and honey cake with her friends in the meadow.',
+};
+const el: typeof en = {
+  title: 'Τα καλαθάκια της Χάτι',
+  ending: 'Πικνίκ στο λιβάδι',
+  home: 'Πίσω στον χάρτη',
+  replay: 'Παίξε ξανά',
+  pear: 'Αχλάδι',
+  raspberry: 'Σμέουρα',
+  'honey-cake': 'Κέικ με μέλι',
+  places: [
+    'Πάνω αριστερά',
+    'Πάνω στη μέση',
+    'Πάνω δεξιά',
+    'Κάτω αριστερά',
+    'Κάτω στη μέση',
+    'Κάτω δεξιά',
+  ],
+  closed: (place) => `${place}: κλειστό καλάθι`,
+  opened: (place, food) => `${place}: ανοιχτό καλάθι, ${food}`,
+  matched: (place, food) => `${place}: βρέθηκε το ζευγάρι, ${food}`,
+  feast: 'Λιχουδιές στην κουβέρτα',
+  close: 'Κλείσε τα καπάκια',
+  serve: 'Ώρα για πικνίκ',
+  start: 'Σήκωσε ένα καπάκι. Ποια δύο καλάθια κρύβουν την ίδια λιχουδιά;',
+  one: 'Τι έχει στο άλλο καλάθι; Σήκωσε κι ένα δεύτερο καπάκι.',
+  mismatch:
+    'Δύο διαφορετικές λιχουδιές. Κοίταξέ τες όσο θέλεις. Μετά κλείσε τα καπάκια ή άνοιξε άλλο καλάθι.',
+  pair: (food) => `${food} για το πικνίκ! Βρες άλλο ένα ζευγάρι.`,
+  ready: 'Και οι τρεις λιχουδιές είναι στην κουβέρτα. Ώρα για πικνίκ!',
+  picnic:
+    'Η Χάτι μοιράζεται αχλάδια, σμέουρα και κέικ με μέλι με τους φίλους της στο λιβάδι.',
+};
+const de: typeof en = {
+  title: 'Hatties Picknickkörbe',
+  ending: 'Picknick auf der Wiese',
+  home: 'Zurück zur Karte',
+  replay: 'Noch einmal',
+  pear: 'Birne',
+  raspberry: 'Himbeeren',
+  'honey-cake': 'Honigkuchen',
+  places: [
+    'Oben links',
+    'Oben in der Mitte',
+    'Oben rechts',
+    'Unten links',
+    'Unten in der Mitte',
+    'Unten rechts',
+  ],
+  closed: (place) => `${place}: geschlossener Korb`,
+  opened: (place, food) => `${place}: offener Korb, ${food}`,
+  matched: (place, food) => `${place}: Paar gefunden, ${food}`,
+  feast: 'Leckereien auf der Decke',
+  close: 'Deckel schließen',
+  serve: 'Zum Picknick',
+  start: 'Heb einen Deckel an. In welchen zwei Körben ist das Gleiche?',
+  one: 'Was liegt im nächsten Korb? Heb einen zweiten Deckel an.',
+  mismatch:
+    'Zwei verschiedene Leckereien. Schau sie dir in Ruhe an. Schließe die Deckel oder öffne einen anderen Korb.',
+  pair: (food) => `${food} fürs Picknick! Finde noch ein Paar.`,
+  ready: 'Alle drei Leckereien liegen auf der Decke. Zeit fürs Picknick!',
+  picnic:
+    'Hattie teilt Birnen, Himbeeren und Honigkuchen mit ihren Freunden auf der Wiese.',
+};
+const translations = { 'en-GB': en, 'el-GR': el, 'de-DE': de };
+export const picnicCopy = (locale: PrototypeLocale) => translations[locale];
