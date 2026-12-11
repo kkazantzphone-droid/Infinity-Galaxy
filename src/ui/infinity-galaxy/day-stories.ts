@@ -63,7 +63,17 @@ import { EchoCanyon } from './echo-canyon/EchoCanyon';
 import { echoCopy } from './echo-canyon/copy';
 import echoCopyInvitation from './echo-canyon/invitation.webp';
 
+import { GliderFair } from './glider-fair/GliderFair';
+import { gliderCopy } from './glider-fair/copy';
+import gliderCopyInvitation from './glider-fair/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'glider-fair',
+    Board: GliderFair,
+    copy: gliderCopy,
+    image: gliderCopyInvitation,
+  },
   {
     id: 'echo-canyon',
     Board: EchoCanyon,

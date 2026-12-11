@@ -1,0 +1,88 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Nell’s Glider Fair',
+  ending: 'Your flights at the meadow fair',
+  home: 'Back to the map',
+  clip: 'Slide the paper clip',
+  nose: 'Towards the nose',
+  aft: 'Towards the tail',
+  tail: 'Bend the tail flap',
+  up: 'Tail up',
+  down: 'Tail down',
+  launch: 'Send the glider flying',
+  retry: 'Back to the workbench',
+  parade: 'Open the glider show',
+  again: 'Fly it again',
+  replay: 'Make new flights',
+  flower: 'Flower ribbon',
+  star: 'Star ribbon',
+  start:
+    'Slide the clip or bend the tail, then send your glider through a ribbon.',
+  dive: 'It dipped below the ribbons. Try sliding the clip towards the tail.',
+  stall:
+    'It climbed steeply and slowed down. Try sliding the clip towards the nose.',
+  between:
+    'Look where your glider flew. Change the clip or the tail and try another path.',
+  first: 'One ribbon is flying. Now try for the other one!',
+  repeat: 'You found this ribbon again. Try a different height.',
+  both: 'Both ribbons are flying. Open your air show!',
+  done: 'Nell follows the two flights you made.',
+};
+const el: typeof en = {
+  title: 'Το πανηγύρι της Νελ με τα ανεμόπτερα',
+  ending: 'Οι πτήσεις σου στο πανηγύρι',
+  home: 'Πίσω στον χάρτη',
+  clip: 'Σύρε τον συνδετήρα',
+  nose: 'Προς τη μύτη',
+  aft: 'Προς την ουρά',
+  tail: 'Λύγισε το χαρτί στην ουρά',
+  up: 'Ουρά πάνω',
+  down: 'Ουρά κάτω',
+  launch: 'Άφησε το ανεμόπτερο να πετάξει',
+  retry: 'Πίσω στον πάγκο',
+  parade: 'Άρχισε την επίδειξη',
+  again: 'Δες πάλι την πτήση',
+  replay: 'Νέες πτήσεις',
+  flower: 'Κορδέλα με λουλούδι',
+  star: 'Κορδέλα με αστέρι',
+  start:
+    'Σύρε τον συνδετήρα ή λύγισε την ουρά. Στείλε το ανεμόπτερο μέσα από μια κορδέλα.',
+  dive: 'Πέρασε κάτω από τις κορδέλες. Σύρε τον συνδετήρα προς την ουρά.',
+  stall: 'Ανέβηκε απότομα και έκοψε ταχύτητα. Σύρε τον συνδετήρα προς τη μύτη.',
+  between:
+    'Κοίτα πού πέταξε. Άλλαξε τη θέση του συνδετήρα ή της ουράς και δοκίμασε πάλι.',
+  first: 'Μια κορδέλα ανεμίζει. Τώρα δοκίμασε την άλλη!',
+  repeat: 'Βρήκες πάλι την ίδια κορδέλα. Δοκίμασε άλλο ύψος.',
+  both: 'Και οι δύο κορδέλες ανεμίζουν. Ώρα για επίδειξη!',
+  done: 'Η Νελ παρακολουθεί τις δύο πτήσεις που έφτιαξες.',
+};
+const de: typeof en = {
+  title: 'Nells Papierfliegerfest',
+  ending: 'Deine Flüge beim Wiesenfest',
+  home: 'Zurück zur Karte',
+  clip: 'Verschiebe die Büroklammer',
+  nose: 'Zur Nase',
+  aft: 'Zum Heck',
+  tail: 'Biege die Heckklappe',
+  up: 'Heck nach oben',
+  down: 'Heck nach unten',
+  launch: 'Lass den Flieger los',
+  retry: 'Zur Werkbank',
+  parade: 'Flugschau starten',
+  again: 'Flug wiederholen',
+  replay: 'Neue Flüge',
+  flower: 'Blumenband',
+  star: 'Sternenband',
+  start:
+    'Verschiebe die Klammer oder biege das Heck. Lass den Flieger durch ein Band gleiten.',
+  dive: 'Er flog unter den Bändern hindurch. Schieb die Klammer zum Heck.',
+  stall: 'Er stieg steil und wurde langsam. Schieb die Klammer zur Nase.',
+  between:
+    'Schau dir seinen Weg an. Verändere die Klammer oder das Heck und versuch es noch einmal.',
+  first: 'Ein Band flattert! Jetzt probier das andere.',
+  repeat: 'Wieder das gleiche Band! Versuche eine andere Höhe.',
+  both: 'Beide Bänder flattern. Zeit für die Flugschau!',
+  done: 'Nell schaut deinen beiden Flügen zu.',
+};
+export const gliderCopy = (locale: PrototypeLocale) =>
+  locale === 'el-GR' ? el : locale === 'de-DE' ? de : en;

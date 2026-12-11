@@ -45,6 +45,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Rhea beside two frogs on lily pads          | Drop an acorn beside a leaf. The ripple pushes it away from the splash. Bring the two frogs near one another to hear their duet.                                           |
 | Vela the flying squirrel with a little Moon | Move the model Moon around Earth. Find the shapes the owlets are looking for, then choose your favourite for the sky above the trees.                                      |
 | Pipit the pika calling into a misty canyon  | Call from two different listening posts. Look where their rings cross a ledge, then choose the ledge to find a bird. Reunite both birds for their song.                    |
+| Nell the jerboa with a paper glider         | Slide the paper clip or bend the tail flap, then let the glider go. Try both ribbon heights. The air show follows your own two flights.                                    |
 
 ## Night Watch stories
 
