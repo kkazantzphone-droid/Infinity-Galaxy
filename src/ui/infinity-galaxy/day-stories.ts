@@ -227,7 +227,17 @@ import { PulleyLoft } from './pulley-loft/PulleyLoft';
 import { loftCopy } from './pulley-loft/copy';
 import loftCopyInvitation from './pulley-loft/loft.webp';
 
+import { FoilBoatPond } from './foil-boat-pond/FoilBoatPond';
+import { foilBoatCopy } from './foil-boat-pond/copy';
+import foilBoatCopyInvitation from './foil-boat-pond/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'foil-boat-pond',
+    Board: FoilBoatPond,
+    copy: foilBoatCopy,
+    image: foilBoatCopyInvitation,
+  },
   {
     id: 'pulley-loft',
     Board: PulleyLoft,
