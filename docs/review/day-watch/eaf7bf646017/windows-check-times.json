@@ -1,0 +1,58 @@
+[
+  {
+    "test": "day-matrix",
+    "exitCode": 0,
+    "seconds": 530.2,
+    "start": "2026-12-11T11:24:47.8690405Z",
+    "finish": "2026-12-11T11:33:38.0197538Z"
+  },
+  {
+    "test": "starlight-colours",
+    "exitCode": 0,
+    "seconds": 33.7,
+    "start": "2026-12-11T11:33:38.0390133Z",
+    "finish": "2026-12-11T11:34:11.7222596Z"
+  },
+  {
+    "test": "skate-knots",
+    "exitCode": 0,
+    "seconds": 27.9,
+    "start": "2026-12-11T11:34:11.7257138Z",
+    "finish": "2026-12-11T11:34:39.5812647Z"
+  },
+  {
+    "test": "ripple-fronts",
+    "exitCode": 0,
+    "seconds": 19.0,
+    "start": "2026-12-11T11:34:39.5869711Z",
+    "finish": "2026-12-11T11:34:58.5919157Z"
+  },
+  {
+    "test": "planetarium-sky",
+    "exitCode": 0,
+    "seconds": 18.7,
+    "start": "2026-12-11T11:34:58.5960230Z",
+    "finish": "2026-12-11T11:35:17.3136935Z"
+  },
+  {
+    "test": "title-and-gulls",
+    "exitCode": 0,
+    "seconds": 10.0,
+    "start": "2026-12-11T11:35:17.3206474Z",
+    "finish": "2026-12-11T11:35:27.3338796Z"
+  },
+  {
+    "test": "old-flights",
+    "exitCode": 0,
+    "seconds": 26.3,
+    "start": "2026-12-11T11:35:27.3387487Z",
+    "finish": "2026-12-11T11:35:53.6059217Z"
+  },
+  {
+    "test": "owner-map",
+    "exitCode": 0,
+    "seconds": 29.6,
+    "start": "2026-12-11T11:35:53.6087075Z",
+    "finish": "2026-12-11T11:36:23.2371073Z"
+  }
+]

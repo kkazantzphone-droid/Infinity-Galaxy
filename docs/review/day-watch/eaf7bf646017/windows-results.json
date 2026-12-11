@@ -1,0 +1,1358 @@
+{
+  "sourceRevision": "eaf7bf64601766919ff952571ceb5bd8c6409860",
+  "executableSHA256": "77b879421c49c80c898a1fe087239d9df580e6d017fb36d45efe7bca3a49970d",
+  "boards": [
+    {
+      "name": "pocket-planetarium",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "pocket-planetarium-desktop-start.png",
+        "pocket-planetarium-ending.png",
+        "pocket-planetarium-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:24:48.219Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1553,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 445
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1288,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1612
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1935,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 593
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 21.7
+    },
+    {
+      "name": "ripple-pond",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "ripple-pond-desktop-start.png",
+        "ripple-pond-ending.png",
+        "ripple-pond-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:25:09.883Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1712,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 531
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1408,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 484
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1349,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 734
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 6,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 29.8
+    },
+    {
+      "name": "skate-bows",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "skate-bows-desktop-start.png",
+        "skate-bows-ending.png",
+        "skate-bows-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:25:39.638Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1589,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 739
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2209,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 855
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1729,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 876
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 7,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 43.5
+    },
+    {
+      "name": "starlight-window",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "starlight-window-desktop-start.png",
+        "starlight-window-ending.png",
+        "starlight-window-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:26:23.112Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2234,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 702
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2140,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 902
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2121,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 768
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 19.7
+    },
+    {
+      "name": "star-harp",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "star-harp-desktop-start.png",
+        "star-harp-ending.png",
+        "star-harp-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:26:42.842Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1810,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 763
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1862,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 815
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1846,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 574
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 9,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 54.6
+    },
+    {
+      "name": "moon-bakery",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "moon-bakery-desktop-start.png",
+        "moon-bakery-ending.png",
+        "moon-bakery-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:27:37.447Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2226,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 676
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1791,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 796
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2009,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 849
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 46.7
+    },
+    {
+      "name": "waggle-dance",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "waggle-dance-desktop-start.png",
+        "waggle-dance-ending.png",
+        "waggle-dance-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:28:24.160Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2303,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1225
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2435,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 664
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2595,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1331
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 11,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 42.1
+    },
+    {
+      "name": "bubble-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "bubble-garden-desktop-start.png",
+        "bubble-garden-ending.png",
+        "bubble-garden-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:29:06.290Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2264,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 535
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1765,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 798
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1532,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1193
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 12,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 40.5
+    },
+    {
+      "name": "dew-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "dew-garden-desktop-start.png",
+        "dew-garden-ending.png",
+        "dew-garden-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:29:46.742Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1600,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 610
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1623,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 501
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1410,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 637
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 13,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 20
+    },
+    {
+      "name": "canal-bookshop",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "canal-bookshop-desktop-start.png",
+        "canal-bookshop-ending.png",
+        "canal-bookshop-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:30:06.791Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1397,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 472
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1490,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 746
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1285,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 519
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 14,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 16.7
+    },
+    {
+      "name": "picnic-railway",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "picnic-railway-desktop-start.png",
+        "picnic-railway-ending.png",
+        "picnic-railway-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:30:23.498Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1412,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 313
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1509,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1055
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1279,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 535
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 15,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 31.8
+    },
+    {
+      "name": "snowplough",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "snowplough-desktop-start.png",
+        "snowplough-ending.png",
+        "snowplough-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:30:55.253Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1342,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 506
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1467,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1307
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1741,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 730
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 16,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 34.4
+    },
+    {
+      "name": "flipbook-cinema",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "flipbook-cinema-desktop-start.png",
+        "flipbook-cinema-ending.png",
+        "flipbook-cinema-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:31:29.614Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1693,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 369
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1607,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 477
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1505,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1169
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 17,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 33.9
+    },
+    {
+      "name": "lantern-cavern",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "lantern-cavern-desktop-start.png",
+        "lantern-cavern-ending.png",
+        "lantern-cavern-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:32:03.512Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1668,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 285
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1288,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 448
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1469,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 521
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 18,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 31.4
+    },
+    {
+      "name": "wind-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "wind-post-desktop-start.png",
+        "wind-post-ending.png",
+        "wind-post-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:32:34.931Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1285,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 422
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1470,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 502
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1681,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 376
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 19,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 19.3
+    },
+    {
+      "name": "ribbon-loom",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "ribbon-loom-desktop-start.png",
+        "ribbon-loom-ending.png",
+        "ribbon-loom-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T11:32:54.234Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1355,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 516
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1622,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 525
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1585,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 536
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 20,
+        "visibleControls": 39,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post",
+          "ribbon-loom"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 43.7
+    }
+  ]
+}

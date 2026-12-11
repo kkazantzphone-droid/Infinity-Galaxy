@@ -1,0 +1,401 @@
+{
+  "revision": "01e2d9f20dcc73462c3043f239a03e31cba36b91",
+  "executableSha256": "5ae24d6467c6cac9c54609ade49f9963e0109a496f4ef181bcf4c1d5bdb1d4c6",
+  "summary": "Original Greek Windows finger drags before the repair. The pane did not move after release. Tapping the pane still worked.",
+  "touchGestures": [
+    {
+      "place": 0,
+      "dx": 0,
+      "dy": 28,
+      "before": "302514",
+      "after": "302514",
+      "expected": "502314",
+      "events": [
+        {
+          "type": "pointerdown",
+          "pane": "0",
+          "ms": 14390,
+          "x": 53.5390625,
+          "y": 320.78125,
+          "trusted": true
+        },
+        {
+          "type": "touchstart",
+          "pane": "0",
+          "ms": 14390.1,
+          "x": 53.5390625,
+          "y": 320.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14451.7,
+          "x": 53.5390625,
+          "y": 324.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14514.9,
+          "x": 53.5390625,
+          "y": 328.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14577.5,
+          "x": 53.5390625,
+          "y": 332.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14640.1,
+          "x": 53.5390625,
+          "y": 336.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14701.8,
+          "x": 53.5390625,
+          "y": 340.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14733.8,
+          "x": 53.5390625,
+          "y": 344.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "0",
+          "ms": 14764.1,
+          "x": 53.5390625,
+          "y": 348.78125,
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "pane": "0",
+          "ms": 14764.5,
+          "x": 53.5390625,
+          "y": 348.78125,
+          "trusted": true
+        },
+        {
+          "type": "touchend",
+          "pane": "0",
+          "ms": 14764.7,
+          "x": 53.5390625,
+          "y": 348.78125,
+          "trusted": true
+        }
+      ]
+    },
+    {
+      "place": 3,
+      "dx": 0,
+      "dy": -28,
+      "before": "502314",
+      "after": "502314",
+      "expected": "302514",
+      "events": [
+        {
+          "type": "pointerdown",
+          "pane": "3",
+          "ms": 15202.3,
+          "x": 53.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "touchstart",
+          "pane": "3",
+          "ms": 15202.3,
+          "x": 53.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15264.5,
+          "x": 53.5390625,
+          "y": 403.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15326.9,
+          "x": 53.5390625,
+          "y": 399.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15389.4,
+          "x": 53.5390625,
+          "y": 395.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15451.9,
+          "x": 53.5390625,
+          "y": 391.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15514.5,
+          "x": 53.5390625,
+          "y": 387.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15546.8,
+          "x": 53.5390625,
+          "y": 383.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 15577.5,
+          "x": 53.5390625,
+          "y": 379.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "pane": "3",
+          "ms": 15578.1,
+          "x": 53.5390625,
+          "y": 379.1953125,
+          "trusted": true
+        },
+        {
+          "type": "touchend",
+          "pane": "3",
+          "ms": 15578.2,
+          "x": 53.5390625,
+          "y": 379.1953125,
+          "trusted": true
+        }
+      ]
+    },
+    {
+      "place": 4,
+      "dx": -30,
+      "dy": 0,
+      "before": "302514",
+      "after": "302514",
+      "expected": "302154",
+      "events": [
+        {
+          "type": "pointerdown",
+          "pane": "4",
+          "ms": 16046.1,
+          "x": 129.6171875,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "touchstart",
+          "pane": "4",
+          "ms": 16046.1,
+          "x": 129.6171875,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16108.2,
+          "x": 125.33147430419922,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16170.6,
+          "x": 121.04576110839844,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16233.1,
+          "x": 116.76004791259766,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16296.5,
+          "x": 112.47432708740234,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16358.9,
+          "x": 108.18861389160156,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16390.5,
+          "x": 103.90290069580078,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "4",
+          "ms": 16420.5,
+          "x": 99.6171875,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "pane": "4",
+          "ms": 16421.1,
+          "x": 99.6171875,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "touchend",
+          "pane": "4",
+          "ms": 16421.2,
+          "x": 99.6171875,
+          "y": 407.1953125,
+          "trusted": true
+        }
+      ]
+    },
+    {
+      "place": 3,
+      "dx": 30,
+      "dy": 0,
+      "before": "302154",
+      "after": "302154",
+      "expected": "302514",
+      "events": [
+        {
+          "type": "pointerdown",
+          "pane": "3",
+          "ms": 16983.9,
+          "x": 53.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "touchstart",
+          "pane": "3",
+          "ms": 16983.9,
+          "x": 53.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17046.3,
+          "x": 57.82477569580078,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17108.8,
+          "x": 62.11049270629883,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17171.3,
+          "x": 66.39620208740234,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17233.8,
+          "x": 70.68192291259766,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17295.7,
+          "x": 74.96763610839844,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17327.6,
+          "x": 79.25334930419922,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointermove",
+          "pane": "3",
+          "ms": 17358,
+          "x": 83.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "pointerup",
+          "pane": "3",
+          "ms": 17358.7,
+          "x": 83.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        },
+        {
+          "type": "touchend",
+          "pane": "3",
+          "ms": 17358.9,
+          "x": 83.5390625,
+          "y": 407.1953125,
+          "trusted": true
+        }
+      ]
+    }
+  ],
+  "oldDesktopHarness": "Two original vertical mouse cases kept the mouse Y coordinate fixed. They were taps. Both mouse axes and the held tile position are measured in the repaired-build results.",
+  "correctedSource": "eaf7bf64601766919ff952571ceb5bd8c6409860"
+}
