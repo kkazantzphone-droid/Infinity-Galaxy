@@ -1,0 +1,187 @@
+.paper-fox {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  padding: clamp(0.65rem, 2.7vw, 1.15rem);
+  color: #fff3dc;
+  background: linear-gradient(130deg, #485852, #293f42 85%);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.fox-head,
+.fox-controls,
+.fox-papers {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+}
+.fox-head {
+  justify-content: space-between;
+  margin-block-end: 0.6rem;
+}
+.fox-head h2 {
+  min-inline-size: 0;
+  margin: 0;
+  color: #ffe7ac;
+  font:
+    700 clamp(1.34rem, 3.8vw, 2.05rem)/1.08 Georgia,
+    serif;
+}
+.fox-head h2:focus {
+  outline: none;
+}
+.paper-fox button {
+  box-sizing: border-box;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #c1bba4;
+  border-radius: 0.65rem;
+  background: #3a5750;
+  color: #fff4d8;
+  font:
+    650 0.96rem/1.16 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.paper-fox button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 1;
+}
+.fox-home,
+.fox-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.fox-home {
+  flex: 0 0 auto;
+  max-inline-size: 42%;
+}
+.fox-home svg,
+.fox-controls svg {
+  inline-size: 1.75rem;
+  block-size: 1.55rem;
+  flex-shrink: 0;
+}
+.fox-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c4a97b;
+  border-radius: 0.8rem;
+  background: #cda778;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.fox-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.fox-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.paper-fox .fox-corner {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  touch-action: none;
+  cursor: grab;
+}
+.paper-fox .fox-corner:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 3px #584433;
+}
+.fox-corner span {
+  inline-size: 13px;
+  block-size: 13px;
+  box-sizing: border-box;
+  background: #efdbb5;
+  border: 2px solid #865f3a;
+  border-radius: 50%;
+}
+.fox-corner[aria-pressed='true'] span {
+  background: #fff0c1;
+  box-shadow: 0 0 0 1px #fff3c8;
+}
+.fox-corner[data-fox-cue='true'] span {
+  outline: 2px solid #ffdc80;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px #624c35;
+}
+.fox-controls {
+  min-block-size: 44px;
+  flex-wrap: wrap;
+  margin-block-start: 0.45rem;
+}
+.fox-controls:empty {
+  display: none;
+}
+.fox-papers {
+  gap: 0.4rem;
+}
+.paper-fox .fox-papers button {
+  padding: 0.18rem 0.34rem;
+}
+.fox-papers button[aria-pressed='true'] {
+  border-color: #ffe3a3;
+  box-shadow: inset 0 0 0 1px #ffe3a3;
+}
+.paper-fox .fox-controls [data-fox-cue='true'] {
+  border-color: #ffe3ab;
+  background: #e1ba7a;
+  color: #403322;
+}
+.fox-status {
+  min-block-size: 2.6em;
+  margin: 0.45rem 0 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.08rem)/1.32 system-ui,
+    sans-serif;
+}
+@media (max-width: 560px) {
+  .fox-controls {
+    gap: 0.32rem;
+  }
+  .fox-controls button[data-fox-action='out'],
+  .fox-controls button[data-fox-action='in'] {
+    flex: 1;
+    align-self: stretch;
+  }
+}
+@media (max-width: 384px) {
+  .paper-fox .fox-home {
+    padding: 0.25rem;
+    max-inline-size: none;
+  }
+  .fox-home span {
+    display: none;
+  }
+  .paper-fox .fox-controls button {
+    padding: 0.25rem 0.4rem;
+    font-size: 0.88rem;
+  }
+  .fox-controls button[data-fox-action='out'] svg,
+  .fox-controls button[data-fox-action='in'] svg {
+    inline-size: 1.4rem;
+  }
+}

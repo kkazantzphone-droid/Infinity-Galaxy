@@ -1,0 +1,233 @@
+.pottery-wheel {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  padding: clamp(0.65rem, 2.7vw, 1.15rem);
+  color: #fff3dc;
+  background: linear-gradient(140deg, #4d5148, #293e43 88%);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.pottery-head,
+.pottery-foot,
+.pottery-actions,
+.pottery-tools,
+.pottery-bands,
+.pottery-widths {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem 0.7rem;
+}
+.pottery-head,
+.pottery-foot,
+.pottery-tools {
+  justify-content: space-between;
+}
+.pottery-head {
+  margin-block-end: 0.55rem;
+}
+.pottery-head h2 {
+  min-inline-size: 0;
+  margin: 0;
+  color: #ffe7ac;
+  font:
+    700 clamp(1.34rem, 3.8vw, 2.05rem)/1.08 Georgia,
+    serif;
+}
+.pottery-head h2:focus {
+  outline: none;
+}
+.pottery-wheel button {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.32rem 0.62rem;
+  border: 1px solid #c1bba4;
+  border-radius: 0.64rem;
+  background: #3b5653;
+  color: #fff4da;
+  font:
+    650 0.96rem/1.16 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.pottery-wheel button[aria-disabled='true'] {
+  cursor: default;
+}
+.pottery-wheel button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 1;
+}
+.pottery-home,
+.pottery-orders button,
+.pottery-actions button,
+.pottery-tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+.pottery-home {
+  flex: 0 0 auto;
+  max-inline-size: 42%;
+}
+.pottery-home svg,
+.pottery-actions svg,
+.pottery-tools svg {
+  width: 1.75rem;
+  height: 1.6rem;
+  flex-shrink: 0;
+}
+.pottery-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c1a780;
+  border-radius: 0.8rem;
+  background: #bb9d7c;
+}
+.pottery-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: inherit;
+  pointer-events: none;
+  user-select: none;
+}
+.pottery-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  border-radius: inherit;
+}
+.pottery-wheel .pottery-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: inherit;
+  padding: 0;
+  background: transparent;
+  touch-action: none;
+  cursor: ew-resize;
+}
+.pottery-orders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.38rem;
+  margin-block-start: 0.36rem;
+  border: 2px solid transparent;
+  border-radius: 0.8rem;
+  padding: 0.13rem;
+}
+.pottery-orders[data-pottery-cue='true'] {
+  border-color: #e4c47d;
+}
+.pottery-wheel .pottery-orders button {
+  padding: 0.08rem 0.4rem;
+  background: #e8d6ac;
+  color: #51442c;
+  border: 2px solid #ac9d78;
+  min-inline-size: 0;
+}
+.pottery-wheel .pottery-orders button[aria-pressed='true'] {
+  border-color: #56442e;
+  box-shadow: inset 0 0 0 2px #e6b866;
+}
+.pottery-orders button svg {
+  width: clamp(35px, 8.5vw, 63px);
+  height: clamp(35px, 7vw, 51px);
+}
+.pottery-seal {
+  display: grid;
+  place-items: center;
+  width: 1.04rem;
+  height: 1.04rem;
+  background: #3d6c61;
+  color: #fff4d8;
+  border-radius: 50%;
+  font-size: 0.76rem;
+  line-height: 1;
+}
+.pottery-tools {
+  margin-block-start: 0.22rem;
+  padding: 0.16rem 0.25rem;
+  background: #283f40;
+  border: 1px solid #8a9b88;
+  border-radius: 0.68rem;
+}
+.pottery-bands,
+.pottery-widths {
+  gap: clamp(0.12rem, 0.7vw, 0.42rem);
+}
+.pottery-wheel .pottery-tools button {
+  padding: 0.15rem 0.33rem;
+}
+.pottery-bands [aria-pressed='true'] {
+  border-color: #ffe4a0;
+  box-shadow: inset 0 0 0 1px #ffe4a0;
+}
+.pottery-wheel .pottery-actions [data-pottery-cue='true'] {
+  background: #e2b875;
+  border-color: #ffe3a2;
+  color: #3c3425;
+}
+.pottery-actions [aria-disabled='true'] {
+  opacity: 0.55;
+}
+.pottery-foot {
+  margin-block-start: 0.4rem;
+  min-block-size: 3rem;
+}
+.pottery-foot p {
+  flex: 1;
+  margin: 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.08rem)/1.3 system-ui,
+    sans-serif;
+}
+.pottery-spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.pottery-actions:empty {
+  display: none;
+}
+@media (max-width: 560px) {
+  .pottery-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.32rem;
+  }
+  .pottery-foot p {
+    flex: none;
+  }
+  .pottery-tools {
+    gap: 0.22rem;
+  }
+}
+@media (max-width: 384px) {
+  .pottery-wheel .pottery-home {
+    padding: 0.25rem;
+    max-inline-size: none;
+  }
+  .pottery-home span {
+    display: none;
+  }
+  .pottery-bands,
+  .pottery-widths {
+    gap: 0.12rem;
+  }
+  .pottery-wheel .pottery-tools button {
+    padding: 0.12rem;
+  }
+}

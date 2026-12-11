@@ -1,0 +1,238 @@
+.fossil-beach {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  padding: clamp(0.65rem, 2.8vw, 1.15rem);
+  color: #fff3da;
+  background: linear-gradient(145deg, #414f46, #273c3c 75%);
+  font-family: system-ui, sans-serif;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.fossil-head,
+.fossil-controls,
+.fossil-foot,
+.fossil-finds {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+}
+.fossil-head {
+  margin-block-end: 0.65rem;
+}
+.fossil-head h2 {
+  min-inline-size: 0;
+  margin: 0;
+  color: #ffe8ac;
+  font:
+    700 clamp(1.34rem, 3.8vw, 2.05rem)/1.08 Georgia,
+    serif;
+}
+.fossil-head h2:focus {
+  outline: none;
+}
+.fossil-beach button {
+  box-sizing: border-box;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  border: 1px solid #b5ab8e;
+  border-radius: 0.65rem;
+  padding: 0.4rem 0.65rem;
+  background: #394b40;
+  color: #fff4d8;
+  font:
+    650 0.96rem/1.16 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.fossil-beach button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+  z-index: 1;
+}
+.fossil-home,
+.fossil-foot button,
+.fossil-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.fossil-home {
+  flex: 0 0 auto;
+  max-inline-size: 42%;
+}
+.fossil-home svg,
+.fossil-foot button svg,
+.fossil-controls svg {
+  width: 1.85rem;
+  height: 1.7rem;
+  flex-shrink: 0;
+}
+.fossil-site {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c0aa7e;
+  border-radius: 0.78rem;
+  background: #67716b;
+}
+.fossil-site img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: inherit;
+  user-select: none;
+}
+.fossil-beach .fossil-scene {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  line-height: 0;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.fossil-dig {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fossil-controls {
+  padding: 0.33rem;
+  margin-block-start: 0.55rem;
+  background: #273931;
+  border: 1px solid #8a846e;
+  border-radius: 0.78rem;
+}
+.fossil-directions {
+  display: flex;
+  gap: clamp(3px, 1vw, 0.5rem);
+}
+.fossil-beach .fossil-directions button {
+  display: grid;
+  place-items: center;
+  padding: 0.25rem;
+  width: clamp(44px, 6vw, 3.35rem);
+}
+.fossil-directions svg {
+  width: 1.6rem;
+  height: 1.55rem;
+}
+.fossil-beach .fossil-tool {
+  border-radius: 1.4rem;
+  border: 2px solid #dcb987;
+  background: #694f38;
+}
+.fossil-tool svg {
+  width: 2.2rem;
+  height: 1.8rem;
+}
+.fossil-beach[data-brush-down='true'] .fossil-tool {
+  background: #8d6a41;
+}
+.fossil-finds {
+  margin-block-start: 0.5rem;
+  gap: 0.7rem;
+  justify-content: flex-start;
+}
+.fossil-tally {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-inline-size: 0;
+}
+.fossil-tally > svg {
+  width: 1.8rem;
+  height: 1.65rem;
+  flex-shrink: 0;
+}
+.fossil-tally > div {
+  min-inline-size: 0;
+}
+.fossil-tally span {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.12;
+  color: #f1e4c5;
+}
+.fossil-tally progress {
+  display: block;
+  width: 100%;
+  height: 0.28rem;
+  margin-block-start: 0.18rem;
+  border: none;
+  border-radius: 1rem;
+  background: #172f30;
+  color: #dcb876;
+  accent-color: #dcb876;
+}
+.fossil-tally progress::-webkit-progress-bar {
+  background: #172f30;
+  border-radius: 1rem;
+}
+.fossil-tally progress::-webkit-progress-value {
+  background: #dcb876;
+  border-radius: 1rem;
+}
+.fossil-tally[data-fossil-find] progress::-webkit-progress-value {
+  background: #98c498;
+}
+.fossil-foot {
+  margin-block-start: 0.55rem;
+  flex-wrap: wrap;
+}
+.fossil-foot p {
+  flex: 1 1 15rem;
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.31;
+}
+.fossil-beach .fossil-shore {
+  background: #f2d394;
+  border: 2px solid #ffedb5;
+  color: #4b402a;
+}
+.fossil-shore svg {
+  background: #344c48;
+  border-radius: 0.3rem;
+}
+@media (max-width: 30rem) {
+  .fossil-head,
+  .fossil-controls,
+  .fossil-foot {
+    gap: 0.4rem;
+  }
+}
+@media (max-width: 24rem) {
+  .fossil-beach .fossil-home {
+    width: 44px;
+    padding: 0;
+  }
+  .fossil-home span,
+  .fossil-tool span {
+    display: none;
+  }
+  .fossil-beach .fossil-tool {
+    min-inline-size: 3.25rem;
+    padding-inline: 0.4rem;
+  }
+}
+@media (forced-colors: active) {
+  .fossil-dig {
+    forced-color-adjust: none;
+  }
+  .fossil-beach [data-fossil-cue='true'] {
+    outline: 3px solid Highlight;
+  }
+}

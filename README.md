@@ -2,6 +2,8 @@
 
 Pilot a scout from Star Harbour, rescue a stranded ferry and explore four puzzle worlds. Bring the boats home through Tideglass Lighthouse, then find a brass compass and follow the gulls to the island light. Both editions offer draft Greek (el-GR), British English (en-GB) and German (de-DE). The [player guide](docs/INFINITY_GALAXY_FIRST_MISSION.md) explains the controls, the Star Atlas and the flight codes.
 
+The illustrated Night Watch story buttons open short side trips, including a cloudwhale post office and a comet orchard. You can try them from the adventure or the Windows title screen and return to the same flight.
+
 ## Play
 
 On the Windows start screen or the four-world map in either edition, tap the gull on the boat (**Παίξε με τους γλάρους** / **Play with the gulls**). Follow the pictured cue to sail. The map button takes you back, and your story stays where you left it.

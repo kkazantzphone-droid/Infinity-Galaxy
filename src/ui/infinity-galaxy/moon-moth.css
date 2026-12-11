@@ -1,0 +1,223 @@
+.night-stories {
+  margin: 0.9rem auto;
+  width: min(100%, 56rem);
+}
+.night-story-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.75rem;
+  padding: 0.3rem 0.85rem 0.3rem 0.3rem;
+  max-width: 100%;
+  color: #fff5d5;
+  border: 2px solid #bea777;
+  border-radius: 1rem;
+  background: #193744;
+  box-shadow: 0 0.2rem 0.5rem #071e2b55;
+  cursor: pointer;
+  font: inherit;
+}
+.night-story-card img {
+  object-fit: cover;
+  width: 4.7rem;
+  height: 3.25rem;
+  border-radius: 0.65rem;
+}
+.night-story-card strong {
+  text-align: start;
+}
+.night-story-card > span {
+  color: #ffd57d;
+}
+.night-story-card:focus-visible,
+.night-story-dialog button:focus-visible {
+  outline: 3px solid #ffce63;
+  outline-offset: 3px;
+}
+.night-story-dialog {
+  margin: auto;
+  padding: 0;
+  border: 2px solid #c6ad7e;
+  border-radius: 1.15rem;
+  width: min(39rem, calc(100vw - 1rem));
+  max-width: 100vw;
+  max-height: 96dvh;
+  overflow-y: auto;
+  background: #102c37;
+  color: #fff7db;
+  box-shadow: 0 0 4rem #051925;
+}
+.night-story-dialog::backdrop {
+  background: #051620e8;
+}
+.moth-story {
+  padding: clamp(0.55rem, 2vw, 1.1rem);
+  color: #fff7db;
+  font-family: system-ui, sans-serif;
+}
+.moth-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-bottom: 0.6rem;
+}
+.moth-heading h2 {
+  margin: 0;
+  font-size: clamp(1.05rem, 3.2vw, 1.5rem);
+  color: #fff7db;
+}
+.night-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid #83a394;
+  border-radius: 0.7rem;
+  min-height: 44px;
+  padding: 0.25rem 0.65rem;
+  background: #253e47;
+  color: #fff2cc;
+  font: inherit;
+  cursor: pointer;
+}
+.night-home span {
+  font-size: 1.35rem;
+}
+.moth-scene {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.7rem;
+}
+.moth-scene img {
+  display: block;
+  width: 100%;
+  max-height: 13rem;
+  object-fit: cover;
+  object-position: 50% 49%;
+  filter: saturate(0.72);
+}
+.moth-scene[data-awake='true'] img {
+  max-height: 22rem;
+  filter: none;
+}
+.moth-bloom {
+  position: absolute;
+  bottom: 0.4rem;
+  right: 1rem;
+  color: #ffe192;
+  text-shadow: 0 0 1rem #fff5ba;
+  font-size: 2rem;
+}
+.moth-clue,
+.moth-ending p {
+  text-align: center;
+  margin: 0.55rem 0;
+  font-weight: 650;
+  color: #fff7db;
+}
+.moth-wings {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 0.55rem minmax(0, 1fr);
+  align-items: center;
+  margin: auto;
+  width: min(100%, 28rem);
+}
+.moth-wing {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.21rem;
+  padding: 0.4rem;
+}
+.moth-left {
+  background: linear-gradient(40deg, #23606a, #433b64);
+  border-radius: 15% 34% 10% 45%;
+}
+.moth-right {
+  background: linear-gradient(-40deg, #23606a, #433b64);
+  border-radius: 34% 15% 45% 10%;
+}
+.moth-body {
+  height: 64%;
+  width: 100%;
+  border-radius: 70%;
+  background: #cfb67e;
+}
+.wing-slot {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  min-height: 44px;
+  font:
+    700 clamp(1.25rem, 5vw, 2rem)/1 Georgia,
+    serif;
+  color: #fff3b5;
+  border: 1px solid #70929b;
+  border-radius: 40%;
+  background: #1d3d4d;
+}
+button.wing-slot {
+  cursor: pointer;
+  padding: 0;
+}
+button.wing-slot:disabled {
+  opacity: 1;
+  background: #3a5d5a;
+}
+.wing-slot[data-source='true'] {
+  border: 2px solid #ffe6a4;
+  background: #365869;
+}
+.wing-slot[data-guide='true'] {
+  outline: 2px dashed #ffdc8a;
+  outline-offset: -4px;
+  background: #315563;
+  color: #ddc481;
+}
+.wing-slot[data-miss='true'] {
+  border: 2px dashed #f2bfaf;
+}
+.moth-progress {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  margin: 0.55rem auto 0;
+  font-size: 1.35rem;
+  color: #82989d;
+}
+.moth-progress [data-lit='true'] {
+  color: #ffda7d;
+}
+.moth-ending {
+  text-align: center;
+}
+@media (max-width: 380px) {
+  .moth-story {
+    padding: 0.4rem;
+  }
+  .moth-heading {
+    gap: 0.15rem;
+  }
+  .moth-wing {
+    gap: 0.1rem;
+    padding: 0.15rem;
+  }
+  .moth-scene img {
+    max-height: 9rem;
+  }
+}
+
+.night-stories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+.moth-reader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

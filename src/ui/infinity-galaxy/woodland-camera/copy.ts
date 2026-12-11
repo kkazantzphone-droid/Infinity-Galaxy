@@ -1,0 +1,81 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Otto’s Woodland Camera',
+  ending: 'A woodland family photo',
+  home: 'Back to the map',
+  replay: 'Play again',
+  shutter: 'Snap!',
+  album: 'Photo album',
+  squirrel: 'Red squirrel',
+  kingfisher: 'Kingfisher',
+  badger: 'Badger',
+  find: 'Find this friend',
+  left: 'Move left',
+  right: 'Move right',
+  up: 'Move up',
+  down: 'Move down',
+  scene:
+    'Woodland clearing. Tap to aim, or use the arrow keys. Press Enter to take a photo.',
+  trees: 'Woodland',
+  frame: (subject: string) => `In the frame: ${subject}.`,
+  aim: 'Tap the friend in the clearing to move your frame.',
+  ready: 'Frame the friend on your card, then press the shutter.',
+  miss: 'Another corner of the woods! Move the frame and try again.',
+  photo: 'Click! A new photo for Otto’s album.',
+  portrait:
+    'Three friends in the album! Now everyone squeezes into one picture with Otto.',
+};
+const el: typeof en = {
+  title: 'Ο Ότο φωτογραφίζει το δάσος',
+  ending: 'Όλοι μαζί σε μια φωτογραφία',
+  home: 'Πίσω στον χάρτη',
+  replay: 'Παίξε ξανά',
+  shutter: 'Κλικ!',
+  album: 'Άλμπουμ φωτογραφιών',
+  squirrel: 'Σκιουράκι',
+  kingfisher: 'Αλκυόνα',
+  badger: 'Ασβός',
+  find: 'Βρες αυτό το ζωάκι',
+  left: 'Πήγαινε αριστερά',
+  right: 'Πήγαινε δεξιά',
+  up: 'Πήγαινε πάνω',
+  down: 'Πήγαινε κάτω',
+  scene:
+    'Ξέφωτο. Άγγιξε την εικόνα ή πάτα τα βελάκια για να μετακινήσεις το κάδρο. Πάτα Enter για φωτογραφία.',
+  trees: 'Το δάσος',
+  frame: (subject) => `Στο κάδρο: ${subject}.`,
+  aim: 'Άγγιξε το ζωάκι στο ξέφωτο για να πας το κάδρο εκεί.',
+  ready: 'Βάλε στο κάδρο το ζωάκι της κάρτας και πάτα κλικ.',
+  miss: 'Κλικ σε άλλη γωνιά του δάσους! Μετακίνησε το κάδρο και δοκίμασε ξανά.',
+  photo: 'Κλικ! Άλλη μια φωτογραφία για το άλμπουμ του Ότο.',
+  portrait:
+    'Τρία ζωάκια στο άλμπουμ! Τώρα βγαίνουν όλα μαζί μια φωτογραφία με τον Ότο.',
+};
+const de: typeof en = {
+  title: 'Ottos Waldkamera',
+  ending: 'Ein Gruppenbild im Wald',
+  home: 'Zurück zur Karte',
+  replay: 'Noch einmal',
+  shutter: 'Knips!',
+  album: 'Fotoalbum',
+  squirrel: 'Eichhörnchen',
+  kingfisher: 'Eisvogel',
+  badger: 'Dachs',
+  find: 'Finde dieses Tier',
+  left: 'Nach links',
+  right: 'Nach rechts',
+  up: 'Nach oben',
+  down: 'Nach unten',
+  scene:
+    'Waldlichtung. Tippe auf das Bild oder verschiebe den Rahmen mit den Pfeiltasten. Mit Enter machst du ein Foto.',
+  trees: 'Wald',
+  frame: (subject) => `Im Rahmen: ${subject}.`,
+  aim: 'Tippe auf das Tier in der Lichtung. Dorthin wandert dein Rahmen.',
+  ready: 'Hol das Tier von der Karte in den Rahmen und drücke den Auslöser.',
+  miss: 'Ein anderer Fleck im Wald! Verschiebe den Rahmen und probiere es noch einmal.',
+  photo: 'Klick! Ein neues Foto für Ottos Album.',
+  portrait:
+    'Drei Freunde im Album! Jetzt rücken alle für ein Gruppenbild mit Otto zusammen.',
+};
+const translations = { 'en-GB': en, 'el-GR': el, 'de-DE': de };
+export const cameraCopy = (locale: PrototypeLocale) => translations[locale];

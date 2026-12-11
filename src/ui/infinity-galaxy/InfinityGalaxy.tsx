@@ -48,6 +48,7 @@ import { ExpeditionWorlds } from './ExpeditionWorlds';
 import { TideglassLighthouse } from './TideglassLighthouse';
 import { GullCrossing } from './GullCrossing';
 import { GullSideTrip } from './GullSideTrip';
+import { NightStories } from './NightStories';
 import harbourArt from './art/lantern-harbour.webp';
 import shipArt from './art/scout-ship.webp';
 import './infinity-galaxy.css';
@@ -381,6 +382,7 @@ export function InfinityGalaxy({
           <span aria-hidden="true">←</span> {ui.exit}
         </button>
       </header>
+      <NightStories locale={uiLocale} disabled={disabled} />
       {!expedition && !chapter && (
         <CampaignRoute
           mission={mission}
