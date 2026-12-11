@@ -17,6 +17,8 @@ import { expeditionCopy } from '../../presentation/localisation/expedition-copy'
 import { gullInvitationCopy } from '../../presentation/localisation/gull-invitation-copy';
 import { tideglassCopy } from '../../presentation/localisation/tideglass-copy';
 import { GullInvitation } from './GullInvitation';
+import { pictureStoriesCopy } from '../../presentation/localisation/picture-stories-copy';
+import { StoryButton } from './StoryButton';
 import scout from './art/scout-ship.webp';
 import ferry from './art/rescue-ferry.webp';
 import './expedition-worlds.css';
@@ -28,6 +30,7 @@ type Props = {
   onAction: (action: ExpeditionAction) => void;
   onFollowSignal: () => void;
   onPlayGulls: () => void;
+  onPictureStories: () => void;
   lighthouseHome: boolean;
   uiLocale: PrototypeLocale;
   instructionLocale: PrototypeLocale;
@@ -453,6 +456,7 @@ function ExpeditionScene({
   onAction,
   onFollowSignal,
   onPlayGulls,
+  onPictureStories,
   lighthouseHome,
   uiLocale,
   instructionLocale,
@@ -578,6 +582,26 @@ function ExpeditionScene({
         {!world && state.place !== 'ending' && (
           <div className="exp-overview">
             <Beacons state={state} story={story} />
+            <StoryButton
+              className="exp-picture-stories"
+              data-picture-stories=""
+              disabled={disabled}
+              lang={uiLocale}
+              press={onPictureStories}
+            >
+              <svg viewBox="0 0 34 28" aria-hidden="true">
+                <path
+                  d="M2 4Q10 1 17 6Q24 1 32 4V24Q24 21 17 26Q10 21 2 24Z"
+                  fill="#ffe8b5"
+                  stroke="#e0b374"
+                  strokeWidth="2"
+                />
+                <path d="M17 7V24" stroke="#986e45" strokeWidth="2" />
+                <circle cx="8" cy="9" r="2" fill="#dd8b41" />
+                <path d="M4 20l5-7 6 8Zm15 0 4-6 2 3 3-5 3 7Z" fill="#33847a" />
+              </svg>
+              {pictureStoriesCopy(uiLocale).stories}
+            </StoryButton>
             <small>{story.difficulty[state.difficulty]}</small>
           </div>
         )}
