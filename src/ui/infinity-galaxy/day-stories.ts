@@ -247,7 +247,17 @@ import { BalloonAnimals } from './balloon-animals/BalloonAnimals';
 import { balloonCopy } from './balloon-animals/copy';
 import balloonCopyInvitation from './balloon-animals/invitation.webp';
 
+import { SundialPicnic } from './sundial-picnic/SundialPicnic';
+import { picnicCopy } from './sundial-picnic/copy';
+import picnicCopyInvitation from './sundial-picnic/picnic.webp';
+
 export const dayStories = [
+  {
+    id: 'sundial-picnic',
+    Board: SundialPicnic,
+    copy: picnicCopy,
+    image: picnicCopyInvitation,
+  },
   {
     id: 'balloon-animals',
     Board: BalloonAnimals,
