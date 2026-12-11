@@ -1,0 +1,152 @@
+.marnie-arch {
+  display: grid;
+  min-width: 0;
+  width: min(100%, 43rem);
+  margin-inline: auto;
+  gap: 0.35rem;
+  color: #fff4db;
+}
+.marnie-arch header,
+.arch-visitors,
+.arch-pieces,
+.arch-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+.marnie-arch header h2 {
+  flex: 1;
+  margin: 0;
+  color: #ffdea4;
+  font:
+    700 clamp(1.05rem, 3.8vw, 1.58rem)/1.07 Georgia,
+    serif;
+}
+.night-story-dialog .marnie-arch button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.48rem;
+  border: 1.5px solid #91a292;
+  background: #304b44;
+  border-radius: 0.65rem;
+  color: #fff8df;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.14;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.night-story-dialog .marnie-arch button:focus-visible,
+.arch-scene:focus-visible {
+  outline: 3px solid #ffe295;
+  outline-offset: 1px;
+}
+.marnie-arch header button svg,
+.arch-tools button svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+.arch-visitors button svg {
+  width: 50px;
+  height: 30px;
+}
+.night-story-dialog .marnie-arch button[aria-pressed='true'],
+.night-story-dialog .marnie-arch .arch-lead {
+  border-color: #f6cb73;
+  background: #624c2f;
+}
+.arch-visitors button {
+  flex: 1;
+}
+.arch-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 53dvh;
+  aspect-ratio: 3/2;
+  touch-action: none;
+  user-select: none;
+  border-radius: 12px;
+  background: #769f99;
+}
+[data-arch-phase='build'] .arch-scene [data-arch-pick],
+[data-arch-phase='build'] .arch-scene [data-arch-stone] {
+  cursor: grab;
+}
+.arch-scene:active [data-arch-pick] {
+  cursor: grabbing;
+}
+.marnie-arch p {
+  margin: 0;
+  min-height: 2.6em;
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+.arch-pieces,
+.arch-tools {
+  justify-content: center;
+}
+.arch-pieces button svg {
+  width: 28px;
+  height: 26px;
+}
+.night-story-dialog .marnie-arch .arch-pieces button {
+  font-size: 0.82rem;
+}
+.arch-pieces [data-arch-part],
+.arch-tools button {
+  flex: 1;
+}
+@media (max-width: 520px) {
+  .marnie-arch {
+    gap: 0.23rem;
+  }
+  .night-story-dialog .marnie-arch .arch-tools button,
+  .night-story-dialog .marnie-arch .arch-pieces [data-arch-part] {
+    min-width: 0;
+    min-height: 54px;
+    flex-direction: column;
+    font-size: 0.73rem;
+    line-height: 1.1;
+    padding: 0.12rem 0.1rem;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .arch-tools button svg {
+    width: 21px;
+    height: 21px;
+  }
+  .arch-pieces button svg {
+    width: 24px;
+    height: 20px;
+  }
+  .night-story-dialog .marnie-arch .arch-pieces [data-arch-cap] {
+    padding: 0.12rem;
+    min-width: 44px;
+    min-height: 48px;
+  }
+  .night-story-dialog .marnie-arch .arch-visitors button {
+    font-size: 0.82rem;
+    flex: 1 1 auto;
+    padding-inline: 0.25rem;
+  }
+  .arch-visitors button span {
+    white-space: nowrap;
+  }
+  .arch-visitors button svg {
+    width: 42px;
+  }
+  .marnie-arch p {
+    font-size: 0.83rem;
+    min-height: 2.52em;
+  }
+  .arch-pieces,
+  .arch-tools {
+    gap: 0.17rem;
+  }
+}
