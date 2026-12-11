@@ -395,7 +395,17 @@ import { DancingSeeds } from './dancing-seeds/DancingSeeds';
 import { seedsCopy } from './dancing-seeds/copy';
 import seedsCopyInvitation from './dancing-seeds/invitation.webp';
 
+import { TwoVoiceBottles } from './two-voice-bottles/TwoVoiceBottles';
+import { bottleCopy } from './two-voice-bottles/copy';
+import bottleCopyInvitation from './two-voice-bottles/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'two-voice-bottles',
+    Board: TwoVoiceBottles,
+    copy: bottleCopy,
+    image: bottleCopyInvitation,
+  },
   {
     id: 'dancing-seeds',
     Board: DancingSeeds,

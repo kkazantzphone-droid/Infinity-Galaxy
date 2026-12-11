@@ -1,0 +1,207 @@
+.duet-story {
+  max-width: 45rem;
+  margin: auto;
+  text-align: center;
+  color: #fff4d9;
+}
+.duet-story header,
+.duet-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+}
+.duet-story header {
+  margin-bottom: 0.32rem;
+}
+.duet-story h2 {
+  flex: 1;
+  margin: 0;
+  text-align: start;
+  color: #ffdf9a;
+  font:
+    700 clamp(1.15rem, 4vw, 2rem)/1.1 Georgia,
+    serif;
+}
+.duet-story button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.2rem 0.39rem;
+  background: #3c5852;
+  color: #fff5da;
+  border: 2px solid #d5cea5;
+  border-radius: 0.65rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.duet-story button:focus-visible,
+.duet-water-track:focus-visible {
+  outline: 3px solid #ffdb67;
+  outline-offset: 2px;
+}
+.duet-story button svg {
+  width: 26px;
+  height: 26px;
+}
+.duet-scene {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 72vh);
+  aspect-ratio: 250/148;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 0 1px #bdad83;
+  user-select: none;
+  touch-action: pan-y;
+}
+.duet-pond {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.duet-story .duet-play {
+  position: absolute;
+  background: #fff2c7dc;
+  border-color: #805d36;
+  padding: 0.12rem;
+  width: 20%;
+  height: 24%;
+  border-radius: 1.2rem;
+}
+.duet-play img {
+  width: 92%;
+  height: 95%;
+  object-fit: contain;
+  pointer-events: none;
+}
+.duet-puff {
+  left: 10%;
+  top: 5%;
+}
+.duet-knock {
+  left: 4%;
+  top: 71%;
+}
+.duet-story .duet-glass {
+  position: absolute;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.duet-neck {
+  left: 30%;
+  top: 9%;
+  width: 12%;
+  height: 24%;
+}
+.duet-side {
+  left: 24%;
+  top: 39%;
+  width: 19%;
+  height: 40%;
+}
+.duet-knock img {
+  transform: scaleX(-1);
+}
+.duet-story [data-duet-cue='true'],
+.duet-story [aria-pressed='true'] {
+  border-color: #ffe28c;
+  box-shadow: inset 0 -3px #f4c160;
+}
+.duet-water-track {
+  position: absolute;
+  left: 44%;
+  width: 14%;
+  min-width: 44px;
+  top: 33.78378%;
+  height: 52.7027%;
+  touch-action: none;
+  cursor: ns-resize;
+}
+.duet-water-track::before {
+  content: '';
+  position: absolute;
+  left: 43%;
+  transform: translateX(-50%);
+  top: 9%;
+  height: 80%;
+  width: 4px;
+  background: #d3b374;
+  border: 1px solid #5e4d32;
+  border-radius: 4px;
+}
+.duet-float {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  left: 43%;
+  transform: translate(-50%, -50%);
+  min-width: 25px;
+  height: 22px;
+  border: 1.8px solid #6f5134;
+  border-radius: 45%;
+  background: #ffdf8d;
+  color: #423a33;
+  font: bold 17px/1 sans-serif;
+  pointer-events: none;
+}
+.duet-tools {
+  margin: 0.45rem auto 0.1rem;
+  flex-wrap: wrap;
+}
+.duet-hint {
+  display: grid;
+  max-width: 51ch;
+  margin: 0 auto;
+}
+.duet-hint p {
+  grid-area: 1/1;
+  align-self: start;
+  margin: 0.22rem 0;
+}
+.duet-hint [aria-hidden='true'] {
+  visibility: hidden;
+}
+.duet-finale img {
+  width: 42px;
+  height: 34px;
+  object-fit: cover;
+  border-radius: 0.3rem;
+}
+.duet-story .duet-recall {
+  position: absolute;
+  top: 21%;
+  height: 65%;
+  width: 19%;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.duet-recall-0 {
+  left: 57.5%;
+}
+.duet-recall-1 {
+  left: 78.5%;
+}
+.duet-recall span {
+  display: inline-grid;
+  place-items: center;
+  width: 25px;
+  height: 21px;
+  border-radius: 50%;
+  border: 1px solid #634e37;
+  background: #fff1b7;
+  color: #423c31;
+  font-weight: 800;
+}
