@@ -379,7 +379,17 @@ import { GlassKaleidoscope } from './glass-kaleidoscope/GlassKaleidoscope';
 import { scopeCopy } from './glass-kaleidoscope/copy';
 import scopeCopyInvitation from './glass-kaleidoscope/invitation.webp';
 
+import { WhiskerTunnel } from './whisker-tunnel/WhiskerTunnel';
+import { whiskersCopy } from './whisker-tunnel/copy';
+import whiskersCopyInvitation from './whisker-tunnel/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'whisker-tunnel',
+    Board: WhiskerTunnel,
+    copy: whiskersCopy,
+    image: whiskersCopyInvitation,
+  },
   {
     id: 'glass-kaleidoscope',
     Board: GlassKaleidoscope,

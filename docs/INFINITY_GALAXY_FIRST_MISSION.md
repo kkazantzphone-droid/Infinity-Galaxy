@@ -124,6 +124,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Kiki the raccoon standing on two painted tin cans                      | Lean onto one can and lift the other by its string. Put it on a stepping stone or bring it back. Follow the prints you made to the bandstand and flower arch.                                   |
 | Uma beside a picnic table and painted wooden wedges                    | Press a corner to see which foot lifts. Slide a wedge under that foot and try again. Serve tea and cake on the tables you steadied, then visit the places you set.                              |
 | Inez the sand cat with a brass kaleidoscope                            | Slide a petal and watch all its mirror images move. Bring two bright tips together, change the mirror angle or move the small leaf. Hang your two glass pictures and turn them in the sunlight. |
+| Tove the little shrew feeling the reeds beside a lantern               | Guide the shrew’s nose along the reeds. Her whiskers bend where they touch and leave bright marks. Back away to find another way, then follow each lantern map along the path you took.         |
 
 ## Night Watch stories
 
