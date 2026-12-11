@@ -1,0 +1,133 @@
+{
+  "revision": "789aec7d26f89bab6336e043a19d0a2fd141b128",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 27,
+      "fullyVisibleAtOpening": [
+        "moon-bakery",
+        "waggle-dance",
+        "bubble-garden",
+        "dew-garden",
+        "canal-bookshop"
+      ],
+      "firstCard": "moon-bakery",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 27,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "moon-bakery",
+      "firstCardTopRelativeToViewportPx": -1819,
+      "scrollUpPxToSeeFirstCard": 1819
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 27,
+      "fullyVisibleAtOpening": [
+        "moon-bakery",
+        "waggle-dance",
+        "bubble-garden",
+        "dew-garden",
+        "canal-bookshop",
+        "picnic-railway"
+      ],
+      "firstCard": "moon-bakery",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 27,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "moon-bakery",
+      "firstCardTopRelativeToViewportPx": -1789,
+      "scrollUpPxToSeeFirstCard": 1789
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 27,
+      "fullyVisibleAtOpening": [
+        "moon-bakery",
+        "waggle-dance",
+        "bubble-garden",
+        "dew-garden",
+        "canal-bookshop",
+        "picnic-railway",
+        "snowplough",
+        "flipbook-cinema",
+        "lantern-cavern",
+        "wind-post",
+        "ribbon-loom",
+        "pottery-wheel",
+        "paper-fox",
+        "pinecone-alley",
+        "sail-loft",
+        "harbour-chimes",
+        "beaver-ferry",
+        "picnic-baskets"
+      ],
+      "firstCard": "moon-bakery",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 27,
+      "fullyVisibleAtOpening": [
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "moon-bakery",
+      "firstCardTopRelativeToViewportPx": -676,
+      "scrollUpPxToSeeFirstCard": 677
+    }
+  ]
+}
