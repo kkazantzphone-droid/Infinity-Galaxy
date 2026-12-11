@@ -1,0 +1,43 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const words = {
+  'en-GB': {
+    title: 'Linnea’s Drawing Arm',
+    start: 'Draw through the three stars. Watch the second pencil!',
+    miss: 'Some stars are still waiting for ink.',
+    end: 'Two handmade signs for the studio.',
+    nib: 'Lift or lower the pencil',
+    size: 'Change the pin spacing',
+    undo: 'Undo the last stroke',
+    keep: 'Hang this sign',
+    home: 'Back to the map',
+    again: 'Draw again',
+    dirs: ['Move left', 'Move right', 'Move up', 'Move down'],
+  },
+  'el-GR': {
+    title: 'Ο παντογράφος της Λιννέας',
+    start: 'Πέρασε το μολύβι από τα τρία αστέρια. Κοίτα το δεύτερο μολύβι!',
+    miss: 'Μερικά αστέρια περιμένουν ακόμη λίγο μελάνι.',
+    end: 'Δύο χειροποίητες πινακίδες για το εργαστήρι.',
+    nib: 'Σήκωσε ή κατέβασε το μολύβι',
+    size: 'Άλλαξε την απόσταση των πείρων',
+    undo: 'Σβήσε την τελευταία γραμμή',
+    keep: 'Κρέμασε την πινακίδα',
+    home: 'Πίσω στον χάρτη',
+    again: 'Ζωγράφισε ξανά',
+    dirs: ['Αριστερά', 'Δεξιά', 'Πάνω', 'Κάτω'],
+  },
+  'de-DE': {
+    title: 'Linneas Zeichenarm',
+    start: 'Zeichne durch die drei Sterne. Schau auf den zweiten Stift!',
+    miss: 'Einige Sterne warten noch auf Tinte.',
+    end: 'Zwei selbst gemalte Schilder fürs Atelier.',
+    nib: 'Stift heben oder senken',
+    size: 'Abstand der Stifte ändern',
+    undo: 'Letzten Strich zurücknehmen',
+    keep: 'Schild aufhängen',
+    home: 'Zurück zur Karte',
+    again: 'Noch einmal malen',
+    dirs: ['Nach links', 'Nach rechts', 'Nach oben', 'Nach unten'],
+  },
+};
+export const armCopy = (locale: PrototypeLocale) => words[locale];
