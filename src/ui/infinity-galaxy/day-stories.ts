@@ -79,7 +79,17 @@ import { ReefSketcher } from './reef-sketcher/ReefSketcher';
 import { sketchCopy } from './reef-sketcher/copy';
 import sketchCopyInvitation from './reef-sketcher/invitation.webp';
 
+import { BellTower } from './bell-tower/BellTower';
+import { bellCopy } from './bell-tower/copy';
+import bellCopyInvitation from './bell-tower/festival.webp';
+
 export const dayStories = [
+  {
+    id: 'bell-tower',
+    Board: BellTower,
+    copy: bellCopy,
+    image: bellCopyInvitation,
+  },
   {
     id: 'reef-sketcher',
     Board: ReefSketcher,

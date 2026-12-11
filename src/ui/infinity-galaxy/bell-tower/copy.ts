@@ -1,0 +1,40 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const words = {
+  'en-GB': {
+    title: 'Mallow’s Travelling Bell Tower',
+    home: 'Back to the map',
+    pick: 'Pick up the top bell.',
+    set: 'Rest it on an empty stand or a wider bell.',
+    retry: 'The bell is safe. It needs a wider resting place.',
+    end: 'Three bells ring across the festival meadow!',
+    again: 'Take the bells across again',
+    stands: ['Cottage', 'Bridge', 'Festival'],
+    bells: ['Tiny bell', 'Middle bell', 'Wide bell'],
+    empty: 'Empty stand',
+  },
+  'el-GR': {
+    title: 'Τα καμπανάκια της Μάλοου',
+    home: 'Πίσω στον χάρτη',
+    pick: 'Σήκωσε το πάνω καμπανάκι.',
+    set: 'Άφησέ το σε άδεια βάση ή πάνω σε πιο φαρδύ καμπανάκι.',
+    retry: 'Το καμπανάκι είναι ασφαλές. Χρειάζεται πιο φαρδιά βάση.',
+    end: 'Τρία καμπανάκια ηχούν στη γιορτή!',
+    again: 'Μετέφερε ξανά τα καμπανάκια',
+    stands: ['Σπιτάκι', 'Γέφυρα', 'Γιορτή'],
+    bells: ['Μικρό καμπανάκι', 'Μεσαίο καμπανάκι', 'Φαρδύ καμπανάκι'],
+    empty: 'Άδεια βάση',
+  },
+  'de-DE': {
+    title: 'Mallows wandernder Glockenturm',
+    home: 'Zurück zur Karte',
+    pick: 'Hebe die oberste Glocke an.',
+    set: 'Stelle sie auf einen leeren Ständer oder eine breitere Glocke.',
+    retry: 'Die Glocke ist sicher. Sie braucht mehr Platz.',
+    end: 'Drei Glocken läuten auf der Festwiese!',
+    again: 'Die Glocken noch einmal tragen',
+    stands: ['Häuschen', 'Brücke', 'Festwiese'],
+    bells: ['Kleine Glocke', 'Mittlere Glocke', 'Breite Glocke'],
+    empty: 'Leerer Ständer',
+  },
+};
+export const bellCopy = (locale: PrototypeLocale) => words[locale];
