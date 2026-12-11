@@ -219,7 +219,17 @@ import { SnowshoeTrail } from './snowshoe-trail/SnowshoeTrail';
 import { snowshoeCopy } from './snowshoe-trail/copy';
 import snowshoeCopyInvitation from './snowshoe-trail/invitation.webp';
 
+import { GrainMill } from './grain-mill/GrainMill';
+import { millCopy } from './grain-mill/copy';
+import millCopyInvitation from './grain-mill/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'grain-mill',
+    Board: GrainMill,
+    copy: millCopy,
+    image: millCopyInvitation,
+  },
   {
     id: 'snowshoe-trail',
     Board: SnowshoeTrail,
