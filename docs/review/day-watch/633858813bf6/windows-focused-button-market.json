@@ -1,0 +1,557 @@
+{
+  "sourceRevision": "633858813bf659ab76351d5bf74ddeb11139c3dd",
+  "executableSHA256": "a10232a6f6c4dd4b5b98db612dd510c0e6f6f46855dbb8d4e1dbecccc522a7f3",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "outfits": [
+        {
+          "badge": "shell",
+          "ribbon": "blue",
+          "transactions": [
+            {
+              "forwardAndReverse": "shell",
+              "bag": [
+                "feather",
+                "flower",
+                "spool"
+              ]
+            },
+            {
+              "forwardAndReverse": "cone",
+              "bag": [
+                "feather",
+                "flower",
+                "spool"
+              ]
+            },
+            {
+              "id": "shell",
+              "costs": [
+                "feather",
+                "flower"
+              ],
+              "payout": {
+                "viewBox": "480 240 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "shell",
+                "spool"
+              ]
+            },
+            {
+              "id": "blue",
+              "costs": [
+                "spool"
+              ],
+              "payout": {
+                "viewBox": "240 480 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "blue",
+                "shell"
+              ]
+            }
+          ],
+          "pins": [
+            {
+              "layer": "button",
+              "order": 0,
+              "position": [
+                460.0000000000001,
+                265
+              ],
+              "lapel": [
+                460.0000000000001,
+                265
+              ],
+              "stitch": [
+                460,
+                264.99999999999994
+              ]
+            },
+            {
+              "layer": "ribbon",
+              "order": 1,
+              "position": [
+                460.0000000000001,
+                265
+              ],
+              "lapel": [
+                460.0000000000001,
+                265
+              ],
+              "stitch": [
+                460,
+                264.99999923706054
+              ]
+            }
+          ],
+          "layers": [
+            "blue",
+            "shell"
+          ]
+        },
+        {
+          "badge": "leaf",
+          "ribbon": "blue",
+          "transactions": [
+            {
+              "id": "cone",
+              "costs": [
+                "flower"
+              ],
+              "payout": {
+                "viewBox": "0 240 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "cone",
+                "feather",
+                "spool"
+              ]
+            },
+            {
+              "id": "leaf",
+              "costs": [
+                "feather",
+                "cone"
+              ],
+              "payout": {
+                "viewBox": "0 480 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "leaf",
+                "spool"
+              ]
+            },
+            {
+              "id": "blue",
+              "costs": [
+                "spool"
+              ],
+              "payout": {
+                "viewBox": "240 480 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "blue",
+                "leaf"
+              ]
+            }
+          ],
+          "pins": [
+            {
+              "layer": "ribbon",
+              "order": 0,
+              "position": [
+                460.0000000000001,
+                265
+              ],
+              "lapel": [
+                460.0000000000001,
+                265
+              ],
+              "stitch": [
+                460,
+                264.99999923706054
+              ]
+            },
+            {
+              "layer": "button",
+              "order": 1,
+              "position": [
+                460.0000000000001,
+                265
+              ],
+              "lapel": [
+                460.0000000000001,
+                265
+              ],
+              "stitch": [
+                460,
+                264.9999999999999
+              ]
+            }
+          ],
+          "layers": [
+            "blue",
+            "leaf"
+          ]
+        }
+      ],
+      "invalidDrag": {
+        "gesture": "outside cloth",
+        "held": [
+          {
+            "xy": [
+              239.50000000000006,
+              322.75
+            ],
+            "at": [
+              239.5,
+              322.75
+            ]
+          },
+          {
+            "xy": [
+              248.00000000000006,
+              318.5
+            ],
+            "at": [
+              248,
+              318.5
+            ]
+          },
+          {
+            "xy": [
+              256.50000000000006,
+              314.25
+            ],
+            "at": [
+              256.4999694824219,
+              314.25
+            ]
+          },
+          {
+            "xy": [
+              265.00000000000006,
+              310
+            ],
+            "at": [
+              264.9999694824219,
+              310
+            ]
+          }
+        ]
+      },
+      "recovery": [
+        {
+          "item": "flower",
+          "mode": "offer",
+          "start": [
+            346.85260009765625,
+            301.1911926269531
+          ],
+          "end": [
+            337.78424072265625,
+            226.8308563232422
+          ]
+        },
+        {
+          "item": "spool",
+          "mode": "return",
+          "start": [
+            354.1541442871094,
+            221.581787109375
+          ],
+          "end": [
+            452.05596923828125,
+            311.4468994140625
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "outfits": [
+        {
+          "badge": "leaf",
+          "ribbon": "coral",
+          "transactions": [
+            {
+              "forwardAndReverse": "shell",
+              "bag": [
+                "feather",
+                "flower",
+                "spool"
+              ]
+            },
+            {
+              "forwardAndReverse": "cone",
+              "bag": [
+                "feather",
+                "flower",
+                "spool"
+              ]
+            },
+            {
+              "id": "cone",
+              "costs": [
+                "flower"
+              ],
+              "payout": {
+                "viewBox": "0 240 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "cone",
+                "feather",
+                "spool"
+              ]
+            },
+            {
+              "id": "leaf",
+              "costs": [
+                "feather",
+                "cone"
+              ],
+              "payout": {
+                "viewBox": "0 480 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "leaf",
+                "spool"
+              ]
+            },
+            {
+              "id": "tassel",
+              "costs": [
+                "spool"
+              ],
+              "payout": {
+                "viewBox": "240 240 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "leaf",
+                "tassel"
+              ]
+            },
+            {
+              "id": "coral",
+              "costs": [
+                "tassel"
+              ],
+              "payout": {
+                "viewBox": "480 480 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "coral",
+                "leaf"
+              ]
+            }
+          ],
+          "pins": [
+            {
+              "layer": "ribbon",
+              "order": 0,
+              "position": [
+                460,
+                265
+              ],
+              "lapel": [
+                460,
+                265
+              ],
+              "stitch": [
+                460,
+                264.99999923706054
+              ]
+            },
+            {
+              "layer": "button",
+              "order": 1,
+              "position": [
+                460,
+                265
+              ],
+              "lapel": [
+                460,
+                265
+              ],
+              "stitch": [
+                459.99999999999994,
+                265
+              ]
+            }
+          ],
+          "layers": [
+            "coral",
+            "leaf"
+          ]
+        },
+        {
+          "badge": "shell",
+          "ribbon": "coral",
+          "transactions": [
+            {
+              "id": "shell",
+              "costs": [
+                "feather",
+                "flower"
+              ],
+              "payout": {
+                "viewBox": "480 240 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "shell",
+                "spool"
+              ]
+            },
+            {
+              "id": "tassel",
+              "costs": [
+                "spool"
+              ],
+              "payout": {
+                "viewBox": "240 240 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "shell",
+                "tassel"
+              ]
+            },
+            {
+              "id": "coral",
+              "costs": [
+                "tassel"
+              ],
+              "payout": {
+                "viewBox": "480 480 240 240",
+                "hrefPrefix": "data:image/webp;base64,UklGRlDaAgBXRUJQV",
+                "shapes": []
+              },
+              "bag": [
+                "coral",
+                "shell"
+              ]
+            }
+          ],
+          "pins": [
+            {
+              "layer": "button",
+              "order": 0,
+              "position": [
+                460,
+                265
+              ],
+              "lapel": [
+                460,
+                265
+              ],
+              "stitch": [
+                460,
+                265.0000000000001
+              ]
+            },
+            {
+              "layer": "ribbon",
+              "order": 1,
+              "position": [
+                460,
+                265
+              ],
+              "lapel": [
+                460,
+                265
+              ],
+              "stitch": [
+                460,
+                264.99999923706054
+              ]
+            }
+          ],
+          "layers": [
+            "coral",
+            "shell"
+          ]
+        }
+      ],
+      "invalidDrag": {
+        "gesture": "cancel on cloth",
+        "held": [
+          {
+            "xy": [
+              257,
+              296.25000000000006
+            ],
+            "at": [
+              257,
+              296.25
+            ]
+          },
+          {
+            "xy": [
+              283,
+              265.50000000000006
+            ],
+            "at": [
+              283,
+              265.5
+            ]
+          },
+          {
+            "xy": [
+              309,
+              234.75000000000006
+            ],
+            "at": [
+              309,
+              234.75003051757812
+            ]
+          },
+          {
+            "xy": [
+              335,
+              204.00000000000006
+            ],
+            "at": [
+              335,
+              204
+            ]
+          }
+        ]
+      },
+      "recovery": [
+        {
+          "item": "flower",
+          "mode": "offer",
+          "start": [
+            346.85260009765625,
+            301.1911926269531
+          ],
+          "end": [
+            337.78424072265625,
+            226.8308563232422
+          ]
+        },
+        {
+          "item": "spool",
+          "mode": "return",
+          "start": [
+            354.1541442871094,
+            221.581787109375
+          ],
+          "end": [
+            452.05596923828125,
+            311.4468994140625
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

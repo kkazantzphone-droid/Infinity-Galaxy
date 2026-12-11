@@ -1,0 +1,133 @@
+{
+  "revision": "633858813bf659ab76351d5bf74ddeb11139c3dd",
+  "edition": "offline HTML",
+  "cases": [
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "fresh",
+      "storyCards": 35,
+      "fullyVisibleAtOpening": [
+        "button-market",
+        "glider-fair",
+        "echo-canyon",
+        "pocket-planetarium",
+        "ripple-pond"
+      ],
+      "firstCard": "button-market",
+      "firstCardTopRelativeToViewportPx": 230,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "de-DE",
+      "viewport": [
+        320,
+        680
+      ],
+      "entry": "old-map",
+      "storyCards": 35,
+      "fullyVisibleAtOpening": [
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "button-market",
+      "firstCardTopRelativeToViewportPx": -2449,
+      "scrollUpPxToSeeFirstCard": 2449
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "fresh",
+      "storyCards": 35,
+      "fullyVisibleAtOpening": [
+        "button-market",
+        "glider-fair",
+        "echo-canyon",
+        "pocket-planetarium",
+        "ripple-pond",
+        "skate-bows"
+      ],
+      "firstCard": "button-market",
+      "firstCardTopRelativeToViewportPx": 213,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "el-GR",
+      "viewport": [
+        360,
+        740
+      ],
+      "entry": "old-map",
+      "storyCards": 35,
+      "fullyVisibleAtOpening": [
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "button-market",
+      "firstCardTopRelativeToViewportPx": -2419,
+      "scrollUpPxToSeeFirstCard": 2419
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "fresh",
+      "storyCards": 35,
+      "fullyVisibleAtOpening": [
+        "button-market",
+        "glider-fair",
+        "echo-canyon",
+        "pocket-planetarium",
+        "ripple-pond",
+        "skate-bows",
+        "starlight-window",
+        "star-harp",
+        "moon-bakery",
+        "waggle-dance",
+        "bubble-garden",
+        "dew-garden",
+        "canal-bookshop",
+        "picnic-railway",
+        "snowplough",
+        "flipbook-cinema",
+        "lantern-cavern"
+      ],
+      "firstCard": "button-market",
+      "firstCardTopRelativeToViewportPx": 123,
+      "scrollUpPxToSeeFirstCard": 0
+    },
+    {
+      "locale": "en-GB",
+      "viewport": [
+        1280,
+        800
+      ],
+      "entry": "old-map",
+      "storyCards": 35,
+      "fullyVisibleAtOpening": [
+        "woodland-camera",
+        "rainwheel",
+        "kite-meadow",
+        "shadow-theatre",
+        "moon-moth",
+        "cloudwhale-post",
+        "comet-orchard",
+        "firefly-choir"
+      ],
+      "firstCard": "button-market",
+      "firstCardTopRelativeToViewportPx": -911,
+      "scrollUpPxToSeeFirstCard": 912
+    }
+  ]
+}
