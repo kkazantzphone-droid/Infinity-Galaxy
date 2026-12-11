@@ -1,0 +1,88 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Fenn’s Compass Meadow',
+  ending: 'Your compass garden',
+  home: 'Back to the map',
+  daisy: 'Daisies',
+  poppy: 'Poppies',
+  jewel: 'Jewel beetle',
+  lady: 'Ladybird',
+  left: 'Slide left',
+  right: 'Slide right',
+  up: 'Slide up',
+  down: 'Slide down',
+  ccw: 'Turn left',
+  cw: 'Turn right',
+  check: 'Wake the flowers',
+  show: 'Light the garden',
+  replay: 'Make a new garden',
+  field:
+    'Drag the magnet by its middle or turn either end. Arrow keys move it. The turn buttons rotate it.',
+  start:
+    'Slide the magnet. Turn its red end until both beetles face their flowers.',
+  adjust: 'Watch the beetles’ heads. Each one needs to face its own flower.',
+  miss: 'The beetles are looking away. Follow the little guide and try again.',
+  one: 'One flower is awake! Move or turn the magnet until the other beetle looks at its flower.',
+  next: 'One flower bed is ready. Help the other two flowers bloom.',
+  ready: 'Both flower beds are ready! Light the garden.',
+  garden: 'Your beetles are pointing to the flowers you woke.',
+};
+const el: typeof en = {
+  title: 'Το λιβάδι με τις πυξίδες του Φεν',
+  ending: 'Ο δικός σου κήπος με πυξίδες',
+  home: 'Πίσω στον χάρτη',
+  daisy: 'Μαργαρίτες',
+  poppy: 'Παπαρούνες',
+  jewel: 'Σκαθαράκι',
+  lady: 'Πασχαλίτσα',
+  left: 'Σύρε αριστερά',
+  right: 'Σύρε δεξιά',
+  up: 'Σύρε προς τα πάνω',
+  down: 'Σύρε προς τα κάτω',
+  ccw: 'Γύρισε αριστερά',
+  cw: 'Γύρισε δεξιά',
+  check: 'Ξύπνα τα λουλούδια',
+  show: 'Φώτισε τον κήπο',
+  replay: 'Φτιάξε νέο κήπο',
+  field:
+    'Σύρε τον μαγνήτη από τη μέση ή γύρισε μια άκρη του. Τον μετακινείς και με τα βελάκια.',
+  start:
+    'Σύρε τον μαγνήτη. Γύρισε την κόκκινη άκρη για να κοιτάξουν τα σκαθαράκια τα λουλούδια τους.',
+  adjust:
+    'Κοίτα πού γυρίζουν τα κεφαλάκια. Κάθε σκαθαράκι ψάχνει το δικό του λουλούδι.',
+  miss: 'Κοιτάζουν αλλού! Ακολούθησε το σημαδάκι και δοκίμασε ξανά.',
+  one: 'Ένα λουλούδι ξύπνησε! Μετακίνησε ή γύρισε τον μαγνήτη για να βρει και το άλλο σκαθαράκι το λουλούδι του.',
+  next: 'Το ένα παρτέρι άνθισε. Βοήθησε και τα άλλα δύο λουλούδια!',
+  ready: 'Άνθισαν και τα δύο παρτέρια! Φώτισε τον κήπο.',
+  garden: 'Τα σκαθαράκια σου δείχνουν τα λουλούδια που ξύπνησες.',
+};
+const de: typeof en = {
+  title: 'Fenns Kompasswiese',
+  ending: 'Dein Kompassgarten',
+  home: 'Zurück zur Karte',
+  daisy: 'Margeriten',
+  poppy: 'Mohnblumen',
+  jewel: 'Prachtkäfer',
+  lady: 'Marienkäfer',
+  left: 'Nach links schieben',
+  right: 'Nach rechts schieben',
+  up: 'Nach oben schieben',
+  down: 'Nach unten schieben',
+  ccw: 'Linksherum drehen',
+  cw: 'Rechtsherum drehen',
+  check: 'Blumen wecken',
+  show: 'Garten beleuchten',
+  replay: 'Neuer Garten',
+  field:
+    'Verschiebe den Magneten in der Mitte oder drehe ein Ende. Die Pfeiltasten verschieben ihn. Mit den Drehtasten drehst du ihn.',
+  start:
+    'Schiebe den Magneten. Dreh sein rotes Ende, bis beide Käfer zu ihren Blumen schauen.',
+  adjust: 'Schau auf die Köpfe. Jeder Käfer sucht seine eigene Blume.',
+  miss: 'Die Käfer schauen woandershin. Folge dem kleinen Pfeil und versuch es noch einmal.',
+  one: 'Eine Blume ist wach! Verschiebe oder drehe den Magneten, bis auch der andere Käfer zu seiner Blume schaut.',
+  next: 'Ein Beet blüht schon. Wecke die beiden anderen Blumen!',
+  ready: 'Beide Beete blühen! Beleuchte deinen Garten.',
+  garden: 'Deine Käfer zeigen auf die Blumen, die du geweckt hast.',
+};
+export const compassCopy = (locale: PrototypeLocale) =>
+  locale === 'de-DE' ? de : locale === 'el-GR' ? el : en;
