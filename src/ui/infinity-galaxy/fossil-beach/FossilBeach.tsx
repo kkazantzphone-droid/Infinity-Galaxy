@@ -319,6 +319,7 @@ export function FossilBeach({
   const keyDown = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const shoreButton = useRef<HTMLButtonElement>(null);
+  const shoreTouch = useRef<number | null>(null);
   const titleId = useId();
   const copy = fossilCopy(locale);
   const ancient = state.phase === 'shore',
@@ -539,6 +540,30 @@ export function FossilBeach({
             ref={shoreButton}
             data-fossil-action="shore"
             data-fossil-cue="true"
+            onTouchStart={(event) => {
+              shoreTouch.current =
+                event.touches.length === 1
+                  ? (event.touches[0]?.identifier ?? null)
+                  : null;
+            }}
+            onTouchCancel={() => {
+              shoreTouch.current = null;
+            }}
+            onTouchEnd={(event) => {
+              const touch = Array.from(event.changedTouches).find(
+                (point) => point.identifier === shoreTouch.current,
+              );
+              shoreTouch.current = null;
+              // A fast tap may omit click. A slow tap can send it to Replay
+              // after the scene changes, so finish the touch before opening.
+              event.preventDefault();
+              if (!touch || event.touches.length) return;
+              const target = document.elementFromPoint(
+                touch.clientX,
+                touch.clientY,
+              );
+              if (event.currentTarget.contains(target)) act({ type: 'shore' });
+            }}
             onClick={() => act({ type: 'shore' })}
           >
             <Icon name="shore" />

@@ -1,3 +1,6 @@
+import { PaperFox } from './paper-fox/PaperFox';
+import { foxCopy } from './paper-fox/copy';
+import parade from './paper-fox/parade.webp';
 import { PineconeAlley } from './pinecone-alley/PineconeAlley';
 import { pineconeCopy } from './pinecone-alley/copy';
 import fair from './pinecone-alley/festival.webp';
@@ -63,6 +66,7 @@ export function NightStories({
     | 'beaver-ferry'
     | 'sail-loft'
     | 'pinecone-alley'
+    | 'paper-fox'
     | 'woodland-camera'
     | 'rainwheel'
     | 'kite-meadow'
@@ -84,7 +88,14 @@ export function NightStories({
   const ferry = ferryTitle(locale);
   const sail = sailCopy(locale);
   const pinecone = pineconeCopy(locale);
+  const fox = foxCopy(locale);
   const stories = [
+    {
+      id: 'paper-fox',
+      invitation: fox.title,
+      title: fox.title,
+      image: parade,
+    },
     {
       id: 'pinecone-alley',
       invitation: pinecone.title,
@@ -227,6 +238,7 @@ export function NightStories({
         {active === 'pinecone-alley' && (
           <PineconeAlley locale={locale} onHome={close} />
         )}
+        {active === 'paper-fox' && <PaperFox locale={locale} onHome={close} />}
         {active === 'kite-meadow' && (
           <KiteMeadow locale={locale} onHome={close} />
         )}
