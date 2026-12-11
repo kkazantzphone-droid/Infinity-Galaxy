@@ -1,0 +1,24 @@
+▶ the paper boats float offline from the title and saved map
+  ✔ harbour · el-GR · touch (8915.883744ms)
+  ✔ saved map · el-GR · touch (8636.98048ms)
+  ✔ harbour · de-DE · keyboard (6042.830966ms)
+  ✔ saved map · de-DE · keyboard (5837.914051ms)
+  ✔ harbour · en-GB · mouse (8047.740648ms)
+  ✔ saved map · en-GB · mouse (7716.558053ms)
+✔ the paper boats float offline from the title and saved map (48953.391481ms)
+▶ the sundial rings offline from the title and saved map
+  ✔ harbour · el-GR · touch (14064.054912ms)
+  ✔ saved map · el-GR · touch (13190.560997ms)
+  ✔ harbour · de-DE · keyboard (12829.645079ms)
+  ✔ saved map · de-DE · keyboard (12423.916027ms)
+  ✔ harbour · en-GB · mouse (13566.925113ms)
+  ✔ saved map · en-GB · mouse (12708.465376ms)
+✔ the sundial rings offline from the title and saved map (82469.165259ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 82934.344064
