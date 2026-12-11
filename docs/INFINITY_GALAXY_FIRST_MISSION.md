@@ -55,6 +55,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Otis the chipmunk tipping a wooden tray with two acorns | Tip the tray to roll around the little fence to a friend. If an acorn settles in the soft moss, tilt back to free it. Send the second acorn to the other friend and visit both homes. |
 | Tavi the jerboa with a hanging sand cup                 | Choose a cord setting, pull the cup aside and let it swing. Open the spout where you want sand to fall. Light two lanterns with your own patterns.                                    |
 | Kiri the water vole with a little wheelbarrow           | Scoop a patch of earth and tip it somewhere else. Give the spring some rain. Lower a bank to help water reach both little trees.                                                      |
+| Fenn the fennec fox with two compass beetles            | Slide the magnet and turn it around. Watch where the beetles point. Aim both at the flowers, then light the two meadow arrangements you discovered.                                   |
 
 ## Night Watch stories
 

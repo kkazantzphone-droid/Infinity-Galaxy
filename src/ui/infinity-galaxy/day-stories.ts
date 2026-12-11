@@ -103,7 +103,17 @@ import { RainGarden } from './rain-garden/RainGarden';
 import { rainCopy } from './rain-garden/copy';
 import rainCopyInvitation from './rain-garden/invitation.webp';
 
+import { CompassMeadow } from './compass-meadow/CompassMeadow';
+import { compassCopy } from './compass-meadow/copy';
+import compassCopyInvitation from './compass-meadow/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'compass-meadow',
+    Board: CompassMeadow,
+    copy: compassCopy,
+    image: compassCopyInvitation,
+  },
   {
     id: 'rain-garden',
     Board: RainGarden,
