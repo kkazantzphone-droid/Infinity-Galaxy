@@ -259,7 +259,17 @@ import { WalkingColours } from './walking-colours/WalkingColours';
 import { walkingCopy } from './walking-colours/copy';
 import walkingCopyInvitation from './walking-colours/invitation.webp';
 
+import { SandcastleBeach } from './sandcastle-beach/SandcastleBeach';
+import { castleCopy } from './sandcastle-beach/copy';
+import castleCopyInvitation from './sandcastle-beach/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'sandcastle-beach',
+    Board: SandcastleBeach,
+    copy: castleCopy,
+    image: castleCopyInvitation,
+  },
   {
     id: 'walking-colours',
     Board: WalkingColours,
