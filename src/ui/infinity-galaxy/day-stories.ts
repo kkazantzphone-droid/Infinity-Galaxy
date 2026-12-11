@@ -187,7 +187,17 @@ import { BubblePatch } from './bubble-patch/BubblePatch';
 import { patchCopy } from './bubble-patch/copy';
 import patchCopyInvitation from './bubble-patch/invitation.webp';
 
+import { PumpkinWagon } from './pumpkin-wagon/PumpkinWagon';
+import { wagonCopy } from './pumpkin-wagon/copy';
+import wagonCopyInvitation from './pumpkin-wagon/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'pumpkin-wagon',
+    Board: PumpkinWagon,
+    copy: wagonCopy,
+    image: wagonCopyInvitation,
+  },
   {
     id: 'bubble-patch',
     Board: BubblePatch,

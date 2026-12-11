@@ -76,6 +76,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Tula and a wooden drop spindle with coloured wool          | Pull a pinch of wool and turn the spindle to twist two strands. Ply them back together and bring the tassels you spun to the wool fair.                                               |
 | Pax the squirrel holding a blue tin-can telephone          | Tap the blue cup to send a knock. Wind the slack string and move the green cup clear of the twig. Call both woodland neighbours on the lines you built.                               |
 | Mira the mole with a bicycle tube and a water basin        | Pump the tube and turn it through the water. Chalk the bubbles, dry the rubber and press on a patch. Test the whole tube, then ride to the picnic on the wheels you mended.           |
+| Pippa and a pony with a two-wheeled orchard wagon          | Lead the pony around the gates and give the wagon room to turn. Collect both crates and watch your wheel tracks lead all the way to the picnic.                                       |
 
 ## Night Watch stories
 
