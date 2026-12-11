@@ -64,6 +64,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Tansy the woodpecker with two wooden birds              | Slide the notched roof, lift the fork and guide a bird through the open window. Listen or watch when your two birds sing at dusk.                                                     |
 | Wren beside a window with a folded paper packet         | Punch a crease or a spot inside the folded paper. Unfold it to see the openings. Hang the snowflake you made in the window.                                                           |
 | Cleo the hermit crab beside two beach sieves            | Pick a handful of beach treasures. Shake the two meshes to catch shells above sea glass and let the sand through. Decorate both castle turrets with your finds.                       |
+| Effie the bat with three patterned wax bowls            | Lower the wick into a bowl, lift it and fan the coat. Dip to different depths to build stripes. Light both birthday windows with your candles.                                        |
 
 ## Night Watch stories
 

@@ -139,7 +139,17 @@ import { ShoreSieves } from './shore-sieves/ShoreSieves';
 import { sieveCopy } from './shore-sieves/copy';
 import sieveCopyInvitation from './shore-sieves/invitation.webp';
 
+import { CandleCottage } from './candle-cottage/CandleCottage';
+import { candleCopy } from './candle-cottage/copy';
+import candleCopyInvitation from './candle-cottage/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'candle-cottage',
+    Board: CandleCottage,
+    copy: candleCopy,
+    image: candleCopyInvitation,
+  },
   {
     id: 'shore-sieves',
     Board: ShoreSieves,
