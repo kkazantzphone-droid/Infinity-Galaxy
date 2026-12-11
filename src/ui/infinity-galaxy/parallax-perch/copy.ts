@@ -1,0 +1,43 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const words = {
+  'en-GB': {
+    title: 'Vera’s Birdwatching Perch',
+    start: 'Slide along the bench. Find the friend and the flag.',
+    again: 'Watch again',
+    home: 'Back to the map',
+    mark: 'Place the stool',
+    miss: 'A tree is in the way. Try sliding sideways.',
+    ready: 'Both in sight!',
+    end: 'Two lovely places to watch.',
+    eye: 'Place on the bench',
+    left: 'Slide left',
+    right: 'Slide right',
+  },
+  'el-GR': {
+    title: 'Το παρατηρητήριο της Βέρας',
+    start: 'Σύρε το σκαμνί. Βρες το ζωάκι και τη σημαία.',
+    again: 'Παίξε ξανά',
+    home: 'Πίσω στον χάρτη',
+    mark: 'Άφησε το σκαμνί εδώ',
+    miss: 'Ένα δέντρο κρύβει τη θέα. Σύρε το σκαμνί στο πλάι.',
+    ready: 'Φαίνονται και τα δύο!',
+    end: 'Δύο όμορφες θέσεις για παρατήρηση.',
+    eye: 'Θέση στον πάγκο',
+    left: 'Πιο αριστερά',
+    right: 'Πιο δεξιά',
+  },
+  'de-DE': {
+    title: 'Veras Beobachtungsplatz',
+    start: 'Rutsche auf der Bank entlang. Finde das Tier und die Fahne.',
+    again: 'Noch einmal schauen',
+    home: 'Zurück zur Karte',
+    mark: 'Hocker hier aufstellen',
+    miss: 'Ein Baum ist im Weg. Rutsche zur Seite.',
+    ready: 'Beide sind zu sehen!',
+    end: 'Zwei schöne Plätze zum Schauen.',
+    eye: 'Platz auf der Bank',
+    left: 'Nach links',
+    right: 'Nach rechts',
+  },
+};
+export const perchCopy = (locale: PrototypeLocale) => words[locale];
