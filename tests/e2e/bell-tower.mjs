@@ -14,6 +14,7 @@ import {
   replayTower,
 } from './bell-tower-route.mjs';
 import { assertThreeBeacons, threeBeaconMap } from './gulls-side-trip.mjs';
+import { testBellCarry } from './bell-tower-carry-route.mjs';
 
 const game = process.env.INFINITY_GALAXY_TOWER_HTML
   ? pathToFileURL(resolve(process.env.INFINITY_GALAXY_TOWER_HTML))
@@ -101,9 +102,16 @@ test('the festival bells ring offline from the title and saved map', async (t) =
     ]) {
       await t.test(`${route} · ${locale} · ${input}`, async () => {
         let page = await open(url, input);
+        const manualMotionOff = route === 'saved map' && input === 'mouse';
         async function enter() {
           if (route === 'saved map') await assertThreeBeacons(page);
           await page.locator('.portable-language select').selectOption(locale);
+          if (manualMotionOff) {
+            const toggle = page.locator('.galaxy-motion-toggle');
+            if ((await toggle.getAttribute('aria-pressed')) === 'true')
+              await toggle.click();
+            assert.equal(await toggle.getAttribute('aria-pressed'), 'false');
+          }
           await enterTower(page, press);
           assert.equal(
             await page.locator('[data-bell-tower]').getAttribute('lang'),
@@ -123,7 +131,8 @@ test('the festival bells ring offline from the title and saved map', async (t) =
               .locator('[data-bell-tower]')
               .screenshot({ path: join(screenshots, 'first.png') });
           }
-          await firstCarry(page, press);
+          if (input === 'keyboard') await firstCarry(page, press);
+          else await testBellCarry(page, input, press);
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
             await page
               .locator('[data-bell-tower]')
@@ -137,6 +146,18 @@ test('the festival bells ring offline from the title and saved map', async (t) =
           await enter();
           await firstCarry(page, press);
           await finishTower(page, press, route === 'saved map');
+          const animation =
+            input === 'keyboard' || manualMotionOff ? 'none' : 'mallow-ring';
+          assert.deepEqual(
+            await page
+              .locator('.mallow-music span')
+              .evaluateAll((stamps) =>
+                stamps.map(
+                  (stamp) => window.getComputedStyle(stamp).animationName,
+                ),
+              ),
+            [animation, animation, animation],
+          );
           if (screenshots) {
             await page.locator('[data-bell-tower]').screenshot({
               path: join(
