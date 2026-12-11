@@ -19,7 +19,17 @@ import { PicnicRailway } from './picnic-railway/PicnicRailway';
 import { railwayCopy } from './picnic-railway/copy';
 import railwayCopyInvitation from './picnic-railway/invitation.webp';
 
+import { CanalBookshop } from './canal-bookshop/CanalBookshop';
+import { canalCopy } from './canal-bookshop/copy';
+import canalCopyInvitation from './canal-bookshop/bookshop-canal.webp';
+
 export const dayStories = [
+  {
+    id: 'canal-bookshop',
+    Board: CanalBookshop,
+    copy: canalCopy,
+    image: canalCopyInvitation,
+  },
   {
     id: 'picnic-railway',
     Board: PicnicRailway,
