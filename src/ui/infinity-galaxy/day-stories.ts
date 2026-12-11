@@ -359,7 +359,17 @@ import { PaperBridges } from './paper-bridges/PaperBridges';
 import { bridgesCopy } from './paper-bridges/copy';
 import bridgesCopyInvitation from './paper-bridges/invitation.webp';
 
+import { RibbonSwings } from './ribbon-swings/RibbonSwings';
+import { swingsCopy } from './ribbon-swings/copy';
+import swingsCopyInvitation from './ribbon-swings/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'ribbon-swings',
+    Board: RibbonSwings,
+    copy: swingsCopy,
+    image: swingsCopyInvitation,
+  },
   {
     id: 'paper-bridges',
     Board: PaperBridges,
