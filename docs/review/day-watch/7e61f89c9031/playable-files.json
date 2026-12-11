@@ -1,0 +1,11 @@
+{
+  "revision": "7e61f89c90312b1852c44b32ee48ce972432eac1",
+  "htmlSha256": "d0cfef5ea0304c57b83ca1b2689a0f9187fd78dec18451d3723c1a0b882ca053",
+  "zipSha256": "5b111b804d22691d4efbba2c6cd819163ae5b8e2de83eafa1665cc60d01dafe3",
+  "executableSha256": "a0ecd046bc979a35037ab7b8b01da04ad829a92c4d1b04aac6acab4a5a2c76f2",
+  "stories": [
+    "ribbon-loom",
+    "wind-post",
+    "lantern-cavern"
+  ]
+}

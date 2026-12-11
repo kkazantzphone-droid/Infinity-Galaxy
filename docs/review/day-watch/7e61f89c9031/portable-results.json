@@ -1,0 +1,103 @@
+{
+  "revision": "7e61f89c90312b1852c44b32ee48ce972432eac1",
+  "htmlSha256": "d0cfef5ea0304c57b83ca1b2689a0f9187fd78dec18451d3723c1a0b882ca053",
+  "completed": 18,
+  "saves": {
+    "legacySha256": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+    "lantern-cavern": {
+      "threeBeaconHtmlSha256": "e46929ea160d9457ddcba6055cefd5b047346a8f1d780035428db41a58d3c77c",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "wind-post": {
+      "threeBeaconHtmlSha256": "e46929ea160d9457ddcba6055cefd5b047346a8f1d780035428db41a58d3c77c",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "ribbon-loom": {
+      "threeBeaconHtmlSha256": "e46929ea160d9457ddcba6055cefd5b047346a8f1d780035428db41a58d3c77c",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    }
+  },
+  "matrix": [
+    {
+      "story": "lantern-cavern",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lantern-cavern",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lantern-cavern",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    }
+  ]
+}

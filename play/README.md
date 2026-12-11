@@ -1,6 +1,6 @@
 # Play Infinity Galaxy
 
-This review build contains 2 new Day Watch stories and all sixteen Night Watch stories. Choose a painted picture at Star Harbour or on the four-world map. In Windows you can also choose a picture on the start screen before selecting a ship.
+This review build contains 3 new Day Watch stories and all sixteen Night Watch stories. Choose a painted picture at Star Harbour or on the four-world map. In Windows you can also choose a picture on the start screen before selecting a ship.
 
 **Windows.** [Download the Windows x64 ZIP](https://github.com/kkazantzphone-droid/Infinity-Galaxy/raw/refs/heads/codex/day-watch-acceptance-evidence/play/Infinity-Galaxy-Windows-x64.zip), choose **Extract all**, then open **InfinityGalaxy.exe** in the extracted folder. The three ship pictures open independent local saves.
 
@@ -8,4 +8,4 @@ This review build contains 2 new Day Watch stories and all sixteen Night Watch s
 
 The map picture takes you back from a side trip. The gold gull-and-boat picture **«Παίξε με τους γλάρους»** opens the gull voyage.
 
-Tested [source 8031012c8792](https://github.com/kkazantzphone-droid/Infinity-Galaxy/commit/8031012c879293484953440c2f7fa5336b2f6c65). [Test results, file hashes and screenshots](../docs/review/day-watch/8031012c8792).
+Tested [source 7e61f89c9031](https://github.com/kkazantzphone-droid/Infinity-Galaxy/commit/7e61f89c90312b1852c44b32ee48ce972432eac1). [Test results, file hashes and screenshots](../docs/review/day-watch/7e61f89c9031).
