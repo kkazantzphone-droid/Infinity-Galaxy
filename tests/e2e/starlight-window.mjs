@@ -82,6 +82,50 @@ async function checkFingerSlides(page) {
   }
 }
 
+async function checkMapAfterFingerSlide(page) {
+  const board = page.locator('[data-starlight-window]');
+  const pane = board.locator('[data-pane="0"]');
+  await pane.scrollIntoViewIfNeeded();
+  const tile = await pane.boundingBox();
+  const grid = await board.locator('.window-panes').boundingBox();
+  const home = await board.locator('[data-window-home]').boundingBox();
+  const mapX = home.x + home.width / 2;
+  const mapY = home.y + home.height / 2;
+  const finger = await page.context().newCDPSession(page);
+  const touch = (type, x, y) =>
+    finger.send('Input.dispatchTouchEvent', {
+      type,
+      touchPoints: x === undefined ? [] : [{ x, y, id: 1 }],
+    });
+  try {
+    await touch('touchStart', mapX, mapY);
+    await touch('touchCancel');
+    await touch('touchStart', mapX, mapY);
+    await touch('touchMove', home.x - 12, mapY);
+    await touch('touchEnd');
+    assert.equal(await board.count(), 1);
+
+    // Lifting outside the pane grid rejects the slide. Chromium may omit
+    // the compatibility click for the very next tap, even on another control.
+    const x = tile.x + tile.width / 2;
+    await touch('touchStart', x, tile.y + tile.height / 2);
+    await touch('touchMove', x, grid.y + grid.height + 10);
+    await touch('touchEnd');
+    assert.equal(await board.getAttribute('data-layout'), '302514');
+    await touch('touchStart', mapX, mapY);
+    await touch('touchEnd');
+    await board.waitFor({ state: 'detached', timeout: 1000 });
+    const invitation = page.locator(
+      '[data-night-story="starlight-window"]:visible',
+    );
+    assert.ok(
+      await invitation.evaluate((e) => e.ownerDocument.activeElement === e),
+    );
+  } finally {
+    await finger.detach();
+  }
+}
+
 test('the painted window shines offline from the title and saved map', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'infinity-window-'));
   const saved = join(dir, 'three-beacon-flight.html');
@@ -164,6 +208,10 @@ test('the painted window shines offline from the title and saved map', async (t)
         }
         try {
           await enter();
+          if (input === 'touch') {
+            await checkMapAfterFingerSlide(page);
+            await enter();
+          }
           if (input === 'touch' && route === 'harbour')
             await checkFingerSlides(page);
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
