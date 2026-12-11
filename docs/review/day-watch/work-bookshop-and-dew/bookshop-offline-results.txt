@@ -1,0 +1,16 @@
+▶ the floating bookshop reaches the village offline from the title and saved map
+  ✔ harbour · el-GR · touch (2881.752856ms)
+  ✔ saved map · el-GR · touch (2935.162148ms)
+  ✔ harbour · de-DE · keyboard (1966.290524ms)
+  ✔ saved map · de-DE · keyboard (1990.822075ms)
+  ✔ harbour · en-GB · mouse (2132.562796ms)
+  ✔ saved map · en-GB · mouse (2274.015001ms)
+✔ the floating bookshop reaches the village offline from the title and saved map (15239.488914ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15492.777415

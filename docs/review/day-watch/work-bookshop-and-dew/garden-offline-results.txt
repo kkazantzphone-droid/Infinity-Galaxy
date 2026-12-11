@@ -1,0 +1,16 @@
+▶ the three dew garden pots flower offline from the title and saved map
+  ✔ harbour · el-GR · touch (2830.139826ms)
+  ✔ saved map · el-GR · touch (3180.018384ms)
+  ✔ harbour · de-DE · keyboard (3186.208506ms)
+  ✔ saved map · de-DE · keyboard (2707.142449ms)
+  ✔ harbour · en-GB · mouse (2494.800913ms)
+  ✔ saved map · en-GB · mouse (2492.948289ms)
+✔ the three dew garden pots flower offline from the title and saved map (18198.866941ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18645.024866
