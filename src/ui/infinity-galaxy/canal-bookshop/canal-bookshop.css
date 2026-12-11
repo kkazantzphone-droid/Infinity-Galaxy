@@ -86,14 +86,6 @@
   border: 1px solid #bca87c;
   border-radius: 0 0 0.65rem 0.65rem;
 }
-.canal-boat,
-.canal-gate-leaf,
-.canal-level-mark {
-  transition: transform 450ms ease-in-out;
-}
-.canal-water {
-  transition: y 450ms ease-in-out;
-}
 .canal-note {
   margin: 0.6rem 0;
   color: #fff3d3;
@@ -149,8 +141,12 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .canal-bookshop * {
-    transition: none;
+@media (prefers-reduced-motion: no-preference) {
+  .night-story-dialog:not([data-motion='off'] *)
+    :is(.canal-boat, .canal-gate-leaf, .canal-level-mark) {
+    transition: transform 450ms ease-in-out;
+  }
+  .night-story-dialog:not([data-motion='off'] *) .canal-water {
+    transition: y 450ms ease-in-out;
   }
 }

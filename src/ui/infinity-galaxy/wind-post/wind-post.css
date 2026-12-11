@@ -62,9 +62,6 @@
   position: absolute;
   height: 40%;
   transform: translate(-50%, -50%);
-  transition:
-    left 0.45s ease,
-    top 0.4s ease;
 }
 .wind-balloon img {
   height: 100%;
@@ -134,8 +131,10 @@
   margin: 8px 0 12px;
   text-align: center;
 }
-@media (prefers-reduced-motion: reduce) {
-  .wind-balloon {
-    transition: none;
+@media (prefers-reduced-motion: no-preference) {
+  .night-story-dialog:not([data-motion='off'] *) .wind-balloon {
+    transition:
+      left 0.45s ease,
+      top 0.4s ease;
   }
 }

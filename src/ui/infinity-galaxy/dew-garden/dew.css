@@ -99,7 +99,6 @@
   left: 0;
   right: 0;
   background: linear-gradient(#75d9e3, #17809a);
-  transition: height 0.25s ease;
 }
 .dew-glass i {
   position: absolute;
@@ -130,8 +129,8 @@
     margin-top: -8%;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .dew-fill {
-    transition: none;
+@media (prefers-reduced-motion: no-preference) {
+  .night-story-dialog:not([data-motion='off'] *) .dew-fill {
+    transition: height 0.25s ease;
   }
 }
