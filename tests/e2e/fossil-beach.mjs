@@ -43,6 +43,28 @@ async function findBoth(page, input) {
   await uncover(page, input, first);
   await brushPebble(page, input);
   await uncover(page, input, first === 'ammonite' ? 'fern' : 'ammonite');
+  if (input === 'touch') {
+    const shore = fossilAction(page, 'shore');
+    const client = await page.context().newCDPSession(page);
+    const box = await shore.boundingBox();
+    assert.ok(box);
+    const middle = [{ x: box.x + box.width / 2, y: box.y + box.height / 2 }];
+    const touch = (type, touchPoints) =>
+      client.send('Input.dispatchTouchEvent', { type, touchPoints });
+    await touch('touchStart', middle);
+    await touch('touchCancel', []);
+    await touch('touchStart', middle);
+    await touch('touchMove', [{ x: box.x - 3, y: middle[0].y }]);
+    await touch('touchEnd', []);
+    await client.detach();
+    assert.equal(await page.locator('[data-fossil-phase="ready"]').count(), 1);
+    // Chrome can omit the compatibility click immediately after a brushing gesture.
+    await shore.evaluate((button) => {
+      button.addEventListener('click', (event) => event.stopPropagation(), {
+        once: true,
+      });
+    });
+  }
   await openShore(page, input);
 }
 
