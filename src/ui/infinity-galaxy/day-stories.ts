@@ -351,7 +351,17 @@ import { StringPuppets } from './string-puppets/StringPuppets';
 import { puppetsCopy } from './string-puppets/copy';
 import puppetsCopyInvitation from './string-puppets/invitation.webp';
 
+import { MarbleHills } from './marble-hills/MarbleHills';
+import { hillsCopy } from './marble-hills/copy';
+import hillsCopyInvitation from './marble-hills/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'marble-hills',
+    Board: MarbleHills,
+    copy: hillsCopy,
+    image: hillsCopyInvitation,
+  },
   {
     id: 'string-puppets',
     Board: StringPuppets,

@@ -1,0 +1,142 @@
+.marble-hills {
+  box-sizing: border-box;
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4d8;
+  line-height: 1.13;
+}
+.marble-hills header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 8px;
+}
+.marble-hills h2 {
+  color: #ffdc95;
+  margin: 0;
+  text-align: left;
+  line-height: 1.1;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+}
+.marble-hills header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.45rem;
+  padding: 0;
+}
+.marble-hills > p {
+  display: grid;
+  align-content: center;
+  min-height: 3.3em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.1;
+}
+.marble-hills .hill-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: auto;
+  max-height: min(48vh, 425px);
+  border: 1px solid #d5ba82;
+  border-radius: 12px;
+  background: #a5c5b7;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.hill-field [data-hill-grip] {
+  cursor: ns-resize;
+}
+.hill-field [data-hill-launch],
+.hill-field [data-hill-panel-target] {
+  cursor: pointer;
+}
+.hill-field:focus-visible,
+.marble-hills button:focus-visible,
+.hill-film input:focus-visible {
+  outline: 3px solid #ffe085;
+  outline-offset: 1px;
+}
+.hill-tools {
+  display: grid;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.hill-tools > div {
+  display: grid;
+  gap: 5px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.marble-hills .hill-tools button {
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 3px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #b5ba9b;
+  background: #28474a;
+  color: #fff4dc;
+  line-height: 1.05;
+  font-weight: 650;
+  font-size: 0.88rem;
+  white-space: normal;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.marble-hills .hill-tools button[aria-pressed='true'] {
+  background: #765232;
+  border-color: #ffc264;
+}
+.marble-hills button:disabled {
+  opacity: 0.52;
+}
+.hill-tools i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffdda0;
+  font-size: 1.35rem;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  line-height: 1;
+}
+.hill-tools button > svg {
+  width: 32px;
+  height: 28px;
+  display: block;
+  flex: none;
+}
+.hill-film {
+  display: flex;
+  align-items: center;
+  padding: 0 6px;
+}
+.hill-film input {
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  accent-color: #ffc568;
+}
+@media (max-width: 540px) {
+  .marble-hills .hill-field {
+    max-height: none;
+  }
+  .marble-hills .hill-tools button {
+    padding: 3px 2px;
+    font-size: 0.78rem;
+    gap: 3px;
+  }
+  .hill-tools button > svg {
+    width: 24px;
+    height: 22px;
+  }
+  .hill-tools i {
+    font-size: 1.1rem;
+  }
+}
