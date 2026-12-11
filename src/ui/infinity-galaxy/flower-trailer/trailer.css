@@ -1,0 +1,97 @@
+.elva {
+  background: #4b5541;
+  color: #fff4d7;
+  padding: 0.7rem;
+  border-radius: 1rem;
+  text-align: center;
+  max-width: 42rem;
+  margin: auto;
+}
+.elva header {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-align: left;
+}
+.elva header img {
+  width: 24%;
+  height: 4.7rem;
+  object-fit: cover;
+  object-position: 8% 60%;
+  border-radius: 0.7rem;
+}
+.elva h2 {
+  flex: 1;
+  font-size: clamp(1rem, 3vw, 1.65rem);
+  margin: 0;
+}
+.elva button {
+  min-width: 42px;
+  min-height: 44px;
+  background: #495f56;
+  color: white;
+  border: 2px solid #e6c997;
+  border-radius: 0.65rem;
+  font-size: 1.05rem;
+}
+.elva svg {
+  display: block;
+  width: 100%;
+  border: 4px solid #a4774d;
+  border-radius: 0.65rem;
+  box-sizing: border-box;
+}
+.elva-controls {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+.elva input {
+  min-width: 0;
+  flex: 1;
+  height: 44px;
+  accent-color: #e4b75e;
+  touch-action: pan-y;
+}
+.elva-views {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3rem;
+  margin-top: 0.65rem;
+}
+.elva p {
+  margin: 0.4rem 0;
+}
+.elva :focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.elva-controls {
+  justify-content: center;
+}
+.elva header {
+  margin-bottom: 0.4rem;
+}
+.elva-views {
+  grid-template-columns: 1fr;
+}
+.elva-views svg {
+  max-height: 12rem;
+  background: #dfc795;
+}
+.elva-portrait {
+  display: block;
+  width: 26%;
+  height: 4.7rem;
+  border-radius: 0.7rem;
+  overflow: hidden;
+}
+.elva header .elva-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 30% 48%;
+  transform: scale(1.9);
+  transform-origin: 32% 38%;
+}

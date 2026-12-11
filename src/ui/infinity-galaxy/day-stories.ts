@@ -363,7 +363,17 @@ import { RibbonSwings } from './ribbon-swings/RibbonSwings';
 import { swingsCopy } from './ribbon-swings/copy';
 import swingsCopyInvitation from './ribbon-swings/invitation.webp';
 
+import { FlowerTrailer } from './flower-trailer/FlowerTrailer';
+import { trailerCopy } from './flower-trailer/copy';
+import trailerCopyInvitation from './flower-trailer/lane.webp';
+
 export const dayStories = [
+  {
+    id: 'flower-trailer',
+    Board: FlowerTrailer,
+    copy: trailerCopy,
+    image: trailerCopyInvitation,
+  },
   {
     id: 'ribbon-swings',
     Board: RibbonSwings,
