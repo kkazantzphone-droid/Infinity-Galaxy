@@ -1,0 +1,82 @@
+.una {
+  background-position: 9% center;
+  background-size: cover;
+  color: #fff4d8;
+  border-radius: 1rem;
+  text-align: center;
+  overflow: hidden;
+}
+.una header,
+.una footer {
+  background: #20392fea;
+  padding: 0.4rem;
+}
+.una header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.una h2 {
+  margin: 0;
+  font:
+    bold clamp(1.05rem, 3vw, 1.8rem) Georgia,
+    serif;
+}
+.una button {
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.una :focus-visible {
+  outline: 3px solid #ffc660;
+  outline-offset: 1px;
+}
+.una-stage {
+  min-height: clamp(195px, 31vh, 320px);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 2%;
+}
+.una-dial {
+  width: min(72%, 320px);
+  touch-action: none;
+  user-select: none;
+}
+.una-stage.both {
+  justify-content: space-evenly;
+  gap: 4px;
+}
+.una-stage.both svg {
+  width: min(47%, 230px);
+}
+.una footer > button {
+  margin: 3px;
+}
+.una p {
+  margin: 0.25rem 0;
+}
+.una-time {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+}
+.una-time input {
+  width: min(65%, 240px);
+  height: 44px;
+  accent-color: #ffc660;
+  touch-action: none;
+}
+@media (max-width: 600px) {
+  .una {
+    background-position: left center;
+  }
+  .una-stage:not(.both) .una-dial {
+    width: 63%;
+  }
+  .una-stage {
+    padding-right: 1%;
+  }
+}
