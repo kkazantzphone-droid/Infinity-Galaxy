@@ -176,6 +176,14 @@ test('the two viewing stools are placed offline from the title and saved map', a
           await firstLook(page, press);
 
           await finishPerch(page, press, route === 'saved map');
+          if (page.viewportSize().width <= 480) {
+            const views = page.locator('.vera-views svg');
+            const rabbit = await views.nth(0).boundingBox();
+            const fox = await views.nth(1).boundingBox();
+            assert.ok(rabbit && fox);
+            assert.ok(rabbit.width >= 240 && fox.width >= 240);
+            assert.ok(fox.y >= rabbit.y + rabbit.height);
+          }
           if (screenshots) {
             await page.locator('[data-parallax-perch]').screenshot({
               path: join(
