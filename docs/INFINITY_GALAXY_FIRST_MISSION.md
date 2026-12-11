@@ -114,6 +114,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Eli rolling a carved wooden picture cube across a sheet of paper       | Roll the cube one square and look at the picture it prints. Tip it back to change the next picture. Help the boat and leaf find their friends, then unfold both picture trails.               |
 | Linnea the hare at a drawing table with two linked pencils             | Put the nib down and guide the tracer through the stars. A second pencil draws your path bigger. Lift the nib for gaps, change the pins to choose a size, then hang both signs.               |
 | Myra the sandpiper with a carved shell and a board of brass pins       | Slide a carving under the board and press the handle. Lift it to see the picture in the pins. Smooth the bits you want to change, then look closely at both pictures in the beach gallery.    |
+| Demi the stoat holding a broom beside a curling stone                  | Brush a patch of ice, then send the stone towards the ring. Brush ahead between glides to help it travel farther. Look back at both trails at the lodge.                                      |
 
 ## Night Watch stories
 

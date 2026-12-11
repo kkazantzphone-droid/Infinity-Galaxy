@@ -339,7 +339,17 @@ import { PinPictures } from './pin-pictures/PinPictures';
 import { pinsCopy } from './pin-pictures/copy';
 import pinsCopyInvitation from './pin-pictures/invitation.webp';
 
+import { CurlingPond } from './curling-pond/CurlingPond';
+import { curlCopy } from './curling-pond/copy';
+import curlCopyInvitation from './curling-pond/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'curling-pond',
+    Board: CurlingPond,
+    copy: curlCopy,
+    image: curlCopyInvitation,
+  },
   {
     id: 'pin-pictures',
     Board: PinPictures,
