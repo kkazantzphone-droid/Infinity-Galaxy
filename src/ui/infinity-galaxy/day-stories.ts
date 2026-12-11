@@ -127,7 +127,17 @@ import { CanopyClimb } from './canopy-climb/CanopyClimb';
 import { canopyCopy } from './canopy-climb/copy';
 import canopyCopyInvitation from './canopy-climb/invitation.webp';
 
+import { CuckooHouse } from './cuckoo-house/CuckooHouse';
+import { cuckooCopy } from './cuckoo-house/copy';
+import cuckooCopyInvitation from './cuckoo-house/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'cuckoo-house',
+    Board: CuckooHouse,
+    copy: cuckooCopy,
+    image: cuckooCopyInvitation,
+  },
   {
     id: 'canopy-climb',
     Board: CanopyClimb,
