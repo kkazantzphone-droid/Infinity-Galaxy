@@ -1,0 +1,148 @@
+.sand-pendulum {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  color: #fff4d8;
+  text-align: center;
+}
+.pend-head,
+.pend-actions,
+.pend-tools,
+.pend-tools > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.pend-head {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.pend-head h2 {
+  color: #ffebbb;
+  text-align: left;
+  margin: 0;
+  font:
+    700 clamp(1.25rem, 3vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.sand-pendulum :focus-visible {
+  outline: 3px solid #fff3ac;
+  outline-offset: 2px;
+}
+.pend-head h2:focus {
+  outline: none;
+}
+.sand-pendulum button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.3rem 0.55rem;
+  border: 2px solid #9a8b73;
+  border-radius: 0.65rem;
+  background: #334650;
+  color: #fff1d2;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.sand-pendulum button svg {
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+.sand-pendulum button[aria-pressed='true'] {
+  border-color: #a1dbcd;
+  background: #345a54;
+}
+.sand-pendulum button.pend-lead {
+  border-color: #f5cf90;
+  background: #795438;
+}
+.pend-view {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 3/2;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: #27434b;
+  box-shadow: 0 0 0 1px #8f8878;
+}
+.pend-view img,
+.pend-view > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  user-select: none;
+}
+.pend-view > svg {
+  touch-action: none;
+  cursor: grab;
+}
+.pend-view > svg:active {
+  cursor: grabbing;
+}
+.pend-view > svg:focus-visible {
+  outline-offset: -4px;
+}
+.pend-status {
+  display: grid;
+  align-items: center;
+  margin: 0.45rem 0;
+}
+.pend-status p,
+.pend-status span {
+  grid-area: 1/1;
+  margin: 0;
+  font-size: clamp(0.88rem, 1.8vw, 1.04rem);
+  line-height: 1.28;
+}
+.pend-status span {
+  visibility: hidden;
+  pointer-events: none;
+}
+.pend-tools,
+.pend-actions {
+  flex-wrap: wrap;
+}
+.pend-tools > div {
+  gap: 3px;
+  padding: 0.18rem;
+  border: 1px solid #647c79;
+  border-radius: 0.8rem;
+}
+.pend-actions {
+  margin-top: 0.45rem;
+}
+@media (max-width: 480px) {
+  .pend-head {
+    margin-bottom: 0.35rem;
+    gap: 0.25rem;
+  }
+  .pend-head h2 {
+    font-size: 1.2rem;
+  }
+  .pend-tools,
+  .pend-actions {
+    gap: 0.25rem;
+  }
+  .pend-tools > div {
+    padding: 0;
+    border: 0;
+    gap: 2px;
+  }
+  .pend-tools button,
+  .pend-actions button {
+    padding: 0.15rem 0.34rem;
+  }
+  .pend-actions span {
+    font-size: 0.87rem;
+  }
+}
