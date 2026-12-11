@@ -391,7 +391,17 @@ import { WaxFish } from './wax-fish/WaxFish';
 import { waxCopy } from './wax-fish/copy';
 import waxCopyInvitation from './wax-fish/invitation.webp';
 
+import { DancingSeeds } from './dancing-seeds/DancingSeeds';
+import { seedsCopy } from './dancing-seeds/copy';
+import seedsCopyInvitation from './dancing-seeds/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'dancing-seeds',
+    Board: DancingSeeds,
+    copy: seedsCopy,
+    image: seedsCopyInvitation,
+  },
   { id: 'wax-fish', Board: WaxFish, copy: waxCopy, image: waxCopyInvitation },
   {
     id: 'rising-stage',
