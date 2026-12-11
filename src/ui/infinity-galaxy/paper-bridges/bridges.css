@@ -1,0 +1,116 @@
+.jia-story {
+  width: min(100%, 46rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4d7;
+}
+.jia-story header,
+.jia-controls > div {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+.jia-story header {
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+.jia-story h2 {
+  margin: 0;
+  text-align: start;
+  color: #ffdfa8;
+  font:
+    700 clamp(1.2rem, 4vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.jia-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 450/316;
+  background: #cda777;
+  overflow: hidden;
+  border: 1px solid #d5bd98;
+  border-radius: 0.9rem;
+  user-select: none;
+  touch-action: none;
+}
+.jia-scene [data-jia-grip],
+.jia-scene [data-jia-cart-grip],
+.jia-scene [data-jia-select] {
+  cursor: grab;
+}
+.jia-controls {
+  display: grid;
+  align-content: center;
+  min-height: 98px;
+}
+.jia-controls > div {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.15rem 0;
+}
+.jia-story button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.2rem 0.38rem;
+  background: #3d514b;
+  border: 1.75px solid #d8c395;
+  color: #fff5da;
+  border-radius: 0.55rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.jia-story button img,
+.jia-story button svg {
+  width: 29px;
+  height: 29px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.jia-story button img {
+  background: #ffebbe;
+  border-radius: 0.25rem;
+}
+.jia-story [data-jia-action='pattern'] img {
+  object-fit: cover;
+}
+.jia-story button[aria-pressed='true'] {
+  box-shadow: inset 0 -3px #ffd17a;
+}
+.jia-story button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 2px;
+}
+.jia-hint {
+  display: grid;
+  max-width: 48ch;
+  margin: 0.32rem auto;
+  line-height: 1.25;
+}
+.jia-hint p {
+  grid-area: 1/1;
+  align-self: start;
+  margin: 0;
+}
+.jia-hint [aria-hidden='true'] {
+  visibility: hidden;
+}
+@media (max-width: 380px) {
+  .jia-controls > div {
+    gap: 0.15rem;
+  }
+  .jia-story button {
+    padding: 0.12rem 0.19rem;
+  }
+  .jia-story button svg,
+  .jia-story button img {
+    width: 25px;
+    height: 26px;
+  }
+}
