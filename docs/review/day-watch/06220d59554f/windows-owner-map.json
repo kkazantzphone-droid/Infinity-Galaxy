@@ -1,0 +1,417 @@
+{
+  "sourceRevision": "06220d59554fb996f1d9500201e86615fe27eac7",
+  "executableSHA256": "d79ae2e97a83745db7f6a86d50a527ea5768ea114c422b442dbfcfe0cc9b4baf",
+  "newest": "music-box",
+  "windows": [
+    {
+      "before": {
+        "w": 1124,
+        "h": 811,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "physicalWindow": {
+        "clientWidth": 1920,
+        "scale": 1,
+        "windowWidth": 1936,
+        "clientHeight": 1061,
+        "windowHeight": 1100
+      },
+      "actual": {
+        "w": 1920,
+        "h": 1061,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "viewportOverride": false
+    },
+    {
+      "before": {
+        "w": 1124,
+        "h": 811,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "physicalWindow": {
+        "windowHeight": 1100,
+        "clientWidth": 1920,
+        "clientHeight": 1061,
+        "scale": 1,
+        "windowWidth": 1936
+      },
+      "actual": {
+        "w": 1920,
+        "h": 1061,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "viewportOverride": false
+    },
+    {
+      "before": {
+        "w": 1124,
+        "h": 811,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "physicalWindow": {
+        "windowWidth": 1936,
+        "scale": 1,
+        "clientWidth": 1920,
+        "windowHeight": 1100,
+        "clientHeight": 1061
+      },
+      "actual": {
+        "w": 1920,
+        "h": 1061,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "viewportOverride": true
+    },
+    {
+      "before": {
+        "w": 1124,
+        "h": 811,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "physicalWindow": {
+        "windowHeight": 1100,
+        "windowWidth": 1936,
+        "scale": 1,
+        "clientHeight": 1061,
+        "clientWidth": 1920
+      },
+      "actual": {
+        "w": 1920,
+        "h": 1061,
+        "scale": 1,
+        "screen": [
+          1920,
+          1080
+        ],
+        "available": [
+          1920,
+          1032
+        ]
+      },
+      "viewportOverride": true
+    }
+  ],
+  "views": [
+    {
+      "name": "native-01-cold-title",
+      "width": 1920,
+      "height": 1061,
+      "scrollY": 0,
+      "controls": {
+        "gulls": {
+          "left": 368.5,
+          "top": 466.375,
+          "right": 1140.765625,
+          "bottom": 566.375,
+          "absoluteTop": 466.375,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": 580.765625,
+          "right": 850.390625,
+          "bottom": 646.359375,
+          "absoluteTop": 580.765625,
+          "fullyVisible": true
+        },
+        "comet": {
+          "left": 371.6875,
+          "top": 2825,
+          "right": 746.09375,
+          "bottom": 2925,
+          "absoluteTop": 2825,
+          "fullyVisible": false
+        }
+      }
+    },
+    {
+      "name": "native-03-continue-map",
+      "width": 1920,
+      "height": 1061,
+      "scrollY": 2045,
+      "controls": {
+        "gulls": {
+          "left": 463.890625,
+          "top": 619.640625,
+          "right": 1441.109375,
+          "bottom": 743.640625,
+          "absoluteTop": 2664.640625,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": -1805.578125,
+          "right": 857.1875,
+          "bottom": -1733.984375,
+          "absoluteTop": 239.421875,
+          "fullyVisible": false
+        },
+        "numeria": {
+          "left": 463.890625,
+          "top": 758.03125,
+          "right": 944.09375,
+          "bottom": 998.03125,
+          "absoluteTop": 2803.03125,
+          "fullyVisible": true
+        }
+      }
+    },
+    {
+      "name": "native-04-returned-map",
+      "width": 1920,
+      "height": 1061,
+      "scrollY": 2045,
+      "controls": {
+        "gulls": {
+          "left": 463.890625,
+          "top": 619.640625,
+          "right": 1441.109375,
+          "bottom": 743.640625,
+          "absoluteTop": 2664.640625,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": -1805.578125,
+          "right": 857.1875,
+          "bottom": -1733.984375,
+          "absoluteTop": 239.421875,
+          "fullyVisible": false
+        },
+        "numeria": {
+          "left": 463.890625,
+          "top": 758.03125,
+          "right": 944.09375,
+          "bottom": 998.03125,
+          "absoluteTop": 2803.03125,
+          "fullyVisible": true
+        }
+      }
+    },
+    {
+      "name": "native-05-cold-continue-map",
+      "width": 1920,
+      "height": 1061,
+      "scrollY": 2045,
+      "controls": {
+        "gulls": {
+          "left": 463.890625,
+          "top": 619.640625,
+          "right": 1441.109375,
+          "bottom": 743.640625,
+          "absoluteTop": 2664.640625,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": -1805.578125,
+          "right": 857.1875,
+          "bottom": -1733.984375,
+          "absoluteTop": 239.421875,
+          "fullyVisible": false
+        },
+        "numeria": {
+          "left": 463.890625,
+          "top": 758.03125,
+          "right": 944.09375,
+          "bottom": 998.03125,
+          "absoluteTop": 2803.03125,
+          "fullyVisible": true
+        }
+      }
+    },
+    {
+      "name": "1920-viewport-01-cold-title",
+      "width": 1920,
+      "height": 1080,
+      "scrollY": 0,
+      "controls": {
+        "gulls": {
+          "left": 368.5,
+          "top": 466.375,
+          "right": 1140.765625,
+          "bottom": 566.375,
+          "absoluteTop": 466.375,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": 580.765625,
+          "right": 850.390625,
+          "bottom": 646.359375,
+          "absoluteTop": 580.765625,
+          "fullyVisible": true
+        },
+        "comet": {
+          "left": 371.6875,
+          "top": 2825,
+          "right": 746.09375,
+          "bottom": 2925,
+          "absoluteTop": 2825,
+          "fullyVisible": false
+        }
+      }
+    },
+    {
+      "name": "1920-viewport-03-continue-map",
+      "width": 1920,
+      "height": 1080,
+      "scrollY": 2035,
+      "controls": {
+        "gulls": {
+          "left": 463.890625,
+          "top": 629.640625,
+          "right": 1441.109375,
+          "bottom": 753.640625,
+          "absoluteTop": 2664.640625,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": -1795.578125,
+          "right": 857.1875,
+          "bottom": -1723.984375,
+          "absoluteTop": 239.421875,
+          "fullyVisible": false
+        },
+        "numeria": {
+          "left": 463.890625,
+          "top": 768.03125,
+          "right": 944.09375,
+          "bottom": 1008.03125,
+          "absoluteTop": 2803.03125,
+          "fullyVisible": true
+        }
+      }
+    },
+    {
+      "name": "1920-viewport-04-returned-map",
+      "width": 1920,
+      "height": 1080,
+      "scrollY": 2035,
+      "controls": {
+        "gulls": {
+          "left": 463.890625,
+          "top": 629.640625,
+          "right": 1441.109375,
+          "bottom": 753.640625,
+          "absoluteTop": 2664.640625,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": -1795.578125,
+          "right": 857.1875,
+          "bottom": -1723.984375,
+          "absoluteTop": 239.421875,
+          "fullyVisible": false
+        },
+        "numeria": {
+          "left": 463.890625,
+          "top": 768.03125,
+          "right": 944.09375,
+          "bottom": 1008.03125,
+          "absoluteTop": 2803.03125,
+          "fullyVisible": true
+        }
+      }
+    },
+    {
+      "name": "1920-viewport-05-cold-continue-map",
+      "width": 1920,
+      "height": 1080,
+      "scrollY": 2035,
+      "controls": {
+        "gulls": {
+          "left": 463.890625,
+          "top": 629.640625,
+          "right": 1441.109375,
+          "bottom": 753.640625,
+          "absoluteTop": 2664.640625,
+          "fullyVisible": true
+        },
+        "newest": {
+          "left": 504.5,
+          "top": -1795.578125,
+          "right": 857.1875,
+          "bottom": -1723.984375,
+          "absoluteTop": 239.421875,
+          "fullyVisible": false
+        },
+        "numeria": {
+          "left": 463.890625,
+          "top": 768.03125,
+          "right": 944.09375,
+          "bottom": 1008.03125,
+          "absoluteTop": 2803.03125,
+          "fullyVisible": true
+        }
+      }
+    }
+  ],
+  "unfinishedNumeria": [
+    "4",
+    "5",
+    "?",
+    "7",
+    "8"
+  ],
+  "allSlotsUnchanged": true
+}

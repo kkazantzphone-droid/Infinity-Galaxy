@@ -1,0 +1,17 @@
+# Finding the stories
+
+On the Windows start screen or four-world map, choose **Play with the gulls** (**Παίξε με τους γλάρους**). From a reopened four-world map choose **Picture stories** (**Ιστορίες με εικόνες**) to bring the first painted story into view. **Back to my map** restores your earlier map position and keyboard focus. The next Tab reaches the gulls. [Greek Windows map](windows-greek-map.png) · [Windows pictures](windows-greek-picture-stories.png) · [Offline pictures](portable-greek-picture-stories.png)
+
+The shortcut was checked on the actual extracted game at widths of 320, 360, 1124 and 1920 pixels and on the portable game in Greek, German and English. The historical synthetic save reopened at its previous partly solved world. [Windows inputs and restoration](windows-picture-story-shortcut.json) · [Portable inputs and restoration](portable-picture-stories.json) · [Saved voyages](windows-legacy-voyages.json) · [Title and gulls](windows-title-and-gulls.json)
+
+Nix’s orbiting letters, Moss’s canoe wake, Poppy’s falling tiles and Jori’s pegged cylinder all passed on the first Windows run. Their endings retain the child’s own work. [Nix](windows-moonlight-mail.json) · [Moss](windows-duckling-canoe.json) · [Poppy](windows-tumbling-tiles.json) · [Jori](windows-music-box.json)
+
+## What needed a second try
+
+Every new story had a pictured first action in view at German 320px, Greek 360px and English 1280px. All 16 earlier Night Watch stories also passed on this Windows executable from the title and reopened map on their first attempt. The earlier 37-story executable independently passed that same 16-story check. The SHA-256 of its report was `f07d0bdd6b935378d3acba0034120541af9c68c9b8242f5e9b7ff2f9ffbd0401`. [First pictured actions](first-moves/results.json) · [Earlier-story results on this build](windows-existing-16.json) · [Pottery ending](existing-pottery-wheel.png) · [Ferry ending](existing-beaver-ferry.png)
+
+The first Windows pass completed 39 of 41 stories. On Suki’s cold saved-map route, the visible WebView remained responsive but delivered zero animation frames during two one-second probes, including after reactivation. The playtest was waiting for two frames. On Ida’s cold route, the mouse roller missed its expected position. The original Ida run did not capture enough input data to establish why. [Suki’s first probe](suki-first-probe.json) · [After reactivation](suki-after-reactivation.json) · [Ida’s first screen](ida-first-miss.png)
+
+Both entire stories then passed with fresh synthetic profiles on the exact same extracted executable. Suki took 32.7 seconds and Ida took 27.3 seconds. Ida’s pointer trace reached the two expected roller positions, 72 and 26. The combined result keeps both attempts. [Inputs, attempts and slots](windows-results.json)
+
+The initial shipped Chrome run passed 290 of the 291 tests it registered. Chrome canceled the synthetic HTML save during Ribbon Loom before that suite could register its three saved-map subtests. A dedicated repeat of Ribbon Loom passed all four tests, including recreating and reopening that file in all three languages. The full pinned repeat passed 258 unit tests and all 294 shipped Chrome tests. The independent offline run passed all 246 entry and language routes on its first attempt. [Full repeated project and Chrome checks](project-checks.json) · [Independent offline routes](portable-results.json)

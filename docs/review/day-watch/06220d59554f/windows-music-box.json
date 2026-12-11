@@ -1,0 +1,353 @@
+{
+  "sourceRevision": "06220d59554fb996f1d9500201e86615fe27eac7",
+  "executableSHA256": "d79ae2e97a83745db7f6a86d50a527ea5768ea114c422b442dbfcfe0cc9b4baf",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "scores": {
+        "bird": {
+          "layout": [
+            "high-0",
+            "high-2",
+            "mid-4"
+          ],
+          "pattern": [
+            4,
+            0,
+            4,
+            0,
+            2,
+            0
+          ],
+          "rest": "M366 302Q368 269 371 237Q376 234 381 237Q383 269 386 302Z",
+          "bent": "M366 302Q368 269 371 242.55774398439576Q376 239.55774398439576 381 242.55774398439576Q383 269 386 302Z",
+          "contact": {
+            "pin": [
+              376,
+              242.5577392578125
+            ],
+            "tooth": [
+              376,
+              242.5577392578125
+            ]
+          },
+          "forward": 207.00001858835185,
+          "backward": 54.000017900181774,
+          "performance": [
+            {
+              "current": 2,
+              "notes": [
+                "high"
+              ],
+              "dancerY": -16.020017623901367
+            },
+            {
+              "current": 3,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 4,
+              "notes": [
+                "mid"
+              ],
+              "dancerY": -6.888607978820801
+            },
+            {
+              "current": 5,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 0,
+              "notes": [
+                "high"
+              ],
+              "dancerY": -16.020017623901367
+            },
+            {
+              "current": 1,
+              "notes": [],
+              "dancerY": 0
+            }
+          ]
+        },
+        "rabbit": {
+          "layout": [
+            "low-0",
+            "low-1",
+            "mid-1"
+          ],
+          "pattern": [
+            1,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rest": "M216 320Q218 269 221 237Q226 234 231 237Q233 269 236 320Z",
+          "bent": "M216 320Q218 269 221 242.55774398439576Q226 239.55774398439576 231 242.55774398439576Q233 269 236 320Z",
+          "contact": {
+            "pin": [
+              226,
+              242.5577392578125
+            ],
+            "tooth": [
+              226,
+              242.5577392578125
+            ]
+          },
+          "forward": 207.00001858835185,
+          "backward": 54.000017900181774,
+          "performance": [
+            {
+              "current": 2,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 3,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 4,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 5,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 0,
+              "notes": [
+                "low"
+              ],
+              "dancerY": -9.790011405944824
+            },
+            {
+              "current": 1,
+              "notes": [
+                "low",
+                "mid"
+              ],
+              "dancerY": -9.790011405944824
+            }
+          ]
+        }
+      },
+      "measuredTones": [
+        {
+          "hz": 261.63,
+          "samples": [
+            261.63,
+            261.63,
+            261.63,
+            261.63,
+            261.63
+          ]
+        },
+        {
+          "hz": 329.63,
+          "samples": [
+            329.63,
+            329.63,
+            329.63,
+            329.63,
+            329.63
+          ]
+        },
+        {
+          "hz": 392,
+          "samples": [
+            392,
+            392,
+            392,
+            392,
+            392
+          ]
+        }
+      ],
+      "mutedSixBeats": true,
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "scores": {
+        "rabbit": {
+          "layout": [
+            "low-3",
+            "low-4",
+            "mid-4"
+          ],
+          "pattern": [
+            0,
+            0,
+            0,
+            1,
+            3,
+            0
+          ],
+          "rest": "M216 320Q218 269 221 237Q226 234 231 237Q233 269 236 320Z",
+          "bent": "M216 320Q218 269 221 242.5577387196402Q226 239.5577387196402 231 242.5577387196402Q233 269 236 320Z",
+          "contact": {
+            "pin": [
+              226,
+              242.5577392578125
+            ],
+            "tooth": [
+              226,
+              242.5577392578125
+            ]
+          },
+          "forward": 207.0000184317658,
+          "backward": 54.000048842301624,
+          "performance": [
+            {
+              "current": 2,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 3,
+              "notes": [
+                "low"
+              ],
+              "dancerY": -9.680000305175781
+            },
+            {
+              "current": 4,
+              "notes": [
+                "low",
+                "mid"
+              ],
+              "dancerY": -9.680000305175781
+            },
+            {
+              "current": 5,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 0,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 1,
+              "notes": [],
+              "dancerY": 0
+            }
+          ]
+        },
+        "bird": {
+          "layout": [
+            "high-1",
+            "high-3",
+            "mid-5"
+          ],
+          "pattern": [
+            0,
+            4,
+            0,
+            4,
+            0,
+            2
+          ],
+          "rest": "M366 302Q368 269 371 237Q376 234 381 237Q383 269 386 302Z",
+          "bent": "M366 302Q368 269 371 242.5577387196402Q376 239.5577387196402 381 242.5577387196402Q383 269 386 302Z",
+          "contact": {
+            "pin": [
+              376,
+              242.5577392578125
+            ],
+            "tooth": [
+              376,
+              242.5577392578125
+            ]
+          },
+          "forward": 207.0000184317658,
+          "backward": 54.000048842301624,
+          "performance": [
+            {
+              "current": 2,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 3,
+              "notes": [
+                "high"
+              ],
+              "dancerY": -15.84000015258789
+            },
+            {
+              "current": 4,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 5,
+              "notes": [
+                "mid"
+              ],
+              "dancerY": -6.811200141906738
+            },
+            {
+              "current": 0,
+              "notes": [],
+              "dancerY": 0
+            },
+            {
+              "current": 1,
+              "notes": [
+                "high"
+              ],
+              "dancerY": -15.84000015258789
+            }
+          ]
+        }
+      },
+      "measuredTones": [
+        {
+          "hz": 261.63,
+          "samples": [
+            261.63,
+            261.63,
+            261.63,
+            261.63,
+            261.63
+          ]
+        },
+        {
+          "hz": 329.63,
+          "samples": [
+            329.63,
+            329.63,
+            329.63,
+            329.63,
+            329.63
+          ]
+        },
+        {
+          "hz": 392,
+          "samples": [
+            392,
+            392,
+            392,
+            392,
+            392
+          ]
+        }
+      ],
+      "mutedSixBeats": true,
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

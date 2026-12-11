@@ -1,0 +1,649 @@
+{
+  "sourceRevision": "06220d59554fb996f1d9500201e86615fe27eac7",
+  "executableSHA256": "d79ae2e97a83745db7f6a86d50a527ea5768ea114c422b442dbfcfe0cc9b4baf",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "rows": {
+        "sun": {
+          "missed": {
+            "places": [
+              76,
+              133,
+              190,
+              228,
+              320,
+              378,
+              435,
+              492
+            ],
+            "reached": 4,
+            "result": "gap",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": 125.00000000000006,
+                "lastBefore": 123.98823516412435,
+                "firstBeyond": 126.32912446267423,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": 182.00000000000006,
+                "lastBefore": 181.80222148302707,
+                "firstBeyond": 184.83007246885833,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "face": 220.00000000000006,
+                "lastBefore": 217.14494628713652,
+                "firstBeyond": 221.72554598287516,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              25,
+              30
+            ],
+            "visibleFrames": 47
+          },
+          "earned": {
+            "places": [
+              76,
+              133,
+              190,
+              251.75001008845555,
+              320,
+              378,
+              435,
+              492
+            ],
+            "reached": 8,
+            "result": "flag",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": 125.00000000000006,
+                "lastBefore": 123.98823516412435,
+                "firstBeyond": 126.32912446267423,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": 182.00000000000006,
+                "lastBefore": 181.80222148302707,
+                "firstBeyond": 184.83007246885833,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "face": 243.75000000000006,
+                "lastBefore": 241.15743642565826,
+                "firstBeyond": 243.8656633220845,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "face": 312.0000000000001,
+                "lastBefore": 310.29988907068,
+                "firstBeyond": 312.3065887445234,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "face": 370.0000000000001,
+                "lastBefore": 368.9873804043003,
+                "firstBeyond": 371.3122959312007,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "face": 427.0000000000001,
+                "lastBefore": 425.1444738180555,
+                "firstBeyond": 428.8790844307319,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "face": 484.0000000000001,
+                "lastBefore": 481.90332993075344,
+                "firstBeyond": 484.8415731726105,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              25,
+              36,
+              48,
+              59,
+              68,
+              78
+            ],
+            "visibleFrames": 94
+          },
+          "keptContactFrames": [
+            0,
+            14,
+            25,
+            36,
+            48,
+            59,
+            68,
+            78
+          ],
+          "replayedAngles": [
+            0.20225535992990398,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "moon": {
+          "missed": {
+            "places": [
+              76,
+              133,
+              170,
+              255,
+              310,
+              350,
+              440,
+              494
+            ],
+            "reached": 3,
+            "result": "gap",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": -495.0000000000001,
+                "lastBefore": -496.0117648358758,
+                "firstBeyond": -493.67087553732586,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": -458.0000000000001,
+                "lastBefore": -460.8317570028084,
+                "firstBeyond": -456.42034846564013,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              19
+            ],
+            "visibleFrames": 38
+          },
+          "earned": {
+            "places": [
+              76,
+              133,
+              196.75003009722582,
+              255,
+              310,
+              373.24998629651446,
+              440,
+              494
+            ],
+            "reached": 8,
+            "result": "flag",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": -495.0000000000001,
+                "lastBefore": -496.0117648358758,
+                "firstBeyond": -493.67087553732586,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": -431.249969482422,
+                "lastBefore": -433.5368193360064,
+                "firstBeyond": -430.82966446267915,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "face": -373,
+                "lastBefore": -376.75518188494425,
+                "firstBeyond": -373.0079090402479,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "face": -318.0000000000001,
+                "lastBefore": -318.5841677033907,
+                "firstBeyond": -314.916003195403,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "face": -254.75001525878912,
+                "lastBefore": -255.9723921406532,
+                "firstBeyond": -254.17824868065617,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "face": -188.00000000000006,
+                "lastBefore": -189.22424474051817,
+                "firstBeyond": -186.39213494442407,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "face": -134.00000000000006,
+                "lastBefore": -137.00191841161697,
+                "firstBeyond": -132.85552618194467,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              26,
+              36,
+              45,
+              57,
+              68,
+              76
+            ],
+            "visibleFrames": 92
+          },
+          "keptContactFrames": [
+            0,
+            14,
+            26,
+            36,
+            45,
+            57,
+            68,
+            76
+          ],
+          "replayedAngles": [
+            0.1343138275816399,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "rows": {
+        "moon": {
+          "missed": {
+            "places": [
+              76,
+              133,
+              170,
+              255,
+              310,
+              350,
+              440,
+              494
+            ],
+            "reached": 3,
+            "result": "gap",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": -495,
+                "lastBefore": -498.5964135058919,
+                "firstBeyond": -488.01499924907387,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": -458,
+                "lastBefore": -479,
+                "firstBeyond": -436.67321202718034,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              19
+            ],
+            "visibleFrames": 5
+          },
+          "earned": {
+            "places": [
+              76,
+              133,
+              191.74999391669786,
+              255,
+              310,
+              371.7499939166979,
+              440,
+              494
+            ],
+            "reached": 8,
+            "result": "flag",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": -495,
+                "lastBefore": -498.5964135058919,
+                "firstBeyond": -488.01499924907387,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": -436.25,
+                "lastBefore": -436.67321202718034,
+                "firstBeyond": -426.0165616708524,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "face": -373,
+                "lastBefore": -420.25,
+                "firstBeyond": -372.8026072513717,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "face": -318,
+                "lastBefore": -357,
+                "firstBeyond": -307.28350392202555,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "face": -256.24999999999994,
+                "lastBefore": -287.1516733435526,
+                "firstBeyond": -253.0153117334296,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "face": -187.99999999999997,
+                "lastBefore": -217.82135068344164,
+                "firstBeyond": -184.2674991239195,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "face": -134,
+                "lastBefore": -146.21850979930238,
+                "firstBeyond": -120.01624918649668,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              25,
+              36,
+              45,
+              56,
+              67,
+              75
+            ],
+            "visibleFrames": 10
+          },
+          "keptContactFrames": [
+            0,
+            14,
+            25,
+            36,
+            45,
+            56,
+            67,
+            75
+          ],
+          "replayedAngles": [
+            0.8934544743254874,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sun": {
+          "missed": {
+            "places": [
+              76,
+              133,
+              190,
+              228,
+              320,
+              378,
+              435,
+              492
+            ],
+            "reached": 4,
+            "result": "gap",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": 124.99999999999997,
+                "lastBefore": 121.40358649410808,
+                "firstBeyond": 131.9850007509261,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": 181.99999999999997,
+                "lastBefore": 181.80222148302698,
+                "firstBeyond": 191.98406329785897,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "face": 219.99999999999997,
+                "lastBefore": 197.99999999999997,
+                "firstBeyond": 243.8656633220844,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              25,
+              30
+            ],
+            "visibleFrames": 6
+          },
+          "earned": {
+            "places": [
+              76,
+              133,
+              190,
+              254.50001697934326,
+              320,
+              378,
+              435,
+              492
+            ],
+            "reached": 8,
+            "result": "flag",
+            "contacts": [
+              {
+                "from": 0,
+                "to": 1,
+                "face": 124.99999999999997,
+                "lastBefore": 121.40358649410808,
+                "firstBeyond": 131.9850007509261,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "face": 181.99999999999997,
+                "lastBefore": 181.80222148302698,
+                "firstBeyond": 191.98406329785897,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "face": 246.50003051757812,
+                "lastBefore": 243.8656633220844,
+                "firstBeyond": 247.98437578221467,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "face": 312,
+                "lastBefore": 310.3186657362013,
+                "firstBeyond": 316.48315636237,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "face": 370,
+                "lastBefore": 328,
+                "firstBeyond": 371.3122959312006,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "face": 427,
+                "lastBefore": 386,
+                "firstBeyond": 436.66344636459223,
+                "lo": null,
+                "hi": null
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "face": 483.99999999999994,
+                "lastBefore": 457.24583456235814,
+                "firstBeyond": 489.9853132352818,
+                "lo": null,
+                "hi": null
+              }
+            ],
+            "observedGeometryHitFrames": [
+              0,
+              14,
+              25,
+              38,
+              49,
+              60,
+              69,
+              79
+            ],
+            "visibleFrames": 10
+          },
+          "keptContactFrames": [
+            0,
+            14,
+            25,
+            38,
+            49,
+            60,
+            69,
+            79
+          ],
+          "replayedAngles": [
+            0.8934544743254874,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

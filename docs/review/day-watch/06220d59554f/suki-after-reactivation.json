@@ -1,0 +1,12 @@
+{
+  "animation": "no frames in one second",
+  "visible": "visible",
+  "focus": "<button type=\"button\" data-top-bed=\"daisy\" title=\"Στεφάνι με μαργαρίτες\" aria-label=\"Στεφάνι με μαργαρίτες\" aria-pressed=\"true\"><svg viewBox=\"-16 -16 32 32\" ari",
+  "title": "Οι σβούρες της Σούκι",
+  "stage": "work",
+  "motion": "off",
+  "reduced": false,
+  "frame": "0",
+  "text": "Κράτα τη μύτη της σβούρας μέσα στο στεφάνι. Σύρε τη χάντρα προς τη μέση και τράβηξε το κορδόνι.",
+  "pictures": 13
+}

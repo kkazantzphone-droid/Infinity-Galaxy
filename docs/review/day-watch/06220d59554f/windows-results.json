@@ -1,0 +1,6374 @@
+{
+  "sourceRevision": "06220d59554fb996f1d9500201e86615fe27eac7",
+  "executableSHA256": "d79ae2e97a83745db7f6a86d50a527ea5768ea114c422b442dbfcfe0cc9b4baf",
+  "attempts": [
+    {
+      "run": "windows-ysCYMZ",
+      "sha256": "5c5c97d88c8390ca37468180fdb22f2ad45900dafc6b1a3c68522dff0502a241",
+      "boards": [
+        {
+          "name": "music-box",
+          "status": "pass"
+        },
+        {
+          "name": "tumbling-tiles",
+          "status": "pass"
+        },
+        {
+          "name": "duckling-canoe",
+          "status": "pass"
+        },
+        {
+          "name": "moonlight-mail",
+          "status": "pass"
+        },
+        {
+          "name": "candle-cottage",
+          "status": "pass"
+        },
+        {
+          "name": "shore-sieves",
+          "status": "pass"
+        },
+        {
+          "name": "snowflake-studio",
+          "status": "pass"
+        },
+        {
+          "name": "cuckoo-house",
+          "status": "pass"
+        },
+        {
+          "name": "canopy-climb",
+          "status": "pass"
+        },
+        {
+          "name": "spinning-tops",
+          "status": "fail",
+          "error": "Command failed: pwsh -NoProfile -NonInteractive -Command $p = Get-Process -Id 144892 -ErrorAction Stop; [void]$p.CloseMainWindow()\nGet-Process: Cannot find a process with the process identifier 144892.\r\n"
+        },
+        {
+          "name": "meadow-fences",
+          "status": "pass"
+        },
+        {
+          "name": "star-mobile",
+          "status": "pass"
+        },
+        {
+          "name": "marbling-pond",
+          "status": "pass"
+        },
+        {
+          "name": "compass-meadow",
+          "status": "pass"
+        },
+        {
+          "name": "rain-garden",
+          "status": "pass"
+        },
+        {
+          "name": "sand-pendulum",
+          "status": "pass"
+        },
+        {
+          "name": "acorn-run",
+          "status": "pass"
+        },
+        {
+          "name": "rockpool-printshop",
+          "status": "fail",
+          "error": "The expression evaluated to a falsy value:\n\n  assert.ok(Math.abs((await asNumber(p, 'roller-x')) - end) < 2)\n"
+        },
+        {
+          "name": "clockwork-carousel",
+          "status": "pass"
+        },
+        {
+          "name": "bell-tower",
+          "status": "pass"
+        },
+        {
+          "name": "reef-sketcher",
+          "status": "pass"
+        },
+        {
+          "name": "popup-book",
+          "status": "pass"
+        },
+        {
+          "name": "button-market",
+          "status": "pass"
+        },
+        {
+          "name": "glider-fair",
+          "status": "pass"
+        },
+        {
+          "name": "echo-canyon",
+          "status": "pass"
+        },
+        {
+          "name": "pocket-planetarium",
+          "status": "pass"
+        },
+        {
+          "name": "ripple-pond",
+          "status": "pass"
+        },
+        {
+          "name": "skate-bows",
+          "status": "pass"
+        },
+        {
+          "name": "starlight-window",
+          "status": "pass"
+        },
+        {
+          "name": "star-harp",
+          "status": "pass"
+        },
+        {
+          "name": "moon-bakery",
+          "status": "pass"
+        },
+        {
+          "name": "waggle-dance",
+          "status": "pass"
+        },
+        {
+          "name": "bubble-garden",
+          "status": "pass"
+        },
+        {
+          "name": "dew-garden",
+          "status": "pass"
+        },
+        {
+          "name": "canal-bookshop",
+          "status": "pass"
+        },
+        {
+          "name": "picnic-railway",
+          "status": "pass"
+        },
+        {
+          "name": "snowplough",
+          "status": "pass"
+        },
+        {
+          "name": "flipbook-cinema",
+          "status": "pass"
+        },
+        {
+          "name": "lantern-cavern",
+          "status": "pass"
+        },
+        {
+          "name": "wind-post",
+          "status": "pass"
+        },
+        {
+          "name": "ribbon-loom",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "run": "windows-tFTftC",
+      "sha256": "dbc630c4da92eb10d5520de5e6c581fc8991243c8f37c5f1e7a3ea82c43c5159",
+      "boards": [
+        {
+          "name": "spinning-tops",
+          "status": "pass"
+        },
+        {
+          "name": "rockpool-printshop",
+          "status": "pass"
+        }
+      ]
+    }
+  ],
+  "initiallyFailed": [
+    "spinning-tops",
+    "rockpool-printshop"
+  ],
+  "boards": [
+    {
+      "name": "music-box",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "music-box-desktop-start.png",
+        "music-box-ending.png",
+        "music-box-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T14:58:41.179Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2478,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 395
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2563,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 937
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2369,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 947
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 5,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 49.8,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "tumbling-tiles",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "tumbling-tiles-desktop-start.png",
+        "tumbling-tiles-ending.png",
+        "tumbling-tiles-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T14:59:31.024Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2522,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 606
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2380,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1016
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 3213,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 711
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 6,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 43.1,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "duckling-canoe",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "duckling-canoe-desktop-start.png",
+        "duckling-canoe-ending.png",
+        "duckling-canoe-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:00:14.084Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 3214,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 811
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2712,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 942
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "unavailable",
+          "previousPortReused": false,
+          "menuMs": 2507,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 817
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 7,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 32.9,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "moonlight-mail",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "moonlight-mail-desktop-start.png",
+        "moonlight-mail-ending.png",
+        "moonlight-mail-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:00:46.982Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2305,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 576
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2237,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 687
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2222,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 723
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 8,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 29.5,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "candle-cottage",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "candle-cottage-desktop-start.png",
+        "candle-cottage-ending.png",
+        "candle-cottage-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:01:16.502Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2812,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 680
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2594,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 535
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2158,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 684
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 9,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 51.5,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "shore-sieves",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "shore-sieves-desktop-start.png",
+        "shore-sieves-ending.png",
+        "shore-sieves-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:02:07.958Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2369,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 562
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 3821,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 617
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2634,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 706
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 57.6,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "snowflake-studio",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "snowflake-studio-desktop-start.png",
+        "snowflake-studio-ending.png",
+        "snowflake-studio-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:03:05.546Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2699,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 896
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2767,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 783
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2543,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 614
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 11,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 21.9,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "cuckoo-house",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "cuckoo-house-desktop-start.png",
+        "cuckoo-house-ending.png",
+        "cuckoo-house-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:03:27.468Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2488,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 567
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2630,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 696
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2370,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 590
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 12,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 37.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "canopy-climb",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "canopy-climb-desktop-start.png",
+        "canopy-climb-ending.png",
+        "canopy-climb-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:04:04.754Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2575,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 569
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2406,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1481
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 3975,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 629
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 13,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 36.7,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "spinning-tops",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "spinning-tops-desktop-start.png",
+        "spinning-tops-ending.png",
+        "spinning-tops-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:30:15.054Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2497,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 345
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2062,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 589
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2153,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 560
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 14,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 32.7,
+      "evidenceRun": "windows-tFTftC"
+    },
+    {
+      "name": "meadow-fences",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "meadow-fences-desktop-start.png",
+        "meadow-fences-ending.png",
+        "meadow-fences-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:13:09.948Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2415,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 335
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 3191,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 3297
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 4151,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 550
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 15,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 42.4,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "star-mobile",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "star-mobile-desktop-start.png",
+        "star-mobile-ending.png",
+        "star-mobile-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:13:52.326Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2403,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 590
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2393,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 682
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2124,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 724
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 16,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 19.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "marbling-pond",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "marbling-pond-desktop-start.png",
+        "marbling-pond-ending.png",
+        "marbling-pond-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:14:11.578Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2388,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 771
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2447,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 799
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2288,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 743
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 17,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 23.5,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "compass-meadow",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "compass-meadow-desktop-start.png",
+        "compass-meadow-ending.png",
+        "compass-meadow-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:14:35.112Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2282,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 525
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2040,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 679
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2110,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 617
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 18,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 26.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "rain-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "rain-garden-desktop-start.png",
+        "rain-garden-ending.png",
+        "rain-garden-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:15:01.459Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2332,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 312
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2186,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 654
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 3224,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 483
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 19,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 27.1,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "sand-pendulum",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "sand-pendulum-desktop-start.png",
+        "sand-pendulum-ending.png",
+        "sand-pendulum-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:15:28.535Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2336,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 298
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1923,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 680
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2201,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 488
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 20,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 43.9,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "acorn-run",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "acorn-run-desktop-start.png",
+        "acorn-run-ending.png",
+        "acorn-run-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:16:12.474Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2049,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 319
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2288,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 502
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2435,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1013
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 21,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 25,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "rockpool-printshop",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "rockpool-printshop-desktop-start.png",
+        "rockpool-printshop-ending.png",
+        "rockpool-printshop-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:30:47.771Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2199,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 342
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2039,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 527
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1947,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 746
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 22,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop"
+        ]
+      },
+      "desktopRollerEvents": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.00839432845368,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            487.1199951171875,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "proof",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.00839432845368,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            487.1199951171875,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "proof",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.5203533717302,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            487.6199951171875,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.5203533717302,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            487.6199951171875,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            113.60000574954,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            372.4541931152344,
+            419.6820983886719
+          ],
+          "target": "rect",
+          "inside": true,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            152.70000274977997,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            410.6408386230469,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            191.79999975002,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            448.8274841308594,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -89.00000176456473,
+          "after": -89.00000176456473
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            230.89999675025996,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            487.0141296386719,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -66.00000352912942,
+          "after": -66.00000352912942
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            270.00002499800013,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            525.2008056640625,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -43.000005293694144,
+          "after": -43.000005293694144
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            309.10002199824015,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            563.387451171875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -19.999988677376393,
+          "after": -19.999988677376393
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 3.0000095580589203,
+          "after": 3.0000095580589203
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            387.3000159987201,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            639.7607421875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 26.00000779349415,
+          "after": 26.00000779349415
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 49.00000602892948,
+          "after": 49.00000602892948
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "lostpointercapture",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            161.5150787936965,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            419.25,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            161.5150787936965,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            419.25,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "rect",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            416.62498250139987,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            668.4006958007812,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            406.85001449884004,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            658.8540649414062,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 66.24998632462346,
+          "after": 66.24998632462346
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            397.0749840012799,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            649.307373046875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 60.5000051466471,
+          "after": 60.5000051466471
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            387.3000159987201,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            639.7607421875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 54.74998720690585,
+          "after": 54.74998720690585
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            377.52498550115985,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            630.2140502929688,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 49.00000602892948,
+          "after": 49.00000602892948
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            367.75001749860013,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            620.6674194335938,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 43.249988089188165,
+          "after": 43.249988089188165
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            357.9749870010399,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            611.1207275390625,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 37.500006911211855,
+          "after": 37.500006911211855
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 31.749988971470543,
+          "after": 31.749988971470543
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "lostpointercapture",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            210.99999500039996,
+            212.00000874930006
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            467.5789794921875,
+            401.6259460449219
+          ],
+          "target": "rect",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            207.00000249980002,
+            208.50000749940003
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            463.67242431640625,
+            398.20770263671875
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            203.00000999920002,
+            205.00000624950005
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            459.765869140625,
+            394.7894592285156
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            198.99998625109987,
+            201.5000049996
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            455.8592834472656,
+            391.3712158203125
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            194.99999375049993,
+            198.00000374970003
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            451.9527282714844,
+            387.9529724121094
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            191.00000124989998,
+            194.5000024998
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            448.0461730957031,
+            384.53472900390625
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            187.00000874930004,
+            191.0000012499
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            444.1396179199219,
+            381.1164855957031
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            182.9999850011999,
+            187.50000000000003
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            440.2330322265625,
+            377.6982421875
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            178.99999250059994,
+            183.9999987501
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            436.32647705078125,
+            374.2799987792969
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            178.99999250059994,
+            183.9999987501
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            436.32647705078125,
+            374.2799987792969
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "lostpointercapture",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            178.99999250059994,
+            183.9999987501
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            436.32647705078125,
+            374.2799987792969
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            368.98135649148065,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            621.8699951171875,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "proof",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            368.98135649148065,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            621.8699951171875,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "proof",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.00839432845368,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            487.1199951171875,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "proof",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.00839432845368,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            487.1199951171875,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "proof",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            161.5150787936965,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            419.25,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            161.5150787936965,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            419.25,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            113.60000574954,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            372.4541931152344,
+            419.6820983886719
+          ],
+          "target": "rect",
+          "inside": true,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            152.70000274977997,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            410.6408386230469,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -112,
+          "after": -112
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            191.79999975002,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            448.8274841308594,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -89.00000176456473,
+          "after": -89.00000176456473
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            230.89999675025996,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            487.0141296386719,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -66.00000352912942,
+          "after": -66.00000352912942
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            270.00002499800013,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            525.2008056640625,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -43.000005293694144,
+          "after": -43.000005293694144
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            309.10002199824015,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            563.387451171875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": -19.999988677376393,
+          "after": -19.999988677376393
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 3.0000095580589203,
+          "after": 3.0000095580589203
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            387.3000159987201,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            639.7607421875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 26.00000779349415,
+          "after": 26.00000779349415
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 49.00000602892948,
+          "after": 49.00000602892948
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "lostpointercapture",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.5203533717302,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            487.6199951171875,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            231.5203533717302,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            487.6199951171875,
+            649.7100219726562
+          ],
+          "target": "ellipse",
+          "inside": false,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            426.40001299896,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            677.9473876953125,
+            419.6820983886719
+          ],
+          "target": "rect",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            416.62498250139987,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            668.4006958007812,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 72.00000426436472,
+          "after": 72.00000426436472
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            406.85001449884004,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            658.8540649414062,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 66.24998632462346,
+          "after": 66.24998632462346
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            397.0749840012799,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            649.307373046875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 60.5000051466471,
+          "after": 60.5000051466471
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            387.3000159987201,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            639.7607421875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 54.74998720690585,
+          "after": 54.74998720690585
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            377.52498550115985,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            630.2140502929688,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 49.00000602892948,
+          "after": 49.00000602892948
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            367.75001749860013,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            620.6674194335938,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 43.249988089188165,
+          "after": 43.249988089188165
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            357.9749870010399,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            611.1207275390625,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 37.500006911211855,
+          "after": 37.500006911211855
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 31.749988971470543,
+          "after": 31.749988971470543
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "lostpointercapture",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            348.20001899848006,
+            230.99998875089992
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            601.5740966796875,
+            419.6820983886719
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            438.99688024958,
+            466.5297401207904
+          ],
+          "origin": [
+            261.5078125,
+            194.078125
+          ],
+          "screen": [
+            690.25,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "ink",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            393.9999800015998,
+            232.0000024998
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            646.30419921875,
+            421.15875244140625
+          ],
+          "target": "rect",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            389.9999875009999,
+            235.50000374970003
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            642.3976440429688,
+            424.5769958496094
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            385.9999950003999,
+            239.0000049996
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            638.4910888671875,
+            427.9952392578125
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            382.0000024998,
+            242.50000624950005
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            634.5845336914062,
+            431.4134826660156
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            378.0000099992,
+            246.00000749940003
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            630.677978515625,
+            434.83172607421875
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            374.00001749860013,
+            249.50000874930006
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            626.7714233398438,
+            438.2499694824219
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            370.00002499800013,
+            253.00000999920005
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            622.8648681640625,
+            441.668212890625
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            365.9999700023997,
+            256.5000112491001
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            618.958251953125,
+            445.0864562988281
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            361.99997750179983,
+            260.00001249900004
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            615.0516967773438,
+            448.50469970703125
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            361.99997750179983,
+            260.00001249900004
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            615.0516967773438,
+            448.50469970703125
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "lostpointercapture",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            361.99997750179983,
+            260.00001249900004
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            615.0516967773438,
+            448.50469970703125
+          ],
+          "target": "svg",
+          "inside": true,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            437.9729621630269,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            689.25,
+            649.7100219726562
+          ],
+          "target": "path",
+          "inside": false,
+          "phase": "place",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            368.98135649148065,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            621.8699951171875,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "proof",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "pointer": "mouse",
+          "world": [
+            368.98135649148065,
+            466.01778107751386
+          ],
+          "origin": [
+            261.5078125,
+            194.578125
+          ],
+          "screen": [
+            621.8699951171875,
+            649.7100219726562
+          ],
+          "target": "svg",
+          "inside": false,
+          "phase": "proof",
+          "before": 26.00000779349417,
+          "after": 26.00000779349417
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 27.3,
+      "evidenceRun": "windows-tFTftC"
+    },
+    {
+      "name": "clockwork-carousel",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "clockwork-carousel-desktop-start.png",
+        "clockwork-carousel-ending.png",
+        "clockwork-carousel-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:16:54.155Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2442,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 519
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2496,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 620
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2342,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 757
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 23,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 38.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "bell-tower",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "bell-tower-desktop-start.png",
+        "bell-tower-ending.png",
+        "bell-tower-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:17:32.410Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2434,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 683
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2207,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1309
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2287,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 718
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 24,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 25,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "reef-sketcher",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "reef-sketcher-desktop-start.png",
+        "reef-sketcher-ending.png",
+        "reef-sketcher-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:17:57.418Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2040,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 574
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1827,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 698
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2033,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 717
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 25,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 36.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "popup-book",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "popup-book-desktop-start.png",
+        "popup-book-ending.png",
+        "popup-book-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:18:33.669Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2164,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 498
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1967,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 562
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2156,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1069
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 26,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 33.5,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "button-market",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "button-market-desktop-start.png",
+        "button-market-ending.png",
+        "button-market-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:19:07.197Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1954,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 769
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1998,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 971
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2031,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 776
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 27,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 36.9,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "glider-fair",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "glider-fair-desktop-start.png",
+        "glider-fair-ending.png",
+        "glider-fair-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:19:44.119Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2218,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 539
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2072,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1061
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1932,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 548
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 28,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 28.8,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "echo-canyon",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "echo-canyon-desktop-start.png",
+        "echo-canyon-ending.png",
+        "echo-canyon-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:20:12.902Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2244,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 552
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2552,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 740
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2074,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1034
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 29,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 30.2,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "pocket-planetarium",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "pocket-planetarium-desktop-start.png",
+        "pocket-planetarium-ending.png",
+        "pocket-planetarium-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:20:43.152Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1944,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 671
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1914,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 568
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1927,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 710
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 30,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 23.1,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "ripple-pond",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "ripple-pond-desktop-start.png",
+        "ripple-pond-ending.png",
+        "ripple-pond-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:21:06.227Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2264,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 490
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2099,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 652
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2501,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 622
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 31,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 33.5,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "skate-bows",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "skate-bows-desktop-start.png",
+        "skate-bows-ending.png",
+        "skate-bows-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:21:39.777Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2053,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 525
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2004,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 860
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2096,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 847
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 32,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 44.4,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "starlight-window",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "starlight-window-desktop-start.png",
+        "starlight-window-ending.png",
+        "starlight-window-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:22:24.147Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2242,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 553
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2271,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1165
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2345,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 554
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 33,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 20.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "star-harp",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "star-harp-desktop-start.png",
+        "star-harp-ending.png",
+        "star-harp-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:22:44.432Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2127,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 481
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2356,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 528
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2047,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1294
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 34,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 59,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "moon-bakery",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "moon-bakery-desktop-start.png",
+        "moon-bakery-ending.png",
+        "moon-bakery-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:23:43.393Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2329,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 619
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1890,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 669
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2331,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 611
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 35,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 50.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "waggle-dance",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "waggle-dance-desktop-start.png",
+        "waggle-dance-ending.png",
+        "waggle-dance-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:24:33.736Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 3163,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 422
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2951,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 632
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2089,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 719
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 36,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 44.7,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "bubble-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "bubble-garden-desktop-start.png",
+        "bubble-garden-ending.png",
+        "bubble-garden-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:25:18.471Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2395,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 579
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2630,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 717
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1986,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 560
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 37,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 41.6,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "dew-garden",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "dew-garden-desktop-start.png",
+        "dew-garden-ending.png",
+        "dew-garden-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:26:00.092Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1952,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 503
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1955,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 595
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2053,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 507
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 38,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 22.7,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "canal-bookshop",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "canal-bookshop-desktop-start.png",
+        "canal-bookshop-ending.png",
+        "canal-bookshop-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:26:22.761Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2255,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 355
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2018,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 664
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2259,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 493
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 39,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 20.6,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "picnic-railway",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "picnic-railway-desktop-start.png",
+        "picnic-railway-ending.png",
+        "picnic-railway-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:26:43.373Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2109,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 362
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1817,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 439
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2035,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 737
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 40,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 35,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "snowplough",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "snowplough-desktop-start.png",
+        "snowplough-ending.png",
+        "snowplough-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:27:18.330Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2632,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 356
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2575,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1281
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1852,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 474
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 41,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 36.3,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "flipbook-cinema",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "flipbook-cinema-desktop-start.png",
+        "flipbook-cinema-ending.png",
+        "flipbook-cinema-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:27:54.597Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2034,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 453
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1935,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 721
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2096,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 703
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 42,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 35.8,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "lantern-cavern",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "lantern-cavern-desktop-start.png",
+        "lantern-cavern-ending.png",
+        "lantern-cavern-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:28:30.436Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1915,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 478
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1859,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 919
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2048,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 840
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 43,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 34,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "wind-post",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "wind-post-desktop-start.png",
+        "wind-post-ending.png",
+        "wind-post-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:29:04.467Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 1901,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 446
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 1822,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 521
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2005,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 471
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 44,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 18.2,
+      "evidenceRun": "windows-ysCYMZ"
+    },
+    {
+      "name": "ribbon-loom",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "ribbon-loom-desktop-start.png",
+        "ribbon-loom-ending.png",
+        "ribbon-loom-narrow-start.png"
+      ],
+      "startedAt": "2026-12-11T15:29:22.656Z",
+      "hostLaunches": [
+        {
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "lastEndpointIssue": "not-yet-published",
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "menuMs": 2527,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 848
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2174,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 578
+        },
+        {
+          "inheritedEndpointSeen": true,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "privateEndpointCount": 2,
+          "privatePortCount": 2,
+          "newPrivateEndpointSeen": true,
+          "lastEndpointIssue": "refused",
+          "previousPortReused": false,
+          "menuMs": 2310,
+          "menuOnInheritedEndpoint": false,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 521
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 45,
+        "visibleControls": 64,
+        "visited": [
+          "BUTTON",
+          "SELECT",
+          "music-box",
+          "tumbling-tiles",
+          "duckling-canoe",
+          "moonlight-mail",
+          "candle-cottage",
+          "shore-sieves",
+          "snowflake-studio",
+          "cuckoo-house",
+          "canopy-climb",
+          "spinning-tops",
+          "meadow-fences",
+          "star-mobile",
+          "marbling-pond",
+          "compass-meadow",
+          "rain-garden",
+          "sand-pendulum",
+          "acorn-run",
+          "rockpool-printshop",
+          "clockwork-carousel",
+          "bell-tower",
+          "reef-sketcher",
+          "popup-book",
+          "button-market",
+          "glider-fair",
+          "echo-canyon",
+          "pocket-planetarium",
+          "ripple-pond",
+          "skate-bows",
+          "starlight-window",
+          "star-harp",
+          "moon-bakery",
+          "waggle-dance",
+          "bubble-garden",
+          "dew-garden",
+          "canal-bookshop",
+          "picnic-railway",
+          "snowplough",
+          "flipbook-cinema",
+          "lantern-cavern",
+          "wind-post",
+          "ribbon-loom"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 43.2,
+      "evidenceRun": "windows-ysCYMZ"
+    }
+  ]
+}
