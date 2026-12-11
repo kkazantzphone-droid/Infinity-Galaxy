@@ -18,11 +18,13 @@ async function assertSameChart(page, first, second) {
   const difference = await page.evaluate(
     async (pictures) => {
       async function pixels(base64) {
-        const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
-        const image = await createImageBitmap(
-          new Blob([bytes], { type: 'image/png' }),
+        const bytes = Uint8Array.from(window.atob(base64), (c) =>
+          c.charCodeAt(0),
         );
-        const canvas = new OffscreenCanvas(image.width, image.height);
+        const image = await window.createImageBitmap(
+          new window.Blob([bytes], { type: 'image/png' }),
+        );
+        const canvas = new window.OffscreenCanvas(image.width, image.height);
         const context = canvas.getContext('2d');
         context.drawImage(image, 0, 0);
         image.close();
