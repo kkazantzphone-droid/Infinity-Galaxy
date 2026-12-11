@@ -107,6 +107,7 @@ for (const id of [
   'paper-bridges',
   'ribbon-swings',
   'wax-fish',
+  'painted-rollers',
 ])
   topicsByStory.set(id, 'craft');
 for (const id of [
@@ -151,6 +152,7 @@ for (const id of [
   'string-puppets',
   'rising-stage',
   'dancing-seeds',
+  'two-voice-bottles',
 ])
   topicsByStory.set(id, 'music');
 for (const id of [
