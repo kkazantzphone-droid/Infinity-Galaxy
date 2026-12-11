@@ -1,3 +1,6 @@
+import { MarblingPond } from './marbling-pond/MarblingPond';
+import { marbleCopy } from './marbling-pond/copy';
+import studioArt from './marbling-pond/studio.webp';
 import { PotteryWheel } from './pottery-wheel/PotteryWheel';
 import { potteryCopy } from './pottery-wheel/copy';
 import potteryArt from './pottery-wheel/invitation.webp';
@@ -70,6 +73,7 @@ export function NightStories({
     | 'sail-loft'
     | 'pinecone-alley'
     | 'paper-fox'
+    | 'marbling-pond'
     | 'pottery-wheel'
     | 'woodland-camera'
     | 'rainwheel'
@@ -95,6 +99,12 @@ export function NightStories({
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
   const stories = [
+    {
+      id: 'marbling-pond',
+      title: marbleCopy(locale).title,
+      invitation: marbleCopy(locale).title,
+      image: studioArt,
+    },
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -250,6 +260,9 @@ export function NightStories({
           <PineconeAlley locale={locale} onHome={close} />
         )}
         {active === 'paper-fox' && <PaperFox locale={locale} onHome={close} />}
+        {active === 'marbling-pond' && (
+          <MarblingPond locale={locale} onHome={close} />
+        )}
         {active === 'pottery-wheel' && (
           <PotteryWheel locale={locale} onHome={close} />
         )}
