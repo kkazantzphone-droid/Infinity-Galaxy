@@ -177,6 +177,7 @@ for (const id of [
   'pulley-loft',
   'pinecone-alley',
   'balancing-stones',
+  'marble-hills',
 ])
   topicsByStory.set(id, 'journey');
 for (const id of [
