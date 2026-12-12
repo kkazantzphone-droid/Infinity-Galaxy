@@ -1,0 +1,173 @@
+.lace-cards {
+  box-sizing: border-box;
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4d8;
+  line-height: 1.13;
+}
+.lace-cards header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 8px;
+}
+.lace-cards h2 {
+  color: #ffdc95;
+  margin: 0;
+  text-align: left;
+  line-height: 1.1;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+}
+.lace-cards header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.45rem;
+  padding: 0;
+}
+.lace-cards > p {
+  display: grid;
+  align-content: center;
+  height: 3.5em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.1;
+}
+.lace-cards .lace-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: auto;
+  max-height: min(48vh, 425px);
+  border: 1px solid #d5ba82;
+  border-radius: 12px;
+  background: #225031;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.lace-field [data-lace-grip] {
+  cursor: grab;
+}
+.lace-field [data-lace-view] {
+  cursor: pointer;
+}
+.lace-field:focus-visible,
+.lace-cards button:focus-visible {
+  outline: 3px solid #ffe085;
+  outline-offset: 1px;
+}
+.lace-tools {
+  display: grid;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.lace-tools > div {
+  display: grid;
+  gap: 5px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.lace-cards .lace-tools button {
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 3px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #b5ba9b;
+  background: #2d4d40;
+  color: #fff4dc;
+  line-height: 1.08;
+  font-weight: 650;
+  font-size: 0.88rem;
+  white-space: normal;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.lace-cards .lace-tools button[aria-pressed='true'] {
+  background: #765232;
+  border-color: #ffc264;
+}
+.lace-cards button:disabled {
+  opacity: 0.52;
+}
+.lace-tools i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffdda0;
+  font-size: 1.35rem;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  line-height: 1;
+}
+.lace-tools button > svg {
+  width: 32px;
+  height: 28px;
+  display: block;
+  flex: none;
+}
+@media (max-width: 540px) {
+  .lace-cards .lace-field {
+    max-height: none;
+  }
+  .lace-cards .lace-tools button {
+    padding: 3px 2px;
+    font-size: 0.78rem;
+    gap: 3px;
+  }
+  .lace-tools button > svg {
+    width: 24px;
+    height: 22px;
+  }
+  .lace-tools i {
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 540px) {
+  .lace-cards .lace-tools > div:nth-child(n + 3) button {
+    flex-direction: column;
+  }
+}
+
+.lace-tools .lace-sample {
+  width: 26px;
+  height: 7px;
+  transform: rotate(-13deg);
+  border-radius: 8px;
+  border: 1px solid #55382f;
+  background: repeating-linear-gradient(45deg, #a52947 0 4px, #ffc1b8 4px 6px);
+}
+.lace-tools .lace-sample.gold {
+  background: repeating-linear-gradient(45deg, #bb8426 0 4px, #fff0a8 4px 6px);
+}
+.lace-tools .lace-sample.teal {
+  background: repeating-linear-gradient(45deg, #147e82 0 4px, #a9f5d6 4px 6px);
+}
+.lace-tools button > svg {
+  border-radius: 4px;
+}
+@media (max-width: 540px) {
+  .lace-cards .lace-tools button {
+    font-size: 0.77rem;
+  }
+  .lace-cards .lace-tools > div:nth-child(2) button {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .lace-cards .lace-tools > div:nth-child(2) i {
+    height: 6px;
+  }
+}
+
+.lace-a11y {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
