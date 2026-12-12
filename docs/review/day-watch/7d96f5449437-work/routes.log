@@ -1,0 +1,16 @@
+▶ the two enlarged signs are drawn offline from the title and saved map
+  ✔ harbour · el-GR · touch (6792.112417ms)
+  ✔ saved map · el-GR · touch (6948.874259ms)
+  ✔ harbour · de-DE · keyboard (5285.826401ms)
+  ✔ saved map · de-DE · keyboard (5362.486407ms)
+  ✔ harbour · en-GB · mouse (6318.895399ms)
+  ✔ saved map · en-GB · mouse (6320.039999ms)
+✔ the two enlarged signs are drawn offline from the title and saved map (41602.016584ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42037.580408
