@@ -160,12 +160,12 @@ export function SecretBeads({
     setMeasured(false);
     setHint(false);
   }
-  function move(place: Place) {
-    if (selected === null) {
+  function move(place: Place, beadId = selected) {
+    if (beadId === null) {
       setHint(true);
       return;
     }
-    setPlaces(places.map((p, id) => (id === selected ? place : p)));
+    setPlaces(places.map((p, id) => (id === beadId ? place : p)));
     setMeasured(false);
     setTilt('level');
     setHint(false);
@@ -223,6 +223,16 @@ export function SecretBeads({
             aria-label={measured ? tiltText(tilt) : c.weigh}
           >
             <ScalePicture reading={{ places, tilt }} />
+            {(['left', 'right'] as const).map((side) => (
+              <button
+                type="button"
+                className={'ragna-pan ' + side}
+                key={side}
+                data-pan={side}
+                aria-label={c[side]}
+                onClick={() => move(side)}
+              />
+            ))}
           </div>
           <div className="ragna-tools">
             {(['left', 'tray', 'right'] as const).map((p) => (
@@ -250,6 +260,19 @@ export function SecretBeads({
                 aria-label={
                   c.bead + ' ' + marks[id] + ', ' + c[places[id] ?? 'tray']
                 }
+                onPointerDown={(e) => {
+                  e.currentTarget.setPointerCapture(e.pointerId);
+                }}
+                onPointerUp={(e) => {
+                  const side = document
+                    .elementFromPoint(e.clientX, e.clientY)
+                    ?.closest('[data-pan]')
+                    ?.getAttribute('data-pan');
+                  if (side === 'left' || side === 'right') {
+                    setSelected(id);
+                    move(side, id);
+                  }
+                }}
                 onClick={() => setSelected(id)}
               >
                 {bead(id)}
@@ -265,6 +288,15 @@ export function SecretBeads({
               data-weigh=""
               title={c.weigh}
               aria-label={c.weigh}
+              onPointerUp={(e) => {
+                if (
+                  e.pointerType === 'touch' &&
+                  e.currentTarget.contains(
+                    document.elementFromPoint(e.clientX, e.clientY),
+                  )
+                )
+                  compare();
+              }}
               onClick={compare}
             >
               ⚖️

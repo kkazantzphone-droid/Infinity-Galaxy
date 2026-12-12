@@ -36,6 +36,51 @@ async function keyboardPress(control) {
   assert.fail('Tab could not reach ' + control);
 }
 
+async function directPan(p, input, press) {
+  const bead = p.locator('[data-bead="2"]'),
+    pan = p.locator('[data-pan="left"]');
+  await press(bead);
+  await press(p.locator('[data-pan="right"]'));
+  assert.match(await bead.getAttribute('aria-label'), /./);
+  await press(p.locator('[data-weigh]'));
+  assert.equal(
+    await p.locator('[data-tilt]').getAttribute('data-tilt'),
+    'right',
+  );
+  if (input !== 'keyboard') {
+    await bead.scrollIntoViewIfNeeded();
+    const a = await bead.boundingBox(),
+      b = await pan.boundingBox();
+    const start = { x: a.x + a.width / 2, y: a.y + a.height / 2 },
+      end = { x: b.x + b.width / 2, y: b.y + b.height / 2 };
+    if (input === 'mouse') {
+      await p.mouse.move(start.x, start.y);
+      await p.mouse.down();
+      await p.mouse.move(end.x, end.y, { steps: 8 });
+      await p.mouse.up();
+    } else {
+      const session = await p.context().newCDPSession(p);
+      try {
+        await session.send('Input.dispatchTouchEvent', {
+          type: 'touchStart',
+          touchPoints: [start],
+        });
+        await session.send('Input.dispatchTouchEvent', {
+          type: 'touchMove',
+          touchPoints: [end],
+        });
+        await session.send('Input.dispatchTouchEvent', {
+          type: 'touchEnd',
+          touchPoints: [],
+        });
+      } finally {
+        await session.detach();
+      }
+    }
+    await press(p.locator('[data-weigh]'));
+    await p.locator('[data-tilt="left"]').waitFor();
+  }
+}
 test('the two secret beads are deduced offline from the title and saved map', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'infinity-parade-'));
   const saved = join(dir, 'three-beacon-flight.html');
@@ -59,8 +104,8 @@ test('the two secret beads are deduced offline from the title and saved map', as
       hasTouch: input === 'touch',
       reducedMotion: input === 'keyboard' ? 'reduce' : 'no-preference',
       viewport: {
-        width: input === 'keyboard' ? 320 : input === 'touch' ? 360 : 1100,
-        height: 740,
+        width: input === 'keyboard' ? 320 : input === 'touch' ? 320 : 1100,
+        height: input === 'touch' ? 640 : 740,
       },
     });
     const page = await context.newPage();
@@ -123,6 +168,9 @@ test('the two secret beads are deduced offline from the title and saved map', as
               .locator('[data-secret-beads]')
               .screenshot({ path: join(screenshots, 'first.png') });
           }
+          await directPan(page, input, press);
+          await leaveBeads(page, press);
+          await enter();
           await firstNecklace(page, press);
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
             await page

@@ -115,3 +115,48 @@
   width: 1.55rem;
   height: 1rem;
 }
+
+.ragna .ragna-board {
+  position: relative;
+}
+.ragna .ragna-board .ragna-pan {
+  position: absolute;
+  top: 7%;
+  height: 84%;
+  width: 39%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.ragna-pan.left {
+  left: 0;
+}
+.ragna-pan.right {
+  right: 0;
+}
+.ragna [data-bead] {
+  touch-action: none;
+}
+.ragna .ragna-readings > div {
+  width: min(100%, 23rem);
+}
+@media (max-height: 680px) and (max-width: 480px) {
+  .ragna header {
+    min-height: 4rem;
+  }
+  .ragna-board {
+    max-width: 15rem;
+  }
+  .ragna .ragna-rack {
+    gap: 0;
+  }
+  .ragna .ragna-rack button {
+    margin: 1px;
+    padding: 1px 5px;
+  }
+}
+.ragna button:not([data-bead]) {
+  touch-action: manipulation;
+}
