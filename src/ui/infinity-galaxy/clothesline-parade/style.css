@@ -1,0 +1,100 @@
+.brina {
+  width: min(42rem, calc(100vw - 1.15rem));
+  box-sizing: border-box;
+  padding: clamp(0.24rem, 0.9vw, 0.64rem);
+  border-radius: 0.85rem;
+  background: #334637;
+  color: #fff4d9;
+  text-align: center;
+}
+.brina header,
+.brina-pick {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem;
+}
+.brina h2 {
+  flex: 1;
+  margin: 0;
+  text-align: start;
+  font-size: clamp(1.02rem, 3.8vw, 1.56rem);
+  line-height: 1.04;
+}
+.brina button {
+  min-width: 44px;
+  min-height: 44px;
+  box-sizing: border-box;
+  border: 1.5px solid #d5bd85;
+  border-radius: 0.55rem;
+  color: #fff3d4;
+  background: #344a47;
+  touch-action: manipulation;
+  line-height: 1.05;
+}
+.brina button[aria-pressed='true'] {
+  background: #5b5540;
+  border: 2px solid #f6d98b;
+}
+.brina button:disabled {
+  opacity: 0.55;
+}
+.brina button:focus-visible {
+  outline: 3px solid #fff199;
+  outline-offset: -3px;
+}
+.brina .brina-pick button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  flex: 1;
+  padding: 0.12rem;
+  font-size: clamp(0.72rem, 2.4vw, 0.98rem);
+}
+.brina-pick button svg {
+  width: 37px;
+  height: 34px;
+}
+.brina .brina-field {
+  width: 100%;
+  height: auto;
+  max-height: 47vh;
+  touch-action: none;
+  user-select: none;
+  display: block;
+  border: 1px solid #d9c191;
+  border-radius: 0.55rem;
+  box-sizing: border-box;
+}
+.brina-pick,
+.brina-tools {
+  margin: 0.23rem 0;
+}
+.brina-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.22rem;
+}
+.brina-tools:has(> button:nth-child(4):last-child) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.brina .brina-tools button,
+.brina header button {
+  padding: 0.1rem 0.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1px;
+  font-size: clamp(0.65rem, 2.2vw, 0.92rem);
+}
+.brina b {
+  font-size: 1.12rem;
+}
+.brina p {
+  margin: 0.25rem 0 0;
+  min-height: 2.6em;
+  font-size: clamp(0.75rem, 2.5vw, 0.96rem);
+  line-height: 1.18;
+}
