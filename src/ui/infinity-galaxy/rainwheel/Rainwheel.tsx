@@ -162,7 +162,7 @@ function Water({ state }: { state: WaterState }) {
     const start = performance.now();
     let frame = 0;
     function advance(now: number) {
-      const progress = Math.min(1, (now - start) / flowTime);
+      const progress = Math.max(0, Math.min(1, (now - start) / flowTime));
       const fraction = reduced ? Math.floor(progress * 4) / 4 : progress;
       const point = line.getPointAtLength(length * fraction);
       bead.setAttribute('cx', String(point.x));

@@ -566,7 +566,7 @@ export function RibbonLoom({
       const start = performance.now(),
         duration = phase === 'passing' ? 160 + 480 * (1 - state.progress) : 390;
       function step(now: number) {
-        const t = Math.min(1, (now - start) / duration);
+        const t = Math.max(0, Math.min(1, (now - start) / duration));
         setAnimation(t * t * (3 - 2 * t));
         if (t === 1) act({ type: 'settle' });
         else frame = requestAnimationFrame(step);

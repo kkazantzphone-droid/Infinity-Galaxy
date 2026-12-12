@@ -195,8 +195,8 @@ export function ConfettiParade({
     let frame = 0,
       prev = performance.now();
     const tick = (now: number) => {
-      const dt = Math.min(0.09, (now - prev) / 1000);
-      prev = now;
+      const dt = Math.max(0, Math.min(0.09, (now - prev) / 1000));
+      prev = Math.max(prev, now);
       if (falling) apply(settle(state.current, dt));
       if (liveWave)
         waveAt((w) => (w ? { ...w, t: Math.min(1, w.t + dt / 0.95) } : w));
