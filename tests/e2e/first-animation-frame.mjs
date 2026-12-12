@@ -1,4 +1,28 @@
 import assert from 'node:assert/strict';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { chromium } from 'playwright-core';
+
+export async function openAnimatedStory(t, id, override) {
+  const browser = await chromium.launch({
+    channel: 'chrome',
+    args: ['--mute-audio'],
+  });
+  t.after(() => browser.close());
+  const page = await browser.newPage({
+    offline: true,
+    reducedMotion: 'no-preference',
+  });
+  const game = override
+    ? pathToFileURL(resolve(override))
+    : new URL(
+        '../../.cache/galaxy-delivery/Infinity-Galaxy.html',
+        import.meta.url,
+      );
+  await page.goto(game.href);
+  await page.locator('[data-night-story="' + id + '"]:visible').click();
+  return page;
+}
 
 // Use a real browser frame timestamp from before the press; later frames keep their normal clock.
 export async function firstFrameSamples(control, selector, attribute, settled) {
