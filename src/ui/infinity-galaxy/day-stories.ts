@@ -483,7 +483,17 @@ import { FlowerFerry } from './mooring-post/FlowerFerry';
 import { ferryCopy } from './mooring-post/copy';
 import ferryCopyInvitation from './mooring-post/landing.webp';
 
+import { IceSkatingFriends } from './ice-skating-friends/IceSkatingFriends';
+import { skaterCopy } from './ice-skating-friends/copy';
+import skaterCopyInvitation from './ice-skating-friends/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'ice-skating-friends',
+    Board: IceSkatingFriends,
+    copy: skaterCopy,
+    image: skaterCopyInvitation,
+  },
   {
     id: 'mooring-post',
     Board: FlowerFerry,
