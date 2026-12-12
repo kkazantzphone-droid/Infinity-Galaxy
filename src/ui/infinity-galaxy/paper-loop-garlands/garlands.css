@@ -1,0 +1,95 @@
+.jutta-garlands {
+  box-sizing: border-box;
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  padding: 0.45rem;
+  background: #3e5048;
+  color: #fff4d5;
+  border: 1px solid #d5b984;
+  border-radius: 1rem;
+}
+.jutta-garlands header,
+.jutta-gallery,
+.jutta-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.jutta-garlands header {
+  justify-content: space-between;
+}
+.jutta-garlands h2 {
+  margin: 0.25rem;
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+}
+.jutta-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+  touch-action: pinch-zoom;
+  margin: 0.25rem 0;
+}
+.jutta-scene [role='button'],
+.jutta-scene [data-loop-face] {
+  cursor: pointer;
+}
+.jutta-gallery,
+.jutta-actions {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.jutta-garlands button {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-grid;
+  place-items: center;
+  background: #425952;
+  border: 2px solid #d8c798;
+  border-radius: 0.65rem;
+  color: #fff3cb;
+  padding: 0.28rem;
+}
+.jutta-garlands button svg {
+  width: 26px;
+  height: 26px;
+}
+.jutta-garlands button:disabled {
+  opacity: 0.42;
+}
+.jutta-garlands button[aria-pressed='true'],
+.jutta-garlands button[data-loop-action='keep']:enabled {
+  background: #52763f;
+  border-color: #ffe682;
+}
+.jutta-garlands :focus-visible {
+  outline: 3px solid #ffe79e;
+  outline-offset: 1px;
+}
+.jutta-gallery button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 49%;
+  font-size: 0.84rem;
+  text-align: start;
+}
+.jutta-gallery svg {
+  width: 39px;
+}
+.jutta-hint {
+  display: grid;
+  margin: 0.35rem 0.25rem 0.1rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.jutta-hint span,
+.jutta-hint p {
+  grid-area: 1/1;
+  margin: 0;
+}
+.jutta-hint span {
+  visibility: hidden;
+  pointer-events: none;
+}
