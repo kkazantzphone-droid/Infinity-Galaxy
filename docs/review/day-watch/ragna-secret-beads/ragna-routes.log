@@ -1,0 +1,16 @@
+▶ the two secret beads are deduced offline from the title and saved map
+  ✔ harbour · el-GR · touch (6880.820825ms)
+  ✔ saved map · el-GR · touch (6613.791096ms)
+  ✔ harbour · de-DE · keyboard (6617.603729ms)
+  ✔ saved map · de-DE · keyboard (6212.41274ms)
+  ✔ harbour · en-GB · mouse (4713.890041ms)
+  ✔ saved map · en-GB · mouse (4797.501254ms)
+✔ the two secret beads are deduced offline from the title and saved map (36747.240902ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37071.156228

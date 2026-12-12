@@ -1,0 +1,16 @@
+▶ the two striped prints are pinned offline from the title and saved map
+  ✔ harbour · el-GR · touch (7842.287992ms)
+  ✔ saved map · el-GR · touch (8647.761434ms)
+  ✔ harbour · de-DE · keyboard (6411.663014ms)
+  ✔ saved map · de-DE · keyboard (6189.705823ms)
+  ✔ harbour · en-GB · mouse (6904.662172ms)
+  ✔ saved map · en-GB · mouse (6700.264717ms)
+✔ the two striped prints are pinned offline from the title and saved map (47812.092081ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 48079.486201
