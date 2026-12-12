@@ -435,7 +435,17 @@ import { SpiralBrook } from './spiral-brook/SpiralBrook';
 import { brookCopy } from './spiral-brook/copy';
 import brookCopyInvitation from './spiral-brook/invitation.webp';
 
+import { SuctionSigns } from './suction-signs/SuctionSigns';
+import { suctionCopy } from './suction-signs/copy';
+import suctionCopyInvitation from './suction-signs/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'suction-signs',
+    Board: SuctionSigns,
+    copy: suctionCopy,
+    image: suctionCopyInvitation,
+  },
   {
     id: 'spiral-brook',
     Board: SpiralBrook,

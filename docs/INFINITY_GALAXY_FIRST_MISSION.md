@@ -138,6 +138,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Magda rolling berry dough with a little picnic basket                  | Push the wooden pin over the dough. Turn it to spread the sheet another way. Set down the leaf or bird cutter and lift your bread onto the picnic cloth. Put either bread into its own hole to see where you cut it.          |
 | Gwen at a wooden ticket booth with a lever                             | Push the handle until a tooth catches. Let it return and bring the ribbon to the stamp. Print two different pictures on each ticket, then turn your tickets over to see the marks you made.                                   |
 | Frits with a red crank beside the brook                                | Dip the open end into the brook and turn the red handle. Watch little pockets of water climb the spiral. Move the wooden stand to pour a bath for the wren and the hedgehog.                                                  |
+| Bodil with a rubber cup and painted tiles                              | Press the cup onto a smooth part of a tile. Lift it by the handle and carry it to your sign. Peel the little tab to let go. Make a sign for the duck ferry and one for the orchard cart.                                      |
 
 ## Night Watch stories
 
