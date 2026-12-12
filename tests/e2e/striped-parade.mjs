@@ -73,6 +73,121 @@ async function slideScreen(page, input, press) {
   assert.equal(await rail.inputValue(), '3.5');
   await press(page.locator('[data-right]'));
 }
+
+async function slidePainting(page, input) {
+  const stage = page.locator('[data-nyla-stage]');
+  const rail = page.locator('.nyla input');
+  await stage.scrollIntoViewIfNeeded();
+  const point = (x, y) =>
+    stage.evaluate(
+      (svg, [lx, ly]) => {
+        const position = new window.DOMPoint(lx, ly).matrixTransform(
+          svg.getScreenCTM(),
+        );
+        return { x: position.x, y: position.y };
+      },
+      [x, y],
+    );
+  const grip = await point(179, 272);
+  const midway = await point(211, 272);
+  const end = await point(251, 272);
+  const frame = page.locator('[data-nyla-window] [data-offset]');
+  const held = async (value) => {
+    await page.waitForFunction(
+      (expected) =>
+        Number(
+          document.querySelector('[data-nyla-window] [data-offset]').dataset
+            .offset,
+        ) === expected,
+      value,
+    );
+    assert.equal(await rail.inputValue(), String(value));
+  };
+  if (input === 'touch') {
+    const client = await page.context().newCDPSession(page);
+    const touch = (type, where) =>
+      client.send('Input.dispatchTouchEvent', {
+        type,
+        touchPoints: where ? [where] : [],
+      });
+    try {
+      await touch('touchStart', grip);
+      await touch('touchMove', midway);
+      await held(1);
+      await touch('touchCancel');
+      await held(0);
+      await touch('touchStart', grip);
+      await touch('touchMove', end);
+      await held(2.25);
+      await touch('touchEnd');
+      const start = await point(285, 170);
+      await touch('touchStart', start);
+      await touch('touchMove', await point(245, 170));
+      await touch('touchEnd');
+    } finally {
+      await client.detach();
+    }
+  } else {
+    await page.mouse.move(grip.x, grip.y);
+    await page.mouse.down();
+    await page.mouse.move(midway.x, midway.y);
+    await held(1);
+    await page.mouse.move(end.x, end.y);
+    await held(2.25);
+    await page.mouse.up();
+    const start = await point(285, 170);
+    const finish = await point(245, 170);
+    await page.mouse.move(start.x, start.y);
+    await page.mouse.down();
+    await page.mouse.move(finish.x, finish.y, { steps: 3 });
+    await page.mouse.up();
+  }
+  assert.equal(await frame.getAttribute('data-offset'), '1');
+  assert.equal(
+    await page.locator('[data-nyla-handle]').getAttribute('transform'),
+    'translate(206 275)',
+  );
+}
+
+async function turnFinishedPainting(page, input, press) {
+  const prints = page.locator('[data-nyla-turn-print]');
+  const offsets = () =>
+    prints
+      .locator('svg[data-offset]')
+      .evaluateAll((nodes) => nodes.map((n) => Number(n.dataset.offset)));
+  const before = await offsets();
+  const rabbit = prints.first();
+  await rabbit.scrollIntoViewIfNeeded();
+  if (input === 'touch') {
+    const box = await rabbit.boundingBox();
+    const client = await page.context().newCDPSession(page);
+    try {
+      await client.send('Input.dispatchTouchEvent', {
+        type: 'touchStart',
+        touchPoints: [{ x: box.x + box.width / 2, y: box.y + box.height / 2 }],
+      });
+      await client.send('Input.dispatchTouchEvent', {
+        type: 'touchCancel',
+        touchPoints: [],
+      });
+      assert.deepEqual(await offsets(), before);
+    } finally {
+      await client.detach();
+    }
+  }
+  await press(rabbit);
+  assert.deepEqual(await offsets(), [(before[0] + 1) % 4, before[1]]);
+  const proofs = await page.locator('[data-kept]').evaluateAll((cards) =>
+    cards.map((card) => ({
+      expected: card.dataset.kept,
+      actual: Array.from(
+        card.querySelectorAll('[data-nyla-proof] > [data-nyla-pose]'),
+        (pose) => pose.dataset.nylaPose,
+      ).join(','),
+    })),
+  );
+  for (const { expected, actual } of proofs) assert.equal(actual, expected);
+}
 test('the two striped prints are pinned offline from the title and saved map', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'infinity-parade-'));
   const saved = join(dir, 'three-beacon-flight.html');
@@ -160,7 +275,10 @@ test('the two striped prints are pinned offline from the title and saved map', a
               .locator('[data-striped-parade]')
               .screenshot({ path: join(screenshots, 'first.png') });
           }
-          if (input !== 'keyboard') await slideScreen(page, input, press);
+          if (input !== 'keyboard') {
+            await slidePainting(page, input);
+            await slideScreen(page, input, press);
+          }
           await firstPin(page, press);
           if (screenshots && locale === 'el-GR' && route === 'harbour') {
             await page
@@ -176,6 +294,7 @@ test('the two striped prints are pinned offline from the title and saved map', a
           await firstPin(page, press);
 
           await finishParade(page, press, route === 'saved map');
+          await turnFinishedPainting(page, input, press);
           if (screenshots) {
             await page.locator('[data-striped-parade]').screenshot({
               path: join(

@@ -1,10 +1,10 @@
 .nyla {
   max-width: 42rem;
   margin: auto;
-  padding: 0.65rem;
-  background: #453646;
+  padding: 0.35rem;
+  border-radius: 0.8rem;
+  background: #473143;
   color: #fff4d8;
-  border-radius: 1rem;
   text-align: center;
 }
 .nyla header,
@@ -12,74 +12,95 @@
 .nyla-pins {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.4rem;
 }
 .nyla header {
-  margin-bottom: 0.4rem;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
 }
 .nyla h2 {
-  flex: 1;
-  font-size: clamp(1rem, 3vw, 1.65rem);
-  text-align: left;
   margin: 0;
+  text-align: start;
+  color: #ffe4ad;
+  font:
+    700 clamp(1.05rem, 3vw, 1.65rem)/1.12 Georgia,
+    serif;
 }
-.nyla header span {
-  width: 26%;
-  height: 4.7rem;
-  border-radius: 0.65rem;
-  overflow: hidden;
-}
-.nyla header img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transform: scale(1.7);
-  transform-origin: 20% 30%;
-}
-.nyla svg {
+.nyla-studio {
   display: block;
   width: 100%;
-  border: 4px solid #ca9963;
-  background: #705069;
-  border-radius: 0.6rem;
-  box-sizing: border-box;
+  border-radius: 0.5rem;
+  user-select: none;
+  touch-action: none;
+}
+.nyla-drag {
+  cursor: grab;
+  touch-action: none;
+}
+.nyla-drag:active {
+  cursor: grabbing;
 }
 .nyla button {
-  min-width: 42px;
+  min-width: 44px;
   min-height: 44px;
   background: #574656;
   color: white;
   border: 2px solid #e0bd88;
-  border-radius: 0.6rem;
+  border-radius: 0.65rem;
   font-size: 1.05rem;
 }
 .nyla-rail,
 .nyla-pins {
   justify-content: center;
-  margin-top: 0.4rem;
+  margin-top: 0.35rem;
 }
-.nyla input {
+.nyla-rail input {
   flex: 1;
   min-width: 0;
   height: 44px;
-  accent-color: #e6ac65;
-}
-.nyla-pins svg,
-.nyla-pins span {
-  width: 3.3rem;
-  height: 2.6rem;
-  line-height: 2.5rem;
-  background: #705069;
-  border: 1px solid #cfa46d;
-  border-radius: 0.4rem;
+  accent-color: #eaaa6d;
 }
 .nyla-ending {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
-  gap: 0.45rem;
+  gap: 0.5rem;
 }
-.nyla p {
-  margin: 0.45rem 0;
+.nyla-ending [data-kept] {
+  padding: 0.4rem;
+  background: #e8c99a;
+  border-radius: 0.55rem;
+  border: 2px solid #a4774d;
+}
+.nyla .nyla-turn-print {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 3px solid #8a6045;
+  background: #573047;
+}
+.nyla-turn-print > svg {
+  display: block;
+  width: 100%;
+}
+.nyla-pins > svg {
+  width: clamp(3.2rem, 22%, 6rem);
+  height: auto;
+  max-height: 4rem;
+  border: 1px solid #b78e62;
+  border-radius: 0.25rem;
+  background: #f8eaca;
+}
+.nyla-status {
+  display: grid;
+  margin-top: 0.3rem;
+}
+.nyla-status p {
+  grid-area: 1/1;
+  margin: 0.15rem 0;
+}
+.nyla-status [aria-hidden='true'] {
+  visibility: hidden;
 }
 .nyla :focus-visible {
   outline: 3px solid #ffd977;
