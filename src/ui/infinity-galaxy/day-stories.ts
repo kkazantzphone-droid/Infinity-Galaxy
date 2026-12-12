@@ -531,7 +531,17 @@ import { FireflyCounter } from './firefly-counter/FireflyCounter';
 import { counterCopy } from './firefly-counter/copy';
 import counterCopyInvitation from './firefly-counter/observatory.webp';
 
+import { DumplingBasket } from './dumpling-basket/DumplingBasket';
+import { dumplingCopy } from './dumpling-basket/copy';
+import dumplingCopyInvitation from './dumpling-basket/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'dumpling-basket',
+    Board: DumplingBasket,
+    copy: dumplingCopy,
+    image: dumplingCopyInvitation,
+  },
   {
     id: 'firefly-counter',
     Board: FireflyCounter,
