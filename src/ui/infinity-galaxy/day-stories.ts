@@ -423,7 +423,17 @@ import { LaceUpCards } from './lace-up-cards/LaceUpCards';
 import { laceCopy } from './lace-up-cards/copy';
 import laceCopyInvitation from './lace-up-cards/invitation.webp';
 
+import { PicnicFlatbreads } from './picnic-flatbreads/PicnicFlatbreads';
+import { flatbreadCopy } from './picnic-flatbreads/copy';
+import flatbreadCopyInvitation from './picnic-flatbreads/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'picnic-flatbreads',
+    Board: PicnicFlatbreads,
+    copy: flatbreadCopy,
+    image: flatbreadCopyInvitation,
+  },
   {
     id: 'lace-up-cards',
     Board: LaceUpCards,

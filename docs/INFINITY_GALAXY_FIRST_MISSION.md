@@ -135,6 +135,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Etta's ibex on two pebble slopes                                       | Tip pebbles onto the hillside and watch them tumble into place. Scoop some back up and fill a steep step until Etta can walk across. Visit both trails to see the slopes and hoofprints you made.                             |
 | Anouk the otter with a golden viewing ring and clear film              | Tap feathers or fins to add clear film. Turn the brass ring and watch the window darken as the colours appear. Hang both pictures and turn each one back to the angle you chose.                                              |
 | Lotta's butterfly and turtle with a wooden lace tip                    | Push the lace through a hole. Turn the card and pull the loop snug. Choose the next hole or undo a stitch. Turn your butterfly and turtle signs at the garden gate to see the patterns on both sides.                         |
+| Magda rolling berry dough with a little picnic basket                  | Push the wooden pin over the dough. Turn it to spread the sheet another way. Set down the leaf or bird cutter and lift your bread onto the picnic cloth. Put either bread into its own hole to see where you cut it.          |
 
 ## Night Watch stories
 
