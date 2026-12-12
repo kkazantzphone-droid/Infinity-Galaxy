@@ -3,7 +3,7 @@ export type Flower = 'star' | 'bell' | 'daisy' | 'pearl';
 export const gardens: readonly [GardenMap, GardenMap] = [
   [
     [0, 0, 1, 1],
-    [0, 2, 2, 1],
+    [0, 2, 4, 1],
     [3, 2, 4, 4],
     [3, 3, 4, 4],
   ],

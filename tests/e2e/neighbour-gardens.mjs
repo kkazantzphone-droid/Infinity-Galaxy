@@ -161,6 +161,162 @@ test('the two neighbouring gardens are planted offline from the title and saved 
       });
     }
   }
+  await t.test(
+    'a carried seedling and a bee land on the two saved gardens at 320px',
+    async () => {
+      const page = await open(pathToFileURL(saved), 'touch');
+      const tap = (button) => button.tap();
+      try {
+        await page.setViewportSize({ width: 320, height: 740 });
+        await page.emulateMedia({ reducedMotion: 'reduce' });
+        await page.locator('.portable-language select').selectOption('el-GR');
+        await enterGardens(page, tap);
+        const garden = page.locator('[data-neighbour-gardens]');
+        const field = garden.locator('[data-tuva-field]');
+        const touch = await page.context().newCDPSession(page);
+        const drag = async (start, end, cancel, held) => {
+          await field.scrollIntoViewIfNeeded();
+          const [from, to] = await field.evaluate(
+            (svg, coords) =>
+              coords.map(([x, y]) => {
+                const pt = new window.DOMPoint(x, y).matrixTransform(
+                  svg.getScreenCTM(),
+                );
+                return { x: pt.x, y: pt.y };
+              }),
+            [start, end],
+          );
+          await touch.send('Input.dispatchTouchEvent', {
+            type: 'touchStart',
+            touchPoints: [from],
+          });
+          for (let i = 1; i <= 8; i++) {
+            await touch.send('Input.dispatchTouchEvent', {
+              type: 'touchMove',
+              touchPoints: [
+                {
+                  x: from.x + ((to.x - from.x) * i) / 8,
+                  y: from.y + ((to.y - from.y) * i) / 8,
+                },
+              ],
+            });
+          }
+          if (held) {
+            await page.evaluate(
+              () =>
+                new Promise((resolve) =>
+                  window.requestAnimationFrame(() =>
+                    window.requestAnimationFrame(resolve),
+                  ),
+                ),
+            );
+            await held();
+          }
+          await touch.send('Input.dispatchTouchEvent', {
+            type: cancel ? 'touchCancel' : 'touchEnd',
+            touchPoints: [],
+          });
+        };
+        const plant = async (id, kind) => {
+          await tap(garden.locator('[data-kind="' + kind + '"]'));
+          await tap(garden.locator('[data-bed="' + id + '"]').first());
+        };
+        const first = ['pearl', 'daisy', 'star', 'daisy', 'pearl'];
+        const second = ['bell', 'star', 'bell', 'star', 'daisy', 'pearl'];
+        const packet = [519, 454],
+          destination = [221, 88];
+        await drag(packet, destination, true, async () => {
+          const held = field.locator('[data-tuva-carry=pearl]');
+          const x = Number(await held.getAttribute('data-x'));
+          assert.ok(
+            Math.abs(x - 211) < 1,
+            'Expected the held root at 211, got ' + x,
+          );
+        });
+        assert.equal(await field.locator('[data-tuva-bloom]').count(), 0);
+        await tap(garden.locator('[data-kind=daisy]'));
+        assert.equal(
+          await garden
+            .locator('[data-kind=daisy]')
+            .getAttribute('aria-pressed'),
+          'true',
+        );
+        await drag(packet, destination, false);
+        const placed = field.locator('[data-tuva-bloom][data-cell="0"]');
+        assert.equal(await placed.getAttribute('data-kind-name'), 'pearl');
+        assert.ok(
+          Math.abs(Number(await placed.getAttribute('data-root-x')) - 211) < 1,
+        );
+        await plant(1, 'pearl');
+        assert.equal(await garden.getAttribute('data-clashes'), '1');
+        assert.ok(
+          (await field.locator('[data-tuva-wall][data-clash=true]').count()) >
+            0,
+        );
+        for (let id = 1; id < first.length; id++) await plant(id, first[id]);
+        assert.equal(await garden.getAttribute('data-clashes'), '0');
+        assert.equal(
+          await field.locator('[data-tuva-corner]').getAttribute('transform'),
+          'translate(362 112)',
+        );
+        await tap(garden.locator('[data-gate]'));
+        for (const [id, kind] of second.entries()) await plant(id, kind);
+        await tap(garden.locator('[data-gate]'));
+        assert.deepEqual(
+          await garden
+            .locator('[data-kept]')
+            .evaluateAll((els) => els.map((el) => el.dataset.kept)),
+          [first.join(','), second.join(',')],
+        );
+        for (const [index, cell] of [
+          [0, 0],
+          [1, 15],
+        ]) {
+          await tap(garden.locator('[data-visit="' + index + '"]'));
+          const bee = field.locator('[data-tuva-bee]');
+          const head = await bee.evaluate((el) => [
+            Number(el.dataset.headX),
+            Number(el.dataset.headY),
+          ]);
+          const flower = field.locator(
+            '[data-tuva-bloom][data-cell="' + cell + '"]',
+          );
+          const pollen = await flower.evaluate((el) => [
+            Number(el.dataset.pollenX),
+            Number(el.dataset.pollenY),
+          ]);
+          const grip = await garden
+            .locator('[data-tuva-bee-grip]')
+            .evaluate((el) => {
+              const b = el.getBoundingClientRect();
+              const svg = el.parentElement.querySelector('[data-tuva-field]');
+              const pt = new window.DOMPoint(
+                b.x + b.width / 2,
+                b.y + b.height / 2,
+              ).matrixTransform(svg.getScreenCTM().inverse());
+              return [pt.x, pt.y];
+            });
+          await drag(
+            grip,
+            grip.map((v, i) => v + pollen[i] - head[i]),
+            false,
+          );
+          assert.deepEqual(
+            await bee.evaluate((el) => [
+              Number(el.dataset.headX),
+              Number(el.dataset.headY),
+            ]),
+            pollen,
+          );
+        }
+        await leaveGardens(page, tap);
+        await assertThreeBeacons(page);
+        assert.ok(original.equals(await readFile(saved)));
+      } finally {
+        await page.context().close();
+      }
+    },
+  );
   assert.equal(headings.size, 3);
   assert.deepEqual(errors, []);
   assert.deepEqual(external, []);
