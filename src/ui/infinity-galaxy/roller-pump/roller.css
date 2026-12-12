@@ -1,0 +1,41 @@
+.aino {
+  width: min(100%, 40rem);
+  text-align: center;
+  background: #ffedc9;
+  color: #332921;
+  padding: 0 0 0.6rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  font: 600 1rem/1.35 system-ui;
+}
+.aino header {
+  min-height: clamp(6rem, 23vh, 11rem);
+  display: grid;
+  align-content: end;
+  background-position: center;
+  background-size: cover;
+  text-align: left;
+}
+.aino header h2 {
+  color: white;
+  margin: 0.6rem 1rem;
+}
+.aino p {
+  margin: 0.4rem;
+}
+.aino button {
+  margin: 2px;
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.aino .aino-rig {
+  display: block;
+  width: min(100%, 26rem);
+  margin: auto;
+}
+.aino button[aria-pressed='true'] {
+  outline: 3px solid #e8ab51;
+  outline-offset: -3px;
+}
