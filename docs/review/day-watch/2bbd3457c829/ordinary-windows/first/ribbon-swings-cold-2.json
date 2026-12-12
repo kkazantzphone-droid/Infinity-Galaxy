@@ -1,0 +1,54 @@
+{
+  "name": "ribbon-swings",
+  "launch": 2,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T01:41:40.848Z",
+    "hostPid": 53024,
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1070,
+      "previousSimpleSampleMs": 2738,
+      "firstRichPaintByMs": 3004,
+      "firstSampleColours": 1,
+      "lastSampleColours": 61
+    },
+    "firstPaintScreenshot": "ribbon-swings-cold-2-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-12T01:42:41.3724256+00:00",
+      "pid": 53024,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 99625686,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 99,
+          "screenshot": "ribbon-swings-cold-2-0.png"
+        }
+      ],
+      "webViewChildren": [
+        {
+          "pid": 66960,
+          "childCount": 5
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797039700844,
+      "mainWindowHandle": 99625686,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

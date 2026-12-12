@@ -1,0 +1,282 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "acorn": {
+        "scoop": "gold",
+        "foot": [
+          134,
+          67
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.41814664401940943,
+        "finalPotential": 0.03981159368392198,
+        "frames": 63,
+        "sourceDigest": "96a5ae4e96fa37b77636005b65d06f5dfbdf6c4c8d9edf3ae4c8021737287461",
+        "finishedDigest": "164caeeca0f141956720e12345302cc1218ddbcc4653fc633004f817cc9239a5"
+      },
+      "berry": {
+        "scoop": "ruby",
+        "foot": [
+          67,
+          67
+        ],
+        "grains": 64,
+        "moved": 60,
+        "initialPotential": 0.41670950890672226,
+        "finalPotential": 0.025461177093382362,
+        "frames": 65,
+        "sourceDigest": "eb6bb3d6095863a1886ef8f518c8bc31da3744163f41534ebeefb3df87ecb63d",
+        "finishedDigest": "51fac992fa8d08a3d4b5e73437de2d666156c3ac35bb7552af7d8b8e5a26d9eb"
+      },
+      "literalWrongPatternArrow": {
+        "arrow": [
+          [
+            289,
+            122.99999618530273
+          ],
+          [
+            355,
+            123
+          ]
+        ],
+        "actualBrassContact": [
+          133,
+          67
+        ]
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "acorn": {
+        "scoop": "gold",
+        "foot": [
+          134,
+          67.00001525878906
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.41814664401935586,
+        "finalPotential": 0.03981159150085349,
+        "frames": 63,
+        "sourceDigest": "96a5ae4e96fa37b77636005b65d06f5dfbdf6c4c8d9edf3ae4c8021737287461",
+        "finishedDigest": "a392ffe0a2b131025f26290241f491ade7507c8fecba6b66b0853465893dda7b"
+      },
+      "berry": {
+        "scoop": "ruby",
+        "foot": [
+          66.99995422363281,
+          67.00001525878906
+        ],
+        "grains": 64,
+        "moved": 60,
+        "initialPotential": 0.41670935497855316,
+        "finalPotential": 0.02546119445087435,
+        "frames": 65,
+        "sourceDigest": "eb6bb3d6095863a1886ef8f518c8bc31da3744163f41534ebeefb3df87ecb63d",
+        "finishedDigest": "a46b375f5f2771e14ff22d7af591a8e95921d491019743b33453d901744a4ae3"
+      },
+      "literalWrongPatternArrow": {
+        "arrow": [
+          [
+            288.9999542236328,
+            123.00001525878909
+          ],
+          [
+            289,
+            189
+          ]
+        ],
+        "actualBrassContact": [
+          67.00001525878906,
+          132.99998474121094
+        ]
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "acorn": {
+        "scoop": "gold",
+        "foot": [
+          134,
+          67
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.41814664401940943,
+        "finalPotential": 0.03981158966159217,
+        "frames": 63,
+        "sourceDigest": "96a5ae4e96fa37b77636005b65d06f5dfbdf6c4c8d9edf3ae4c8021737287461",
+        "finishedDigest": "0720b310cdfee11e34215ba09822bef90def7336652f267cd5bc8f76bc6a4319"
+      },
+      "berry": {
+        "scoop": "ruby",
+        "foot": [
+          67,
+          67
+        ],
+        "grains": 64,
+        "moved": 63,
+        "initialPotential": 0.41670950890672226,
+        "finalPotential": 0.025957949007296182,
+        "frames": 71,
+        "sourceDigest": "eb6bb3d6095863a1886ef8f518c8bc31da3744163f41534ebeefb3df87ecb63d",
+        "finishedDigest": "f8d97226c5b5b55cb7adade41e99eee8a78e65545839122d1089a00f1f9492cf"
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "berry": {
+        "scoop": "gold",
+        "foot": [
+          201,
+          67
+        ],
+        "grains": 64,
+        "moved": 58,
+        "initialPotential": 0.4157039983942531,
+        "finalPotential": 0.02520819982509505,
+        "frames": 65,
+        "sourceDigest": "c12797a16d0cc182a21ccf88c3963db0d0cd13a25ff3a9e3aa885703166b5173",
+        "finishedDigest": "e352863bb0ba6d391b8cc3c64eac838a111d2c52f15794b269293156ce368f72"
+      },
+      "acorn": {
+        "scoop": "ruby",
+        "foot": [
+          67,
+          134
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.4296015486089458,
+        "finalPotential": 0.038419912537038456,
+        "frames": 63,
+        "sourceDigest": "67edfbd470a38c2c17ef5214289096264c55a4692b2d81b4f1b3a7e9b57b7c02",
+        "finishedDigest": "660a6130ae0882ae992c2ce676a510bcb1991febc67e35e0500182972edbbf4c"
+      },
+      "literalWrongPatternArrow": {
+        "arrow": [
+          [
+            289,
+            122.99999618530273
+          ],
+          [
+            355,
+            123
+          ]
+        ],
+        "actualBrassContact": [
+          133,
+          67
+        ]
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "berry": {
+        "scoop": "gold",
+        "foot": [
+          200.99998474121094,
+          67.00001525878906
+        ],
+        "grains": 64,
+        "moved": 58,
+        "initialPotential": 0.4157041471073409,
+        "finalPotential": 0.02520818060381606,
+        "frames": 65,
+        "sourceDigest": "c12797a16d0cc182a21ccf88c3963db0d0cd13a25ff3a9e3aa885703166b5173",
+        "finishedDigest": "986e56400b3676fea1b935a2c130e8d5b254925b6ffd6354f345afbb7c4942f7"
+      },
+      "acorn": {
+        "scoop": "ruby",
+        "foot": [
+          66.99995422363281,
+          134
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.42960154860845107,
+        "finalPotential": 0.03841991191267509,
+        "frames": 63,
+        "sourceDigest": "67edfbd470a38c2c17ef5214289096264c55a4692b2d81b4f1b3a7e9b57b7c02",
+        "finishedDigest": "9fbca60e147efb60d110daea9488b042e9361c5ed96ebd347f366adbb8106f7b"
+      },
+      "literalWrongPatternArrow": {
+        "arrow": [
+          [
+            288.9999542236328,
+            123.00001525878909
+          ],
+          [
+            289,
+            189
+          ]
+        ],
+        "actualBrassContact": [
+          67.00001525878906,
+          132.99998474121094
+        ]
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "berry": {
+        "scoop": "gold",
+        "foot": [
+          201,
+          67
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.4157039983942531,
+        "finalPotential": 0.02396684602783063,
+        "frames": 71,
+        "sourceDigest": "c12797a16d0cc182a21ccf88c3963db0d0cd13a25ff3a9e3aa885703166b5173",
+        "finishedDigest": "3957cc7c0b3434d4576efde95a225ac03a9d70148424e0b87bbcc997a5b538ed"
+      },
+      "acorn": {
+        "scoop": "ruby",
+        "foot": [
+          67,
+          134
+        ],
+        "grains": 64,
+        "moved": 64,
+        "initialPotential": 0.4296015486089458,
+        "finalPotential": 0.038419912872988335,
+        "frames": 63,
+        "sourceDigest": "67edfbd470a38c2c17ef5214289096264c55a4692b2d81b4f1b3a7e9b57b7c02",
+        "finishedDigest": "92a81aaa250678e88de07908eeadce8a92fa82102a105692f52a4926c1a11114"
+      }
+    }
+  }
+]

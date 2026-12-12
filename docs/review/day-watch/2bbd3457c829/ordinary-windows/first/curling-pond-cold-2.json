@@ -1,0 +1,54 @@
+{
+  "name": "curling-pond",
+  "launch": 2,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T01:46:10.409Z",
+    "hostPid": 78356,
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1498,
+      "previousSimpleSampleMs": 2833,
+      "firstRichPaintByMs": 3098,
+      "firstSampleColours": 1,
+      "lastSampleColours": 61
+    },
+    "firstPaintScreenshot": "curling-pond-cold-2-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-12T01:47:10.8627804+00:00",
+      "pid": 78356,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 58139812,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 99,
+          "screenshot": "curling-pond-cold-2-0.png"
+        }
+      ],
+      "webViewChildren": [
+        {
+          "pid": 105196,
+          "childCount": 5
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797039970403,
+      "mainWindowHandle": 58139812,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

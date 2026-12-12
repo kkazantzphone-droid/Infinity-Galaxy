@@ -1,0 +1,32 @@
+{
+  "observedAt": "2026-12-12T02:55:45.6629499+00:00",
+  "pid": 93840,
+  "hostAlive": true,
+  "windows": [
+    {
+      "handle": 153363378,
+      "visible": true,
+      "title": "Infinity Galaxy",
+      "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+      "width": 1140,
+      "height": 850,
+      "printWindowSucceeded": true,
+      "interiorSampleColours": 99,
+      "screenshot": "ribbon-swings-cold-1-0.png"
+    }
+  ],
+  "webViewChildren": [
+    {
+      "pid": 115808,
+      "childCount": 5,
+      "portArgumentPresent": true,
+      "requestedPort": 65247,
+      "privateProfileArgument": true
+    }
+  ],
+  "parentAndPathVerified": true,
+  "creationMs": 1797044085308,
+  "mainWindowHandle": 153363378,
+  "mainWindowTitle": "Infinity Galaxy",
+  "responding": true
+}

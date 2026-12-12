@@ -1,0 +1,334 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "ids": [
+        "1",
+        "2"
+      ],
+      "pictures": [
+        {
+          "label": "Γύρισε το εισιτήριο · αστέρι",
+          "front": {
+            "face": "front",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#e1ba76"
+          }
+        },
+        {
+          "label": "Γύρισε το εισιτήριο · μισοφέγγαρο",
+          "front": {
+            "face": "front",
+            "id": "1",
+            "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+            "ink": "#55528f",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "1",
+            "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+            "ink": "#55528f",
+            "paper": "#e1ba76"
+          }
+        }
+      ],
+      "target": {
+        "edge": "upper",
+        "width": 46,
+        "height": 46,
+        "own": true,
+        "point": [
+          289.0000030043211,
+          167.21758242592296
+        ],
+        "label": "Σφράγισε ένα εισιτήριο"
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "ids": [
+        "1",
+        "2"
+      ],
+      "pictures": [
+        {
+          "label": "Turn the ticket over · star",
+          "front": {
+            "face": "front",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#e1ba76"
+          }
+        },
+        {
+          "label": "Turn the ticket over · crescent moon",
+          "front": {
+            "face": "front",
+            "id": "1",
+            "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+            "ink": "#55528f",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "1",
+            "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+            "ink": "#55528f",
+            "paper": "#e1ba76"
+          }
+        }
+      ],
+      "target": {
+        "edge": "upper",
+        "width": 63.8656005859375,
+        "height": 67.16900634765625,
+        "own": true,
+        "point": [
+          288.99999693947507,
+          179.72445991936536
+        ],
+        "label": "Stamp a ticket"
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "ids": [
+        "1",
+        "2"
+      ],
+      "pictures": [
+        {
+          "label": "Fahrkarte umdrehen · Stern",
+          "front": {
+            "face": "front",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#e1ba76"
+          }
+        },
+        {
+          "label": "Fahrkarte umdrehen · Mondsichel",
+          "front": {
+            "face": "front",
+            "id": "1",
+            "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+            "ink": "#55528f",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "1",
+            "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+            "ink": "#55528f",
+            "paper": "#e1ba76"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "ids": [
+        "1",
+        "3"
+      ],
+      "pictures": [
+        {
+          "label": "Γύρισε το εισιτήριο · αστέρι",
+          "front": {
+            "face": "front",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#e1ba76"
+          }
+        },
+        {
+          "label": "Γύρισε το εισιτήριο · λουλούδι",
+          "front": {
+            "face": "front",
+            "id": "2",
+            "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+            "ink": "#a64c63",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "2",
+            "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+            "ink": "#a64c63",
+            "paper": "#e1ba76"
+          }
+        }
+      ],
+      "target": {
+        "edge": "lower",
+        "width": 46,
+        "height": 46,
+        "own": true,
+        "point": [
+          289.0000030043211,
+          234.7823492653012
+        ],
+        "label": "Σφράγισε ένα εισιτήριο"
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "ids": [
+        "1",
+        "3"
+      ],
+      "pictures": [
+        {
+          "label": "Turn the ticket over · star",
+          "front": {
+            "face": "front",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#e1ba76"
+          }
+        },
+        {
+          "label": "Turn the ticket over · flower",
+          "front": {
+            "face": "front",
+            "id": "2",
+            "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+            "ink": "#a64c63",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "2",
+            "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+            "ink": "#a64c63",
+            "paper": "#e1ba76"
+          }
+        }
+      ],
+      "target": {
+        "edge": "lower",
+        "width": 63.8656005859375,
+        "height": 67.16900634765625,
+        "own": true,
+        "point": [
+          288.99999693947507,
+          235.27552409789325
+        ],
+        "label": "Stamp a ticket"
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "ids": [
+        "1",
+        "3"
+      ],
+      "pictures": [
+        {
+          "label": "Fahrkarte umdrehen · Stern",
+          "front": {
+            "face": "front",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "0",
+            "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+            "ink": "#bc8431",
+            "paper": "#e1ba76"
+          }
+        },
+        {
+          "label": "Fahrkarte umdrehen · Blume",
+          "front": {
+            "face": "front",
+            "id": "2",
+            "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+            "ink": "#a64c63",
+            "paper": "#ffdf9f"
+          },
+          "back": {
+            "face": "back",
+            "id": "2",
+            "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+            "ink": "#a64c63",
+            "paper": "#e1ba76"
+          }
+        }
+      ]
+    }
+  }
+]

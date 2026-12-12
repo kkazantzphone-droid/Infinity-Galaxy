@@ -1,0 +1,151 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "gardens": [
+        {
+          "garden": "sun",
+          "gate": {
+            "x": 440,
+            "y": 218
+          },
+          "order": 0,
+          "rims": {
+            "left": {
+              "r": 17,
+              "ink": "crescent",
+              "colour": "#aa671b",
+              "diameter": 34
+            },
+            "right": {
+              "r": 17,
+              "ink": "dots",
+              "colour": "#227477",
+              "diameter": 34
+            }
+          },
+          "heading": 0,
+          "axleRadians": 14.705881611268655,
+          "endpoint": [
+            425.99998739156746,
+            218
+          ],
+          "stamps": 28,
+          "tracks": 6
+        },
+        {
+          "garden": "bell",
+          "gate": {
+            "x": 315,
+            "y": 118
+          },
+          "order": 1,
+          "rims": {
+            "left": {
+              "r": 14,
+              "ink": "crescent",
+              "colour": "#aa671b",
+              "diameter": 28
+            },
+            "right": {
+              "r": 20,
+              "ink": "dots",
+              "colour": "#227477",
+              "diameter": 40
+            }
+          },
+          "heading": -1.1125280328448783,
+          "axleRadians": 9.705881706745311,
+          "endpoint": [
+            309.0081364971487,
+            135.30123319408983
+          ],
+          "stamps": 18,
+          "tracks": 6
+        }
+      ],
+      "flippedAfterPrinting": {
+        "before": 2.6470581773335473,
+        "after": -2.6470581773335473,
+        "overprinted": 2
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "gardens": [
+        {
+          "garden": "bell",
+          "gate": {
+            "x": 315,
+            "y": 318
+          },
+          "order": 0,
+          "rims": {
+            "left": {
+              "r": 20,
+              "ink": "crescent",
+              "colour": "#aa671b",
+              "diameter": 40
+            },
+            "right": {
+              "r": 14,
+              "ink": "leaf",
+              "colour": "#a54851",
+              "diameter": 28
+            }
+          },
+          "heading": 1.1125280908669126,
+          "axleRadians": 9.705882212939297,
+          "endpoint": [
+            309.00814030409543,
+            300.6987745233128
+          ],
+          "stamps": 18,
+          "tracks": 8
+        },
+        {
+          "garden": "sun",
+          "gate": {
+            "x": 440,
+            "y": 218
+          },
+          "order": 1,
+          "rims": {
+            "left": {
+              "r": 17,
+              "ink": "crescent",
+              "colour": "#aa671b",
+              "diameter": 34
+            },
+            "right": {
+              "r": 17,
+              "ink": "dots",
+              "colour": "#227477",
+              "diameter": 34
+            }
+          },
+          "heading": 0,
+          "axleRadians": 14.70588285898359,
+          "endpoint": [
+            426.00000860272115,
+            218
+          ],
+          "stamps": 28,
+          "tracks": 6
+        }
+      ],
+      "flippedAfterPrinting": {
+        "before": 2.647058683527534,
+        "after": -2.647058683527534,
+        "overprinted": 2
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "story": "striped-parade",
+    "width": 320,
+    "locale": "de-DE",
+    "earlierSha256": "f8e132e9a11b17ed715f64c7421051ba231e7432e4eac4322dd092ee490d8294",
+    "earlierReceiptSha256": "e21bbab80a48398a53810ddcd329c9abbcf41926024604e5e2ad1a29a5532f86",
+    "currentSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+    "currentReceiptSha256": "570140932957f74f0d4fc8a1b4454abe95be8060c1d555ff3f185c198eac15ff",
+    "samples": [
+      {
+        "screen": "first",
+        "earlier": "striped-parade-before-first.png",
+        "current": "striped-parade-after-first.png"
+      },
+      {
+        "screen": "ending",
+        "earlier": "striped-parade-before-ending.png",
+        "current": "striped-parade-after-ending.png"
+      }
+    ]
+  },
+  {
+    "story": "ticket-press",
+    "width": 320,
+    "locale": "de-DE",
+    "earlierSha256": "41ca1566d716bdc01bf730c1fde75c81704be6ebb3e7a75e5a7d479f650b251c",
+    "earlierReceiptSha256": "9aec9ad7d34c4e6fd123e2d5e9644e822d6ef1144842bc86f68ac8ece34cbb7b",
+    "currentSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+    "currentReceiptSha256": "882dbf9353cc1669fe0eef702037f2afa7c5d14cb5e3aa87a5eebc5567b79ca2",
+    "samples": [
+      {
+        "screen": "first",
+        "earlier": "ticket-press-before-first.png",
+        "current": "ticket-press-after-first.png"
+      },
+      {
+        "screen": "ending",
+        "earlier": "ticket-press-before-ending.png",
+        "current": "ticket-press-after-ending.png"
+      }
+    ]
+  },
+  {
+    "story": "flower-trailer",
+    "width": 320,
+    "locale": "de-DE",
+    "earlierSha256": "d036489450e552211922f01d4e3554612bd5f303ac77532faeacd05f908b1d7c",
+    "earlierReceiptSha256": "3aa3c2373ea45ec32d8c4eeb2ac4a6d9d879851395dce1a19741bc2c984a4ac2",
+    "currentSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+    "currentReceiptSha256": "6ef900829cf40fef03e4e23ac42a4858c09417148a2d981184b1170775e28ea8",
+    "samples": [
+      {
+        "screen": "first",
+        "earlier": "flower-trailer-before-first.png",
+        "current": "flower-trailer-after-first.png"
+      },
+      {
+        "screen": "ending",
+        "earlier": "flower-trailer-before-ending.png",
+        "current": "flower-trailer-after-ending.png"
+      }
+    ]
+  },
+  {
+    "story": "rising-stage",
+    "width": 320,
+    "locale": "de-DE",
+    "earlierSha256": "95b6239720eebb016d0df8b5ceea825d33b9be2d4ca655206904add34778d1a1",
+    "earlierReceiptSha256": "cf7b492590ac19e3828cf7fe5ad7ed82f534d5a1bcbb03a981bd78ae70924d8c",
+    "currentSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+    "currentReceiptSha256": "6d31bc844d56ce1e05a5d0159e3b154c3e324708ede310c9571abd39b707458b",
+    "samples": [
+      {
+        "screen": "first",
+        "earlier": "rising-stage-before-first.png",
+        "current": "rising-stage-after-first.png"
+      },
+      {
+        "screen": "ending",
+        "earlier": "rising-stage-before-ending.png",
+        "current": "rising-stage-after-ending.png"
+      }
+    ]
+  }
+]

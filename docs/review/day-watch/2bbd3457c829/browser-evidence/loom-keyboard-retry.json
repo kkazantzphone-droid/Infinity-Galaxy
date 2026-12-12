@@ -1,0 +1,165 @@
+{
+  "earlierAggregateSha256": "11a66391ab7340cb61bf59d67727254df5772eceab5f3ae10606501cfe048ff2",
+  "earlierRawLogSha256": "97590fd2f6411b76ea76c7e0dd36b7f9dd60eac2a2a345c2fdee59ea5a37eea4",
+  "earlierTabLimit": 110,
+  "repeatTabLimit": 152,
+  "actualTabsToReach": 114,
+  "repeatRawLogSha256": "98b05c7929b7a43816240e5efbaaed8263535ee2ed365ef6ade188d06123cf4b",
+  "controls": [
+    {
+      "selector": "[data-night-story=ribbon-loom]:visible",
+      "tabs": 114,
+      "limit": 152
+    },
+    {
+      "selector": "button[data-loom-pedal=sun]",
+      "tabs": 2,
+      "limit": 160
+    },
+    {
+      "selector": "button[data-loom-pedal=sun]",
+      "tabs": 0,
+      "limit": 160
+    },
+    {
+      "selector": "button[data-loom-pedal=moon]",
+      "tabs": 1,
+      "limit": 160
+    },
+    {
+      "selector": "button[data-loom-pedal=sun]",
+      "tabs": 0,
+      "limit": 160
+    },
+    {
+      "selector": "button[data-loom-pedal=moon]",
+      "tabs": 1,
+      "limit": 160
+    },
+    {
+      "selector": "[data-loom-action=replay]",
+      "tabs": 2,
+      "limit": 155
+    }
+  ],
+  "focusTransitions": [
+    {
+      "phase": "pedal",
+      "tag": "H2",
+      "inside": true,
+      "label": "Junipers Bandwebstuh"
+    },
+    {
+      "phase": "open",
+      "tag": "BUTTON",
+      "inside": true,
+      "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+    },
+    {
+      "phase": "crossed",
+      "tag": "BUTTON",
+      "inside": true,
+      "action": "beat",
+      "label": "Reihe andrücken"
+    },
+    {
+      "phase": "pedal",
+      "tag": "BUTTON",
+      "inside": true,
+      "pedal": "sun",
+      "label": "Sonnenpedal"
+    },
+    {
+      "phase": "open",
+      "tag": "BUTTON",
+      "inside": true,
+      "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+    },
+    {
+      "phase": "loose",
+      "tag": "BUTTON",
+      "inside": true,
+      "action": "unpick",
+      "label": "Auftrennen"
+    },
+    {
+      "phase": "pedal",
+      "tag": "BUTTON",
+      "inside": true,
+      "pedal": "sun",
+      "label": "Sonnenpedal"
+    },
+    {
+      "phase": "open",
+      "tag": "BUTTON",
+      "inside": true,
+      "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+    },
+    {
+      "phase": "crossed",
+      "tag": "BUTTON",
+      "inside": true,
+      "action": "beat",
+      "label": "Reihe andrücken"
+    },
+    {
+      "phase": "pedal",
+      "tag": "BUTTON",
+      "inside": true,
+      "pedal": "sun",
+      "label": "Sonnenpedal"
+    },
+    {
+      "phase": "open",
+      "tag": "BUTTON",
+      "inside": true,
+      "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+    },
+    {
+      "phase": "crossed",
+      "tag": "BUTTON",
+      "inside": true,
+      "action": "beat",
+      "label": "Reihe andrücken"
+    },
+    {
+      "phase": "pedal",
+      "tag": "BUTTON",
+      "inside": true,
+      "pedal": "sun",
+      "label": "Sonnenpedal"
+    },
+    {
+      "phase": "open",
+      "tag": "BUTTON",
+      "inside": true,
+      "label": "Schiebe das Schiffchen durch die Fäden. Mit den Pfeiltasten bewegst du es, mit der Leertaste schiebst du es ganz hindurch."
+    },
+    {
+      "phase": "crossed",
+      "tag": "BUTTON",
+      "inside": true,
+      "action": "beat",
+      "label": "Reihe andrücken"
+    },
+    {
+      "phase": "ready",
+      "tag": "BUTTON",
+      "inside": true,
+      "action": "raise",
+      "label": "Fahne aufhängen"
+    },
+    {
+      "phase": "festival",
+      "tag": "H2",
+      "inside": true,
+      "label": "Eine Fahne fürs Wind"
+    },
+    {
+      "phase": "pedal",
+      "tag": "H2",
+      "inside": true,
+      "label": "Junipers Bandwebstuh"
+    }
+  ]
+}

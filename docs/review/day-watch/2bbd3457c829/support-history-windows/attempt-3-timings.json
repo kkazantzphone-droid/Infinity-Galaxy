@@ -1,0 +1,23 @@
+[
+  {
+    "test": "title-and-gulls",
+    "exitCode": 0,
+    "seconds": 58.7,
+    "start": "2026-12-12T03:18:14.1111455Z",
+    "finish": "2026-12-12T03:19:12.7945835Z"
+  },
+  {
+    "test": "old-flights",
+    "exitCode": 0,
+    "seconds": 65.2,
+    "start": "2026-12-12T03:19:12.8085368Z",
+    "finish": "2026-12-12T03:20:18.0344212Z"
+  },
+  {
+    "test": "owner-map",
+    "exitCode": 0,
+    "seconds": 39.9,
+    "start": "2026-12-12T03:20:18.0423907Z",
+    "finish": "2026-12-12T03:20:57.9657731Z"
+  }
+]

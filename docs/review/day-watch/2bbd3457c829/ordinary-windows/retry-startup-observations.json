@@ -1,0 +1,90 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "ordinaryResultsSHA256": "a7538624e1495aa08f09844e838feef0e7ef254f3e984e9f5ad1c1d45ed105ff",
+  "ordinaryBoards": 5,
+  "launches": 15,
+  "launchTimingCoverage": {
+    "nativeVisible": 15,
+    "document": 15,
+    "actionableCheck": 15,
+    "sameProcessExtendedDeadline": 15
+  },
+  "launchToFreshEndpointReadMs": {
+    "samples": 15,
+    "min": 4166,
+    "median": 5393,
+    "p95": 6654,
+    "max": 6654
+  },
+  "launchToGameDocumentMs": {
+    "samples": 15,
+    "min": 4175,
+    "median": 5405,
+    "p95": 6679,
+    "max": 6679
+  },
+  "launchToVisibleWindowUpperBoundMs": {
+    "samples": 15,
+    "min": 848,
+    "median": 1122,
+    "p95": 1370,
+    "max": 1370
+  },
+  "launchToFirstRichWindowImageUpperBoundMs": {
+    "samples": 15,
+    "min": 2407,
+    "median": 2779,
+    "p95": 3621,
+    "max": 3621
+  },
+  "launchToWebViewFirstContentfulPaintMs": {
+    "samples": 15,
+    "min": 2331,
+    "median": 2708,
+    "p95": 3443,
+    "max": 3443
+  },
+  "launchToControllerConnectionMs": {
+    "samples": 15,
+    "min": 4175,
+    "median": 5405,
+    "p95": 6679,
+    "max": 6679
+  },
+  "endpointDiscoveryMethods": [
+    "verified fresh loopback listener"
+  ],
+  "verifiedSyntheticLoopbackListeners": 15,
+  "launchToVerifiedSyntheticListenerMs": {
+    "samples": 15,
+    "min": 4163,
+    "median": 5389,
+    "p95": 6650,
+    "max": 6650
+  },
+  "launchToVisibleMenuInDocumentMs": {
+    "samples": 15,
+    "min": 4197,
+    "median": 5434,
+    "p95": 6725,
+    "max": 6725
+  },
+  "launchToRealShipButtonActionabilityCheckMs": {
+    "samples": 15,
+    "min": 4215,
+    "median": 5464,
+    "p95": 6768,
+    "max": 6768
+  },
+  "separatelyObservedFreshPortFileCreationMs": {
+    "samples": 0
+  },
+  "stalePortLaterReplacedOnSameHost": [],
+  "emptyOrInheritedPortAtEndOfObservation": [],
+  "attachmentFailures": [],
+  "lateArrivalSameProcess": [],
+  "independentPaintFiles": [],
+  "independentEndpointSamples": 0,
+  "failedWindows": []
+}

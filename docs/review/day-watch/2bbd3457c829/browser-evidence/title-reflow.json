@@ -1,0 +1,226 @@
+{
+  "surface": "Windows title renderer in offline Chrome with trusted touchscreen input",
+  "desktopSha256": "8e9fcc64624c8fbeb3cdf3686215a9bdc154ccd2e290583fedca92fd12e7d83c",
+  "titles": [
+    {
+      "locale": "de-DE",
+      "view": [
+        320,
+        680
+      ],
+      "effectiveZoom": 1,
+      "previousDesktopSha256": "b1e6692bf5828c008021785e942f3199f821ac140a4c34abf31510167b753e58",
+      "beforeSwipes": 0,
+      "firstSwipes": 0,
+      "firstVisibleFraction": 1,
+      "gullsReturnFocus": true,
+      "shipCaption": [
+        "Wähle dein Schiff"
+      ],
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "returnedSlotIntact": true,
+      "pictures": [
+        "gulls-previous-de-de-1x.png",
+        "gulls-current-de-de-1x.png"
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "view": [
+        160,
+        340
+      ],
+      "effectiveZoom": 2,
+      "previousDesktopSha256": "b1e6692bf5828c008021785e942f3199f821ac140a4c34abf31510167b753e58",
+      "beforeSwipes": 3,
+      "firstSwipes": 0,
+      "firstVisibleFraction": 1,
+      "gullsReturnFocus": true,
+      "shipCaption": [
+        "Wähle dein",
+        "Schiff"
+      ],
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "returnedSlotIntact": true,
+      "pictures": [
+        "gulls-previous-de-de-2x.png",
+        "gulls-current-de-de-2x.png"
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "view": [
+        320,
+        680
+      ],
+      "effectiveZoom": 1,
+      "previousDesktopSha256": "b1e6692bf5828c008021785e942f3199f821ac140a4c34abf31510167b753e58",
+      "beforeSwipes": 0,
+      "firstSwipes": 0,
+      "firstVisibleFraction": 1,
+      "gullsReturnFocus": true,
+      "shipCaption": [
+        "Διάλεξε το σκάφος σου"
+      ],
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "returnedSlotIntact": true,
+      "pictures": [
+        "gulls-previous-el-gr-1x.png",
+        "gulls-current-el-gr-1x.png"
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "view": [
+        160,
+        340
+      ],
+      "effectiveZoom": 2,
+      "previousDesktopSha256": "b1e6692bf5828c008021785e942f3199f821ac140a4c34abf31510167b753e58",
+      "beforeSwipes": 4,
+      "firstSwipes": 0,
+      "firstVisibleFraction": 1,
+      "gullsReturnFocus": true,
+      "shipCaption": [
+        "Διάλεξε το",
+        "σκάφος σου"
+      ],
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "returnedSlotIntact": true,
+      "pictures": [
+        "gulls-previous-el-gr-2x.png",
+        "gulls-current-el-gr-2x.png"
+      ]
+    }
+  ],
+  "coldShipTrials": [
+    {
+      "locale": "de-DE",
+      "width": 160,
+      "height": 340,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 970,
+        "tap": [
+          79.90625,
+          331.25,
+          253
+        ],
+        "rect": [
+          42.40625,
+          307.75,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-de-de-160-hangar.png",
+      "sha256": "1266403cfa053694bc5c401ebfebe3934982ad2b6597c4c496200e502b388bc8"
+    },
+    {
+      "locale": "de-DE",
+      "width": 320,
+      "height": 680,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 1444,
+        "tap": [
+          55.484375,
+          495.625,
+          253
+        ],
+        "rect": [
+          17.984375,
+          468.125,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-de-de-320-hangar.png",
+      "sha256": "135b429a7b83c0326cf2f00d4f200220a20d4445286ee492604841588a232554"
+    },
+    {
+      "locale": "el-GR",
+      "width": 160,
+      "height": 340,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 970,
+        "tap": [
+          79.90625,
+          331.25,
+          253
+        ],
+        "rect": [
+          42.40625,
+          307.75,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-el-gr-160-hangar.png",
+      "sha256": "d90b683c120b54e305ca078ad051db61593c03be10e9c5674573bc3bc0b8a75f"
+    },
+    {
+      "locale": "el-GR",
+      "width": 320,
+      "height": 680,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 1444,
+        "tap": [
+          55.484375,
+          519.625,
+          253
+        ],
+        "rect": [
+          17.984375,
+          492.125,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-el-gr-320-hangar.png",
+      "sha256": "5235469d2cb66bff658178a2b2cf89c49a408a6bf2563b82112378f76c0155ca"
+    }
+  ]
+}

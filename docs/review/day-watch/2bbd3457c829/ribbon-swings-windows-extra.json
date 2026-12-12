@@ -1,0 +1,491 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "ropes": [
+        {
+          "guest": "mouse",
+          "start": [
+            "gold",
+            "coral",
+            "river"
+          ],
+          "seen": [
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 0 C20 10.5 20 14.499999999999998 17 25",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 0 C0 10.5 -17 14.499999999999998 -17 25",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M-17 0 C-17 10.5 0 14.499999999999998 0 25",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 25 C-20 35.5 -20 39.5 -17 50",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 25 C0 35.5 17 39.5 17 50",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M17 25 C17 35.5 0 39.5 0 50",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 50 C20 60.5 20 64.5 17 75",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M0 50 C0 60.5 -17 64.5 -17 75",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M-17 50 C-17 60.5 0 64.5 0 75",
+                  "url(#swings-weave-coral)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 75 C-20 85.5 -20 89.5 -17 100",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 75 C0 85.5 17 89.5 17 100",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M17 75 C17 85.5 0 89.5 0 100",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 100 C20 110.5 20 114.5 17 125",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 100 C0 110.5 -17 114.5 -17 125",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M-17 100 C-17 110.5 0 114.5 0 125",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            }
+          ],
+          "end": [
+            "gold",
+            "river",
+            "coral"
+          ],
+          "seat": {
+            "feet": {
+              "artBottom": 228,
+              "bottom": 227.4375,
+              "first": 103,
+              "last": 185,
+              "crop": 0
+            },
+            "seat": 228,
+            "pivot": [
+              262.9999999999999,
+              78.00000000000003
+            ],
+            "angle": 5.867871284484863
+          }
+        },
+        {
+          "guest": "robin",
+          "start": [
+            "river",
+            "coral",
+            "gold"
+          ],
+          "seen": [
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 0 C-20 10.5 -20 14.499999999999998 -17 25",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 0 C0 10.5 17 14.499999999999998 17 25",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M17 0 C17 10.5 0 14.499999999999998 0 25",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 25 C20 35.5 20 39.5 17 50",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 25 C0 35.5 -17 39.5 -17 50",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M-17 25 C-17 35.5 0 39.5 0 50",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 50 C-20 60.5 -20 64.5 -17 75",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M0 50 C0 60.5 17 64.5 17 75",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M17 50 C17 60.5 0 64.5 0 75",
+                  "url(#swings-weave-coral)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 75 C20 85.5 20 89.5 17 100",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 75 C0 85.5 -17 89.5 -17 100",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M-17 75 C-17 85.5 0 89.5 0 100",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 100 C-20 110.5 -20 114.5 -17 125",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 100 C0 110.5 17 114.5 17 125",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M17 100 C17 110.5 0 114.5 0 125",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 125 C20 135.5 20 139.5 17 150",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M0 125 C0 135.5 -17 139.5 -17 150",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M-17 125 C-17 135.5 0 139.5 0 150",
+                  "url(#swings-weave-coral)"
+                ]
+              ]
+            }
+          ],
+          "end": [
+            "river",
+            "coral",
+            "gold"
+          ],
+          "seat": {
+            "feet": {
+              "artBottom": 228,
+              "bottom": 252.4375,
+              "first": 65,
+              "last": 136,
+              "crop": 240
+            },
+            "seat": 253,
+            "pivot": [
+              455,
+              78.00000000000003
+            ],
+            "angle": 5.897037982940674
+          }
+        }
+      ],
+      "fabric": {
+        "coral": "f932e3e04e3cb03b08d8ce25a7ef2fdd7db5aba49ccf7e3e9166e2fa06a79239",
+        "river": "6a3b9d65111a124d23e063a5902ec11f87e3b48e354a3ec88a894d7dbf7f62cc",
+        "gold": "0d5a246f259e81565a0144b005236c229959519ca0b072a65528e70a0a1ee8c3"
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "ropes": [
+        {
+          "guest": "robin",
+          "start": [
+            "river",
+            "coral",
+            "gold"
+          ],
+          "seen": [
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 0 C-20 10.5 -20 14.499999999999998 -17 25",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 0 C0 10.5 17 14.499999999999998 17 25",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M17 0 C17 10.5 0 14.499999999999998 0 25",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 25 C20 35.5 20 39.5 17 50",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 25 C0 35.5 -17 39.5 -17 50",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M-17 25 C-17 35.5 0 39.5 0 50",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 50 C-20 60.5 -20 64.5 -17 75",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M0 50 C0 60.5 17 64.5 17 75",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M17 50 C17 60.5 0 64.5 0 75",
+                  "url(#swings-weave-coral)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 75 C20 85.5 20 89.5 17 100",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 75 C0 85.5 -17 89.5 -17 100",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M-17 75 C-17 85.5 0 89.5 0 100",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            }
+          ],
+          "end": [
+            "coral",
+            "gold",
+            "river"
+          ],
+          "seat": {
+            "feet": {
+              "artBottom": 228,
+              "bottom": 202.4375,
+              "first": 65,
+              "last": 136,
+              "crop": 240
+            },
+            "seat": 203,
+            "pivot": [
+              263,
+              78
+            ],
+            "angle": 4.6001667976379395
+          }
+        },
+        {
+          "guest": "mouse",
+          "start": [
+            "river",
+            "coral",
+            "gold"
+          ],
+          "seen": [
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 0 C20 10.5 20 14.499999999999998 17 25",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M0 0 C0 10.5 -17 14.499999999999998 -17 25",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M-17 0 C-17 10.5 0 14.499999999999998 0 25",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 25 C-20 35.5 -20 39.5 -17 50",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 25 C0 35.5 17 39.5 17 50",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M17 25 C17 35.5 0 39.5 0 50",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 50 C20 60.5 20 64.5 17 75",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M0 50 C0 60.5 -17 64.5 -17 75",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M-17 50 C-17 60.5 0 64.5 0 75",
+                  "url(#swings-weave-coral)"
+                ]
+              ]
+            },
+            {
+              "side": "right",
+              "pieces": [
+                [
+                  "M-17 75 C-20 85.5 -20 89.5 -17 100",
+                  "url(#swings-weave-gold)"
+                ],
+                [
+                  "M0 75 C0 85.5 17 89.5 17 100",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M17 75 C17 85.5 0 89.5 0 100",
+                  "url(#swings-weave-river)"
+                ]
+              ]
+            },
+            {
+              "side": "left",
+              "pieces": [
+                [
+                  "M17 100 C20 110.5 20 114.5 17 125",
+                  "url(#swings-weave-coral)"
+                ],
+                [
+                  "M0 100 C0 110.5 -17 114.5 -17 125",
+                  "url(#swings-weave-river)"
+                ],
+                [
+                  "M-17 100 C-17 110.5 0 114.5 0 125",
+                  "url(#swings-weave-gold)"
+                ]
+              ]
+            }
+          ],
+          "end": [
+            "river",
+            "gold",
+            "coral"
+          ],
+          "seat": {
+            "feet": {
+              "artBottom": 228,
+              "bottom": 227.4375,
+              "first": 103,
+              "last": 185,
+              "crop": 0
+            },
+            "seat": 228,
+            "pivot": [
+              454.99999999999994,
+              78
+            ],
+            "angle": 4.6001667976379395
+          }
+        }
+      ],
+      "fabric": {
+        "coral": "f932e3e04e3cb03b08d8ce25a7ef2fdd7db5aba49ccf7e3e9166e2fa06a79239",
+        "river": "6a3b9d65111a124d23e063a5902ec11f87e3b48e354a3ec88a894d7dbf7f62cc",
+        "gold": "0d5a246f259e81565a0144b005236c229959519ca0b072a65528e70a0a1ee8c3"
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,179 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "mouse": {
+        "start": "coral,river,gold",
+        "rows": [
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "b635b122000c60f7c3dd5deb984e57d4f23c6fba3917dabc8f824e50d0068160"
+      },
+      "robin": {
+        "start": "river,gold,coral",
+        "rows": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "5767c1cc36981c920afa65dd9304297337158927fcae8d876987c702a44a73e9"
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "mouse": {
+        "start": "coral,river,gold",
+        "rows": [
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "b635b122000c60f7c3dd5deb984e57d4f23c6fba3917dabc8f824e50d0068160"
+      },
+      "robin": {
+        "start": "river,gold,coral",
+        "rows": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "5767c1cc36981c920afa65dd9304297337158927fcae8d876987c702a44a73e9"
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "mouse": {
+        "start": "coral,river,gold",
+        "rows": [
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "b635b122000c60f7c3dd5deb984e57d4f23c6fba3917dabc8f824e50d0068160"
+      },
+      "robin": {
+        "start": "river,gold,coral",
+        "rows": [
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "5767c1cc36981c920afa65dd9304297337158927fcae8d876987c702a44a73e9"
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "robin": {
+        "start": "river,gold,coral",
+        "rows": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "f51816bb8dcd248b8c51535d9cdeb7e1e08cf0d7dff719f5da6a787b981bca0c"
+      },
+      "mouse": {
+        "start": "gold,coral,river",
+        "rows": [
+          "right",
+          "left",
+          "right",
+          "left"
+        ],
+        "paintedGeometry": "50ce7d91bdf31cc0004ff50bb05ce115b891c75008488585ff38039b16e66f82"
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "robin": {
+        "start": "river,gold,coral",
+        "rows": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "f51816bb8dcd248b8c51535d9cdeb7e1e08cf0d7dff719f5da6a787b981bca0c"
+      },
+      "mouse": {
+        "start": "gold,coral,river",
+        "rows": [
+          "right",
+          "left",
+          "right",
+          "left"
+        ],
+        "paintedGeometry": "50ce7d91bdf31cc0004ff50bb05ce115b891c75008488585ff38039b16e66f82"
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "robin": {
+        "start": "river,gold,coral",
+        "rows": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "left",
+          "right"
+        ],
+        "paintedGeometry": "f51816bb8dcd248b8c51535d9cdeb7e1e08cf0d7dff719f5da6a787b981bca0c"
+      },
+      "mouse": {
+        "start": "gold,coral,river",
+        "rows": [
+          "right",
+          "left",
+          "right",
+          "left"
+        ],
+        "paintedGeometry": "50ce7d91bdf31cc0004ff50bb05ce115b891c75008488585ff38039b16e66f82"
+      }
+    }
+  }
+]

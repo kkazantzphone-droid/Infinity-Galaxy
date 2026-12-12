@@ -1,0 +1,566 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "sun": {
+        "stamps": 40,
+        "tracks": "1403dda8f30bf6b9fbdba3ccdf80c503c240f2cee6d512b73f8aaea03260ad96",
+        "stampPrint": "27ba05d565ae39072ad6b41c25872ac03c84ac6c6f9988355e7c88bccf9546be",
+        "rig": {
+          "left": {
+            "radius": 17,
+            "ink": "leaf",
+            "contact": [
+              0,
+              -26
+            ],
+            "colour": "#a54851"
+          },
+          "right": {
+            "radius": 17,
+            "ink": "flower",
+            "contact": [
+              0,
+              26
+            ],
+            "colour": "#875381"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          }
+        ],
+        "endpoint": [
+          443.000029254213,
+          218
+        ],
+        "heading": 0,
+        "phase": 15.705884073777197
+      },
+      "bell": {
+        "stamps": 32,
+        "tracks": "489de95125c0048bc89d3f97b6162c2d9a13488d921757d1fe3c42a141d2c8c0",
+        "stampPrint": "62be019a6624ed95ccf4e53b1a828f3d63a00fe79274e3d16df902e5f804838b",
+        "rig": {
+          "left": {
+            "radius": 14,
+            "ink": "leaf",
+            "contact": [
+              0,
+              -26.172504425048828
+            ],
+            "colour": "#a54851"
+          },
+          "right": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              26.172504425048828
+            ],
+            "colour": "#875381"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          }
+        ],
+        "endpoint": [
+          315.9733353968777,
+          118.71542393386983
+        ],
+        "heading": -1.233894843559167,
+        "phase": 10.76470617960432
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "sun": {
+        "stamps": 40,
+        "tracks": "2898575241a96106debc58702084c13edd96651827fc36173df4b108d74c2853",
+        "stampPrint": "d4c182c1c7b79feb33bad99f8dac2524d06657326d60f2a8380531283f42513a",
+        "rig": {
+          "left": {
+            "radius": 17,
+            "ink": "leaf",
+            "contact": [
+              0,
+              -26
+            ],
+            "colour": "#a54851"
+          },
+          "right": {
+            "radius": 17,
+            "ink": "flower",
+            "contact": [
+              0,
+              26
+            ],
+            "colour": "#875381"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          }
+        ],
+        "endpoint": [
+          442.9999846613208,
+          218
+        ],
+        "heading": 0,
+        "phase": 15.705881450665986
+      },
+      "bell": {
+        "stamps": 32,
+        "tracks": "4193b4265f430cb847f65207245efd79913c0769e076225e2ab891af7894cf8f",
+        "stampPrint": "2094e9aee22440fc448838a0cb22819e7bfaa4e15ceaf4a8d7f9d40429b09c05",
+        "rig": {
+          "left": {
+            "radius": 14,
+            "ink": "leaf",
+            "contact": [
+              0,
+              -26.172504425048828
+            ],
+            "colour": "#a54851"
+          },
+          "right": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              26.172504425048828
+            ],
+            "colour": "#875381"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          }
+        ],
+        "endpoint": [
+          315.97333403289855,
+          118.71542782812257
+        ],
+        "heading": -1.2338948157377767,
+        "phase": 10.76470593688583
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "sun": {
+        "stamps": 32,
+        "tracks": "c6e718e105a6ad81cf5d3089389702646d209e39881a88e7026bb5fbbd64a378",
+        "stampPrint": "896c47f08b262520ead85001dcfa20b6e3cd44b617178b2a3cac3228aeb76fa7",
+        "rig": {
+          "left": {
+            "radius": 17,
+            "ink": "leaf",
+            "contact": [
+              0,
+              -26
+            ],
+            "colour": "#a54851"
+          },
+          "right": {
+            "radius": 17,
+            "ink": "flower",
+            "contact": [
+              0,
+              26
+            ],
+            "colour": "#875381"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          }
+        ],
+        "endpoint": [
+          416,
+          218
+        ],
+        "heading": 0,
+        "phase": 14.117647058823511
+      },
+      "bell": {
+        "stamps": 24,
+        "tracks": "3dcc5efe8f696f31e18832cabb996d9a07b017660e79bb57b9ee035c0efaf2d9",
+        "stampPrint": "f76d04e426aed78e62fed222411adc93f4835e0d85efbc78d6d0b03f34523e00",
+        "rig": {
+          "left": {
+            "radius": 14,
+            "ink": "leaf",
+            "contact": [
+              0,
+              -26.172504425048828
+            ],
+            "colour": "#a54851"
+          },
+          "right": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              26.172504425048828
+            ],
+            "colour": "#875381"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          }
+        ],
+        "endpoint": [
+          310.3080277882566,
+          132.59752432095567
+        ],
+        "heading": -1.1327558906765849,
+        "phase": 9.882352941176467
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "bell": {
+        "stamps": 32,
+        "tracks": "929f518694d6b157c388457495a52ba513d28709c1ee450115b405af35c98c3f",
+        "stampPrint": "a7942412f32fca4c6937eec38a0cca4da2fc945ef5afb12b3409359be43c7d54",
+        "rig": {
+          "left": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              -26.172504425048828
+            ],
+            "colour": "#875381"
+          },
+          "right": {
+            "radius": 14,
+            "ink": "dots",
+            "contact": [
+              0,
+              26.172504425048828
+            ],
+            "colour": "#227477"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          }
+        ],
+        "endpoint": [
+          318.41298420917934,
+          324.90249052144134
+        ],
+        "heading": 1.287835610109302,
+        "phase": 11.235294500842398
+      },
+      "sun": {
+        "stamps": 30,
+        "tracks": "fd1c6e507ab8acb95aba72ea1a68f3f0bfdb8f0f5143a810db8f2dd40a3db7c8",
+        "stampPrint": "18229a239802880e2715da25932dae6c3102a475aa1b25c77c8168d5dc1706bf",
+        "rig": {
+          "left": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              -26
+            ],
+            "colour": "#875381"
+          },
+          "right": {
+            "radius": 20,
+            "ink": "crescent",
+            "contact": [
+              0,
+              26
+            ],
+            "colour": "#aa671b"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#227477",
+            "shape": "<g><circle cx=\"-2.7\" cy=\"-.5\" r=\"2\"></circle><circle cx=\"2.3\" cy=\"1\" r=\"1.7\"></circle><circle cx=\"1\" cy=\"-2\" r=\"1.1\"></circle></g>"
+          }
+        ],
+        "endpoint": [
+          427.0000065009361,
+          218
+        ],
+        "heading": 0,
+        "phase": 12.55000032504679
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "bell": {
+        "stamps": 32,
+        "tracks": "2bfc95d367445b6f99d6f0d44183a668f89d671e510da1826d7471c7fc051c6b",
+        "stampPrint": "a4a1123281be6264b64300f83bffde84fd157c739bb68e22128e18d511dfd97b",
+        "rig": {
+          "left": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              -26.172504425048828
+            ],
+            "colour": "#875381"
+          },
+          "right": {
+            "radius": 14,
+            "ink": "dots",
+            "contact": [
+              0,
+              26.172504425048828
+            ],
+            "colour": "#227477"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          }
+        ],
+        "endpoint": [
+          318.41298120377263,
+          324.9024801851525
+        ],
+        "heading": 1.2878355375296222,
+        "phase": 11.235293867645057
+      },
+      "sun": {
+        "stamps": 30,
+        "tracks": "55587c4640355d8e2e3a51acdf3ce8dbb411bb01c21eefdcfa9d7fcca0683741",
+        "stampPrint": "68148678d7c5025158ee69f20f2d8d1baf7291e1a2f4b96022a7a4a1731b8889",
+        "rig": {
+          "left": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              -26
+            ],
+            "colour": "#875381"
+          },
+          "right": {
+            "radius": 20,
+            "ink": "crescent",
+            "contact": [
+              0,
+              26
+            ],
+            "colour": "#aa671b"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#227477",
+            "shape": "<g><circle cx=\"-2.7\" cy=\"-.5\" r=\"2\"></circle><circle cx=\"2.3\" cy=\"1\" r=\"1.7\"></circle><circle cx=\"1\" cy=\"-2\" r=\"1.1\"></circle></g>"
+          }
+        ],
+        "endpoint": [
+          426.99995398396686,
+          218
+        ],
+        "heading": 0,
+        "phase": 12.549997699198306
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "bell": {
+        "stamps": 24,
+        "tracks": "8b034f7a779890dc7d13cd429554e21f27fe3ae53a841f1ecffe1123dee42335",
+        "stampPrint": "76564cb74725824f64293f6fb96ff87bb013a7078ad3c0f11c546f10e9655327",
+        "rig": {
+          "left": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              -26.172504425048828
+            ],
+            "colour": "#875381"
+          },
+          "right": {
+            "radius": 14,
+            "ink": "dots",
+            "contact": [
+              0,
+              26.172504425048828
+            ],
+            "colour": "#227477"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#a54851",
+            "shape": "<path d=\"M-5 0Q-1-6 5-1Q2 4-5 0Z M-3 .2 3-.8\" stroke-width=\".7\" stroke-linejoin=\"round\"></path>"
+          }
+        ],
+        "endpoint": [
+          310.3080277882566,
+          303.40247567904424
+        ],
+        "heading": 1.1327558906765849,
+        "phase": 9.882352941176467
+      },
+      "sun": {
+        "stamps": 28,
+        "tracks": "6374c7f41b637f29c80909528224347058726620106f6523eb4d9fe18d6443bc",
+        "stampPrint": "bd81d1077fc7ac913376a637abe586ed57432b6e2465d63edc0d665c62b6aef5",
+        "rig": {
+          "left": {
+            "radius": 20,
+            "ink": "flower",
+            "contact": [
+              0,
+              -26
+            ],
+            "colour": "#875381"
+          },
+          "right": {
+            "radius": 20,
+            "ink": "crescent",
+            "contact": [
+              0,
+              26
+            ],
+            "colour": "#aa671b"
+          }
+        },
+        "swatches": [
+          {
+            "side": "left",
+            "colour": "#875381",
+            "shape": "<path d=\"M0-1Q-5-7-3-.5Q-8 3-2 2Q-1 7 1 2Q7 6 4 0Q5-5 0-1Z\"></path>"
+          },
+          {
+            "side": "right",
+            "colour": "#227477",
+            "shape": "<g><circle cx=\"-2.7\" cy=\"-.5\" r=\"2\"></circle><circle cx=\"2.3\" cy=\"1\" r=\"1.7\"></circle><circle cx=\"1\" cy=\"-2\" r=\"1.1\"></circle></g>"
+          }
+        ],
+        "endpoint": [
+          416,
+          218
+        ],
+        "heading": 0,
+        "phase": 12.000000000000018
+      }
+    }
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "previousSource": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+  "currentSource": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+  "previousReceipt": "2482862589a94a590ff732cac073780d8b7c8bc6ace88d95726530b437311614",
+  "currentReceipt": "bb6a098b76b75bc618a39f98d7cf3b7c511b861299fb39a169c5c1dc00e31464",
+  "navigation": [
+    {
+      "locale": "de-DE",
+      "width": 320,
+      "topics": [
+        {
+          "topic": "craft",
+          "coverSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "firstCard": "pottery-wheel",
+          "firstPaintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "previousFirst": "tangram-parade",
+          "priorPosition": 26,
+          "priorSwipes": 5,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-de-de-320-craft-initial.png",
+            "cover-current-de-de-320-craft-initial.png"
+          ]
+        },
+        {
+          "topic": "garden",
+          "coverSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "firstCard": "pollen-garden",
+          "firstPaintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "previousFirst": "leapfrog-picnic",
+          "priorPosition": 9,
+          "priorSwipes": 2,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "music",
+          "coverSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "firstCard": "firefly-choir",
+          "firstPaintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "previousFirst": "string-puppets",
+          "priorPosition": 13,
+          "priorSwipes": 1,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-de-de-320-music-initial.png",
+            "cover-current-de-de-320-music-initial.png"
+          ]
+        },
+        {
+          "topic": "water",
+          "coverSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "firstCard": "duckling-canoe",
+          "firstPaintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "previousFirst": "curling-pond",
+          "priorPosition": 10,
+          "priorSwipes": 2,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "journey",
+          "coverSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "firstCard": "clockwork-carousel",
+          "firstPaintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "previousFirst": "marble-hills",
+          "priorPosition": 8,
+          "priorSwipes": 0,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "sky",
+          "coverSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "firstCard": "pocket-planetarium",
+          "firstPaintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "previousFirst": "comet-ribbons",
+          "priorPosition": 10,
+          "priorSwipes": 2,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        }
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "width": 160,
+      "topics": [
+        {
+          "topic": "craft",
+          "coverSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "firstCard": "pottery-wheel",
+          "firstPaintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "previousFirst": "tangram-parade",
+          "priorPosition": 26,
+          "priorSwipes": 22,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-de-de-160-craft-initial.png",
+            "cover-current-de-de-160-craft-initial.png"
+          ]
+        },
+        {
+          "topic": "garden",
+          "coverSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "firstCard": "pollen-garden",
+          "firstPaintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "previousFirst": "leapfrog-picnic",
+          "priorPosition": 9,
+          "priorSwipes": 6,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "music",
+          "coverSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "firstCard": "firefly-choir",
+          "firstPaintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "previousFirst": "string-puppets",
+          "priorPosition": 13,
+          "priorSwipes": 8,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-de-de-160-music-initial.png",
+            "cover-current-de-de-160-music-initial.png"
+          ]
+        },
+        {
+          "topic": "water",
+          "coverSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "firstCard": "duckling-canoe",
+          "firstPaintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "previousFirst": "curling-pond",
+          "priorPosition": 10,
+          "priorSwipes": 5,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "journey",
+          "coverSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "firstCard": "clockwork-carousel",
+          "firstPaintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "previousFirst": "marble-hills",
+          "priorPosition": 8,
+          "priorSwipes": 3,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "sky",
+          "coverSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "firstCard": "pocket-planetarium",
+          "firstPaintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "previousFirst": "comet-ribbons",
+          "priorPosition": 10,
+          "priorSwipes": 5,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        }
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "width": 320,
+      "topics": [
+        {
+          "topic": "craft",
+          "coverSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "firstCard": "pottery-wheel",
+          "firstPaintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "previousFirst": "tangram-parade",
+          "priorPosition": 26,
+          "priorSwipes": 5,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-el-gr-320-craft-initial.png",
+            "cover-current-el-gr-320-craft-initial.png"
+          ]
+        },
+        {
+          "topic": "garden",
+          "coverSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "firstCard": "pollen-garden",
+          "firstPaintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "previousFirst": "leapfrog-picnic",
+          "priorPosition": 9,
+          "priorSwipes": 1,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "music",
+          "coverSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "firstCard": "firefly-choir",
+          "firstPaintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "previousFirst": "string-puppets",
+          "priorPosition": 13,
+          "priorSwipes": 1,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-el-gr-320-music-initial.png",
+            "cover-current-el-gr-320-music-initial.png"
+          ]
+        },
+        {
+          "topic": "water",
+          "coverSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "firstCard": "duckling-canoe",
+          "firstPaintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "previousFirst": "curling-pond",
+          "priorPosition": 10,
+          "priorSwipes": 2,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "journey",
+          "coverSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "firstCard": "clockwork-carousel",
+          "firstPaintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "previousFirst": "marble-hills",
+          "priorPosition": 8,
+          "priorSwipes": 0,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "sky",
+          "coverSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "firstCard": "pocket-planetarium",
+          "firstPaintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "previousFirst": "comet-ribbons",
+          "priorPosition": 10,
+          "priorSwipes": 2,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        }
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "width": 160,
+      "topics": [
+        {
+          "topic": "craft",
+          "coverSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "firstCard": "pottery-wheel",
+          "firstPaintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+          "previousFirst": "tangram-parade",
+          "priorPosition": 26,
+          "priorSwipes": 32,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-el-gr-160-craft-initial.png",
+            "cover-current-el-gr-160-craft-initial.png"
+          ]
+        },
+        {
+          "topic": "garden",
+          "coverSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "firstCard": "pollen-garden",
+          "firstPaintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+          "previousFirst": "leapfrog-picnic",
+          "priorPosition": 9,
+          "priorSwipes": 6,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "music",
+          "coverSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "firstCard": "firefly-choir",
+          "firstPaintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+          "previousFirst": "string-puppets",
+          "priorPosition": 13,
+          "priorSwipes": 11,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": [
+            "cover-previous-el-gr-160-music-initial.png",
+            "cover-current-el-gr-160-music-initial.png"
+          ]
+        },
+        {
+          "topic": "water",
+          "coverSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "firstCard": "duckling-canoe",
+          "firstPaintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+          "previousFirst": "curling-pond",
+          "priorPosition": 10,
+          "priorSwipes": 7,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "journey",
+          "coverSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "firstCard": "clockwork-carousel",
+          "firstPaintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+          "previousFirst": "marble-hills",
+          "priorPosition": 8,
+          "priorSwipes": 4,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        },
+        {
+          "topic": "sky",
+          "coverSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "firstCard": "pocket-planetarium",
+          "firstPaintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+          "previousFirst": "comet-ribbons",
+          "priorPosition": 10,
+          "priorSwipes": 6,
+          "currentSwipes": 0,
+          "restored": true,
+          "pictures": []
+        }
+      ]
+    }
+  ]
+}

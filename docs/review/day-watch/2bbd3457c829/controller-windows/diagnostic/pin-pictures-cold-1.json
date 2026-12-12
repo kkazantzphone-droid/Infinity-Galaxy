@@ -1,0 +1,136 @@
+{
+  "name": "pin-pictures",
+  "launch": 1,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T02:57:10.902Z",
+    "hostPid": 7900,
+    "endpointDiscovery": "verified fresh loopback listener",
+    "inheritedEndpointSeen": false,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "listenerVerificationIssue": "Cannot access 'port' before initialization",
+    "lastEndpointIssue": "unavailable",
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1252,
+      "previousSimpleSampleMs": 2991,
+      "firstRichPaintByMs": 3258,
+      "firstSampleColours": 1,
+      "lastSampleColours": 61
+    },
+    "firstPaintScreenshot": "pin-pictures-cold-1-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-12T02:58:11.2718525+00:00",
+      "pid": 7900,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 138743918,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 99,
+          "screenshot": "pin-pictures-cold-1-0.png",
+          "accessibleActions": {
+            "gullsTrial": {
+              "opening": "Παίξε με τους γλάρους",
+              "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+              "opened": true,
+              "returned": true,
+              "screenshot": "pin-pictures-cold-1-gulls-on-original-host.png"
+            },
+            "buttonCount": 135,
+            "visible": [
+              {
+                "focusable": true,
+                "name": " Ήχος",
+                "offersInvoke": false,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Παίξε με τους γλάρους",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Διάλεξε το σκάφος σου",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Διάλεξε με εικόνες",
+                "offersInvoke": false,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Οι πινακίδες της Μπόντιλ",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Το σπιράλ στο ρυάκι του Φριτς",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Τα εισιτήρια της Γκουέν",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Οι πιτούλες της Μάγδας",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Οι κάρτες της Λότας με κορδόνια",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "Οι κρυφές εικόνες της Ανούκ",
+                "offersInvoke": true,
+                "enabled": true
+              }
+            ],
+            "providerTree": []
+          },
+          "privateTab": {
+            "eligibleSurfaces": 1,
+            "sent": true,
+            "targetHandle": 198380666,
+            "screenshot": "pin-pictures-cold-1-after-private-tab.png",
+            "different": true
+          }
+        }
+      ],
+      "webViewChildren": [
+        {
+          "pid": 150004,
+          "childCount": 5,
+          "portArgumentPresent": true,
+          "requestedPort": 49296,
+          "privateProfileArgument": true
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797044230898,
+      "mainWindowHandle": 138743918,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

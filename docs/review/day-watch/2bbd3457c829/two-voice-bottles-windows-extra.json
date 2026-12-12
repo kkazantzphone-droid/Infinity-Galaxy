@@ -1,0 +1,287 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "trials": [
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 230,
+          "hz": 324.3374865704012,
+          "measured": 324.34,
+          "feet": 108.36186218261719,
+          "match": false,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 230,
+          "hz": 594.8393448266903,
+          "measured": 594.84,
+          "feet": 67.74667739868164,
+          "match": false,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 750,
+          "hz": 569.2099788303083,
+          "measured": 569.21,
+          "feet": 60.49497985839844,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 750,
+          "hz": 443.3670702413058,
+          "measured": 443.37,
+          "feet": 111.85942077636719,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 740,
+          "hz": 558.1563056514381,
+          "measured": 558.16,
+          "feet": 62.16386032104492,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 690,
+          "hz": 455.19226706964173,
+          "measured": 455.19,
+          "feet": 107.9085693359375,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 1,
+          "voice": "whistle",
+          "ml": 170,
+          "hz": 312.39456052528044,
+          "measured": 312.39,
+          "feet": 111.5546875,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 1,
+          "voice": "chime",
+          "ml": 215,
+          "hz": 601.8239991760481,
+          "measured": 601.82,
+          "feet": 65.9944839477539,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 740,
+          "hz": 558.1563056514381,
+          "measured": 558.16,
+          "feet": 62.16386032104492,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 690,
+          "hz": 455.19226706964173,
+          "measured": 455.19,
+          "feet": 107.9085693359375,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        },
+        {
+          "scene": 1,
+          "voice": "whistle",
+          "ml": 170,
+          "hz": 312.39456052528044,
+          "measured": 312.39,
+          "feet": 111.5546875,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        },
+        {
+          "scene": 1,
+          "voice": "chime",
+          "ml": 215,
+          "hz": 601.8239991760481,
+          "measured": 601.82,
+          "feet": 65.9944839477539,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        }
+      ],
+      "mutedDefaultAndRecall": true,
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "trials": [
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 180,
+          "hz": 314.2936330963102,
+          "measured": 314.29,
+          "feet": 111.03890991210938,
+          "match": false,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 180,
+          "hz": 619.1284196352159,
+          "measured": 619.13,
+          "feet": 61.739559173583984,
+          "match": false,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 710,
+          "hz": 528.4981975632331,
+          "measured": 528.5,
+          "feet": 66.8104019165039,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 710,
+          "hz": 451.14603330056207,
+          "measured": 451.15,
+          "feet": 109.24876403808594,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 720,
+          "hz": 537.8528742004771,
+          "measured": 537.85,
+          "feet": 65.31723022460938,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 680,
+          "hz": 457.25664168346026,
+          "measured": 457.26,
+          "feet": 107.22938537597656,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 1,
+          "voice": "whistle",
+          "ml": 215,
+          "hz": 321.2237746117123,
+          "measured": 321.22,
+          "feet": 109.18280792236328,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 1,
+          "voice": "chime",
+          "ml": 260,
+          "hz": 581.569883515098,
+          "measured": 581.57,
+          "feet": 71.13291549682617,
+          "match": true,
+          "control": "painted glass",
+          "recall": false
+        },
+        {
+          "scene": 0,
+          "voice": "whistle",
+          "ml": 720,
+          "hz": 537.8528742004771,
+          "measured": 537.85,
+          "feet": 65.31723022460938,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        },
+        {
+          "scene": 0,
+          "voice": "chime",
+          "ml": 680,
+          "hz": 457.25664168346026,
+          "measured": 457.26,
+          "feet": 107.22938537597656,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        },
+        {
+          "scene": 1,
+          "voice": "whistle",
+          "ml": 215,
+          "hz": 321.2237746117123,
+          "measured": 321.22,
+          "feet": 109.18280792236328,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        },
+        {
+          "scene": 1,
+          "voice": "chime",
+          "ml": 260,
+          "hz": 581.569883515098,
+          "measured": 581.57,
+          "feet": 71.13291549682617,
+          "match": true,
+          "control": "recording",
+          "recall": true
+        }
+      ],
+      "mutedDefaultAndRecall": true,
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

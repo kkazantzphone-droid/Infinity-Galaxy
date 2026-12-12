@@ -1,0 +1,272 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "artwork": {
+        "before": 0,
+        "after": 2.75
+      },
+      "animals": {
+        "0": {
+          "choices": [
+            0,
+            1
+          ],
+          "proofArt": [
+            "f26258f38547970f7af73c8fac06cf91ae2412313084fbae69520f3363f79fed",
+            "7af937d0241ea14db9f472d879b37896b9626cc78d883a9af8d6ccf6f0095764"
+          ],
+          "renderedPhases": [
+            "d837c5e97272ffc99c888e0532b96bbc23518b08403bc99f525d936ddce9f655",
+            "0df2dfb84a4ca930b780486afb359b3fe54f5ef6362b59033ab34b6f98f1aeb4",
+            "06835d65278b49ebff8542bf6b110c6d9b5a03ec8f39e3395e6031562f429e3a",
+            "24317fef5c0e8f966e519f8e773c29be646308dfa3a85e471057097a2183ad76"
+          ]
+        },
+        "1": {
+          "choices": [
+            1,
+            2
+          ],
+          "proofArt": [
+            "4ed93aa49278ba6eaf3d05392ece2660f491ac9670057178811b32c8e071fff4",
+            "83a42dcdaf190b06e2a7bc48ea0bfffe611d9dafb53a1b730f8255c2f1441592"
+          ],
+          "renderedPhases": [
+            "7fd183406439dcc670a1a6937f7993fa0dce21782d069f6ec684dfa3cf16e127",
+            "f2d69c524605fb750b76048075a97ac86c8cf8e702d5bca51019be89ce37786e",
+            "2f20680466d350a62180700c77dba2f2f3aa8727bc534487cc4b3e0e067335c5",
+            "60b41310a4c120743ecd677b77a25f925f56399cf30c1a621f349368b672dbaf"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "artwork": {
+        "before": 0,
+        "after": 2.75
+      },
+      "animals": {
+        "0": {
+          "choices": [
+            0,
+            1
+          ],
+          "proofArt": [
+            "f26258f38547970f7af73c8fac06cf91ae2412313084fbae69520f3363f79fed",
+            "7af937d0241ea14db9f472d879b37896b9626cc78d883a9af8d6ccf6f0095764"
+          ],
+          "renderedPhases": [
+            "349ab3992c49b851a10e448ab11f791413543700b160a5d4749fcf4767bfd5e2",
+            "0130f75c37e84c7fc26717f1d3a0952004745c8e8a54d6537593ca05e881b36e",
+            "02da6b3b2e2d2ba17556fa407bcf8b785c48e13bc6fbea5c25aa0e2e447af344",
+            "9828770d8d3a555948c6f87b54fc52cdb578da64adc52799b1be63e1596da939"
+          ]
+        },
+        "1": {
+          "choices": [
+            1,
+            2
+          ],
+          "proofArt": [
+            "4ed93aa49278ba6eaf3d05392ece2660f491ac9670057178811b32c8e071fff4",
+            "83a42dcdaf190b06e2a7bc48ea0bfffe611d9dafb53a1b730f8255c2f1441592"
+          ],
+          "renderedPhases": [
+            "22c989f3dfe89730f2ae117229850d39f36608c9d69b1d0b4d49c72ba5b52664",
+            "aec2e864c146f73ea50e2c7537ca305c5028f0bfbdc6758245ad82be0225dd86",
+            "d6ddd0ab367be71f3869fc42b9ed5266b2fb1177ab63177a0f7df824536db46d",
+            "a2a2005a68a74e27d4bae4839122919325813e46ca3a22ce200727c955a749ad"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "artwork": null,
+      "animals": {
+        "0": {
+          "choices": [
+            0,
+            1
+          ],
+          "proofArt": [
+            "f26258f38547970f7af73c8fac06cf91ae2412313084fbae69520f3363f79fed",
+            "7af937d0241ea14db9f472d879b37896b9626cc78d883a9af8d6ccf6f0095764"
+          ],
+          "renderedPhases": [
+            "84dda746a577a2d9d614621db74e639a67a40c06f48c753d54f4cce264bfcd2a",
+            "51ca93af9ce047ae9a762e1f83e89faabd72a5bbe1b33bebc5eeb531aea4fbc8",
+            "8bc19167ca1d1d4a32a9a3b540272f21118780778ae57b158fbe5185e53169c5",
+            "142d312b31f50188cbeebdce67e90fd3c27ca7b0fb33aa4335e011ff0614557d"
+          ]
+        },
+        "1": {
+          "choices": [
+            1,
+            2
+          ],
+          "proofArt": [
+            "4ed93aa49278ba6eaf3d05392ece2660f491ac9670057178811b32c8e071fff4",
+            "83a42dcdaf190b06e2a7bc48ea0bfffe611d9dafb53a1b730f8255c2f1441592"
+          ],
+          "renderedPhases": [
+            "74ee81b0ca5f737b85bea92e29d84d129aa5a93ffa4144ed26bbd55cb8c25eb1",
+            "c4edb8d78609a2f809e149d60d69321688d2d207d71448767b1158044a1f605e",
+            "d5df571ed458af676e9de6af44b16d116f1c8cf015e9bea4cd465c639c598408",
+            "1c31fe1709c513aaeb324c793d00046505745d8018ac4545832877edfd0acb80"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "artwork": {
+        "before": 0,
+        "after": 2.75
+      },
+      "animals": {
+        "0": {
+          "choices": [
+            2,
+            3
+          ],
+          "proofArt": [
+            "064c6488decaa09b930e99fc2921aeb02fac10d330232cbdd823834555a03351",
+            "93a6be7fbe7d80d9e46d5c97c626ee495f5f4b2fe0e503affdc5f499185eb67b"
+          ],
+          "renderedPhases": [
+            "06835d65278b49ebff8542bf6b110c6d9b5a03ec8f39e3395e6031562f429e3a",
+            "24317fef5c0e8f966e519f8e773c29be646308dfa3a85e471057097a2183ad76",
+            "d837c5e97272ffc99c888e0532b96bbc23518b08403bc99f525d936ddce9f655",
+            "0df2dfb84a4ca930b780486afb359b3fe54f5ef6362b59033ab34b6f98f1aeb4"
+          ]
+        },
+        "1": {
+          "choices": [
+            3,
+            0
+          ],
+          "proofArt": [
+            "2e017bc97c897617b0306c28b5a048a7b23e779f8788f53461c23143276794fa",
+            "6cc9d3a1497cda2413b0fceee6ecffe9af9130ff39e1e7240aaf720e583b9bff"
+          ],
+          "renderedPhases": [
+            "2f20680466d350a62180700c77dba2f2f3aa8727bc534487cc4b3e0e067335c5",
+            "60b41310a4c120743ecd677b77a25f925f56399cf30c1a621f349368b672dbaf",
+            "7fd183406439dcc670a1a6937f7993fa0dce21782d069f6ec684dfa3cf16e127",
+            "f2d69c524605fb750b76048075a97ac86c8cf8e702d5bca51019be89ce37786e"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "artwork": {
+        "before": 0,
+        "after": 2.75
+      },
+      "animals": {
+        "0": {
+          "choices": [
+            2,
+            3
+          ],
+          "proofArt": [
+            "064c6488decaa09b930e99fc2921aeb02fac10d330232cbdd823834555a03351",
+            "93a6be7fbe7d80d9e46d5c97c626ee495f5f4b2fe0e503affdc5f499185eb67b"
+          ],
+          "renderedPhases": [
+            "02da6b3b2e2d2ba17556fa407bcf8b785c48e13bc6fbea5c25aa0e2e447af344",
+            "9828770d8d3a555948c6f87b54fc52cdb578da64adc52799b1be63e1596da939",
+            "349ab3992c49b851a10e448ab11f791413543700b160a5d4749fcf4767bfd5e2",
+            "0130f75c37e84c7fc26717f1d3a0952004745c8e8a54d6537593ca05e881b36e"
+          ]
+        },
+        "1": {
+          "choices": [
+            3,
+            0
+          ],
+          "proofArt": [
+            "2e017bc97c897617b0306c28b5a048a7b23e779f8788f53461c23143276794fa",
+            "6cc9d3a1497cda2413b0fceee6ecffe9af9130ff39e1e7240aaf720e583b9bff"
+          ],
+          "renderedPhases": [
+            "d6ddd0ab367be71f3869fc42b9ed5266b2fb1177ab63177a0f7df824536db46d",
+            "a2a2005a68a74e27d4bae4839122919325813e46ca3a22ce200727c955a749ad",
+            "22c989f3dfe89730f2ae117229850d39f36608c9d69b1d0b4d49c72ba5b52664",
+            "aec2e864c146f73ea50e2c7537ca305c5028f0bfbdc6758245ad82be0225dd86"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "artwork": null,
+      "animals": {
+        "0": {
+          "choices": [
+            2,
+            3
+          ],
+          "proofArt": [
+            "064c6488decaa09b930e99fc2921aeb02fac10d330232cbdd823834555a03351",
+            "93a6be7fbe7d80d9e46d5c97c626ee495f5f4b2fe0e503affdc5f499185eb67b"
+          ],
+          "renderedPhases": [
+            "8bc19167ca1d1d4a32a9a3b540272f21118780778ae57b158fbe5185e53169c5",
+            "142d312b31f50188cbeebdce67e90fd3c27ca7b0fb33aa4335e011ff0614557d",
+            "84dda746a577a2d9d614621db74e639a67a40c06f48c753d54f4cce264bfcd2a",
+            "51ca93af9ce047ae9a762e1f83e89faabd72a5bbe1b33bebc5eeb531aea4fbc8"
+          ]
+        },
+        "1": {
+          "choices": [
+            3,
+            0
+          ],
+          "proofArt": [
+            "2e017bc97c897617b0306c28b5a048a7b23e779f8788f53461c23143276794fa",
+            "6cc9d3a1497cda2413b0fceee6ecffe9af9130ff39e1e7240aaf720e583b9bff"
+          ],
+          "renderedPhases": [
+            "aab8127a29628605cb6390519db5c5f166c072ad74a4da6016fe4a75a71e815c",
+            "1c31fe1709c513aaeb324c793d00046505745d8018ac4545832877edfd0acb80",
+            "e92e90ec9971a27517ae7c1007d9260a74be4b381798847ba318c8375bcbfa56",
+            "c4edb8d78609a2f809e149d60d69321688d2d207d71448767b1158044a1f605e"
+          ]
+        }
+      }
+    }
+  }
+]

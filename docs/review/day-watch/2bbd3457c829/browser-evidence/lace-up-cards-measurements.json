@@ -1,0 +1,680 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "cards": {
+        "butterfly": {
+          "front": {
+            "animal": "butterfly",
+            "side": "front",
+            "route": "0,2,6,3,1",
+            "ink": "gold",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "2",
+                "face": "front",
+                "d": "M-106 -34Q-27 -49.5 52 -65",
+                "stroke": "rgb(214, 155, 40)"
+              },
+              {
+                "from": "6",
+                "to": "3",
+                "face": "front",
+                "d": "M-78 46Q14 7.5 106 -31",
+                "stroke": "rgb(214, 155, 40)"
+              }
+            ]
+          },
+          "back": {
+            "animal": "butterfly",
+            "side": "back",
+            "route": "0,2,6,3,1",
+            "ink": "gold",
+            "tail": null,
+            "spans": [
+              {
+                "from": "2",
+                "to": "6",
+                "face": "back",
+                "d": "M52 -65Q-13 -9.5 -78 46",
+                "stroke": "rgb(214, 155, 40)"
+              },
+              {
+                "from": "3",
+                "to": "1",
+                "face": "back",
+                "d": "M106 -31Q25 -48 -56 -65",
+                "stroke": "rgb(214, 155, 40)"
+              }
+            ]
+          }
+        },
+        "turtle": {
+          "back": {
+            "animal": "turtle",
+            "side": "back",
+            "route": "0,4,2,6,1,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "4",
+                "to": "2",
+                "face": "back",
+                "d": "M67 -14Q14 -35.5 -39 -57",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "6",
+                "to": "1",
+                "face": "back",
+                "d": "M-32 43Q-61.5 7.5 -91 -28",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          },
+          "front": {
+            "animal": "turtle",
+            "side": "front",
+            "route": "0,4,2,6,1,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "4",
+                "face": "front",
+                "d": "M-112 24Q-22.5 5 67 -14",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "2",
+                "to": "6",
+                "face": "front",
+                "d": "M-39 -57Q-35.5 -7 -32 43",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "1",
+                "to": "5",
+                "face": "front",
+                "d": "M-91 -28Q-21 4.5 49 37",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "cards": {
+        "butterfly": {
+          "front": {
+            "animal": "butterfly",
+            "side": "front",
+            "route": "0,2,6,3,1",
+            "ink": "gold",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "2",
+                "face": "front",
+                "d": "M-106 -34Q-27 -49.5 52 -65",
+                "stroke": "rgb(214, 155, 40)"
+              },
+              {
+                "from": "6",
+                "to": "3",
+                "face": "front",
+                "d": "M-78 46Q14 7.5 106 -31",
+                "stroke": "rgb(214, 155, 40)"
+              }
+            ]
+          },
+          "back": {
+            "animal": "butterfly",
+            "side": "back",
+            "route": "0,2,6,3,1",
+            "ink": "gold",
+            "tail": null,
+            "spans": [
+              {
+                "from": "2",
+                "to": "6",
+                "face": "back",
+                "d": "M52 -65Q-13 -9.5 -78 46",
+                "stroke": "rgb(214, 155, 40)"
+              },
+              {
+                "from": "3",
+                "to": "1",
+                "face": "back",
+                "d": "M106 -31Q25 -48 -56 -65",
+                "stroke": "rgb(214, 155, 40)"
+              }
+            ]
+          }
+        },
+        "turtle": {
+          "back": {
+            "animal": "turtle",
+            "side": "back",
+            "route": "0,4,2,6,1,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "4",
+                "to": "2",
+                "face": "back",
+                "d": "M67 -14Q14 -35.5 -39 -57",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "6",
+                "to": "1",
+                "face": "back",
+                "d": "M-32 43Q-61.5 7.5 -91 -28",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          },
+          "front": {
+            "animal": "turtle",
+            "side": "front",
+            "route": "0,4,2,6,1,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "4",
+                "face": "front",
+                "d": "M-112 24Q-22.5 5 67 -14",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "2",
+                "to": "6",
+                "face": "front",
+                "d": "M-39 -57Q-35.5 -7 -32 43",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "1",
+                "to": "5",
+                "face": "front",
+                "d": "M-91 -28Q-21 4.5 49 37",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "cards": {
+        "butterfly": {
+          "front": {
+            "animal": "butterfly",
+            "side": "front",
+            "route": "0,2,6,3,1",
+            "ink": "gold",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "2",
+                "face": "front",
+                "d": "M-106 -34Q-27 -49.5 52 -65",
+                "stroke": "rgb(214, 155, 40)"
+              },
+              {
+                "from": "6",
+                "to": "3",
+                "face": "front",
+                "d": "M-78 46Q14 7.5 106 -31",
+                "stroke": "rgb(214, 155, 40)"
+              }
+            ]
+          },
+          "back": {
+            "animal": "butterfly",
+            "side": "back",
+            "route": "0,2,6,3,1",
+            "ink": "gold",
+            "tail": null,
+            "spans": [
+              {
+                "from": "2",
+                "to": "6",
+                "face": "back",
+                "d": "M52 -65Q-13 -9.5 -78 46",
+                "stroke": "rgb(214, 155, 40)"
+              },
+              {
+                "from": "3",
+                "to": "1",
+                "face": "back",
+                "d": "M106 -31Q25 -48 -56 -65",
+                "stroke": "rgb(214, 155, 40)"
+              }
+            ]
+          }
+        },
+        "turtle": {
+          "back": {
+            "animal": "turtle",
+            "side": "back",
+            "route": "0,4,2,6,1,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "4",
+                "to": "2",
+                "face": "back",
+                "d": "M67 -14Q14 -35.5 -39 -57",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "6",
+                "to": "1",
+                "face": "back",
+                "d": "M-32 43Q-61.5 7.5 -91 -28",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          },
+          "front": {
+            "animal": "turtle",
+            "side": "front",
+            "route": "0,4,2,6,1,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "4",
+                "face": "front",
+                "d": "M-112 24Q-22.5 5 67 -14",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "2",
+                "to": "6",
+                "face": "front",
+                "d": "M-39 -57Q-35.5 -7 -32 43",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "1",
+                "to": "5",
+                "face": "front",
+                "d": "M-91 -28Q-21 4.5 49 37",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "cards": {
+        "turtle": {
+          "back": {
+            "animal": "turtle",
+            "side": "back",
+            "route": "0,5,3,6,2,4",
+            "ink": "teal",
+            "tail": null,
+            "spans": [
+              {
+                "from": "5",
+                "to": "3",
+                "face": "back",
+                "d": "M49 37Q36 -7.5 23 -52",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "6",
+                "to": "2",
+                "face": "back",
+                "d": "M-32 43Q-35.5 -7 -39 -57",
+                "stroke": "rgb(20, 126, 130)"
+              }
+            ]
+          },
+          "front": {
+            "animal": "turtle",
+            "side": "front",
+            "route": "0,5,3,6,2,4",
+            "ink": "teal",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "5",
+                "face": "front",
+                "d": "M-112 24Q-31.5 30.5 49 37",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "3",
+                "to": "6",
+                "face": "front",
+                "d": "M23 -52Q-4.5 -4.5 -32 43",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "2",
+                "to": "4",
+                "face": "front",
+                "d": "M-39 -57Q14 -35.5 67 -14",
+                "stroke": "rgb(20, 126, 130)"
+              }
+            ]
+          }
+        },
+        "butterfly": {
+          "front": {
+            "animal": "butterfly",
+            "side": "front",
+            "route": "0,6,1,3,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "6",
+                "face": "front",
+                "d": "M-106 -34Q-92 6 -78 46",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "1",
+                "to": "3",
+                "face": "front",
+                "d": "M-56 -65Q25 -48 106 -31",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          },
+          "back": {
+            "animal": "butterfly",
+            "side": "back",
+            "route": "0,6,1,3,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "6",
+                "to": "1",
+                "face": "back",
+                "d": "M-78 46Q-67 -9.5 -56 -65",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "3",
+                "to": "5",
+                "face": "back",
+                "d": "M106 -31Q55 13 4 57",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "cards": {
+        "turtle": {
+          "back": {
+            "animal": "turtle",
+            "side": "back",
+            "route": "0,5,3,6,2,4",
+            "ink": "teal",
+            "tail": null,
+            "spans": [
+              {
+                "from": "5",
+                "to": "3",
+                "face": "back",
+                "d": "M49 37Q36 -7.5 23 -52",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "6",
+                "to": "2",
+                "face": "back",
+                "d": "M-32 43Q-35.5 -7 -39 -57",
+                "stroke": "rgb(20, 126, 130)"
+              }
+            ]
+          },
+          "front": {
+            "animal": "turtle",
+            "side": "front",
+            "route": "0,5,3,6,2,4",
+            "ink": "teal",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "5",
+                "face": "front",
+                "d": "M-112 24Q-31.5 30.5 49 37",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "3",
+                "to": "6",
+                "face": "front",
+                "d": "M23 -52Q-4.5 -4.5 -32 43",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "2",
+                "to": "4",
+                "face": "front",
+                "d": "M-39 -57Q14 -35.5 67 -14",
+                "stroke": "rgb(20, 126, 130)"
+              }
+            ]
+          }
+        },
+        "butterfly": {
+          "front": {
+            "animal": "butterfly",
+            "side": "front",
+            "route": "0,6,1,3,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "6",
+                "face": "front",
+                "d": "M-106 -34Q-92 6 -78 46",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "1",
+                "to": "3",
+                "face": "front",
+                "d": "M-56 -65Q25 -48 106 -31",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          },
+          "back": {
+            "animal": "butterfly",
+            "side": "back",
+            "route": "0,6,1,3,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "6",
+                "to": "1",
+                "face": "back",
+                "d": "M-78 46Q-67 -9.5 -56 -65",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "3",
+                "to": "5",
+                "face": "back",
+                "d": "M106 -31Q55 13 4 57",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "cards": {
+        "turtle": {
+          "back": {
+            "animal": "turtle",
+            "side": "back",
+            "route": "0,5,3,6,2,4",
+            "ink": "teal",
+            "tail": null,
+            "spans": [
+              {
+                "from": "5",
+                "to": "3",
+                "face": "back",
+                "d": "M49 37Q36 -7.5 23 -52",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "6",
+                "to": "2",
+                "face": "back",
+                "d": "M-32 43Q-35.5 -7 -39 -57",
+                "stroke": "rgb(20, 126, 130)"
+              }
+            ]
+          },
+          "front": {
+            "animal": "turtle",
+            "side": "front",
+            "route": "0,5,3,6,2,4",
+            "ink": "teal",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "5",
+                "face": "front",
+                "d": "M-112 24Q-31.5 30.5 49 37",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "3",
+                "to": "6",
+                "face": "front",
+                "d": "M23 -52Q-4.5 -4.5 -32 43",
+                "stroke": "rgb(20, 126, 130)"
+              },
+              {
+                "from": "2",
+                "to": "4",
+                "face": "front",
+                "d": "M-39 -57Q14 -35.5 67 -14",
+                "stroke": "rgb(20, 126, 130)"
+              }
+            ]
+          }
+        },
+        "butterfly": {
+          "front": {
+            "animal": "butterfly",
+            "side": "front",
+            "route": "0,6,1,3,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "0",
+                "to": "6",
+                "face": "front",
+                "d": "M-106 -34Q-92 6 -78 46",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "1",
+                "to": "3",
+                "face": "front",
+                "d": "M-56 -65Q25 -48 106 -31",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          },
+          "back": {
+            "animal": "butterfly",
+            "side": "back",
+            "route": "0,6,1,3,5",
+            "ink": "berry",
+            "tail": null,
+            "spans": [
+              {
+                "from": "6",
+                "to": "1",
+                "face": "back",
+                "d": "M-78 46Q-67 -9.5 -56 -65",
+                "stroke": "rgb(184, 53, 87)"
+              },
+              {
+                "from": "3",
+                "to": "5",
+                "face": "back",
+                "d": "M106 -31Q55 13 4 57",
+                "stroke": "rgb(184, 53, 87)"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "revision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "ordinary": "windows-SjqpXb",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "originalDiscovery": "The original process used the isolated WebView profile endpoint marker and a sixty-second same-process observation period.",
+  "retryDiscovery": "Each explicitly named ordinary repeat uses a fresh OS-allocated IPv4 loopback port. A separate observer verifies the Windows listener PID, WebView profile, parent game, runner, program path and birth time before the controller requests its endpoint. The original executable and its real three-stage synthetic cold trial are unchanged.",
+  "readOnlyVerification": {
+    "hostPid": 24228,
+    "webViewPid": 33324,
+    "matchingOwnedListeners": 1,
+    "addresses": [
+      "127.0.0.1"
+    ],
+    "observedUtc": "2026-12-12T02:37:46.4067546Z"
+  },
+  "files": [
+    {
+      "file": "qa/windows/native.mjs",
+      "sha256": "16c50c1bf6248738c14c7e263aa56d770956f015310b7266d524dc36a7d886cc"
+    },
+    {
+      "file": "qa/windows/windows-game.mjs",
+      "sha256": "87ffd04deca18567e5f264d193f56865865c6d960fafe18fd25c94821f50d0c5"
+    },
+    {
+      "file": "qa/windows/owned-listener.mjs",
+      "sha256": "86359a629b1ad8e6de03be818acdc9630b427751d2b7b8d30b8236be3961f819"
+    },
+    {
+      "file": "qa/windows/read-owned-listener.ps1",
+      "sha256": "c9e33bbfc7ab7cec3108870c6eeb76301ebaecbc4fbd44fd835ce32a85e9f64a"
+    },
+    {
+      "file": "qa/windows/check-owned-listener-availability.ps1",
+      "sha256": "81469c99745d87af5f5991eef48ab2ac154f95dd3e775afae427857b2e7b60b8"
+    },
+    {
+      "file": "qa/windows/observe-owned-window.ps1",
+      "sha256": "8a64e0f84405ef71d1312aef2b3bd1184474a7564c3fdfcf75e0af4e41d08217"
+    },
+    {
+      "file": "qa/windows/read-owned-actions.ps1",
+      "sha256": "8d08d9046dcad1c3005b47b398cecb6d7ce5fe4a4547c5345b243883b2a2f31f"
+    },
+    {
+      "file": "qa/windows/gulls-ui-labels.json",
+      "sha256": "0a3ae1503971be52a173716f4b5fe1a70fa2b11ea8e00c17890dfccfd2462227"
+    },
+    {
+      "file": "qa/startup-report.mjs",
+      "sha256": "b38b9032b8df5ce0564b237b7a4abce288dfc10c4d8c3526377e61b19ca69c75"
+    }
+  ]
+}

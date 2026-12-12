@@ -1,0 +1,835 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "theatres": [
+        {
+          "area": 1,
+          "stroke": 2.75,
+          "water": [
+            [
+              26.700000762939453,
+              20.5,
+              4.599999904632568,
+              10.5
+            ],
+            [
+              52.189998626708984,
+              16,
+              3.619999885559082,
+              15
+            ]
+          ],
+          "band": [
+            44.5,
+            15,
+            17.900001525878906,
+            2
+          ],
+          "platform": [
+            48.20000076293945,
+            14.899999618530273,
+            11.600000381469727,
+            1.149999976158142
+          ],
+          "actor": "songbird",
+          "gripCSS": [
+            102.9892578125,
+            102.98931884765625
+          ],
+          "liveStrokes": [
+            1.25,
+            2.75
+          ],
+          "endingWidth": 292.8125,
+          "independentBow": true
+        },
+        {
+          "area": 3,
+          "stroke": 4.75,
+          "water": [
+            [
+              26.700000762939453,
+              24.5,
+              4.599999904632568,
+              6.5
+            ],
+            [
+              50.68929672241211,
+              20.66666603088379,
+              6.621408462524414,
+              10.333333015441895
+            ]
+          ],
+          "band": [
+            44.5,
+            19,
+            17.900001525878906,
+            2
+          ],
+          "platform": [
+            48.20000076293945,
+            19.566665649414062,
+            11.600000381469727,
+            1.149999976158142
+          ],
+          "actor": "whale",
+          "gripCSS": [
+            102.9892578125,
+            102.98931884765625
+          ],
+          "liveStrokes": [
+            2.5,
+            4.75
+          ],
+          "endingWidth": 292.8125,
+          "independentBow": true
+        }
+      ],
+      "gestures": [
+        {
+          "stage": 0,
+          "area": 1,
+          "before": 0,
+          "requested": 2.75,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-1",
+              "stroke": 1.25,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-2",
+              "stroke": 2.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "release",
+              "stroke": 2.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            }
+          ]
+        },
+        {
+          "stage": 0,
+          "area": 1,
+          "before": 2.75,
+          "requested": 2,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 2.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Senke die Bühne, bevor du den Zylinder wechselst."
+            },
+            {
+              "event": "move-1",
+              "stroke": 2.5,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 2,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "release",
+              "stroke": 2,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            }
+          ]
+        },
+        {
+          "stage": 0,
+          "area": 1,
+          "before": 2,
+          "requested": 2.75,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 2,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-1",
+              "stroke": 2.5,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 2.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "release",
+              "stroke": 2.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 1,
+          "before": 0,
+          "requested": 2,
+          "cancel": false,
+          "stuck": true,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Bringe die Bühne zum goldenen Fenster."
+            },
+            {
+              "event": "move-1",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Diese Figur ist schwer. Probiere einen breiteren Zylinder."
+            },
+            {
+              "event": "move-2",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Diese Figur ist schwer. Probiere einen breiteren Zylinder."
+            },
+            {
+              "event": "release",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Diese Figur ist schwer. Probiere einen breiteren Zylinder."
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 2,
+          "before": 0,
+          "requested": 3,
+          "cancel": false,
+          "stuck": true,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-1",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Diese Figur ist schwer. Probiere einen breiteren Zylinder."
+            },
+            {
+              "event": "move-2",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Diese Figur ist schwer. Probiere einen breiteren Zylinder."
+            },
+            {
+              "event": "release",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Diese Figur ist schwer. Probiere einen breiteren Zylinder."
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 3,
+          "before": 0,
+          "requested": 4.75,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-1",
+              "stroke": 2.5,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-2",
+              "stroke": 4.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "release",
+              "stroke": 4.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 3,
+          "before": 4.75,
+          "requested": 4,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 4.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Senke die Bühne, bevor du den Zylinder wechselst."
+            },
+            {
+              "event": "move-1",
+              "stroke": 4.25,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-2",
+              "stroke": 4,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "release",
+              "stroke": 4,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 3,
+          "before": 4,
+          "requested": 4.75,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 4,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Drücke den Holzgriff. Hebe die Figur bis zum goldenen Fenster."
+            },
+            {
+              "event": "move-1",
+              "stroke": 4.5,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 4.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            },
+            {
+              "event": "release",
+              "stroke": 4.75,
+              "top": 206.8125,
+              "height": 355.78125,
+              "status": "Die Figur ist am Fenster!"
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "theatres": [
+        {
+          "area": 2,
+          "stroke": 5.5,
+          "water": [
+            [
+              26.700000762939453,
+              26,
+              4.599999904632568,
+              5
+            ],
+            [
+              51.34086227416992,
+              16,
+              5.318275451660156,
+              15
+            ]
+          ],
+          "band": [
+            44.5,
+            15,
+            17.900001525878906,
+            2
+          ],
+          "platform": [
+            48.20000076293945,
+            14.899999618530273,
+            11.600000381469727,
+            1.149999976158142
+          ],
+          "actor": "songbird",
+          "gripCSS": [
+            47.98931121826172,
+            47.98931884765625
+          ],
+          "liveStrokes": [
+            2.75,
+            5.5
+          ],
+          "endingWidth": 277.21875,
+          "independentBow": true
+        },
+        {
+          "area": 3,
+          "stroke": 5.25,
+          "water": [
+            [
+              26.700000762939453,
+              25.5,
+              4.599999904632568,
+              5.5
+            ],
+            [
+              50.68929672241211,
+              20,
+              6.621408462524414,
+              11
+            ]
+          ],
+          "band": [
+            44.5,
+            19,
+            17.900001525878906,
+            2
+          ],
+          "platform": [
+            48.20000076293945,
+            18.899999618530273,
+            11.600000381469727,
+            1.149999976158142
+          ],
+          "actor": "whale",
+          "gripCSS": [
+            47.98931121826172,
+            47.98931884765625
+          ],
+          "liveStrokes": [
+            2.75,
+            5.25
+          ],
+          "endingWidth": 277.21875,
+          "independentBow": true
+        }
+      ],
+      "gestures": [
+        {
+          "stage": 0,
+          "area": 1,
+          "before": 0,
+          "requested": 2,
+          "cancel": true,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Φέρε την πλατφόρμα στο χρυσό παράθυρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 1,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-2",
+              "stroke": 2,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "cancel",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            }
+          ]
+        },
+        {
+          "stage": 0,
+          "area": 2,
+          "before": 0,
+          "requested": 5.5,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 2.75,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-2",
+              "stroke": 5.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "release",
+              "stroke": 5.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            }
+          ]
+        },
+        {
+          "stage": 0,
+          "area": 2,
+          "before": 5.5,
+          "requested": 4.75,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 5.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Κατέβασε τη σκηνή πριν αλλάξεις κύλινδρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 4.75,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "release",
+              "stroke": 4.75,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            }
+          ]
+        },
+        {
+          "stage": 0,
+          "area": 2,
+          "before": 4.75,
+          "requested": 5.5,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 4.75,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 5.25,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 5.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "release",
+              "stroke": 5.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 1,
+          "before": 0,
+          "requested": 2,
+          "cancel": false,
+          "stuck": true,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Φέρε την πλατφόρμα στο χρυσό παράθυρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα είναι βαριά. Δοκίμασε πιο φαρδύ κύλινδρο."
+            },
+            {
+              "event": "move-2",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα είναι βαριά. Δοκίμασε πιο φαρδύ κύλινδρο."
+            },
+            {
+              "event": "release",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα είναι βαριά. Δοκίμασε πιο φαρδύ κύλινδρο."
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 2,
+          "before": 0,
+          "requested": 3,
+          "cancel": false,
+          "stuck": true,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα είναι βαριά. Δοκίμασε πιο φαρδύ κύλινδρο."
+            },
+            {
+              "event": "move-2",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα είναι βαριά. Δοκίμασε πιο φαρδύ κύλινδρο."
+            },
+            {
+              "event": "release",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα είναι βαριά. Δοκίμασε πιο φαρδύ κύλινδρο."
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 3,
+          "before": 0,
+          "requested": 5.25,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 0,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 2.75,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Πίεσε τη λαβή. Σήκωσε την κούκλα ως το χρυσό παράθυρο."
+            },
+            {
+              "event": "move-2",
+              "stroke": 5.25,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "release",
+              "stroke": 5.25,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 3,
+          "before": 5.25,
+          "requested": 4.5,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 5.25,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Κατέβασε τη σκηνή πριν αλλάξεις κύλινδρο."
+            },
+            {
+              "event": "move-1",
+              "stroke": 4.75,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 4.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "release",
+              "stroke": 4.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            }
+          ]
+        },
+        {
+          "stage": 1,
+          "area": 3,
+          "before": 4.5,
+          "requested": 5.25,
+          "cancel": false,
+          "stuck": false,
+          "frames": [
+            {
+              "event": "before",
+              "stroke": 4.5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "move-1",
+              "stroke": 5,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "move-2",
+              "stroke": 5.25,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            },
+            {
+              "event": "release",
+              "stroke": 5.25,
+              "top": 229.90625,
+              "height": 165.78125,
+              "status": "Η κούκλα έφτασε στο παράθυρο!"
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

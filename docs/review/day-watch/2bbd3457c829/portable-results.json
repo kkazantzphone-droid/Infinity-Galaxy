@@ -1,0 +1,3950 @@
+{
+  "revision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "htmlSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+  "completed": 666,
+  "passed": true,
+  "failures": [],
+  "checks": {
+    "tideglass": {
+      "passed": true,
+      "details": "tideglass/2026-12-12T01-30-18.647Z/results.json",
+      "saves": {
+        "legacy-homecoming.html": "943135b0335094aea9bfcde99ff0797ca02767309ce9728be50ae540a17d3225",
+        "Infinity-Galaxy-Three-Beacons.html": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+        "saved-buoy.html": "d9ad6d3cac3b7047deb03f4d5aa9ac7f1f146a5b992cb4d77d173552dcee5486",
+        "saved-island.html": "0e00a18cb61eba3b0c61b963113175a38238644602944003c83f5931d44b46d9"
+      }
+    },
+    "cometKeepEscape": {
+      "passed": true,
+      "details": "comet-keep-escape/six/results.json",
+      "bothKeeps": [
+        "comet-keep-escape/keep-1/results.json",
+        "comet-keep-escape/keep-2/results.json"
+      ],
+      "firstEscapes": 12
+    },
+    "wagonEdgePickup": {
+      "passed": true,
+      "details": "wagon-edge/results.json",
+      "trials": 4
+    },
+    "sorrelQuickMap": {
+      "passed": true,
+      "details": "sorrel-quick-map/results.json",
+      "trials": 16
+    },
+    "pictureStoryShortcut": {
+      "passed": true,
+      "details": "picture-shortcut/results.json",
+      "screenshots": [
+        "picture-shortcut/de-DE-cold-map.png",
+        "picture-shortcut/de-DE-map-returned.png",
+        "picture-shortcut/de-DE-shelf-with-return.png",
+        "picture-shortcut/el-GR-cold-map.png",
+        "picture-shortcut/el-GR-map-returned.png",
+        "picture-shortcut/el-GR-shelf-with-return.png",
+        "picture-shortcut/en-GB-cold-map.png",
+        "picture-shortcut/en-GB-map-returned.png",
+        "picture-shortcut/en-GB-shelf-with-return.png"
+      ]
+    },
+    "carouselKeyboard": {
+      "passed": true,
+      "details": "carousel-keyboard/results.json",
+      "entries": [
+        "harbour",
+        "map"
+      ]
+    },
+    "telephoneTwigDrop": {
+      "passed": true,
+      "details": "telephone-twig-drop/results.json",
+      "outcomes": [
+        "twig",
+        "twig"
+      ]
+    },
+    "sorrelSwipe": {
+      "passed": true,
+      "details": "official-sorrel-swipe/results.json",
+      "trials": 26
+    },
+    "railwayConsists": {
+      "passed": true,
+      "details": "delivery/railway-consists/results.json",
+      "orders": [
+        "berries-tea",
+        "tea-berries"
+      ],
+      "screenshots": [
+        "delivery/railway-consists/en-GB-delivered-berries-tea.png",
+        "delivery/railway-consists/el-GR-delivered-tea-berries.png"
+      ]
+    },
+    "cinemaGermanTouch": {
+      "passed": true,
+      "details": "delivery/cinema-german-touch/results.json",
+      "sizes": [
+        [
+          320,
+          568
+        ],
+        [
+          360,
+          740
+        ]
+      ]
+    },
+    "windKeyboardFocus": {
+      "passed": true,
+      "details": "delivery/wind-keyboard-focus.json",
+      "entries": 2
+    },
+    "loomKeyboardFocus": {
+      "passed": true,
+      "details": "delivery/loom-keyboard-focus.json",
+      "transitions": 18,
+      "sha256": "8dcd5f18e7e280b15cf68791906526e2eb1499c7dc0e3bbb34794bceead5d855",
+      "navigation": "delivery/loom-keyboard-navigation.json",
+      "navigationSha256": "76f3f401e91e204f2a83905014418d82ff0dc6cb549066cdac1bd367d6a6976c",
+      "firstTabsToCard": 114,
+      "first": {
+        "aggregate": "portable-acceptance.json.first-attempt",
+        "aggregateSha256": "11a66391ab7340cb61bf59d67727254df5772eceab5f3ae10606501cfe048ff2",
+        "raw": "loom-focus.log.first-attempt",
+        "rawSha256": "97590fd2f6411b76ea76c7e0dd36b7f9dd60eac2a2a345c2fdee59ea5a37eea4",
+        "maximumTabs": 110
+      },
+      "repeat": {
+        "raw": "loom-focus-repeat.log",
+        "rawSha256": "98b05c7929b7a43816240e5efbaaed8263535ee2ed365ef6ade188d06123cf4b",
+        "limit": 152,
+        "reason": "The older focus probe stopped after 110 Tabs. The real German 320px catalogue reaches the loom after 114 Tabs. The repeated probe traversed the measured current controls and recorded 18 in-story focus transitions."
+      }
+    },
+    "title": {
+      "passed": true,
+      "details": "title/results.json",
+      "screenshots": [
+        "title/de-DE-fresh-initial.png",
+        "title/de-DE-old-map-initial.png",
+        "title/el-GR-fresh-initial.png",
+        "title/el-GR-old-map-initial.png",
+        "title/en-GB-fresh-initial.png",
+        "title/en-GB-old-map-initial.png"
+      ]
+    },
+    "bramble": {
+      "passed": true,
+      "details": "bramble-touch/results.json"
+    },
+    "orla": {
+      "passed": true,
+      "details": "delivery/raise-touch.json"
+    },
+    "ferry": {
+      "passed": true,
+      "details": "ticket-press/2026-12-12T01-30-19.016Z/keyboard-extremes.json"
+    },
+    "integrity": {
+      "passed": true,
+      "html": "delivery/Infinity-Galaxy.html",
+      "sourceClean": true
+    },
+    "portableDifficultyFiles": {
+      "passed": true,
+      "details": "three-difficulty-files/results.json",
+      "sha256": "3f551eecf4f2a2b395b4c1f0afabf148720ae0efb4b6f17e0a2a251b775af235",
+      "profiles": [
+        {
+          "level": "explorer",
+          "locale": "el-GR",
+          "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+          "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+          "crystalsMoved": 1,
+          "previousSha256": "ea37c1ed244d60fb8a659f0177bf1a0360b2546fca01c268b5ac2124f7ea90c9",
+          "reexportedSha256": "fa4e201c9cdbe6cd0312e254789e3aef883f5936f1bb93a4be3c17633e0a0c8b"
+        },
+        {
+          "level": "navigator",
+          "locale": "en-GB",
+          "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+          "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+          "crystalsMoved": 2,
+          "previousSha256": "5cb375598af34fd27831c3af5d9a7ae3dbc3e42b0ff7034e7fd51da809e1d6df",
+          "reexportedSha256": "2e58560c9eb4fdd79db9b667241d8346bb08600a2904572ef487e75a569e703d"
+        },
+        {
+          "level": "captain",
+          "locale": "de-DE",
+          "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+          "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+          "crystalsMoved": 3,
+          "previousSha256": "3de61217d2eb18a76ce0af2783a3e7dbd45244a37f2502194770c05ca966e5e4",
+          "reexportedSha256": "e60700960c8a84bda68a330695d4632c8aaf922ec2960ddfefdc40cc43a7b9d9"
+        }
+      ]
+    },
+    "published80DifficultyFiles": {
+      "passed": true,
+      "details": "published-80-saves/results.json",
+      "sha256": "ec30080c75cc189b9c3bc3db220430271b98aee3401fe00d84b529c75ef4be8e",
+      "sourceSha256": "18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f",
+      "profiles": [
+        {
+          "level": "explorer",
+          "locale": "el-GR",
+          "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+          "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+          "crystalsMoved": 1,
+          "previousSha256": "8ddfe43fe7b9c3c5d62b07dddf1b523ec6fcf632e96c00c5d5677e7eb6295b3b",
+          "reexportedSha256": "fa4e201c9cdbe6cd0312e254789e3aef883f5936f1bb93a4be3c17633e0a0c8b"
+        },
+        {
+          "level": "navigator",
+          "locale": "en-GB",
+          "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+          "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+          "crystalsMoved": 2,
+          "previousSha256": "942d92bbc64a80af73f21cf4372c23476b6c0b978576c5e4b351c985451e988b",
+          "reexportedSha256": "2e58560c9eb4fdd79db9b667241d8346bb08600a2904572ef487e75a569e703d"
+        },
+        {
+          "level": "captain",
+          "locale": "de-DE",
+          "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+          "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+          "crystalsMoved": 3,
+          "previousSha256": "e3d52f76f19e09a461f2768f4a636acab4acbd8ee1d7018669d486c0adcfeacb",
+          "reexportedSha256": "e60700960c8a84bda68a330695d4632c8aaf922ec2960ddfefdc40cc43a7b9d9"
+        }
+      ]
+    },
+    "coverFirstPictures": {
+      "passed": true,
+      "details": "cover-gestures/results.json",
+      "sha256": "bb6a098b76b75bc618a39f98d7cf3b7c511b861299fb39a169c5c1dc00e31464",
+      "profiles": [
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "count": 6,
+          "swipes": 0
+        },
+        {
+          "locale": "de-DE",
+          "width": 160,
+          "count": 6,
+          "swipes": 0
+        },
+        {
+          "locale": "el-GR",
+          "width": 320,
+          "count": 6,
+          "swipes": 0
+        },
+        {
+          "locale": "el-GR",
+          "width": 160,
+          "count": 6,
+          "swipes": 0
+        }
+      ]
+    },
+    "visibleFirstActions": {
+      "passed": true,
+      "details": "first-move/results.json",
+      "sha256": "813e550c4a49e29225e61e813fde52a266eb2c1a5291d995406d276aae498c30",
+      "profiles": [
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "stories": 111
+        },
+        {
+          "locale": "el-GR",
+          "width": 360,
+          "stories": 111
+        },
+        {
+          "locale": "en-GB",
+          "width": 1280,
+          "stories": 111
+        }
+      ]
+    },
+    "desktopTitleRoutes": {
+      "passed": true,
+      "details": "navigation-zoom-desktop-title/results.json",
+      "sha256": "498d272ead9e644bd8d217a010e1e03702d24b9dd72f2fd25a34552a363ffa58",
+      "coldShips": "cold-ship-title/results.json",
+      "coldShipsSha256": "96bdb4fb3845c91cbd19a0dc09d279506bc38cd5823f911b6ef1eeb2a77af82f",
+      "desktopRendererSha256": "8e9fcc64624c8fbeb3cdf3686215a9bdc154ccd2e290583fedca92fd12e7d83c",
+      "trials": [
+        {
+          "locale": "de-DE",
+          "width": 320,
+          "gullsTop": 375.734375,
+          "shipCaption": [
+            "Wähle dein Schiff"
+          ]
+        },
+        {
+          "locale": "de-DE",
+          "width": 160,
+          "gullsTop": 188.640625,
+          "shipCaption": [
+            "Wähle dein",
+            "Schiff"
+          ]
+        },
+        {
+          "locale": "el-GR",
+          "width": 320,
+          "gullsTop": 399.734375,
+          "shipCaption": [
+            "Διάλεξε το σκάφος σου"
+          ]
+        },
+        {
+          "locale": "el-GR",
+          "width": 160,
+          "gullsTop": 188.640625,
+          "shipCaption": [
+            "Διάλεξε το",
+            "σκάφος σου"
+          ]
+        }
+      ]
+    },
+    "published72DifficultyFiles": {
+      "passed": true,
+      "details": "published-72-saves/results.json",
+      "sha256": "1045d4a38c2a1a42c1054e466977182ca760f5bfd2e7f575515bb36ceb35a97c",
+      "sourceSha256": "9706138eeea2e8647b0d6731e22841e0766f6b9f6c83a0aa5d4f520090558ff5",
+      "profiles": [
+        {
+          "level": "explorer",
+          "locale": "el-GR",
+          "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+          "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+          "crystalsMoved": 1,
+          "previousSha256": "0690885b794d9aedaed5502575765a49ad6b4437b1fd954ee259e79346058ca4",
+          "reexportedSha256": "fa4e201c9cdbe6cd0312e254789e3aef883f5936f1bb93a4be3c17633e0a0c8b"
+        },
+        {
+          "level": "navigator",
+          "locale": "en-GB",
+          "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+          "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+          "crystalsMoved": 2,
+          "previousSha256": "067a261a18543d5d1e305ddb544f3ea8fc72991a68fd80aaeaffe26943085843",
+          "reexportedSha256": "2e58560c9eb4fdd79db9b667241d8346bb08600a2904572ef487e75a569e703d"
+        },
+        {
+          "level": "captain",
+          "locale": "de-DE",
+          "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+          "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+          "crystalsMoved": 3,
+          "previousSha256": "414f0d730c28f6a7e02056e28a43e3810042be23e45f64db5762c8fc5e8fc43e",
+          "reexportedSha256": "e60700960c8a84bda68a330695d4632c8aaf922ec2960ddfefdc40cc43a7b9d9"
+        }
+      ]
+    },
+    "published60DifficultyFiles": {
+      "passed": true,
+      "details": "published-60-saves/results.json",
+      "sha256": "f749df37ea29e1685cc9f02e2749752be36dda26c4852f4485956ba402642e1b",
+      "sourceSha256": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "profiles": [
+        {
+          "level": "explorer",
+          "locale": "el-GR",
+          "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+          "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+          "crystalsMoved": 1,
+          "previousSha256": "b117f8a4e7d8c69119cd25377cef6313bffb17c5bbb4c6f6ffa3cd1373358537",
+          "reexportedSha256": "fa4e201c9cdbe6cd0312e254789e3aef883f5936f1bb93a4be3c17633e0a0c8b"
+        },
+        {
+          "level": "navigator",
+          "locale": "en-GB",
+          "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+          "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+          "crystalsMoved": 2,
+          "previousSha256": "e564cf58680487914847d508a376a862b2273dca2e9856e8b7a8f44675c032dc",
+          "reexportedSha256": "2e58560c9eb4fdd79db9b667241d8346bb08600a2904572ef487e75a569e703d"
+        },
+        {
+          "level": "captain",
+          "locale": "de-DE",
+          "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+          "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+          "crystalsMoved": 3,
+          "previousSha256": "944672e73db8fbbaee3b44f256b6dfc8f5cf79527bfc1b6e6f4a35a7ad15f3f5",
+          "reexportedSha256": "e60700960c8a84bda68a330695d4632c8aaf922ec2960ddfefdc40cc43a7b9d9"
+        }
+      ]
+    },
+    "pictureBookComparison": {
+      "passed": true,
+      "details": "picture-book/results.json",
+      "sha256": "7ade39105f05a184724c0c111f9cb5502ecec7346e8a89e1b05fb4cd157d185c",
+      "savedSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "targets": [
+        {
+          "story": "clockwork-carousel",
+          "width": 320,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        },
+        {
+          "story": "firefly-choir",
+          "width": 320,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        },
+        {
+          "story": "woodland-camera",
+          "width": 320,
+          "gestures": 7,
+          "departure": 2010,
+          "restored": 2010
+        },
+        {
+          "story": "cloudwhale-post",
+          "width": 320,
+          "gestures": 3,
+          "departure": 725,
+          "restored": 725
+        },
+        {
+          "story": "clockwork-carousel",
+          "width": 360,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        },
+        {
+          "story": "firefly-choir",
+          "width": 360,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        },
+        {
+          "story": "woodland-camera",
+          "width": 360,
+          "gestures": 6,
+          "departure": 1977,
+          "restored": 1977
+        },
+        {
+          "story": "cloudwhale-post",
+          "width": 360,
+          "gestures": 2,
+          "departure": 673,
+          "restored": 673
+        },
+        {
+          "story": "clockwork-carousel",
+          "width": 1280,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        },
+        {
+          "story": "firefly-choir",
+          "width": 1280,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        },
+        {
+          "story": "woodland-camera",
+          "width": 1280,
+          "gestures": 2,
+          "departure": 545,
+          "restored": 545
+        },
+        {
+          "story": "cloudwhale-post",
+          "width": 1280,
+          "gestures": 0,
+          "departure": 0,
+          "restored": 0
+        }
+      ],
+      "storyCountByWidth": [
+        [
+          320,
+          127
+        ],
+        [
+          360,
+          127
+        ],
+        [
+          1280,
+          127
+        ]
+      ]
+    },
+    "pictureBookTracked": {
+      "passed": true,
+      "details": "picture-book-tracked.log",
+      "sha256": "fd4c0a2e034dd22abfa164ed4989abdbc6ca6580623c5ed6631d044dc9127b5a",
+      "profiles": 4
+    }
+  },
+  "saves": {
+    "legacySha256": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+    "ticket-press": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "suction-signs": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "picnic-flatbreads": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "spiral-brook": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "secret-light-pictures": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "striped-parade": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "lace-up-cards": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "bumper-carts": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "painted-rollers": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "two-voice-bottles": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pebble-paths": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "dancing-seeds": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "rising-stage": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "wax-fish": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "whisker-tunnel": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "glass-kaleidoscope": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "wobbly-tables": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "tin-can-walk": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "flower-trailer": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "ribbon-swings": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "paper-bridges": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "balancing-stones": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "bell-tower": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "blanket-fort": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "balloon-animals": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "acorn-run": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "bottle-divers": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "button-market": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "bubble-garden": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "canal-bookshop": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "canopy-climb": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "bubble-patch": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "candle-cottage": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "clockwork-carousel": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "compass-meadow": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "confetti-parade": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "comet-ribbons": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "cuckoo-house": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "dew-garden": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "daisy-wheels": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "curling-pond": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "drawing-arm": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "crumb-trail": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "duckling-canoe": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "echo-canyon": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "foil-boat-pond": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "flipbook-cinema": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "glider-fair": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "glowing-postcards": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "grain-mill": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "lantern-cavern": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "keystone-crossing": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "leapfrog-picnic": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "magic-lantern": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "leaf-rubbings": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "lily-fountain": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "marbling-pond": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "marble-hills": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "meadow-fences": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "meadow-roundup": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "moon-bakery": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "music-box": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "moonlight-mail": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "parallax-perch": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "paper-beads": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pebble-spring": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "parcel-parachutes": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "patchwork-quilt": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "peekaboo-picnic": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pocket-planetarium": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "picnic-railway": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pin-pictures": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "picture-cubes": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pollen-garden": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pony-brushes": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "popup-book": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pulley-loft": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "puddle-band": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "pumpkin-wagon": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "rain-garden": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "reef-sketcher": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "rainbow-wings": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "ripple-pond": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "ribbon-loom": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "rockpool-printshop": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "sandcastle-beach": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "sand-pendulum": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "siphon-pools": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "shore-sieves": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "snow-globes": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "skate-bows": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "snow-hares": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "snowflake-studio": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "skipping-pond": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "snowshoe-trail": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "snowplough": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "star-mobile": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "star-harp": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "spinning-tops": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "star-pockets": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "starlight-window": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "string-puppets": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "sundial-picnic": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "treetop-telephone": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "tangram-parade": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "tumbling-tiles": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "wind-post": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "window-sprouts": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "waggle-dance": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "walking-colours": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    },
+    "wool-spindle": {
+      "threeBeaconHtmlSha256": "3311d6a1511b107d907a4ebb48c8452baab1f7d0a1b3d86fdc0ef6eb88027227",
+      "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0"
+    }
+  },
+  "matrix": [
+    {
+      "story": "acorn-run",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "acorn-run",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "acorn-run",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "balancing-stones",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "balancing-stones",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "balancing-stones",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "balloon-animals",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "balloon-animals",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "balloon-animals",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bell-tower",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bell-tower",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bell-tower",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "blanket-fort",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "blanket-fort",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "blanket-fort",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bottle-divers",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bottle-divers",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bottle-divers",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bubble-garden",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bubble-garden",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bubble-garden",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bubble-patch",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bubble-patch",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bubble-patch",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bumper-carts",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bumper-carts",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "bumper-carts",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "button-market",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "button-market",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "button-market",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "canal-bookshop",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "canal-bookshop",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "canal-bookshop",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "candle-cottage",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "candle-cottage",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "candle-cottage",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "canopy-climb",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "canopy-climb",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "canopy-climb",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "clockwork-carousel",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "clockwork-carousel",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "clockwork-carousel",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "comet-ribbons",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "comet-ribbons",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "comet-ribbons",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "compass-meadow",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "compass-meadow",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "compass-meadow",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "confetti-parade",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "confetti-parade",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "confetti-parade",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "crumb-trail",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "crumb-trail",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "crumb-trail",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "cuckoo-house",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "cuckoo-house",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "cuckoo-house",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "curling-pond",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "curling-pond",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "curling-pond",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "daisy-wheels",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "daisy-wheels",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "daisy-wheels",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "dancing-seeds",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "dancing-seeds",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "dancing-seeds",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "dew-garden",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "dew-garden",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "dew-garden",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "drawing-arm",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "drawing-arm",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "drawing-arm",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "duckling-canoe",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "duckling-canoe",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "duckling-canoe",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "echo-canyon",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "echo-canyon",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "echo-canyon",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "flipbook-cinema",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "flipbook-cinema",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "flipbook-cinema",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "flower-trailer",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "flower-trailer",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "flower-trailer",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "foil-boat-pond",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "foil-boat-pond",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "foil-boat-pond",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glass-kaleidoscope",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glass-kaleidoscope",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glass-kaleidoscope",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glider-fair",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glider-fair",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glider-fair",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glowing-postcards",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glowing-postcards",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "glowing-postcards",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "grain-mill",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "grain-mill",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "grain-mill",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "keystone-crossing",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "keystone-crossing",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "keystone-crossing",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lace-up-cards",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lace-up-cards",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lace-up-cards",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lantern-cavern",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lantern-cavern",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lantern-cavern",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "leaf-rubbings",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "leaf-rubbings",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "leaf-rubbings",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "leapfrog-picnic",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "leapfrog-picnic",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "leapfrog-picnic",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lily-fountain",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lily-fountain",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "lily-fountain",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "magic-lantern",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "magic-lantern",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "magic-lantern",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "marble-hills",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "marble-hills",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "marble-hills",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "marbling-pond",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "marbling-pond",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "marbling-pond",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "meadow-fences",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "meadow-fences",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "meadow-fences",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "meadow-roundup",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "meadow-roundup",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "meadow-roundup",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "moon-bakery",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "moon-bakery",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "moon-bakery",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "moonlight-mail",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "moonlight-mail",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "moonlight-mail",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "music-box",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "music-box",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "music-box",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "painted-rollers",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "painted-rollers",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "painted-rollers",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "paper-beads",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "paper-beads",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "paper-beads",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "paper-bridges",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "paper-bridges",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "paper-bridges",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "parallax-perch",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "parallax-perch",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "parallax-perch",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "parcel-parachutes",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "parcel-parachutes",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "parcel-parachutes",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "patchwork-quilt",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "patchwork-quilt",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "patchwork-quilt",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pebble-paths",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pebble-paths",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pebble-paths",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pebble-spring",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pebble-spring",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pebble-spring",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "peekaboo-picnic",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "peekaboo-picnic",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "peekaboo-picnic",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picnic-flatbreads",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picnic-flatbreads",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picnic-flatbreads",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picnic-railway",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picnic-railway",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picnic-railway",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picture-cubes",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picture-cubes",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "picture-cubes",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pin-pictures",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pin-pictures",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pin-pictures",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pocket-planetarium",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pocket-planetarium",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pocket-planetarium",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pollen-garden",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pollen-garden",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pollen-garden",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pony-brushes",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pony-brushes",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pony-brushes",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "popup-book",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "popup-book",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "popup-book",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "puddle-band",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "puddle-band",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "puddle-band",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pulley-loft",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pulley-loft",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pulley-loft",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pumpkin-wagon",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pumpkin-wagon",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "pumpkin-wagon",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rain-garden",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rain-garden",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rain-garden",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rainbow-wings",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rainbow-wings",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rainbow-wings",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "reef-sketcher",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "reef-sketcher",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "reef-sketcher",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-loom",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-swings",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-swings",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ribbon-swings",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ripple-pond",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ripple-pond",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ripple-pond",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rising-stage",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rising-stage",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rising-stage",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rockpool-printshop",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rockpool-printshop",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "rockpool-printshop",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sand-pendulum",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sand-pendulum",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sand-pendulum",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sandcastle-beach",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sandcastle-beach",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sandcastle-beach",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "secret-light-pictures",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "secret-light-pictures",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "secret-light-pictures",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "shore-sieves",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "shore-sieves",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "shore-sieves",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "siphon-pools",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "siphon-pools",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "siphon-pools",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "skate-bows",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "skate-bows",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "skate-bows",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "skipping-pond",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "skipping-pond",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "skipping-pond",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snow-globes",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snow-globes",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snow-globes",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snow-hares",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snow-hares",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snow-hares",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowflake-studio",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowflake-studio",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowflake-studio",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowplough",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowplough",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowplough",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowshoe-trail",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowshoe-trail",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "snowshoe-trail",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "spinning-tops",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "spinning-tops",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "spinning-tops",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "spiral-brook",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "spiral-brook",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "spiral-brook",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-harp",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-harp",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-harp",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-mobile",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-mobile",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-mobile",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-pockets",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-pockets",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "star-pockets",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "starlight-window",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "starlight-window",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "starlight-window",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "string-puppets",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "string-puppets",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "string-puppets",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "striped-parade",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "striped-parade",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "striped-parade",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "suction-signs",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "suction-signs",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "suction-signs",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sundial-picnic",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sundial-picnic",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "sundial-picnic",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tangram-parade",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tangram-parade",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tangram-parade",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ticket-press",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ticket-press",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "ticket-press",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tin-can-walk",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tin-can-walk",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tin-can-walk",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "treetop-telephone",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "treetop-telephone",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "treetop-telephone",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tumbling-tiles",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tumbling-tiles",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "tumbling-tiles",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "two-voice-bottles",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "two-voice-bottles",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "two-voice-bottles",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "waggle-dance",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "waggle-dance",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "waggle-dance",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "walking-colours",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "walking-colours",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "walking-colours",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wax-fish",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wax-fish",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wax-fish",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "whisker-tunnel",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "whisker-tunnel",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "whisker-tunnel",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wind-post",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "window-sprouts",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "window-sprouts",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "window-sprouts",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wobbly-tables",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wobbly-tables",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wobbly-tables",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wool-spindle",
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wool-spindle",
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "threeBeaconMap": true
+    },
+    {
+      "story": "wool-spindle",
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "threeBeaconMap": true
+    }
+  ]
+}

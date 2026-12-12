@@ -1,0 +1,26 @@
+{
+  "name": "snowshoe-trail",
+  "launch": 3,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T02:13:10.005Z",
+    "hostPid": 100624,
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1435,
+      "previousSimpleSampleMs": 3084,
+      "firstRichPaintByMs": 3346,
+      "firstSampleColours": 1,
+      "lastSampleColours": 61
+    },
+    "firstPaintScreenshot": "snowshoe-trail-cold-3-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "windowObserverIssue": "ETIMEDOUT"
+  }
+}

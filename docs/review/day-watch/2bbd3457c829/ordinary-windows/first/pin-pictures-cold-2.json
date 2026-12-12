@@ -1,0 +1,54 @@
+{
+  "name": "pin-pictures",
+  "launch": 2,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T01:47:24.980Z",
+    "hostPid": 77432,
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1289,
+      "previousSimpleSampleMs": 2619,
+      "firstRichPaintByMs": 2867,
+      "firstSampleColours": 1,
+      "lastSampleColours": 61
+    },
+    "firstPaintScreenshot": "pin-pictures-cold-2-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-12T01:48:25.6429037+00:00",
+      "pid": 77432,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 73148096,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 99,
+          "screenshot": "pin-pictures-cold-2-0.png"
+        }
+      ],
+      "webViewChildren": [
+        {
+          "pid": 103544,
+          "childCount": 5
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797040044957,
+      "mainWindowHandle": 73148096,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

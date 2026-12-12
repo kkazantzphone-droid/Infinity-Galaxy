@@ -1,0 +1,13 @@
+{
+  "source": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "archivePortableSHA256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+  "cleanDetachedBrowserPortableSHA256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+  "canonicalPortableSHA256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+  "portableBytes": 74550644,
+  "embeddedDesktopResourceSHA256": "8e9fcc64624c8fbeb3cdf3686215a9bdc154ccd2e290583fedca92fd12e7d83c",
+  "independentDesktopSHA256": "8e9fcc64624c8fbeb3cdf3686215a9bdc154ccd2e290583fedca92fd12e7d83c",
+  "desktopBytes": 74640899,
+  "nativePackageManifestSHA256": "5649634bdfc164e4e1e0a74ba067f1ab0b31ba50cc7ad3719128ffd649e38b7d",
+  "originalObservationSHA256": "205c4aa407b20c3ab2d10eed81c917ed7a4f4f31981202a738e5551b92800877",
+  "cleanDetachedBrowserDesktopSHA256": "8e9fcc64624c8fbeb3cdf3686215a9bdc154ccd2e290583fedca92fd12e7d83c"
+}

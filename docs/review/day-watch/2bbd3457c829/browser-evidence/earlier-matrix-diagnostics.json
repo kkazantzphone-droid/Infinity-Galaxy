@@ -1,0 +1,19 @@
+{
+  "earlierRevision": "35e5ca7a1daafa63f03d1f4d0db573dbfbdc5323",
+  "earlierHtmlSha256": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+  "earlierFirstReceiptSha256": "6239ae4fc0afd453f7933f6cd006a4505b0f202579d845f2ce27b2fad024d9f3",
+  "earlierWholeBoardRoutes": 600,
+  "earlierPartialRoutes": 5,
+  "firstFailures": [
+    "picnic-railway",
+    "siphon-pools"
+  ],
+  "classifications": {
+    "picnic-railway": "The first engine frame could travel backward. The release includes the runtime fix and the independent controlled first-frame test.",
+    "siphon-pools": "The earlier probe read the two water surfaces at different instants. Sampling both surfaces and the boat in one browser observation corrected the diagnostic."
+  },
+  "currentRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "currentHtmlSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+  "currentCompleted": 666,
+  "currentReceiptSha256": "4d21a8cf6c47ef92a55c6fb13649a112aa7ef46d6ab163c069d3b02b387b02d2"
+}

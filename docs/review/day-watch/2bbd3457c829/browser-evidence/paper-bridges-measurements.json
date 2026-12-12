@@ -1,0 +1,254 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "folds": "33.999983029576526,43.99995289422509,55.000008187494316",
+        "paint": "2d1b457f53c14ca731c015da3792fe2f1c6929045db412385ba11b8b76bdb487",
+        "cargo": "3898bf5a2942f1beb36c1f30cd3b04e207def1e7ee7c1c948f2c865e4a022622",
+        "midSpanClearance": 31.21715747789355,
+        "midSpanWheels": [
+          [
+            207.25027465820312,
+            125.4406509399414
+          ],
+          [
+            242.75027656555176,
+            125.44065101306258
+          ]
+        ],
+        "geometry": "337ae11f96542df401f43e2053764a373e4da36804b7fd16935466fb8c210a5a"
+      },
+      {
+        "folds": "36.99996512773227,47.0000041162325,58.000040304992105",
+        "paint": "49c33eb13af55c013bf23ae6e7e78689301ef349bcfb0d00a0e9f34580ce1932",
+        "cargo": "b4d0c4e225c5d99fc9c5a1bed88e08c5113ad7e70cf5c5257371ec4f4c99a0e6",
+        "midSpanClearance": 33.05420202570562,
+        "midSpanWheels": [
+          [
+            209.20272827148438,
+            128.3199920654297
+          ],
+          [
+            240.79772996902466,
+            128.31999227732382
+          ]
+        ],
+        "geometry": "242b2fba1358b82fa356e4d87ee8c5204dedbb2e49dc7f0d32ce6a3f0abf2c56"
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "folds": "33.99998782122057,43.999985034807416,54.99998769999199",
+        "paint": "2d1b457f53c14ca731c015da3792fe2f1c6929045db412385ba11b8b76bdb487",
+        "cargo": "3898bf5a2942f1beb36c1f30cd3b04e207def1e7ee7c1c948f2c865e4a022622",
+        "midSpanClearance": 31.217159967582234,
+        "midSpanWheels": [
+          [
+            207.25025939941406,
+            125.4406509399414
+          ],
+          [
+            242.7502613067627,
+            125.44065129501362
+          ]
+        ],
+        "geometry": "337ae11f96542df401f43e2053764a373e4da36804b7fd16935466fb8c210a5a"
+      },
+      {
+        "folds": "37.00002263108419,47.00002607472442,57.9999827180476",
+        "paint": "49c33eb13af55c013bf23ae6e7e78689301ef349bcfb0d00a0e9f34580ce1932",
+        "cargo": "b4d0c4e225c5d99fc9c5a1bed88e08c5113ad7e70cf5c5257371ec4f4c99a0e6",
+        "midSpanClearance": 33.05420373276249,
+        "midSpanWheels": [
+          [
+            209.20274353027344,
+            128.32000732421875
+          ],
+          [
+            240.79774522781372,
+            128.32000730816355
+          ]
+        ],
+        "geometry": "242b2fba1358b82fa356e4d87ee8c5204dedbb2e49dc7f0d32ce6a3f0abf2c56"
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "folds": "48,32,32",
+        "paint": "2d1b457f53c14ca731c015da3792fe2f1c6929045db412385ba11b8b76bdb487",
+        "cargo": "3898bf5a2942f1beb36c1f30cd3b04e207def1e7ee7c1c948f2c865e4a022622",
+        "midSpanClearance": 29.68503614738779,
+        "midSpanWheels": [
+          [
+            207.25027465820312,
+            127.6926498413086
+          ],
+          [
+            242.75027656555176,
+            127.6926498413086
+          ]
+        ],
+        "geometry": "36e75a2190b213dfd9b62614db64271747109b78901d980c72d8a1e16720116e"
+      },
+      {
+        "folds": "32,48,32",
+        "paint": "49c33eb13af55c013bf23ae6e7e78689301ef349bcfb0d00a0e9f34580ce1932",
+        "cargo": "b4d0c4e225c5d99fc9c5a1bed88e08c5113ad7e70cf5c5257371ec4f4c99a0e6",
+        "midSpanClearance": 29.873667313677117,
+        "midSpanWheels": [
+          [
+            209.20274353027344,
+            132.49595642089844
+          ],
+          [
+            240.79774522781372,
+            132.49595642089844
+          ]
+        ],
+        "geometry": "9708ec0ca4d6f726c92a294d65a2739112d6f11c5a88058a95fe197b327c0fbd"
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "folds": "38.99996532970528,50.99998248405935,46.0000172020431",
+        "paint": "49c33eb13af55c013bf23ae6e7e78689301ef349bcfb0d00a0e9f34580ce1932",
+        "cargo": "3898bf5a2942f1beb36c1f30cd3b04e207def1e7ee7c1c948f2c865e4a022622",
+        "midSpanClearance": 31.53441330517896,
+        "midSpanWheels": [
+          [
+            207.25027465820312,
+            125.54165649414062
+          ],
+          [
+            242.75027656555176,
+            125.54165656813679
+          ]
+        ],
+        "geometry": "85d03b0ba91880312dae001b9e4bf4d2eae88b5b7eab85b21e1081864c76e0d1"
+      },
+      {
+        "folds": "42.00000838630385,54.0000136687606,48.99998337052677",
+        "paint": "2d1b457f53c14ca731c015da3792fe2f1c6929045db412385ba11b8b76bdb487",
+        "cargo": "b4d0c4e225c5d99fc9c5a1bed88e08c5113ad7e70cf5c5257371ec4f4c99a0e6",
+        "midSpanClearance": 33.39067599989673,
+        "midSpanWheels": [
+          [
+            209.20272827148438,
+            128.37315368652344
+          ],
+          [
+            240.79772996902466,
+            128.3731538994126
+          ]
+        ],
+        "geometry": "69a7959434da570240a3a06575b561c62112ef9d53e2fabfb7f233a97248a0cb"
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "folds": "38.999984300337275,51.000033378566336,46.00001748916816",
+        "paint": "49c33eb13af55c013bf23ae6e7e78689301ef349bcfb0d00a0e9f34580ce1932",
+        "cargo": "3898bf5a2942f1beb36c1f30cd3b04e207def1e7ee7c1c948f2c865e4a022622",
+        "midSpanClearance": 31.534414399713455,
+        "midSpanWheels": [
+          [
+            207.25025939941406,
+            125.5416488647461
+          ],
+          [
+            242.7502613067627,
+            125.541649224067
+          ]
+        ],
+        "geometry": "85d03b0ba91880312dae001b9e4bf4d2eae88b5b7eab85b21e1081864c76e0d1"
+      },
+      {
+        "folds": "42.00001250164046,54.00000032174043,48.999992972425446",
+        "paint": "2d1b457f53c14ca731c015da3792fe2f1c6929045db412385ba11b8b76bdb487",
+        "cargo": "b4d0c4e225c5d99fc9c5a1bed88e08c5113ad7e70cf5c5257371ec4f4c99a0e6",
+        "midSpanClearance": 33.39067700841602,
+        "midSpanWheels": [
+          [
+            209.20274353027344,
+            128.37315368652344
+          ],
+          [
+            240.79774522781372,
+            128.37315367039287
+          ]
+        ],
+        "geometry": "69a7959434da570240a3a06575b561c62112ef9d53e2fabfb7f233a97248a0cb"
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "folds": "64,48,48",
+        "paint": "49c33eb13af55c013bf23ae6e7e78689301ef349bcfb0d00a0e9f34580ce1932",
+        "cargo": "3898bf5a2942f1beb36c1f30cd3b04e207def1e7ee7c1c948f2c865e4a022622",
+        "midSpanClearance": 32.00606834197083,
+        "midSpanWheels": [
+          [
+            207.25027465820312,
+            123.88312530517578
+          ],
+          [
+            242.75027656555176,
+            123.88312530517578
+          ]
+        ],
+        "geometry": "d2154e22b2ec9870e9bcf6b72c86a28c8205419ae3407e4ae0bb0645664b4168"
+      },
+      {
+        "folds": "48,64,48",
+        "paint": "2d1b457f53c14ca731c015da3792fe2f1c6929045db412385ba11b8b76bdb487",
+        "cargo": "b4d0c4e225c5d99fc9c5a1bed88e08c5113ad7e70cf5c5257371ec4f4c99a0e6",
+        "midSpanClearance": 33.9088698878472,
+        "midSpanWheels": [
+          [
+            209.20274353027344,
+            126.97513580322266
+          ],
+          [
+            240.79774522781372,
+            126.97513580322266
+          ]
+        ],
+        "geometry": "39624fde0e077285d573a1120d0963396f8ef8c79e19ab68e7e9b64745a9738d"
+      }
+    ]
+  }
+]

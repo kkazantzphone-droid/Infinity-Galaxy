@@ -1,0 +1,653 @@
+[
+  {
+    "story": "ticket-press",
+    "receiptSha256": "882dbf9353cc1669fe0eef702037f2afa7c5d14cb5e3aa87a5eebc5567b79ca2",
+    "pictures": [
+      "ticket-press-harbour-de-de-pictured-ticketpress.png",
+      "ticket-press-de-de-ending.png",
+      "ticket-press-el-gr-ending.png",
+      "ticket-press-en-gb-ending.png"
+    ],
+    "measurements": "ticket-press-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "suction-signs",
+    "receiptSha256": "b7b4c12c3a6a766c11e718b9dee87207b16f0c086ad47962c86596080c4f3828",
+    "pictures": [
+      "suction-signs-harbour-de-de-pictured-enamel-sign.png",
+      "suction-signs-de-de-ending.png",
+      "suction-signs-el-gr-ending.png",
+      "suction-signs-en-gb-ending.png"
+    ],
+    "measurements": "suction-signs-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "spiral-brook",
+    "receiptSha256": "343c71edaeab1220500be9479f5bd8ee33d27c9d4a0ab9ff3994e148c62e5150",
+    "pictures": [
+      "spiral-brook-harbour-de-de-pictured-spiral.png",
+      "spiral-brook-de-de-ending.png",
+      "spiral-brook-el-gr-ending.png",
+      "spiral-brook-en-gb-ending.png"
+    ],
+    "measurements": "spiral-brook-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "picnic-flatbreads",
+    "receiptSha256": "a1103db4d5b96c25aecac937662b65f9f93e34f5dc4fca4d502179ec2b836985",
+    "pictures": [
+      "picnic-flatbreads-harbour-de-de-pictured-picnic-bread.png",
+      "picnic-flatbreads-de-de-ending.png",
+      "picnic-flatbreads-el-gr-ending.png",
+      "picnic-flatbreads-en-gb-ending.png"
+    ],
+    "measurements": "picnic-flatbreads-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "lace-up-cards",
+    "receiptSha256": "8f950df2d2f39dbc2567dca28ec74c35d13e524295effbb152b3b8d6fcd89bda",
+    "pictures": [
+      "lace-up-cards-harbour-de-de-pictured-lace-card.png",
+      "lace-up-cards-de-de-ending.png",
+      "lace-up-cards-el-gr-ending.png",
+      "lace-up-cards-en-gb-ending.png"
+    ],
+    "measurements": "lace-up-cards-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "secret-light-pictures",
+    "receiptSha256": "d6a282a71587bb5eee201d2c2b69be7d8b94eb3658254c14e25c1192428d1105",
+    "pictures": [
+      "secret-light-pictures-harbour-de-de-pictured-window.png",
+      "secret-light-pictures-de-de-ending.png",
+      "secret-light-pictures-el-gr-ending.png",
+      "secret-light-pictures-en-gb-ending.png"
+    ],
+    "measurements": "secret-light-pictures-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "pebble-paths",
+    "receiptSha256": "21eb3f742fc6e0625136624ddcfe7aa13521753d614f94a28e5efbe2eb2733c8",
+    "pictures": [
+      "pebble-paths-harbour-de-de-pictured-pebble-trail.png",
+      "pebble-paths-de-de-ending.png",
+      "pebble-paths-el-gr-ending.png",
+      "pebble-paths-en-gb-ending.png"
+    ],
+    "measurements": "pebble-paths-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "striped-parade",
+    "receiptSha256": "570140932957f74f0d4fc8a1b4454abe95be8060c1d555ff3f185c198eac15ff",
+    "pictures": [
+      "striped-parade-harbour-de-de-pictured-stripe-screen.png",
+      "striped-parade-de-de-ending.png",
+      "striped-parade-el-gr-ending.png",
+      "striped-parade-en-gb-ending.png"
+    ],
+    "measurements": "striped-parade-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "bumper-carts",
+    "receiptSha256": "4922112db494315e21b4e948d9720214881a1023125b41a7bdadc9ba6647cba9",
+    "pictures": [
+      "bumper-carts-harbour-de-de-pictured-platform.png",
+      "bumper-carts-de-de-ending.png",
+      "bumper-carts-el-gr-ending.png",
+      "bumper-carts-en-gb-ending.png"
+    ],
+    "measurements": "bumper-carts-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "painted-rollers",
+    "receiptSha256": "1bddc07d4dad93c3af69966dbd66bc779e90c45d067ccf492815159dc1e7e665",
+    "pictures": [
+      "painted-rollers-harbour-de-de-pictured-wheels.png",
+      "painted-rollers-de-de-ending.png",
+      "painted-rollers-el-gr-ending.png",
+      "painted-rollers-en-gb-ending.png"
+    ],
+    "measurements": "painted-rollers-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "two-voice-bottles",
+    "receiptSha256": "393228136ad5b57abec7e72dc3ae653f3772d59edb9273da35c3de2291d4679f",
+    "pictures": [
+      "two-voice-bottles-harbour-de-de-pictured-bottle-duet.png",
+      "two-voice-bottles-de-de-ending.png",
+      "two-voice-bottles-el-gr-ending.png",
+      "two-voice-bottles-en-gb-ending.png"
+    ],
+    "measurements": "two-voice-bottles-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "dancing-seeds",
+    "receiptSha256": "ab3e2d2a2c4e0a5d557bba9fc1ea651d7d4c762eea0a1259593e20f692619369",
+    "pictures": [
+      "dancing-seeds-harbour-de-de-pictured-seed-drum.png",
+      "dancing-seeds-de-de-ending.png",
+      "dancing-seeds-el-gr-ending.png",
+      "dancing-seeds-en-gb-ending.png"
+    ],
+    "measurements": "dancing-seeds-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "wax-fish",
+    "receiptSha256": "11327a961379965bd2900f34ae02330852536c1ce07025a227e4b7df0e560ddf",
+    "pictures": [
+      "wax-fish-harbour-de-de-pictured-wax-fish.png",
+      "wax-fish-de-de-ending.png",
+      "wax-fish-el-gr-ending.png",
+      "wax-fish-en-gb-ending.png"
+    ],
+    "measurements": "wax-fish-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "rising-stage",
+    "receiptSha256": "6d31bc844d56ce1e05a5d0159e3b154c3e324708ede310c9571abd39b707458b",
+    "pictures": [
+      "rising-stage-harbour-de-de-pictured-theatre.png",
+      "rising-stage-de-de-ending.png",
+      "rising-stage-el-gr-ending.png",
+      "rising-stage-en-gb-ending.png"
+    ],
+    "measurements": "rising-stage-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "whisker-tunnel",
+    "receiptSha256": "5cc732bf2f1139bfc1204401d8e83aecca2b96fe9617c77f3b8fb95c877ffd56",
+    "pictures": [
+      "whisker-tunnel-harbour-de-de-pictured-whiskers.png",
+      "whisker-tunnel-de-de-ending.png",
+      "whisker-tunnel-el-gr-ending.png",
+      "whisker-tunnel-en-gb-ending.png"
+    ],
+    "measurements": "whisker-tunnel-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "glass-kaleidoscope",
+    "receiptSha256": "ad3165d05f9e9ad0f44e041f54ece57be6aef1594b5ea7c5c396797fea5db8e3",
+    "pictures": [
+      "glass-kaleidoscope-harbour-de-de-pictured-kaleidoscope.png",
+      "glass-kaleidoscope-de-de-ending.png",
+      "glass-kaleidoscope-el-gr-ending.png",
+      "glass-kaleidoscope-en-gb-ending.png"
+    ],
+    "measurements": "glass-kaleidoscope-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "wobbly-tables",
+    "receiptSha256": "2552387e9942f73028c289d1e7c58b6aabf5a76c9581aaabc4b4e59e73c157fe",
+    "pictures": [
+      "wobbly-tables-harbour-de-de-pictured-wobbly-tables.png",
+      "wobbly-tables-de-de-ending.png",
+      "wobbly-tables-el-gr-ending.png",
+      "wobbly-tables-en-gb-ending.png"
+    ],
+    "measurements": "wobbly-tables-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "tin-can-walk",
+    "receiptSha256": "b20747e2ddaea935e754aaee32aef927857941b468e5b1596a326a13f04d7924",
+    "pictures": [
+      "tin-can-walk-harbour-de-de-pictured-tin-can-walk.png",
+      "tin-can-walk-de-de-ending.png",
+      "tin-can-walk-el-gr-ending.png",
+      "tin-can-walk-en-gb-ending.png"
+    ],
+    "measurements": "tin-can-walk-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "flower-trailer",
+    "receiptSha256": "6ef900829cf40fef03e4e23ac42a4858c09417148a2d981184b1170775e28ea8",
+    "pictures": [
+      "flower-trailer-harbour-de-de-pictured-trailer.png",
+      "flower-trailer-de-de-ending.png",
+      "flower-trailer-el-gr-ending.png",
+      "flower-trailer-en-gb-ending.png"
+    ],
+    "measurements": "flower-trailer-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "ribbon-swings",
+    "receiptSha256": "06130b9196f3c8bd00d0825874880cfd8c567a964dfeeb1ab353cd1b74c81730",
+    "pictures": [
+      "ribbon-swings-harbour-de-de-pictured-ribbon-swings.png",
+      "ribbon-swings-de-de-ending.png",
+      "ribbon-swings-el-gr-ending.png",
+      "ribbon-swings-en-gb-ending.png"
+    ],
+    "measurements": "ribbon-swings-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  },
+  {
+    "story": "paper-bridges",
+    "receiptSha256": "15ebeb64f78b7e298a6310af68dae321ff561a5b6eca1d656ace6426cdfbae24",
+    "pictures": [
+      "paper-bridges-harbour-de-de-pictured-paper-bridges.png",
+      "paper-bridges-de-de-ending.png",
+      "paper-bridges-el-gr-ending.png",
+      "paper-bridges-en-gb-ending.png"
+    ],
+    "measurements": "paper-bridges-measurements.json",
+    "returns": [
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "input": "touch",
+        "saved": true
+      },
+      {
+        "locale": "en-GB",
+        "width": 1280,
+        "input": "mouse",
+        "saved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 320,
+        "input": "keyboard",
+        "saved": true
+      }
+    ]
+  }
+]

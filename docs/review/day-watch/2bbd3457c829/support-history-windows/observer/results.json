@@ -1,0 +1,59 @@
+{
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "scenarios": [
+    {
+      "trial": true,
+      "before": {
+        "x": 0,
+        "y": 0,
+        "w": 1124,
+        "h": 811,
+        "focus": "<body",
+        "gullsY": 453.28125
+      },
+      "after": {
+        "x": 0,
+        "y": 4817,
+        "w": 1124,
+        "h": 811,
+        "focus": "<body",
+        "gullsY": -4363.71875
+      },
+      "zoom": {
+        "x": 0,
+        "y": 4817,
+        "w": 160,
+        "h": 340,
+        "focus": "<body",
+        "gullsY": -4605.15625
+      }
+    },
+    {
+      "trial": false,
+      "before": {
+        "x": 0,
+        "y": 0,
+        "w": 1124,
+        "h": 811,
+        "focus": "<body",
+        "gullsY": 453.28125
+      },
+      "after": {
+        "x": 0,
+        "y": 0,
+        "w": 1124,
+        "h": 811,
+        "focus": "<body",
+        "gullsY": 453.28125
+      },
+      "zoom": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 340,
+        "focus": "<body",
+        "gullsY": 211.84375
+      }
+    }
+  ]
+}

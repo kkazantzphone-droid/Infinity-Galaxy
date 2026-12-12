@@ -1,0 +1,517 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "baths": [
+        {
+          "bath": "wren",
+          "frames": 17,
+          "angle": 18,
+          "fill": 0.7133374579857041,
+          "stream": 5.146650168057185,
+          "dip": "deep",
+          "equalHeightEnds": [
+            [
+              116.63999938964844,
+              214.49000549316406
+            ],
+            [
+              195.75999450683594,
+              214.49000549316406
+            ]
+          ]
+        },
+        {
+          "bath": "hedgehog",
+          "frames": 22,
+          "angle": 31,
+          "fill": 0.6567267873656666,
+          "stream": 5.412496457779276,
+          "dip": "deep",
+          "equalHeightEnds": [
+            [
+              116.63999938964844,
+              214.49000549316406
+            ],
+            [
+              195.75999450683594,
+              214.49000549316406
+            ]
+          ]
+        }
+      ],
+      "standHits": [
+        {
+          "angle": 18,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 96.83045504385964
+          }
+        },
+        {
+          "angle": 31,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 98.08799342105263
+          }
+        },
+        {
+          "angle": 43,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 98.08799342105263
+          }
+        },
+        {
+          "angle": 69,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 95.57291666666667,
+            "height": 98.08799342105263
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 96.83045504385964
+          }
+        },
+        {
+          "angle": 31,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 98.08799342105263
+          }
+        },
+        {
+          "angle": 43,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 98.08799342105263
+          }
+        },
+        {
+          "angle": 69,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 95.57291666666667,
+            "height": 98.08799342105263
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 98.08799342105263,
+            "height": 96.83045504385964
+          }
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "baths": [
+        {
+          "bath": "wren",
+          "frames": 21,
+          "angle": 31,
+          "fill": 1.06389739553238,
+          "stream": 5.872205208935242,
+          "dip": "shallow",
+          "equalHeightEnds": [
+            [
+              116.63999938964844,
+              214.49000549316406
+            ],
+            [
+              195.75999450683594,
+              214.49000549316406
+            ]
+          ]
+        },
+        {
+          "bath": "hedgehog",
+          "frames": 23,
+          "angle": 43,
+          "fill": 1.0952373566857732,
+          "stream": 5.765715792361025,
+          "dip": "shallow",
+          "equalHeightEnds": [
+            [
+              116.63999938964844,
+              214.49000549316406
+            ],
+            [
+              195.75999450683594,
+              214.49000549316406
+            ]
+          ]
+        }
+      ],
+      "standHits": [
+        {
+          "angle": 18,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 31,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 43,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 45.497121710526315
+          }
+        },
+        {
+          "angle": 69,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 45.497121710526315,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "wren",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 31,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 43,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 45.497121710526315
+          }
+        },
+        {
+          "angle": 69,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 45.497121710526315,
+            "height": 46.08799342105264
+          }
+        },
+        {
+          "angle": 18,
+          "bath": "hedgehog",
+          "initial": [
+            2,
+            3
+          ],
+          "tested": {
+            "target": "circle",
+            "hit": true
+          },
+          "available": [
+            0,
+            0
+          ],
+          "bounds": {
+            "width": 46.08799342105264,
+            "height": 46.08799342105264
+          }
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,950 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "cx": 56,
+        "firstColour": false,
+        "sealed": [
+          255,
+          247,
+          226,
+          255
+        ],
+        "openInk": [
+          74,
+          119,
+          231,
+          255
+        ],
+        "spongedOpenInk": [
+          237,
+          244,
+          253,
+          255
+        ],
+        "actual": {
+          "sha256": "cc413dfc96a4c475024f6a71905a414d8b9f1489a4a655938d775958de1171ff",
+          "baseSha256": "ba9d9110bb5329e43a89a330ecefcef7d46a6f30b26fdc88679f9a753782a9da",
+          "inked": 2305,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            255,
+            247,
+            226,
+            255
+          ],
+          "above": [
+            74,
+            119,
+            231,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 155,
+          "imageHeight": 86,
+          "pinFractionX": 0.44133032258064514,
+          "pinEndsAt": 9.45312,
+          "paperStartsAt": 0.7166666666666667,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.21406224194694967,
+            "y": 0.1395681994259909,
+            "top": 0.10934043474803362,
+            "bottom": 0.16979596410394818
+          }
+        },
+        "largePin": {
+          "imageWidth": 281,
+          "imageHeight": 156,
+          "pinFractionX": 0.43922419928825623,
+          "pinEndsAt": 12.21875,
+          "paperStartsAt": 1.3,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.4504136029411765,
+            "y": 0.1483682941905074,
+            "top": 0.11875694317261722,
+            "bottom": 0.1779796452083976
+          }
+        }
+      },
+      {
+        "cx": 56,
+        "firstColour": true,
+        "sealed": [
+          232,
+          87,
+          102,
+          255
+        ],
+        "openInk": [
+          83,
+          222,
+          163,
+          255
+        ],
+        "spongedOpenInk": [
+          238,
+          253,
+          248,
+          255
+        ],
+        "actual": {
+          "sha256": "148f2d6f65bfbccc648d396392b2058949da1fc8785c6ec69adcc6fae7e0cb9a",
+          "baseSha256": "98f3540340eb34c83f69c417d988eead40ec3bbcf740e45f757ab9bed860660e",
+          "inked": 2241,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            232,
+            87,
+            102,
+            255
+          ],
+          "above": [
+            83,
+            222,
+            163,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 155,
+          "imageHeight": 86,
+          "pinFractionX": 0.6619935483870968,
+          "pinEndsAt": 12.03125,
+          "paperStartsAt": 3.5833333333333335,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.7958216050091912,
+            "y": 0.1395059970335634,
+            "top": 0.10914705007036551,
+            "bottom": 0.16986494399676125
+          }
+        },
+        "largePin": {
+          "imageWidth": 281,
+          "imageHeight": 156,
+          "pinFractionX": 0.658864768683274,
+          "pinEndsAt": 16.9062,
+          "paperStartsAt": 7.15,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.6319393382352941,
+            "y": 0.14842846333281925,
+            "top": 0.11881711231492906,
+            "bottom": 0.17803981435070945
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "cx": 56,
+        "firstColour": false,
+        "sealed": [
+          255,
+          247,
+          226,
+          255
+        ],
+        "openInk": [
+          74,
+          119,
+          231,
+          255
+        ],
+        "spongedOpenInk": [
+          237,
+          244,
+          253,
+          255
+        ],
+        "actual": {
+          "sha256": "cc413dfc96a4c475024f6a71905a414d8b9f1489a4a655938d775958de1171ff",
+          "baseSha256": "ba9d9110bb5329e43a89a330ecefcef7d46a6f30b26fdc88679f9a753782a9da",
+          "inked": 2305,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            255,
+            247,
+            226,
+            255
+          ],
+          "above": [
+            74,
+            119,
+            231,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 253,
+          "imageHeight": 141,
+          "pinFractionX": 0.4399683794466403,
+          "pinEndsAt": 16.10938,
+          "paperStartsAt": 1.175,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.2134268940358922,
+            "y": 0.13817313472156256,
+            "top": 0.10559235669971503,
+            "bottom": 0.17075391274341012
+          }
+        },
+        "largePin": {
+          "imageWidth": 457,
+          "imageHeight": 254,
+          "pinFractionX": 0.4395164113785558,
+          "pinEndsAt": 20.6406,
+          "paperStartsAt": 2.1166666666666667,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.4503793025362319,
+            "y": 0.1471270370755165,
+            "top": 0.11521062767157444,
+            "bottom": 0.17904344647945855
+          }
+        }
+      },
+      {
+        "cx": 56,
+        "firstColour": true,
+        "sealed": [
+          232,
+          87,
+          102,
+          255
+        ],
+        "openInk": [
+          83,
+          222,
+          163,
+          255
+        ],
+        "spongedOpenInk": [
+          238,
+          253,
+          248,
+          255
+        ],
+        "actual": {
+          "sha256": "148f2d6f65bfbccc648d396392b2058949da1fc8785c6ec69adcc6fae7e0cb9a",
+          "baseSha256": "98f3540340eb34c83f69c417d988eead40ec3bbcf740e45f757ab9bed860660e",
+          "inked": 2241,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            232,
+            87,
+            102,
+            255
+          ],
+          "above": [
+            83,
+            222,
+            163,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 253,
+          "imageHeight": 141,
+          "pinFractionX": 0.6599565217391304,
+          "pinEndsAt": 20.32812,
+          "paperStartsAt": 6.4625,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.7964803723321445,
+            "y": 0.13817573208560913,
+            "top": 0.10545353686772738,
+            "bottom": 0.17089792730349085
+          }
+        },
+        "largePin": {
+          "imageWidth": 457,
+          "imageHeight": 254,
+          "pinFractionX": 0.659258205689278,
+          "pinEndsAt": 28.25,
+          "paperStartsAt": 11.641666666666667,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.6323029891304348,
+            "y": 0.14713037654357636,
+            "top": 0.11521396713963429,
+            "bottom": 0.1790467859475184
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "cx": 56,
+        "firstColour": false,
+        "sealed": [
+          255,
+          247,
+          226,
+          255
+        ],
+        "openInk": [
+          74,
+          119,
+          231,
+          255
+        ],
+        "spongedOpenInk": [
+          237,
+          244,
+          253,
+          255
+        ],
+        "actual": {
+          "sha256": "49f6fdfbfe3244378ec53da88b0cd3ecb0163e4d926761aafb268b76e2ca73da",
+          "baseSha256": "ba9d9110bb5329e43a89a330ecefcef7d46a6f30b26fdc88679f9a753782a9da",
+          "inked": 1916,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            255,
+            247,
+            226,
+            255
+          ],
+          "above": [
+            74,
+            119,
+            231,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 137,
+          "imageHeight": 76,
+          "pinFractionX": 0.4402372262773723,
+          "pinEndsAt": 9.03125,
+          "paperStartsAt": 0.6333333333333333,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.2142675018310547,
+            "y": 0.13991879929323603,
+            "top": 0.10566264583151272,
+            "bottom": 0.17417495275495937
+          }
+        },
+        "largePin": {
+          "imageWidth": 247,
+          "imageHeight": 137,
+          "pinFractionX": 0.4405344129554656,
+          "pinEndsAt": 11.48438,
+          "paperStartsAt": 1.1416666666666666,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.45046875,
+            "y": 0.14884910193458883,
+            "top": 0.11529146844686708,
+            "bottom": 0.1824067354223106
+          }
+        }
+      },
+      {
+        "cx": 56,
+        "firstColour": true,
+        "sealed": [
+          232,
+          87,
+          102,
+          255
+        ],
+        "openInk": [
+          83,
+          222,
+          163,
+          255
+        ],
+        "spongedOpenInk": [
+          238,
+          253,
+          248,
+          255
+        ],
+        "actual": {
+          "sha256": "7a805106f46d0531e537a02b54119015bf4a6385486f37ec8087f349429b0706",
+          "baseSha256": "98f3540340eb34c83f69c417d988eead40ec3bbcf740e45f757ab9bed860660e",
+          "inked": 2009,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            232,
+            87,
+            102,
+            255
+          ],
+          "above": [
+            83,
+            222,
+            163,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 137,
+          "imageHeight": 76,
+          "pinFractionX": 0.6603562043795621,
+          "pinEndsAt": 11.32812,
+          "paperStartsAt": 3.1666666666666665,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.7955734507242839,
+            "y": 0.13998728582703399,
+            "top": 0.10558242484488334,
+            "bottom": 0.17439214680918466
+          }
+        },
+        "largePin": {
+          "imageWidth": 247,
+          "imageHeight": 137,
+          "pinFractionX": 0.6608663967611337,
+          "pinEndsAt": 15.60938,
+          "paperStartsAt": 5.708333333333333,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.631875,
+            "y": 0.14886745035174342,
+            "top": 0.11530981686402167,
+            "bottom": 0.18242508383946518
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "cx": 62,
+        "firstColour": true,
+        "sealed": [
+          91,
+          217,
+          149,
+          255
+        ],
+        "openInk": [
+          76,
+          121,
+          231,
+          255
+        ],
+        "spongedOpenInk": [
+          237,
+          244,
+          254,
+          255
+        ],
+        "actual": {
+          "sha256": "1c13fe0151bd1c6afe2674fabdef4b26d8bc23e05a84f0c3a885b6376beaea68",
+          "baseSha256": "ba9d9110bb5329e43a89a330ecefcef7d46a6f30b26fdc88679f9a753782a9da",
+          "inked": 2583,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            91,
+            217,
+            149,
+            255
+          ],
+          "above": [
+            76,
+            121,
+            231,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 155,
+          "imageHeight": 86,
+          "pinFractionX": 0.44133032258064514,
+          "pinEndsAt": 9.45312,
+          "paperStartsAt": 0.7166666666666667,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.21406224194694967,
+            "y": 0.1395681994259909,
+            "top": 0.10934043474803362,
+            "bottom": 0.16979596410394818
+          }
+        },
+        "largePin": {
+          "imageWidth": 281,
+          "imageHeight": 156,
+          "pinFractionX": 0.43922419928825623,
+          "pinEndsAt": 12.21875,
+          "paperStartsAt": 1.3,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.4504136029411765,
+            "y": 0.1483682941905074,
+            "top": 0.11875694317261722,
+            "bottom": 0.1779796452083976
+          }
+        }
+      },
+      {
+        "cx": 62,
+        "firstColour": false,
+        "sealed": [
+          255,
+          247,
+          226,
+          255
+        ],
+        "openInk": [
+          86,
+          222,
+          164,
+          255
+        ],
+        "spongedOpenInk": [
+          239,
+          253,
+          248,
+          255
+        ],
+        "actual": {
+          "sha256": "31d2c98cb6fcbe653f6e9281759a53e00260ec1e4371fc8b18bb261c5769316b",
+          "baseSha256": "98f3540340eb34c83f69c417d988eead40ec3bbcf740e45f757ab9bed860660e",
+          "inked": 1941,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            255,
+            247,
+            226,
+            255
+          ],
+          "above": [
+            86,
+            222,
+            164,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 155,
+          "imageHeight": 86,
+          "pinFractionX": 0.6619935483870968,
+          "pinEndsAt": 12.03125,
+          "paperStartsAt": 3.5833333333333335,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.7958216050091912,
+            "y": 0.1395059970335634,
+            "top": 0.10914705007036551,
+            "bottom": 0.16986494399676125
+          }
+        },
+        "largePin": {
+          "imageWidth": 281,
+          "imageHeight": 156,
+          "pinFractionX": 0.658864768683274,
+          "pinEndsAt": 16.9062,
+          "paperStartsAt": 7.15,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.6319393382352941,
+            "y": 0.14842846333281925,
+            "top": 0.11881711231492906,
+            "bottom": 0.17803981435070945
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "cx": 62,
+        "firstColour": true,
+        "sealed": [
+          91,
+          217,
+          149,
+          255
+        ],
+        "openInk": [
+          76,
+          121,
+          231,
+          255
+        ],
+        "spongedOpenInk": [
+          237,
+          244,
+          254,
+          255
+        ],
+        "actual": {
+          "sha256": "56344b88febd0a7ed87bfebdb581e171da4112b91c9308595a6b5c49339a80d3",
+          "baseSha256": "ba9d9110bb5329e43a89a330ecefcef7d46a6f30b26fdc88679f9a753782a9da",
+          "inked": 2583,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            91,
+            217,
+            149,
+            255
+          ],
+          "above": [
+            76,
+            121,
+            231,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 253,
+          "imageHeight": 141,
+          "pinFractionX": 0.4399683794466403,
+          "pinEndsAt": 16.10938,
+          "paperStartsAt": 1.175,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.2134268940358922,
+            "y": 0.13817313472156256,
+            "top": 0.10559235669971503,
+            "bottom": 0.17075391274341012
+          }
+        },
+        "largePin": {
+          "imageWidth": 457,
+          "imageHeight": 254,
+          "pinFractionX": 0.4395164113785558,
+          "pinEndsAt": 20.6406,
+          "paperStartsAt": 2.1166666666666667,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.4503793025362319,
+            "y": 0.1471270370755165,
+            "top": 0.11521062767157444,
+            "bottom": 0.17904344647945855
+          }
+        }
+      },
+      {
+        "cx": 62,
+        "firstColour": false,
+        "sealed": [
+          255,
+          247,
+          226,
+          255
+        ],
+        "openInk": [
+          86,
+          222,
+          164,
+          255
+        ],
+        "spongedOpenInk": [
+          239,
+          253,
+          248,
+          255
+        ],
+        "actual": {
+          "sha256": "694ef8730645f2967c3c10c632d86157ac87f4854251cfe44d5d341ada226748",
+          "baseSha256": "98f3540340eb34c83f69c417d988eead40ec3bbcf740e45f757ab9bed860660e",
+          "inked": 1941,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            255,
+            247,
+            226,
+            255
+          ],
+          "above": [
+            86,
+            222,
+            164,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 253,
+          "imageHeight": 141,
+          "pinFractionX": 0.6599565217391304,
+          "pinEndsAt": 20.32812,
+          "paperStartsAt": 6.4625,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.7964803723321445,
+            "y": 0.13817573208560913,
+            "top": 0.10545353686772738,
+            "bottom": 0.17089792730349085
+          }
+        },
+        "largePin": {
+          "imageWidth": 457,
+          "imageHeight": 254,
+          "pinFractionX": 0.659258205689278,
+          "pinEndsAt": 28.25,
+          "paperStartsAt": 11.641666666666667,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.6323029891304348,
+            "y": 0.14713037654357636,
+            "top": 0.11521396713963429,
+            "bottom": 0.1790467859475184
+          }
+        }
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "cx": 62,
+        "firstColour": true,
+        "sealed": [
+          91,
+          217,
+          149,
+          255
+        ],
+        "openInk": [
+          76,
+          121,
+          231,
+          255
+        ],
+        "spongedOpenInk": [
+          237,
+          244,
+          254,
+          255
+        ],
+        "actual": {
+          "sha256": "afcbb5e7115afce6a6769701d89c5754ac041addfde2c763f9bef554d325393b",
+          "baseSha256": "ba9d9110bb5329e43a89a330ecefcef7d46a6f30b26fdc88679f9a753782a9da",
+          "inked": 2110,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            91,
+            217,
+            149,
+            255
+          ],
+          "above": [
+            76,
+            121,
+            231,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 137,
+          "imageHeight": 76,
+          "pinFractionX": 0.4402372262773723,
+          "pinEndsAt": 9.03125,
+          "paperStartsAt": 0.6333333333333333,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.2142675018310547,
+            "y": 0.13991879929323603,
+            "top": 0.10566264583151272,
+            "bottom": 0.17417495275495937
+          }
+        },
+        "largePin": {
+          "imageWidth": 247,
+          "imageHeight": 137,
+          "pinFractionX": 0.4405344129554656,
+          "pinEndsAt": 11.48438,
+          "paperStartsAt": 1.1416666666666666,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.45046875,
+            "y": 0.14884910193458883,
+            "top": 0.11529146844686708,
+            "bottom": 0.1824067354223106
+          }
+        }
+      },
+      {
+        "cx": 62,
+        "firstColour": false,
+        "sealed": [
+          255,
+          247,
+          226,
+          255
+        ],
+        "openInk": [
+          86,
+          222,
+          164,
+          255
+        ],
+        "spongedOpenInk": [
+          239,
+          253,
+          248,
+          255
+        ],
+        "actual": {
+          "sha256": "11ae1f04ce8980db8fe6e45dfa98368f2a17722c081904c75ad11030d84942ad",
+          "baseSha256": "98f3540340eb34c83f69c417d988eead40ec3bbcf740e45f757ab9bed860660e",
+          "inked": 1729,
+          "width": 144,
+          "height": 80,
+          "centre": [
+            255,
+            247,
+            226,
+            255
+          ],
+          "above": [
+            86,
+            222,
+            164,
+            255
+          ],
+          "corner": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "smallPin": {
+          "imageWidth": 137,
+          "imageHeight": 76,
+          "pinFractionX": 0.6603562043795621,
+          "pinEndsAt": 11.32812,
+          "paperStartsAt": 3.1666666666666665,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.7955734507242839,
+            "y": 0.13998728582703399,
+            "top": 0.10558242484488334,
+            "bottom": 0.17439214680918466
+          }
+        },
+        "largePin": {
+          "imageWidth": 247,
+          "imageHeight": 137,
+          "pinFractionX": 0.6608663967611337,
+          "pinEndsAt": 15.60938,
+          "paperStartsAt": 5.708333333333333,
+          "airGap": 0,
+          "stageCoordinates": {
+            "x": 0.631875,
+            "y": 0.14886745035174342,
+            "top": 0.11530981686402167,
+            "bottom": 0.18242508383946518
+          }
+        }
+      }
+    ]
+  }
+]

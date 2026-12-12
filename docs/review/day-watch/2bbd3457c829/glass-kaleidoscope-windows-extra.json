@@ -1,0 +1,97 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "windows": [
+        {
+          "face": 0,
+          "n": 6,
+          "realPaintTip": {
+            "w": 250,
+            "h": 155,
+            "tip": [
+              0.494,
+              -0.11935483870967745
+            ]
+          },
+          "source": [
+            "translate(47.699985174737726 -17.224676756302884) rotate(-58)",
+            "translate(27.100000728544494 -6.749999419425607) rotate(32)"
+          ],
+          "gapBefore": 38.06126105915398,
+          "gapAfter": 0,
+          "freeTurn": 27.999992450980017
+        },
+        {
+          "face": 1,
+          "n": 8,
+          "realPaintTip": {
+            "w": 250,
+            "h": 147,
+            "tip": [
+              0.494,
+              -0.15306122448979592
+            ]
+          },
+          "source": [
+            "translate(47.699995778712 13.423967226633657) rotate(56)",
+            "translate(27.099996123165884 6.749999182786059) rotate(-28)"
+          ],
+          "gapBefore": 32.19526981681725,
+          "gapAfter": 0,
+          "freeTurn": 38.99999232924881
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "windows": [
+        {
+          "face": 0,
+          "n": 8,
+          "realPaintTip": {
+            "w": 250,
+            "h": 155,
+            "tip": [
+              0.494,
+              -0.11935483870967745
+            ]
+          },
+          "source": [
+            "translate(39.8000206735093 -5.208733162333209) rotate(-58)",
+            "translate(27.099994727316286 -6.750003307518009) rotate(32)"
+          ],
+          "gapBefore": 18.4013181918674,
+          "gapAfter": 0,
+          "freeTurn": 27.999989478619227
+        },
+        {
+          "face": 1,
+          "n": 6,
+          "realPaintTip": {
+            "w": 250,
+            "h": 147,
+            "tip": [
+              0.494,
+              -0.15306122448979592
+            ]
+          },
+          "source": [
+            "translate(39.79999850131884 18.36317787321967) rotate(56)",
+            "translate(27.09999871987651 6.74998688653983) rotate(-28)"
+          ],
+          "gapBefore": 38.73412784771764,
+          "gapAfter": 0,
+          "freeTurn": 38.999994403989376
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

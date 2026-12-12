@@ -1,0 +1,52 @@
+{
+  "revision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "sourceSHA256": "23d5ecd66fb5669b695a0219eb4ec5e014e524ae5b72ad7266997ac701bf9a84",
+  "zipSHA256": "9a9cb09253ec73f0af43231387e40f08e1772fc906155224c3670bc1ff46d02a",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "node": "24.21.0",
+  "dotnet": "10.0.401",
+  "webviewSDK": "1.0.3967.48",
+  "machine": "x64",
+  "extractedFiles": [
+    {
+      "name": "InfinityGalaxy.exe",
+      "bytes": 74744320,
+      "sha256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2"
+    },
+    {
+      "name": "Microsoft.Web.WebView2.Core.dll",
+      "bytes": 650080,
+      "sha256": "fcc07f6b8ddb7c90915dbeaa2d959880bc52266dd49d7fab082f9da698f2bf0c"
+    },
+    {
+      "name": "WebView2Loader.dll",
+      "bytes": 159112,
+      "sha256": "bb5fda5f2d3aae5e0977ab28d8a8a00acfd63d73748aaac32daf4fc6645b6677"
+    },
+    {
+      "name": "PLAY.txt",
+      "bytes": 2715,
+      "sha256": "c09a4906563d245c850e29ed0f215945e68ce6451f1e5bbe0abc7e9261e19a9e"
+    },
+    {
+      "name": "LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "name": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 1376,
+      "sha256": "0e3118b8cd07e4bb2adce72bec335e3ba5d28c4dae44d02dbc0ff1d0e739e12e"
+    },
+    {
+      "name": "WEBVIEW2-LICENSE.txt",
+      "bytes": 1597,
+      "sha256": "894484cdc0c262e385b19fb26cc60daf34a56ade5e38fae2d05a02f3aa0a3432"
+    },
+    {
+      "name": "WEBVIEW2-NOTICE.txt",
+      "bytes": 3894,
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
+    }
+  ]
+}

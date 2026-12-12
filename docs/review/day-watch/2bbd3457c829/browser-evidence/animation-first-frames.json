@@ -1,0 +1,199 @@
+{
+  "method": "Chrome recorded a frame timestamp before a real control press. The test delivered that timestamp to the first callback. Subsequent frames used their ordinary clock.",
+  "earlier": [
+    {
+      "id": "picnic-railway",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        410,
+        415.1809387207031,
+        407.52752685546875,
+        405.6295471191406
+      ],
+      "rawReceiptSha256": "dcc53b4c83e276413e02e9aacc4c7a511ee552ae2632cccfe1ff1466442b73e4"
+    },
+    {
+      "id": "painted-rollers",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        200,
+        191,
+        206,
+        209
+      ],
+      "rawReceiptSha256": "8926073da650e811159bf14adb632014970df4fc1131487b3d099b2767772b07"
+    },
+    {
+      "id": "dancing-seeds",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        0.17804616068250137,
+        0.18067496064641114,
+        0.17717899191834194,
+        0.17631690958542734
+      ],
+      "rawReceiptSha256": "d46916be197d3a7d72287c1d889019e389f2e2a08fae153f8ba1e3d812df8889"
+    },
+    {
+      "id": "duckling-canoe",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        12,
+        7,
+        13,
+        14
+      ],
+      "rawReceiptSha256": "d46916be197d3a7d72287c1d889019e389f2e2a08fae153f8ba1e3d812df8889"
+    },
+    {
+      "id": "waggle-dance",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        265,
+        274.95162264150946,
+        263.63475471698115,
+        262.61364150943393
+      ],
+      "rawReceiptSha256": "d46916be197d3a7d72287c1d889019e389f2e2a08fae153f8ba1e3d812df8889"
+    },
+    {
+      "id": "rainwheel",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        1,
+        1.25
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "moon-bakery",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        0,
+        133.31108464812212
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "ribbon-loom",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        175,
+        179.6028918696072
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "harbour-chimes",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        92,
+        110.35392629962183
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "sail-loft",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        67,
+        78.4689712524414
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "paper-fox",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        0,
+        4.4
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "pinecone-alley",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        0,
+        -26.623958587646484
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "bubble-garden",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        298,
+        320.3804931640625
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "whisker-tunnel",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        175,
+        512.0000426330153
+      ],
+      "rawReceiptSha256": "da545e0756428207fdf4087f7a11f42078287bc805fe5881738f96325e0f5489"
+    },
+    {
+      "id": "confetti-parade",
+      "source": "cea335b202d6d279e391dc7b7f5d29375107fdb06f2df98340922b947c7f01ee",
+      "before": [
+        0,
+        -0.04575246945023537
+      ],
+      "rawReceiptSha256": "03b09d4b42a59e003c8a938fc069aeaecbbecfd0f9fb2ac9cff114e46ddf7da2"
+    },
+    {
+      "id": "bumper-carts",
+      "source": "ad0d55ad6b09e51c3d315fe5d6fc3c5a4b7513a923811181c0bbdd280c0a8c58",
+      "before": [
+        0,
+        -0.08066666645473931,
+        0.014370370582297861,
+        0.028074074286001564
+      ],
+      "rawReceiptSha256": "6ddcfe5277b60f3fd9bb0fcf28c26c81386d21b34d601be2e408fda74be98fa6"
+    },
+    {
+      "id": "pebble-paths",
+      "source": "a234e7d3338ec84352f1bde4cc304b6be66e712e11280ae4353eb5e4702c042c",
+      "before": [
+        0,
+        -3,
+        1,
+        2
+      ],
+      "rawReceiptSha256": "bb5c68573fd9c8ddb820c7aafeaee131ead9f6380a128a2a923c176f90545bd3"
+    }
+  ],
+  "corrected": {
+    "revision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+    "htmlSha256": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+    "passed": true,
+    "tests": 17,
+    "tool": "Chrome",
+    "rawLogSha256": "663af723125669c6c53f5dea8bdf0ef53b18f1176f297549e7dd77ee1533fec8",
+    "cases": [
+      "the first cart frame cannot unwind the spring beyond its starting length (7049.5261ms)",
+      "a late first buzz frame keeps the grain on its current side of the pattern (7444.4205ms)",
+      "a late first canoe frame continues from the last paddle stroke (5716.5192ms)",
+      "a late first roller frame starts at the last deposited prints (5698.5557ms)",
+      "the first ibex frame stays inside the recorded walking film (7215.1229ms)",
+      "a late first railway frame holds the departure pose (15750.1829ms)",
+      "rainwheel holds its painted starting pose on an early animation frame (8112.5976ms)",
+      "moon-bakery holds its painted starting pose on an early animation frame (5338.3921ms)",
+      "ribbon-loom holds its painted starting pose on an early animation frame (5162.6083ms)",
+      "harbour-chimes holds its painted starting pose on an early animation frame (5167.8518ms)",
+      "sail-loft holds its painted starting pose on an early animation frame (4982.3024ms)",
+      "paper-fox holds its painted starting pose on an early animation frame (6293.857ms)",
+      "pinecone-alley holds its painted starting pose on an early animation frame (6667.9258ms)",
+      "bubble-garden holds its painted starting pose on an early animation frame (7367.695ms)",
+      "whisker-tunnel holds its painted starting pose on an early animation frame (9846.4354ms)",
+      "confetti-parade holds its painted starting pose on an early animation frame (10563.8121ms)",
+      "a late first scout flight frame leaves the hive in the indicated direction (5738.2832ms)"
+    ]
+  }
+}

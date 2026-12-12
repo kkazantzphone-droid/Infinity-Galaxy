@@ -1,0 +1,184 @@
+[
+  {
+    "test": "day-matrix",
+    "exitCode": 0,
+    "seconds": 195.5,
+    "start": "2026-12-12T02:59:39.5001161Z",
+    "finish": "2026-12-12T03:02:55.0415318Z"
+  },
+  {
+    "test": "paper-loads",
+    "exitCode": 0,
+    "seconds": 39.5,
+    "start": "2026-12-12T03:02:55.0827434Z",
+    "finish": "2026-12-12T03:03:34.5487388Z"
+  },
+  {
+    "test": "swing-braids",
+    "exitCode": 0,
+    "seconds": 23.9,
+    "start": "2026-12-12T03:03:34.5632545Z",
+    "finish": "2026-12-12T03:03:58.4387522Z"
+  },
+  {
+    "test": "trailer-bays",
+    "exitCode": 0,
+    "seconds": 26.4,
+    "start": "2026-12-12T03:03:58.4425634Z",
+    "finish": "2026-12-12T03:04:24.8055895Z"
+  },
+  {
+    "test": "tin-balance",
+    "exitCode": 0,
+    "seconds": 37.8,
+    "start": "2026-12-12T03:04:24.8102422Z",
+    "finish": "2026-12-12T03:05:02.5755028Z"
+  },
+  {
+    "test": "table-supports",
+    "exitCode": 0,
+    "seconds": 23.1,
+    "start": "2026-12-12T03:05:02.5773621Z",
+    "finish": "2026-12-12T03:05:25.7209755Z"
+  },
+  {
+    "test": "glass-mirrors",
+    "exitCode": 0,
+    "seconds": 20.8,
+    "start": "2026-12-12T03:05:25.7247914Z",
+    "finish": "2026-12-12T03:05:46.5263247Z"
+  },
+  {
+    "test": "whisker-contacts",
+    "exitCode": 0,
+    "seconds": 29.4,
+    "start": "2026-12-12T03:05:46.5289526Z",
+    "finish": "2026-12-12T03:06:15.9088395Z"
+  },
+  {
+    "test": "lift-pistons",
+    "exitCode": 0,
+    "seconds": 21.5,
+    "start": "2026-12-12T03:06:15.9106688Z",
+    "finish": "2026-12-12T03:06:37.3746166Z"
+  },
+  {
+    "test": "wax-pigments",
+    "exitCode": 0,
+    "seconds": 26.9,
+    "start": "2026-12-12T03:06:37.3762722Z",
+    "finish": "2026-12-12T03:07:04.3180082Z"
+  },
+  {
+    "test": "seed-vibration",
+    "exitCode": 0,
+    "seconds": 32.4,
+    "start": "2026-12-12T03:07:04.3197234Z",
+    "finish": "2026-12-12T03:07:36.7173111Z"
+  },
+  {
+    "test": "bottle-resonance",
+    "exitCode": 0,
+    "seconds": 20.6,
+    "start": "2026-12-12T03:07:36.7221621Z",
+    "finish": "2026-12-12T03:07:57.3207213Z"
+  },
+  {
+    "test": "roller-tracks",
+    "exitCode": 0,
+    "seconds": 31.0,
+    "start": "2026-12-12T03:07:57.3258311Z",
+    "finish": "2026-12-12T03:08:28.3381976Z"
+  },
+  {
+    "test": "cart-collisions",
+    "exitCode": 0,
+    "seconds": 24.5,
+    "start": "2026-12-12T03:08:28.3420234Z",
+    "finish": "2026-12-12T03:08:52.8772846Z"
+  },
+  {
+    "test": "pebble-slopes",
+    "exitCode": 0,
+    "seconds": 51.8,
+    "start": "2026-12-12T03:08:52.8807498Z",
+    "finish": "2026-12-12T03:09:44.6749101Z"
+  },
+  {
+    "test": "parade-slits",
+    "exitCode": 0,
+    "seconds": 21.2,
+    "start": "2026-12-12T03:09:44.6789759Z",
+    "finish": "2026-12-12T03:10:05.8835292Z"
+  },
+  {
+    "test": "light-transmission",
+    "exitCode": 0,
+    "seconds": 28.3,
+    "start": "2026-12-12T03:10:05.8866711Z",
+    "finish": "2026-12-12T03:10:34.2258565Z"
+  },
+  {
+    "test": "card-thread",
+    "exitCode": 0,
+    "seconds": 43.5,
+    "start": "2026-12-12T03:10:34.2305182Z",
+    "finish": "2026-12-12T03:11:17.6870703Z"
+  },
+  {
+    "test": "bread-cutouts",
+    "exitCode": 0,
+    "seconds": 22.9,
+    "start": "2026-12-12T03:11:17.6910996Z",
+    "finish": "2026-12-12T03:11:40.5998135Z"
+  },
+  {
+    "test": "suction-tiles",
+    "exitCode": 0,
+    "seconds": 28.0,
+    "start": "2026-12-12T03:11:40.6031986Z",
+    "finish": "2026-12-12T03:12:08.5802002Z"
+  },
+  {
+    "test": "brook-coil",
+    "exitCode": 0,
+    "seconds": 44.9,
+    "start": "2026-12-12T03:12:08.5820655Z",
+    "finish": "2026-12-12T03:12:53.5060015Z"
+  },
+  {
+    "test": "ticket-ratchet",
+    "exitCode": 0,
+    "seconds": 21.6,
+    "start": "2026-12-12T03:12:53.5098949Z",
+    "finish": "2026-12-12T03:13:15.1210885Z"
+  },
+  {
+    "test": "direct-shelf",
+    "exitCode": 0,
+    "seconds": 23.9,
+    "start": "2026-12-12T03:13:15.1251063Z",
+    "finish": "2026-12-12T03:13:39.0628173Z"
+  },
+  {
+    "test": "picture-story-shortcut",
+    "exitCode": 0,
+    "seconds": 37.7,
+    "start": "2026-12-12T03:13:39.0658746Z",
+    "finish": "2026-12-12T03:14:16.7470591Z"
+  },
+  {
+    "test": "window-rapid-return",
+    "exitCode": 0,
+    "seconds": 18.9,
+    "start": "2026-12-12T03:14:16.7503517Z",
+    "finish": "2026-12-12T03:14:35.6969338Z"
+  },
+  {
+    "test": "title-and-gulls",
+    "exitCode": 1,
+    "seconds": 13.2,
+    "start": "2026-12-12T03:14:35.7034273Z",
+    "finish": "2026-12-12T03:14:48.8896762Z"
+  }
+]

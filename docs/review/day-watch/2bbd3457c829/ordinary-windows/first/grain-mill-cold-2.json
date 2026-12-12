@@ -1,0 +1,134 @@
+{
+  "name": "grain-mill",
+  "launch": 2,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T02:11:26.109Z",
+    "hostPid": 71296,
+    "inheritedEndpointSeen": true,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "privateEndpointCount": 1,
+    "privatePortCount": 1,
+    "newPrivateEndpointSeen": false,
+    "lastEndpointIssue": "refused",
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1457,
+      "previousSimpleSampleMs": 2952,
+      "firstRichPaintByMs": 3219,
+      "firstSampleColours": 1,
+      "lastSampleColours": 61
+    },
+    "firstPaintScreenshot": "grain-mill-cold-2-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "nativeWindow": {
+      "observedAt": "2026-12-12T02:12:26.6402305+00:00",
+      "pid": 71296,
+      "hostAlive": true,
+      "windows": [
+        {
+          "handle": 123806698,
+          "visible": true,
+          "title": "Infinity Galaxy",
+          "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+          "width": 1140,
+          "height": 850,
+          "printWindowSucceeded": true,
+          "interiorSampleColours": 99,
+          "screenshot": "grain-mill-cold-2-0.png",
+          "accessibleActions": {
+            "gullsTrial": {
+              "opening": "��??� �� �??? ???????",
+              "returnControl": "�?�? ��?? ???�? �?? ����???? ??��??",
+              "opened": true,
+              "returned": true,
+              "screenshot": "grain-mill-cold-2-gulls-on-original-host.png"
+            },
+            "buttonCount": 135,
+            "visible": [
+              {
+                "focusable": true,
+                "name": " ????",
+                "offersInvoke": false,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "��??� �� �??? ???????",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "�???�?� �? �??�?? �??",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "�???�?� �� �????�?",
+                "offersInvoke": false,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "?? �??�??��? �?? ?�??�??",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "�? ��???? ��? ????? �?? �??�?",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "�� �?�?�???� �?? �?????",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "?? �?�???�? �?? ???��?",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "?? ???��? �?? ??��? �� ???�???�",
+                "offersInvoke": true,
+                "enabled": true
+              },
+              {
+                "focusable": true,
+                "name": "?? ???�?? �????�? �?? �????",
+                "offersInvoke": true,
+                "enabled": true
+              }
+            ],
+            "providerTree": []
+          },
+          "privateTab": {
+            "eligibleSurfaces": 1,
+            "sent": true,
+            "targetHandle": 136906360,
+            "screenshot": "grain-mill-cold-2-after-private-tab.png",
+            "different": true
+          }
+        }
+      ],
+      "webViewChildren": [
+        {
+          "childCount": 6,
+          "pid": 69916
+        }
+      ],
+      "parentAndPathVerified": true,
+      "creationMs": 1797041486106,
+      "mainWindowHandle": 123806698,
+      "mainWindowTitle": "Infinity Galaxy",
+      "responding": true
+    }
+  }
+}

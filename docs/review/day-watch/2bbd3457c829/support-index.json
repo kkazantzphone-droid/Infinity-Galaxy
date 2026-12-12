@@ -1,0 +1,113 @@
+{
+  "revision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "run": "support-20261212T025939460Z",
+  "completedTitleAndSavedSlotRun": "support-20261212T031814055Z",
+  "attemptHistory": "support-history-windows/README.md",
+  "exe": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "extra": [
+    {
+      "name": "paper-bridges",
+      "file": "paper-bridges-windows-extra.json"
+    },
+    {
+      "name": "ribbon-swings",
+      "file": "ribbon-swings-windows-extra.json"
+    },
+    {
+      "name": "flower-trailer",
+      "file": "flower-trailer-windows-extra.json"
+    },
+    {
+      "name": "tin-can-walk",
+      "file": "tin-can-walk-windows-extra.json"
+    },
+    {
+      "name": "wobbly-tables",
+      "file": "wobbly-tables-windows-extra.json"
+    },
+    {
+      "name": "glass-kaleidoscope",
+      "file": "glass-kaleidoscope-windows-extra.json"
+    },
+    {
+      "name": "whisker-tunnel",
+      "file": "whisker-tunnel-windows-extra.json"
+    },
+    {
+      "name": "rising-stage",
+      "file": "rising-stage-windows-extra.json"
+    },
+    {
+      "name": "wax-fish",
+      "file": "wax-fish-windows-extra.json"
+    },
+    {
+      "name": "dancing-seeds",
+      "file": "dancing-seeds-windows-extra.json"
+    },
+    {
+      "name": "two-voice-bottles",
+      "file": "two-voice-bottles-windows-extra.json"
+    },
+    {
+      "name": "painted-rollers",
+      "file": "painted-rollers-windows-extra.json"
+    },
+    {
+      "name": "bumper-carts",
+      "file": "bumper-carts-windows-extra.json"
+    },
+    {
+      "name": "pebble-paths",
+      "file": "pebble-paths-windows-extra.json"
+    },
+    {
+      "name": "striped-parade",
+      "file": "striped-parade-windows-extra.json"
+    },
+    {
+      "name": "secret-light-pictures",
+      "file": "secret-light-pictures-windows-extra.json"
+    },
+    {
+      "name": "lace-up-cards",
+      "file": "lace-up-cards-windows-extra.json"
+    },
+    {
+      "name": "picnic-flatbreads",
+      "file": "picnic-flatbreads-windows-extra.json"
+    },
+    {
+      "name": "suction-signs",
+      "file": "suction-signs-windows-extra.json"
+    },
+    {
+      "name": "spiral-brook",
+      "file": "spiral-brook-windows-extra.json"
+    },
+    {
+      "name": "ticket-press",
+      "file": "ticket-press-windows-extra.json"
+    },
+    {
+      "name": "shelf-first-card",
+      "file": "shelf-first-card-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}

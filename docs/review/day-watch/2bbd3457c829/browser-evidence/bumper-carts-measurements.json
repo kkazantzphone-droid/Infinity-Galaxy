@@ -1,0 +1,374 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "grip": {
+        "width": 54.976680755615234,
+        "height": 52.08319091796875
+      },
+      "records": [
+        {
+          "fair": 0,
+          "pull": 9.2,
+          "loaded": false,
+          "applied": "spring",
+          "initial": [
+            33.56,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            107,
+            195.1524
+          ],
+          "angle": [
+            1001.8576303430393,
+            834.2320064513846
+          ],
+          "paintedBodies": "023dcfff3d3957d5b799beaccd7437ebc03c111c5be0753f43e724bbf2b486ed",
+          "zoom": "88.5 56.383378723404256 125.1524 69.23324255319149"
+        },
+        {
+          "fair": 1,
+          "pull": 9.2,
+          "loaded": false,
+          "applied": "linked",
+          "initial": [
+            33.56,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            122.2881,
+            149.2881
+          ],
+          "angle": [
+            1210.4156319558856,
+            208.55800161284597
+          ],
+          "paintedBodies": "023dcfff3d3957d5b799beaccd7437ebc03c111c5be0753f43e724bbf2b486ed",
+          "zoom": "97.28809999999999 69.70212765957447 77 42.59574468085106"
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "grip": {
+        "width": 97.01873779296875,
+        "height": 91.91250610351562
+      },
+      "records": [
+        {
+          "fair": 0,
+          "pull": 9.2,
+          "loaded": false,
+          "applied": "spring",
+          "initial": [
+            33.56,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            107,
+            195.1524
+          ],
+          "angle": [
+            1001.8576303430393,
+            834.2320064513846
+          ],
+          "paintedBodies": "023dcfff3d3957d5b799beaccd7437ebc03c111c5be0753f43e724bbf2b486ed",
+          "zoom": "88.5 56.383378723404256 125.1524 69.23324255319149"
+        },
+        {
+          "fair": 1,
+          "pull": 9.2,
+          "loaded": false,
+          "applied": "linked",
+          "initial": [
+            33.56,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            122.2881,
+            149.2881
+          ],
+          "angle": [
+            1210.4156319558856,
+            208.55800161284597
+          ],
+          "paintedBodies": "023dcfff3d3957d5b799beaccd7437ebc03c111c5be0753f43e724bbf2b486ed",
+          "zoom": "97.28809999999999 69.70212765957447 77 42.59574468085106"
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "grip": {
+        "width": 48.509376525878906,
+        "height": 45.95623779296875
+      },
+      "records": [
+        {
+          "fair": 0,
+          "pull": 9,
+          "loaded": false,
+          "applied": "spring",
+          "initial": [
+            34.2,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            107,
+            192.52249999999998
+          ],
+          "angle": [
+            993.1268448934269,
+            798.3552991796093
+          ],
+          "paintedBodies": "023dcfff3d3957d5b799beaccd7437ebc03c111c5be0753f43e724bbf2b486ed",
+          "zoom": "88.5 57.11079787234043 122.52249999999998 67.77840425531913"
+        },
+        {
+          "fair": 1,
+          "pull": 9,
+          "loaded": false,
+          "applied": "linked",
+          "initial": [
+            34.2,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            121.630625,
+            148.630625
+          ],
+          "angle": [
+            1192.7156696883292,
+            199.58882479490248
+          ],
+          "paintedBodies": "023dcfff3d3957d5b799beaccd7437ebc03c111c5be0753f43e724bbf2b486ed",
+          "zoom": "96.63062500000001 69.70212765957447 77 42.59574468085106"
+        }
+      ]
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "grip": {
+        "width": 54.976680755615234,
+        "height": 52.08319091796875
+      },
+      "records": [
+        {
+          "fair": 0,
+          "pull": 9.8,
+          "loaded": true,
+          "applied": "spring",
+          "initial": [
+            31.639999999999997,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            110.85493888888888,
+            195.67902222222222
+          ],
+          "angle": [
+            1080.638493504778,
+            841.4161090064164
+          ],
+          "paintedBodies": "99477e7a2c0ca08a7401e98b934f4499dfa71f276cda8d6ee58c5669ac2145ee",
+          "zoom": "92.3549388888889 57.30397695035461 121.82408333333333 67.39204609929078"
+        },
+        {
+          "fair": 1,
+          "pull": 9.8,
+          "loaded": true,
+          "applied": "linked",
+          "initial": [
+            31.639999999999997,
+            134
+          ],
+          "contact": [
+            106.99999999999999,
+            134
+          ],
+          "parked": [
+            122.41975555555555,
+            149.41975555555555
+          ],
+          "angle": [
+            1238.4040139434812,
+            210.3540272516041
+          ],
+          "paintedBodies": "99477e7a2c0ca08a7401e98b934f4499dfa71f276cda8d6ee58c5669ac2145ee",
+          "zoom": "97.41975555555555 69.70212765957447 77 42.59574468085106"
+        }
+      ]
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "grip": {
+        "width": 97.01873779296875,
+        "height": 91.91250610351562
+      },
+      "records": [
+        {
+          "fair": 0,
+          "pull": 9.8,
+          "loaded": true,
+          "applied": "spring",
+          "initial": [
+            31.639999999999997,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            110.85493888888888,
+            195.67902222222222
+          ],
+          "angle": [
+            1080.638493504778,
+            841.4161090064164
+          ],
+          "paintedBodies": "99477e7a2c0ca08a7401e98b934f4499dfa71f276cda8d6ee58c5669ac2145ee",
+          "zoom": "92.3549388888889 57.30397695035461 121.82408333333333 67.39204609929078"
+        },
+        {
+          "fair": 1,
+          "pull": 9.8,
+          "loaded": true,
+          "applied": "linked",
+          "initial": [
+            31.639999999999997,
+            134
+          ],
+          "contact": [
+            106.99999999999999,
+            134
+          ],
+          "parked": [
+            122.41975555555555,
+            149.41975555555555
+          ],
+          "angle": [
+            1238.4040139434812,
+            210.3540272516041
+          ],
+          "paintedBodies": "99477e7a2c0ca08a7401e98b934f4499dfa71f276cda8d6ee58c5669ac2145ee",
+          "zoom": "97.41975555555555 69.70212765957447 77 42.59574468085106"
+        }
+      ]
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "grip": {
+        "width": 48.509376525878906,
+        "height": 45.95623779296875
+      },
+      "records": [
+        {
+          "fair": 0,
+          "pull": 10,
+          "loaded": true,
+          "applied": "spring",
+          "initial": [
+            31,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            111.01388888888889,
+            198.22222222222223
+          ],
+          "angle": [
+            1091.5376513719154,
+            876.1100676868143
+          ],
+          "paintedBodies": "99477e7a2c0ca08a7401e98b934f4499dfa71f276cda8d6ee58c5669ac2145ee",
+          "zoom": "92.51388888888887 56.64450354609929 124.20833333333334 68.71099290780143"
+        },
+        {
+          "fair": 1,
+          "pull": 10,
+          "loaded": true,
+          "applied": "linked",
+          "initial": [
+            31,
+            134
+          ],
+          "contact": [
+            107,
+            134
+          ],
+          "parked": [
+            123.05555555555556,
+            150.05555555555554
+          ],
+          "angle": [
+            1255.8082890631933,
+            219.0275169217034
+          ],
+          "paintedBodies": "99477e7a2c0ca08a7401e98b934f4499dfa71f276cda8d6ee58c5669ac2145ee",
+          "zoom": "98.05555555555554 69.70212765957447 77 42.59574468085106"
+        }
+      ]
+    }
+  }
+]

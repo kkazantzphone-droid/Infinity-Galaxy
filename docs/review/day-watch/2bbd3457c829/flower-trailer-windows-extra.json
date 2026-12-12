@@ -1,0 +1,177 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "paint": {
+        "courtyard": "27c00b20c49988ee6883428dbc09db65686fcd38e4a27ce300825d46eebfd9fe",
+        "donkey": "3dc2ca46d1e745ec48dae773e5b5bdf90456d0927922cbb2b1bbafaf36c856ca",
+        "wagon": "c3bef3171672fe3bd2dab57715917d39dc4e89e2583123a1ce08ffffaba5f2c9",
+        "hibiscus": "d9c200e09d02a530a4092b099a9bc093b0e84256208e217094a851bf80bfcad7",
+        "violets": "4107954091c1dfe320ad25add60bfe2e5775c29efce054448ed41062bab7da53"
+      },
+      "trips": [
+        {
+          "round": 0,
+          "sequence": [
+            [
+              0.5,
+              2
+            ],
+            [
+              -0.25,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "poses": 25,
+          "axle": [
+            13.192834854125977,
+            11.878299713134766
+          ],
+          "towPin": [
+            16.211563110351562,
+            14.502663612365723
+          ],
+          "heading": 0.7156273375790074,
+          "maxError": 0.0068878039601068825,
+          "ended": {
+            "width": 597.625,
+            "height": 192,
+            "flower": "hibiscus"
+          }
+        },
+        {
+          "round": 1,
+          "sequence": [
+            [
+              -0.5,
+              2
+            ],
+            [
+              0.25,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "poses": 25,
+          "axle": [
+            13.011479377746582,
+            14.169700622558594
+          ],
+          "towPin": [
+            16.1611270904541,
+            11.70399284362793
+          ],
+          "heading": -0.6641969032396151,
+          "maxError": 0.0068853965088407606,
+          "ended": {
+            "width": 597.625,
+            "height": 192,
+            "flower": "violets"
+          }
+        }
+      ],
+      "recovery": {
+        "stoppedCount": 17,
+        "fold": -1.1270939485061153,
+        "straightened": -0.9146569672361275
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "paint": {
+        "courtyard": "27c00b20c49988ee6883428dbc09db65686fcd38e4a27ce300825d46eebfd9fe",
+        "donkey": "3dc2ca46d1e745ec48dae773e5b5bdf90456d0927922cbb2b1bbafaf36c856ca",
+        "wagon": "c3bef3171672fe3bd2dab57715917d39dc4e89e2583123a1ce08ffffaba5f2c9",
+        "hibiscus": "d9c200e09d02a530a4092b099a9bc093b0e84256208e217094a851bf80bfcad7",
+        "violets": "4107954091c1dfe320ad25add60bfe2e5775c29efce054448ed41062bab7da53"
+      },
+      "trips": [
+        {
+          "round": 0,
+          "sequence": [
+            [
+              0.5,
+              2
+            ],
+            [
+              -0.25,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "poses": 25,
+          "axle": [
+            13.011479377746582,
+            11.830299377441406
+          ],
+          "towPin": [
+            16.1611270904541,
+            14.29600715637207
+          ],
+          "heading": 0.6641969032396151,
+          "maxError": 0.0068853965088407606,
+          "ended": {
+            "width": 277.625,
+            "height": 179.578125,
+            "flower": "hibiscus"
+          }
+        },
+        {
+          "round": 1,
+          "sequence": [
+            [
+              -0.5,
+              2
+            ],
+            [
+              0.25,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "poses": 25,
+          "axle": [
+            13.192834854125977,
+            14.121700286865234
+          ],
+          "towPin": [
+            16.211563110351562,
+            11.497336387634277
+          ],
+          "heading": -0.7156273375790074,
+          "maxError": 0.0068878039601068825,
+          "ended": {
+            "width": 277.625,
+            "height": 179.578125,
+            "flower": "violets"
+          }
+        }
+      ],
+      "recovery": {
+        "stoppedCount": 17,
+        "fold": -1.1270939485061153,
+        "straightened": -0.9146569672361275
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

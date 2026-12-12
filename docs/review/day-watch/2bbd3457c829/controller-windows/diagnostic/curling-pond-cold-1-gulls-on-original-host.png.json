@@ -1,0 +1,75 @@
+{
+    "gullsTrial":  {
+                       "opening":  "Παίξε με τους γλάρους",
+                       "returnControl":  "Πίσω στον χάρτη των τεσσάρων κόσμων",
+                       "opened":  true,
+                       "returned":  true,
+                       "screenshot":  "curling-pond-cold-1-gulls-on-original-host.png"
+                   },
+    "buttonCount":  135,
+    "visible":  [
+                    {
+                        "focusable":  true,
+                        "name":  " Ήχος",
+                        "offersInvoke":  false,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Παίξε με τους γλάρους",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Διάλεξε το σκάφος σου",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Διάλεξε με εικόνες",
+                        "offersInvoke":  false,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Οι πινακίδες της Μπόντιλ",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Το σπιράλ στο ρυάκι του Φριτς",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Τα εισιτήρια της Γκουέν",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Οι πιτούλες της Μάγδας",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Οι κάρτες της Λότας με κορδόνια",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Οι κρυφές εικόνες της Ανούκ",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    }
+                ],
+    "providerTree":  [
+
+                     ]
+}

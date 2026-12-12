@@ -1,0 +1,1365 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "originalPicture": false,
+      "travel": [
+        {
+          "lever": 0,
+          "wheel": 0,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 3,
+          "wheel": 3,
+          "contacts": [
+            59,
+            24
+          ],
+          "holdingFraction": 0.75,
+          "drivingAngle": 0,
+          "knob": [
+            230.166532196313,
+            115.58865677812247
+          ],
+          "grip": [
+            129.48272705078125,
+            129.4827423095703
+          ]
+        },
+        {
+          "lever": 5,
+          "wheel": 5,
+          "contacts": [
+            59,
+            20
+          ],
+          "holdingFraction": 0.25,
+          "drivingAngle": 0,
+          "knob": [
+            249.68672182745885,
+            102.14078254992668
+          ],
+          "grip": [
+            138.95208740234375,
+            138.95211791992188
+          ]
+        },
+        {
+          "lever": 7,
+          "wheel": 7,
+          "contacts": [
+            59,
+            24
+          ],
+          "holdingFraction": 0.75,
+          "drivingAngle": 0,
+          "knob": [
+            272.0223430926429,
+            94.2033303647786
+          ],
+          "grip": [
+            138.95208740234375,
+            138.95211791992188
+          ]
+        },
+        {
+          "lever": 5,
+          "wheel": 5,
+          "contacts": [
+            59,
+            20
+          ],
+          "holdingFraction": 0.25,
+          "drivingAngle": 0,
+          "knob": [
+            249.68672182745885,
+            102.14078254992668
+          ],
+          "grip": [
+            138.95208740234375,
+            138.95211791992188
+          ]
+        },
+        {
+          "lever": 3,
+          "wheel": 4,
+          "contacts": [
+            52,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 3,
+          "knob": [
+            230.166532196313,
+            115.58865677812247
+          ],
+          "grip": [
+            129.48272705078125,
+            129.4827423095703
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 2,
+          "wheel": 6,
+          "contacts": [
+            59,
+            29
+          ],
+          "holdingFraction": 0.5,
+          "drivingAngle": 0,
+          "knob": [
+            221.8880250032947,
+            124.10573107631964
+          ],
+          "grip": [
+            121.37445068359375,
+            121.37442016601562
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240695
+          ],
+          "grip": [
+            135.3756103515625,
+            135.37557983398438
+          ]
+        },
+        {
+          "lever": 6,
+          "wheel": 10,
+          "contacts": [
+            59,
+            29
+          ],
+          "holdingFraction": 0.5,
+          "drivingAngle": 0,
+          "knob": [
+            260.59440840897844,
+            97.44007947642771
+          ],
+          "grip": [
+            140.151123046875,
+            140.151123046875
+          ]
+        },
+        {
+          "lever": 8,
+          "wheel": 12,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            283.77499074759305,
+            92.48591688967602
+          ],
+          "grip": [
+            135.3756103515625,
+            135.37557983398438
+          ]
+        },
+        {
+          "lever": 8,
+          "wheel": 12,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            283.77499074759305,
+            92.48591688967602
+          ],
+          "grip": [
+            135.3756103515625,
+            135.37557983398438
+          ]
+        },
+        {
+          "lever": 5,
+          "wheel": 12,
+          "contacts": [
+            65,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 9,
+          "knob": [
+            249.68672182745885,
+            102.14078254992668
+          ],
+          "grip": [
+            138.95208740234375,
+            138.95211791992188
+          ]
+        },
+        {
+          "lever": 2,
+          "wheel": 12,
+          "contacts": [
+            49,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 6,
+          "knob": [
+            221.8880250032947,
+            124.10573107631964
+          ],
+          "grip": [
+            121.37445068359375,
+            121.37442016601562
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 12,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 12,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            135.3756103515625,
+            135.37557983398438
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            135.3756103515625,
+            135.37557983398438
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        },
+        {
+          "lever": 1,
+          "wheel": 9,
+          "contacts": [
+            59,
+            20
+          ],
+          "holdingFraction": 0.25,
+          "drivingAngle": 0,
+          "knob": [
+            214.79204286392948,
+            133.63050264437715
+          ],
+          "grip": [
+            111.18939208984375,
+            111.1893310546875
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            208.99999999999997,
+            144
+          ],
+          "grip": [
+            99.10177612304688,
+            99.101806640625
+          ]
+        }
+      ],
+      "fronts": [
+        {
+          "tooth": 1,
+          "face": "front",
+          "id": "0",
+          "name": "Fahrkarte umdrehen · Stern",
+          "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+          "ink": "#bc8431",
+          "paper": "#ffdf9f",
+          "scale": 1.1800000667572021,
+          "emboss": false
+        },
+        {
+          "tooth": 3,
+          "face": "front",
+          "id": "2",
+          "name": "Fahrkarte umdrehen · Blume",
+          "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+          "ink": "#a64c63",
+          "paper": "#ffdf9f",
+          "scale": 1.1800000667572021,
+          "emboss": false
+        }
+      ],
+      "backs": [
+        {
+          "tooth": 1,
+          "face": "back",
+          "id": "0",
+          "name": "Fahrkarte umdrehen · Stern",
+          "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+          "ink": "#bc8431",
+          "paper": "#e1ba76",
+          "scale": 0.690000057220459,
+          "emboss": true
+        },
+        {
+          "tooth": 3,
+          "face": "back",
+          "id": "2",
+          "name": "Fahrkarte umdrehen · Blume",
+          "path": "M0-5q-8-15-13-6-4 5 4 10-13 0-9 7 4 6 13 1-7 11 0 14 7 1 7-11 7 11 12 4 4-6-6-10 13-1 8-8-5-5-12 0 3-13-4-11-6 2-4 10Z",
+          "ink": "#a64c63",
+          "paper": "#e1ba76",
+          "scale": 0.690000057220459,
+          "emboss": true
+        }
+      ],
+      "gripEdge": [
+        {
+          "dx": 20,
+          "dy": 0,
+          "lever": 4,
+          "wheel": 4
+        },
+        {
+          "dx": 0,
+          "dy": -20,
+          "lever": 0,
+          "wheel": 4
+        },
+        {
+          "dx": -20,
+          "dy": 0,
+          "lever": 4,
+          "wheel": 8
+        },
+        {
+          "dx": 0,
+          "dy": 20,
+          "lever": 0,
+          "wheel": 8
+        }
+      ],
+      "stamperBox": {
+        "x": 537.9830322265625,
+        "y": 348.60284423828125,
+        "width": 63.8656005859375,
+        "height": 67.16900634765625
+      },
+      "accessibleNames": [
+        "Vorschubhebel",
+        "Karte stempeln"
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "originalPicture": false,
+      "travel": [
+        {
+          "lever": 0,
+          "wheel": 0,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 3,
+          "wheel": 3,
+          "contacts": [
+            59,
+            24
+          ],
+          "holdingFraction": 0.75,
+          "drivingAngle": 0,
+          "knob": [
+            230.16653219631306,
+            115.58865677812247
+          ],
+          "grip": [
+            61.06665802001953,
+            61.06666564941406
+          ]
+        },
+        {
+          "lever": 5,
+          "wheel": 5,
+          "contacts": [
+            59,
+            20
+          ],
+          "holdingFraction": 0.25,
+          "drivingAngle": 0,
+          "knob": [
+            249.68672182745885,
+            102.14078254992677
+          ],
+          "grip": [
+            65.53260803222656,
+            65.5325927734375
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 0,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 2,
+          "wheel": 6,
+          "contacts": [
+            59,
+            29
+          ],
+          "holdingFraction": 0.5,
+          "drivingAngle": 0,
+          "knob": [
+            221.8880250032947,
+            124.10573107631967
+          ],
+          "grip": [
+            57.24261474609375,
+            57.24261474609375
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240695
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 6,
+          "wheel": 10,
+          "contacts": [
+            59,
+            29
+          ],
+          "holdingFraction": 0.5,
+          "drivingAngle": 0,
+          "knob": [
+            260.59440840897844,
+            97.44007947642768
+          ],
+          "grip": [
+            66.09808349609375,
+            66.09806823730469
+          ]
+        },
+        {
+          "lever": 7,
+          "wheel": 11,
+          "contacts": [
+            59,
+            24
+          ],
+          "holdingFraction": 0.75,
+          "drivingAngle": 0,
+          "knob": [
+            272.02234309264304,
+            94.20333036477865
+          ],
+          "grip": [
+            65.53260040283203,
+            65.53260803222656
+          ]
+        },
+        {
+          "lever": 7,
+          "wheel": 11,
+          "contacts": [
+            59,
+            24
+          ],
+          "holdingFraction": 0.75,
+          "drivingAngle": 0,
+          "knob": [
+            272.02234309264304,
+            94.20333036477865
+          ],
+          "grip": [
+            65.53260040283203,
+            65.53260803222656
+          ]
+        },
+        {
+          "lever": 5,
+          "wheel": 9,
+          "contacts": [
+            59,
+            20
+          ],
+          "holdingFraction": 0.25,
+          "drivingAngle": 0,
+          "knob": [
+            249.68672182745885,
+            102.14078254992671
+          ],
+          "grip": [
+            65.53260803222656,
+            65.5325927734375
+          ]
+        },
+        {
+          "lever": 2,
+          "wheel": 8,
+          "contacts": [
+            49,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 6,
+          "knob": [
+            221.8880250032947,
+            124.10573107631967
+          ],
+          "grip": [
+            57.24261474609375,
+            57.24261474609375
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.73838806152344
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.73838806152344
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 8,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 4,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            239.48591688967608,
+            108.22500925240689
+          ],
+          "grip": [
+            63.84584045410156,
+            63.84584045410156
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.7384033203125
+          ]
+        },
+        {
+          "lever": 1,
+          "wheel": 5,
+          "contacts": [
+            59,
+            20
+          ],
+          "holdingFraction": 0.25,
+          "drivingAngle": 0,
+          "knob": [
+            214.79204286392954,
+            133.63050264437715
+          ],
+          "grip": [
+            52.43913269042969,
+            52.43913269042969
+          ]
+        },
+        {
+          "lever": 0,
+          "wheel": 4,
+          "contacts": [
+            59,
+            25
+          ],
+          "holdingFraction": 0,
+          "drivingAngle": 0,
+          "knob": [
+            209.00000000000003,
+            143.99999999999994
+          ],
+          "grip": [
+            46.7384033203125,
+            46.73838806152344
+          ]
+        }
+      ],
+      "fronts": [
+        {
+          "tooth": 1,
+          "face": "front",
+          "id": "0",
+          "name": "Γύρισε το εισιτήριο · αστέρι",
+          "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+          "ink": "#bc8431",
+          "paper": "#ffdf9f",
+          "scale": 1.1800000667572021,
+          "emboss": false
+        },
+        {
+          "tooth": 2,
+          "face": "front",
+          "id": "1",
+          "name": "Γύρισε το εισιτήριο · μισοφέγγαρο",
+          "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+          "ink": "#55528f",
+          "paper": "#ffdf9f",
+          "scale": 1.1800000667572021,
+          "emboss": false
+        }
+      ],
+      "backs": [
+        {
+          "tooth": 1,
+          "face": "back",
+          "id": "0",
+          "name": "Γύρισε το εισιτήριο · αστέρι",
+          "path": "m0-14 4 9 10 1-8 7 3 10-9-5-9 5 2-10-7-7 10-1Z",
+          "ink": "#bc8431",
+          "paper": "#e1ba76",
+          "scale": 0.690000057220459,
+          "emboss": true
+        },
+        {
+          "tooth": 2,
+          "face": "back",
+          "id": "1",
+          "name": "Γύρισε το εισιτήριο · μισοφέγγαρο",
+          "path": "M6-14C-8-10-7 4 4 8Q9 11 15 7Q10 19-4 14Q-19 9-14-4Q-9-17 6-14Z",
+          "ink": "#55528f",
+          "paper": "#e1ba76",
+          "scale": 0.690000057220459,
+          "emboss": true
+        }
+      ],
+      "gripEdge": [
+        {
+          "dx": 20,
+          "dy": 0,
+          "lever": 4,
+          "wheel": 4
+        },
+        {
+          "dx": 0,
+          "dy": -20,
+          "lever": 0,
+          "wheel": 4
+        },
+        {
+          "dx": -20,
+          "dy": 0,
+          "lever": 4,
+          "wheel": 8
+        },
+        {
+          "dx": 0,
+          "dy": 20,
+          "lever": 0,
+          "wheel": 8
+        }
+      ],
+      "stamperBox": {
+        "x": 136.77041625976562,
+        "y": 294.4759521484375,
+        "width": 46,
+        "height": 46
+      },
+      "outsideReleaseStamped": false,
+      "stampEdge": [
+        {
+          "dx": 20,
+          "dy": 0,
+          "inside": true,
+          "pointerDown": "stamper",
+          "stamped": true,
+          "lever": 0,
+          "wheel": 8,
+          "events": [
+            [
+              "pointerdown",
+              "stamper",
+              10358,
+              true
+            ],
+            [
+              "touchstart",
+              "stamper",
+              10358,
+              true
+            ],
+            [
+              "pointerup",
+              "stamper",
+              10376,
+              true
+            ],
+            [
+              "touchend",
+              "stamper",
+              10376,
+              true
+            ]
+          ]
+        },
+        {
+          "dx": -20,
+          "dy": 0,
+          "inside": true,
+          "pointerDown": "stamper",
+          "stamped": true,
+          "lever": 0,
+          "wheel": 4,
+          "events": [
+            [
+              "pointerdown",
+              "stamper",
+              10988,
+              true
+            ],
+            [
+              "touchstart",
+              "stamper",
+              10988,
+              true
+            ],
+            [
+              "pointerup",
+              "stamper",
+              11006,
+              true
+            ],
+            [
+              "touchend",
+              "stamper",
+              11006,
+              true
+            ],
+            [
+              "click",
+              "rect",
+              11009,
+              true
+            ]
+          ]
+        },
+        {
+          "dx": 0,
+          "dy": -20,
+          "inside": true,
+          "pointerDown": "stamper",
+          "stamped": true,
+          "lever": 0,
+          "wheel": 4,
+          "events": [
+            [
+              "pointerdown",
+              "stamper",
+              11608,
+              true
+            ],
+            [
+              "touchstart",
+              "stamper",
+              11608,
+              true
+            ],
+            [
+              "pointerup",
+              "stamper",
+              11626,
+              true
+            ],
+            [
+              "touchend",
+              "stamper",
+              11626,
+              true
+            ],
+            [
+              "click",
+              "stamper",
+              11629,
+              true
+            ]
+          ]
+        },
+        {
+          "dx": 0,
+          "dy": 20,
+          "inside": true,
+          "pointerDown": "stamper",
+          "stamped": true,
+          "lever": 0,
+          "wheel": 4,
+          "events": [
+            [
+              "pointerdown",
+              "stamper",
+              12282,
+              true
+            ],
+            [
+              "touchstart",
+              "stamper",
+              12282,
+              true
+            ],
+            [
+              "pointerup",
+              "stamper",
+              12298,
+              true
+            ],
+            [
+              "touchend",
+              "stamper",
+              12299,
+              true
+            ],
+            [
+              "click",
+              "image",
+              12301,
+              true
+            ]
+          ]
+        },
+        {
+          "dx": 1.5579467024539877,
+          "dy": -12.729582055214724,
+          "inside": true,
+          "pointerDown": "stamper",
+          "stamped": true,
+          "lever": 0,
+          "wheel": 4,
+          "events": [
+            [
+              "pointerdown",
+              "stamper",
+              12950,
+              true
+            ],
+            [
+              "touchstart",
+              "stamper",
+              12950,
+              true
+            ],
+            [
+              "pointerup",
+              "stamper",
+              12967,
+              true
+            ],
+            [
+              "touchend",
+              "stamper",
+              12968,
+              true
+            ],
+            [
+              "click",
+              "stamper",
+              12970,
+              true
+            ]
+          ]
+        }
+      ],
+      "accessibleNames": [
+        "Μοχλός τροφοδοσίας",
+        "Σφράγισε ένα εισιτήριο"
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

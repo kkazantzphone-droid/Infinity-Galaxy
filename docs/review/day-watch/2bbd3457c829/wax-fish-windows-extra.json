@@ -1,0 +1,657 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "papers": [
+        {
+          "f": 0,
+          "sites": {
+            "protectedInk": [
+              58.5,
+              34.5
+            ],
+            "protectedBare": [
+              58.5,
+              49.5
+            ],
+            "openFirst": [
+              66.5,
+              34.5
+            ],
+            "openSecond": [
+              66.5,
+              49.5
+            ],
+            "remote": [
+              15.5,
+              52.5
+            ]
+          },
+          "drawInk": "blue",
+          "washInk": "teal",
+          "sealed": {
+            "protectedInk": [
+              80,
+              122,
+              206,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              80,
+              126,
+              232,
+              255
+            ],
+            "openSecond": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "openWash": {
+            "protectedInk": [
+              80,
+              122,
+              206,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              28,
+              110,
+              153,
+              255
+            ],
+            "openSecond": [
+              86,
+              222,
+              164,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sponged": {
+            "protectedInk": [
+              80,
+              122,
+              206,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              223,
+              242,
+              247,
+              255
+            ],
+            "openSecond": [
+              239,
+              253,
+              248,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "shape": "62f7afb8e3cefd9ca5b9bd554dd48eac9d10c555081b1b251837280463e9a89b",
+          "digest": "0f1395d0e73a2b90a9fb11c0c3371934a641c52ea2e8f5c25bc2a03329a2e5d6",
+          "active": 2521,
+          "clearShape": 0,
+          "samples": {
+            "protectedInk": [
+              80,
+              122,
+              206,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              204,
+              89,
+              115,
+              255
+            ],
+            "openSecond": [
+              239,
+              253,
+              248,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "f": 1,
+          "sites": {
+            "protectedInk": [
+              61.5,
+              34.5
+            ],
+            "protectedBare": [
+              61.5,
+              49.5
+            ],
+            "openFirst": [
+              69.5,
+              34.5
+            ],
+            "openSecond": [
+              69.5,
+              49.5
+            ],
+            "remote": [
+              15.5,
+              52.5
+            ]
+          },
+          "drawInk": "coral",
+          "washInk": "blue",
+          "sealed": {
+            "protectedInk": [
+              231,
+              84,
+              100,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              232,
+              90,
+              116,
+              255
+            ],
+            "openSecond": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "openWash": {
+            "protectedInk": [
+              231,
+              84,
+              100,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              70,
+              43,
+              105,
+              255
+            ],
+            "openSecond": [
+              77,
+              122,
+              231,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sponged": {
+            "protectedInk": [
+              231,
+              84,
+              100,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              236,
+              229,
+              242,
+              255
+            ],
+            "openSecond": [
+              237,
+              244,
+              254,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "shape": "e87e183f27b1e7deaf421df7a079bf8b355c971c70750b5dd0f1302958591b44",
+          "digest": "d0cea6632707d124cf619a1eaaab00fc52f6538ad8dd560976f361aa4ea3068a",
+          "active": 2065,
+          "clearShape": 0,
+          "samples": {
+            "protectedInk": [
+              231,
+              84,
+              100,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              80,
+              200,
+              157,
+              255
+            ],
+            "openSecond": [
+              237,
+              244,
+              254,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "papers": [
+        {
+          "f": 0,
+          "sites": {
+            "protectedInk": [
+              53.5,
+              32.5
+            ],
+            "protectedBare": [
+              53.5,
+              47.5
+            ],
+            "openFirst": [
+              61.5,
+              32.5
+            ],
+            "openSecond": [
+              61.5,
+              47.5
+            ],
+            "remote": [
+              15.5,
+              52.5
+            ]
+          },
+          "drawInk": "coral",
+          "washInk": "teal",
+          "sealed": {
+            "protectedInk": [
+              231,
+              86,
+              101,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              232,
+              94,
+              119,
+              255
+            ],
+            "openSecond": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "openWash": {
+            "protectedInk": [
+              231,
+              86,
+              101,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              83,
+              83,
+              79,
+              255
+            ],
+            "openSecond": [
+              83,
+              222,
+              163,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sponged": {
+            "protectedInk": [
+              231,
+              86,
+              101,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              238,
+              238,
+              238,
+              255
+            ],
+            "openSecond": [
+              238,
+              253,
+              248,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "shape": "62f7afb8e3cefd9ca5b9bd554dd48eac9d10c555081b1b251837280463e9a89b",
+          "digest": "f33e74d928d3bdd020363d9366028b56f7f1544b3fde481322455c0a5ef90db3",
+          "active": 2337,
+          "clearShape": 0,
+          "samples": {
+            "protectedInk": [
+              231,
+              86,
+              101,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              217,
+              88,
+              111,
+              255
+            ],
+            "openSecond": [
+              238,
+              253,
+              248,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "f": 1,
+          "sites": {
+            "protectedInk": [
+              56.5,
+              32.5
+            ],
+            "protectedBare": [
+              56.5,
+              47.5
+            ],
+            "openFirst": [
+              64.5,
+              32.5
+            ],
+            "openSecond": [
+              64.5,
+              47.5
+            ],
+            "remote": [
+              15.5,
+              52.5
+            ]
+          },
+          "drawInk": "blue",
+          "washInk": "coral",
+          "sealed": {
+            "protectedInk": [
+              77,
+              119,
+              205,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              74,
+              119,
+              231,
+              255
+            ],
+            "openSecond": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "openWash": {
+            "protectedInk": [
+              77,
+              119,
+              205,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              67,
+              41,
+              102,
+              255
+            ],
+            "openSecond": [
+              232,
+              94,
+              119,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sponged": {
+            "protectedInk": [
+              77,
+              119,
+              205,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              235,
+              228,
+              241,
+              255
+            ],
+            "openSecond": [
+              254,
+              240,
+              244,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "shape": "e87e183f27b1e7deaf421df7a079bf8b355c971c70750b5dd0f1302958591b44",
+          "digest": "80fc29c94febf59c89d42c428fc9e72c44ee055c6aefd72892ecfbca64dd45b7",
+          "active": 1898,
+          "clearShape": 0,
+          "samples": {
+            "protectedInk": [
+              77,
+              119,
+              205,
+              255
+            ],
+            "protectedBare": [
+              255,
+              247,
+              226,
+              255
+            ],
+            "openFirst": [
+              77,
+              199,
+              154,
+              255
+            ],
+            "openSecond": [
+              254,
+              240,
+              244,
+              255
+            ],
+            "remote": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

@@ -1,0 +1,10 @@
+{
+  "revision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "source": "windows-DYknQK",
+  "priorController": "controller-retry/provenance.json",
+  "withdrawnDiagnostic": "windows-HPk0Q5/results.json",
+  "diagnosticSHA256": "fa6e1e3b24d922271c0f16f62e9373be2fd0462d88260da48dbd67943cb5ed79",
+  "change": "The initial named repeat referenced a shadowed endpoint port before initialization. The corrected runner names its allocated listener separately. All routes, UI, and program are unchanged.",
+  "file": "windows-game.mjs",
+  "sha256": "dae368c8d0b66b54fe5a59b855dc96aed284530881b5c5502606582b0ffec367"
+}

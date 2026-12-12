@@ -1,0 +1,386 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "ordinaryResultsSHA256": "b46fa2601727a16818ba521ccacf248d45ff8a0c809123b13647c673efb6841e",
+  "ordinaryBoards": 111,
+  "launches": 329,
+  "launchTimingCoverage": {
+    "nativeVisible": 324,
+    "document": 324,
+    "actionableCheck": 324,
+    "sameProcessExtendedDeadline": 329
+  },
+  "launchToFreshEndpointReadMs": {
+    "samples": 324,
+    "min": 413,
+    "median": 452,
+    "p95": 1252,
+    "max": 5488
+  },
+  "launchToGameDocumentMs": {
+    "samples": 324,
+    "min": 837,
+    "median": 1187,
+    "p95": 2101,
+    "max": 6404
+  },
+  "launchToVisibleWindowUpperBoundMs": {
+    "samples": 324,
+    "min": 656,
+    "median": 1184,
+    "p95": 1514,
+    "max": 1865
+  },
+  "launchToFirstRichWindowImageUpperBoundMs": {
+    "samples": 324,
+    "min": 2867,
+    "median": 4130,
+    "p95": 5427,
+    "max": 9686
+  },
+  "launchToWebViewFirstContentfulPaintMs": {
+    "samples": 324,
+    "min": 2830,
+    "median": 3994,
+    "p95": 5251,
+    "max": 9424
+  },
+  "launchToControllerConnectionMs": {
+    "samples": 324,
+    "min": 427,
+    "median": 590,
+    "p95": 1407,
+    "max": 5557
+  },
+  "endpointDiscoveryMethods": [
+    "per-profile endpoint file"
+  ],
+  "verifiedSyntheticLoopbackListeners": 0,
+  "launchToVerifiedSyntheticListenerMs": {
+    "samples": 0
+  },
+  "launchToVisibleMenuInDocumentMs": {
+    "samples": 324,
+    "min": 3789,
+    "median": 5374,
+    "p95": 8225,
+    "max": 12490
+  },
+  "launchToRealShipButtonActionabilityCheckMs": {
+    "samples": 324,
+    "min": 3819,
+    "median": 5409,
+    "p95": 8268,
+    "max": 12645
+  },
+  "separatelyObservedFreshPortFileCreationMs": {
+    "samples": 18,
+    "min": 341,
+    "median": 470,
+    "p95": 1714,
+    "max": 1714
+  },
+  "stalePortLaterReplacedOnSameHost": [],
+  "emptyOrInheritedPortAtEndOfObservation": [],
+  "attachmentFailures": [
+    {
+      "name": "ribbon-swings",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+    },
+    {
+      "name": "curling-pond",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+    },
+    {
+      "name": "pin-pictures",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+    },
+    {
+      "name": "grain-mill",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+    },
+    {
+      "name": "snowshoe-trail",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+    }
+  ],
+  "lateArrivalSameProcess": [],
+  "independentPaintFiles": [],
+  "independentEndpointSamples": 18,
+  "failedWindows": [
+    {
+      "board": "ribbon-swings",
+      "launch": 2,
+      "pid": 53024,
+      "startedAt": "2026-12-12T01:41:40.848Z",
+      "observedBeforeCleanup": "2026-12-12T01:42:41.3724256+00:00",
+      "previousEndpoint": true,
+      "observedFreshEndpoint": false,
+      "connections": 0,
+      "lastRead": "refused",
+      "hostAlive": true,
+      "hostResponding": true,
+      "hostExitCode": null,
+      "paint": {
+        "nativeVisibleByMs": 1070,
+        "previousSimpleSampleMs": 2738,
+        "firstRichPaintByMs": 3004,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "windowTitle": "Infinity Galaxy",
+      "webViewChildren": [
+        {
+          "pid": 66960,
+          "childCount": 5
+        }
+      ],
+      "buttonActionabilityMs": null,
+      "images": [
+        {
+          "image": "ribbon-swings-cold-2-first-painted.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        },
+        {
+          "image": "ribbon-swings-cold-2-0.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        }
+      ]
+    },
+    {
+      "board": "curling-pond",
+      "launch": 2,
+      "pid": 78356,
+      "startedAt": "2026-12-12T01:46:10.409Z",
+      "observedBeforeCleanup": "2026-12-12T01:47:10.8627804+00:00",
+      "previousEndpoint": true,
+      "observedFreshEndpoint": false,
+      "connections": 0,
+      "lastRead": "refused",
+      "hostAlive": true,
+      "hostResponding": true,
+      "hostExitCode": null,
+      "paint": {
+        "nativeVisibleByMs": 1498,
+        "previousSimpleSampleMs": 2833,
+        "firstRichPaintByMs": 3098,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "windowTitle": "Infinity Galaxy",
+      "webViewChildren": [
+        {
+          "pid": 105196,
+          "childCount": 5
+        }
+      ],
+      "buttonActionabilityMs": null,
+      "images": [
+        {
+          "image": "curling-pond-cold-2-first-painted.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        },
+        {
+          "image": "curling-pond-cold-2-0.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        }
+      ]
+    },
+    {
+      "board": "pin-pictures",
+      "launch": 2,
+      "pid": 77432,
+      "startedAt": "2026-12-12T01:47:24.980Z",
+      "observedBeforeCleanup": "2026-12-12T01:48:25.6429037+00:00",
+      "previousEndpoint": true,
+      "observedFreshEndpoint": false,
+      "connections": 0,
+      "lastRead": "refused",
+      "hostAlive": true,
+      "hostResponding": true,
+      "hostExitCode": null,
+      "paint": {
+        "nativeVisibleByMs": 1289,
+        "previousSimpleSampleMs": 2619,
+        "firstRichPaintByMs": 2867,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "windowTitle": "Infinity Galaxy",
+      "webViewChildren": [
+        {
+          "pid": 103544,
+          "childCount": 5
+        }
+      ],
+      "buttonActionabilityMs": null,
+      "images": [
+        {
+          "image": "pin-pictures-cold-2-first-painted.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        },
+        {
+          "image": "pin-pictures-cold-2-0.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        }
+      ]
+    },
+    {
+      "board": "grain-mill",
+      "launch": 2,
+      "pid": 71296,
+      "startedAt": "2026-12-12T02:11:26.109Z",
+      "observedBeforeCleanup": "2026-12-12T02:12:26.6402305+00:00",
+      "previousEndpoint": true,
+      "observedFreshEndpoint": false,
+      "connections": 0,
+      "lastRead": "refused",
+      "hostAlive": true,
+      "hostResponding": true,
+      "hostExitCode": null,
+      "paint": {
+        "nativeVisibleByMs": 1457,
+        "previousSimpleSampleMs": 2952,
+        "firstRichPaintByMs": 3219,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "windowTitle": "Infinity Galaxy",
+      "webViewChildren": [
+        {
+          "childCount": 6,
+          "pid": 69916
+        }
+      ],
+      "accessibility": {
+        "gullsTrial": {
+          "opening": "Παίξε με τους γλάρους",
+          "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+          "opened": true,
+          "returned": true,
+          "screenshot": "grain-mill-cold-2-gulls-on-original-host.png"
+        },
+        "buttonCount": 135,
+        "visible": [
+          {
+            "focusable": true,
+            "name": " Ήχος",
+            "offersInvoke": false,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Παίξε με τους γλάρους",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Διάλεξε το σκάφος σου",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Διάλεξε με εικόνες",
+            "offersInvoke": false,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Οι πινακίδες της Μπόντιλ",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Το σπιράλ στο ρυάκι του Φριτς",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Τα εισιτήρια της Γκουέν",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Οι πιτούλες της Μάγδας",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Οι κάρτες της Λότας με κορδόνια",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Οι κρυφές εικόνες της Ανούκ",
+            "offersInvoke": true,
+            "enabled": true
+          }
+        ],
+        "providerTree": []
+      },
+      "targetedTabObservation": {
+        "eligibleSurfaces": 1,
+        "sent": true,
+        "targetHandle": 136906360,
+        "screenshot": "grain-mill-cold-2-after-private-tab.png",
+        "different": true
+      },
+      "buttonActionabilityMs": null,
+      "images": [
+        {
+          "image": "grain-mill-cold-2-first-painted.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        },
+        {
+          "image": "grain-mill-cold-2-0.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        },
+        {
+          "image": "grain-mill-cold-2-after-private-tab.png",
+          "sha256": "c0033f8077d0f5f954e5c1206992b0f247625a873e04b98c1e95beb3b052c98c"
+        },
+        {
+          "image": "grain-mill-cold-2-gulls-on-original-host.png",
+          "sha256": "d6a4ffc32a3045593dbfaa292d8c0f02e67b4304c668767aa860df116179784e"
+        }
+      ]
+    },
+    {
+      "board": "snowshoe-trail",
+      "launch": 3,
+      "pid": 100624,
+      "startedAt": "2026-12-12T02:13:10.005Z",
+      "previousEndpoint": true,
+      "observedFreshEndpoint": false,
+      "connections": 0,
+      "lastRead": "refused",
+      "hostExitCode": null,
+      "paint": {
+        "nativeVisibleByMs": 1435,
+        "previousSimpleSampleMs": 3084,
+        "firstRichPaintByMs": 3346,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "observerIssue": "ETIMEDOUT",
+      "buttonActionabilityMs": null,
+      "images": [
+        {
+          "image": "snowshoe-trail-cold-3-first-painted.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        },
+        {
+          "image": "snowshoe-trail-cold-3-0.png",
+          "sha256": "438006fbcfce365fc8d2679e4ef86cf7d31cf3dd6e69c3e668dfa27b2da1f0b2"
+        }
+      ]
+    }
+  ]
+}

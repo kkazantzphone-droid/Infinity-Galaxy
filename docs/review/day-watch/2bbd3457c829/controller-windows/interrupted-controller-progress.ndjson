@@ -1,0 +1,4 @@
+{"name":"ribbon-swings","status":"fail","elapsedSeconds":73.5,"passed":[],"error":"No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."}
+{"name":"curling-pond","status":"fail","elapsedSeconds":71.7,"passed":[],"error":"No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."}
+{"name":"pin-pictures","status":"fail","elapsedSeconds":73.3,"passed":[],"error":"No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."}
+{"name":"grain-mill","status":"fail","elapsedSeconds":72.6,"passed":[],"error":"No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."}

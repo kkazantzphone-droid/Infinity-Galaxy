@@ -1,0 +1,261 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "stages": [
+        {
+          "originalWidths": [
+            21,
+            21,
+            0,
+            0
+          ],
+          "pictureCSS": [
+            407.9043750000001,
+            204.96687500000002
+          ],
+          "rangeCSS": {
+            "x": 302.484375,
+            "y": 572.046875,
+            "width": 504.03125,
+            "height": 44
+          },
+          "handleCSS": [
+            97.41000366210938,
+            95.380615234375
+          ],
+          "directPicture": {
+            "offsets": [
+              0.5,
+              1.25,
+              2
+            ],
+            "released": 2
+          },
+          "partial": {
+            "offset": 0.75,
+            "areas": [
+              5.25,
+              15.75,
+              0,
+              0
+            ]
+          },
+          "pair": [
+            0,
+            3
+          ],
+          "pinnedPoses": [
+            "0,0,288,240|15033|4fbd5ec8c6f25b30266630abd6f26e5137ea8d653c12ee7f4aed93b093a9dbec",
+            "864,0,288,240|14644|2563d1cc892af6ecdb763d35ff30ccd20d8ceeee355d7577ca487ed4637eb42b"
+          ]
+        },
+        {
+          "originalWidths": [
+            21,
+            21,
+            0,
+            0
+          ],
+          "pictureCSS": [
+            407.9043750000001,
+            204.96687500000002
+          ],
+          "rangeCSS": {
+            "x": 302.484375,
+            "y": 572.046875,
+            "width": 504.03125,
+            "height": 44
+          },
+          "partial": {
+            "offset": 0.75,
+            "areas": [
+              5.25,
+              15.75,
+              0,
+              0
+            ]
+          },
+          "pair": [
+            1,
+            2
+          ],
+          "pinnedPoses": [
+            "288,240,288,240|17815|33aa0077bbfb770c4be9d2886ae7873b014301bab2328a22a8cbab0a84a97f9f",
+            "576,240,288,240|14428|6f19b4e1d536971344dc5c4897d6431310fdde0650136050d89672814150cfb4"
+          ]
+        }
+      ],
+      "ending": [
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "printCSS": [
+            277.625,
+            152.03125
+          ],
+          "pressedPrint": 0,
+          "buttonCycle": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "printCSS": [
+            277.625,
+            152.03125
+          ],
+          "pressedPrint": 3,
+          "buttonCycle": [
+            3,
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "stages": [
+        {
+          "originalWidths": [
+            21,
+            21,
+            0,
+            0
+          ],
+          "pictureCSS": [
+            193.49390625000004,
+            97.22828125000001
+          ],
+          "rangeCSS": {
+            "x": 60.484375,
+            "y": 417.875,
+            "width": 184.03125,
+            "height": 44
+          },
+          "handleCSS": [
+            46.20750427246094,
+            45.244873046875
+          ],
+          "directPicture": {
+            "offsets": [
+              0.5,
+              1.25,
+              2
+            ],
+            "released": 2
+          },
+          "partial": {
+            "offset": 0.75,
+            "areas": [
+              5.25,
+              15.75,
+              0,
+              0
+            ]
+          },
+          "pair": [
+            2,
+            0
+          ],
+          "pinnedPoses": [
+            "576,0,288,240|12001|84be801b8768b53e0a834cae899e8820ca7d0f8b7f42ebd15b479649a5b01f51",
+            "0,0,288,240|15033|4fbd5ec8c6f25b30266630abd6f26e5137ea8d653c12ee7f4aed93b093a9dbec"
+          ]
+        },
+        {
+          "originalWidths": [
+            21,
+            21,
+            0,
+            0
+          ],
+          "pictureCSS": [
+            193.49390625000004,
+            97.22828125000001
+          ],
+          "rangeCSS": {
+            "x": 60.484375,
+            "y": 417.875,
+            "width": 184.03125,
+            "height": 44
+          },
+          "partial": {
+            "offset": 0.75,
+            "areas": [
+              5.25,
+              15.75,
+              0,
+              0
+            ]
+          },
+          "pair": [
+            3,
+            1
+          ],
+          "pinnedPoses": [
+            "864,240,288,240|14569|2872808e0c4b344054d77bfcbb9337a44428c379e1b6ecb05b13e8d8e2ec8a9d",
+            "288,240,288,240|17815|33aa0077bbfb770c4be9d2886ae7873b014301bab2328a22a8cbab0a84a97f9f"
+          ]
+        }
+      ],
+      "ending": [
+        {
+          "pair": [
+            2,
+            0
+          ],
+          "printCSS": [
+            266.03125,
+            145.671875
+          ],
+          "pressedPrint": 1,
+          "buttonCycle": [
+            1,
+            2,
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "pair": [
+            3,
+            1
+          ],
+          "printCSS": [
+            266.03125,
+            145.671875
+          ],
+          "pressedPrint": 2,
+          "buttonCycle": [
+            2,
+            3,
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

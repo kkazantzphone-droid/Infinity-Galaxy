@@ -1,0 +1,470 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "sectors": 6,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "petal",
+            "paint": "a69fe9efad72863e5fbb0c257b82e23d4d0f1226ebd078298461f2bd3ed29643",
+            "center": [
+              47,
+              -16.82054
+            ],
+            "landmark": [
+              48.69521,
+              -25.19469
+            ],
+            "width": 30,
+            "height": 18.600000381469727
+          },
+          {
+            "cut": "leaf",
+            "paint": "5e3d8c39c108981cee2278338fa818ae80817e9afffc34f5e0a5493242b43e11",
+            "center": [
+              29,
+              -4
+            ],
+            "landmark": [
+              36.08797,
+              0.77082
+            ],
+            "width": 20,
+            "height": 11.119999885559082
+          }
+        ],
+        "pattern": "2d5a401a93a3d0ce48a8ff1ef92e80f7dd48191f07246a5b3943be3f7c468e3a"
+      },
+      {
+        "sectors": 8,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              46.99999,
+              13.13402
+            ],
+            "landmark": [
+              53.96065,
+              18.08874
+            ],
+            "width": 30,
+            "height": 17.639999389648438
+          },
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              29,
+              4
+            ],
+            "landmark": [
+              36.67563,
+              0.24705
+            ],
+            "width": 20,
+            "height": 11.760000228881836
+          }
+        ],
+        "pattern": "6b62ddd0e7578e41c3e779a661f0f38efd81b49e85b2af61d7ec0915906ebfd9"
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "sectors": 6,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "petal",
+            "paint": "a69fe9efad72863e5fbb0c257b82e23d4d0f1226ebd078298461f2bd3ed29643",
+            "center": [
+              46.99999,
+              -16.82053
+            ],
+            "landmark": [
+              48.6952,
+              -25.19468
+            ],
+            "width": 30,
+            "height": 18.600000381469727
+          },
+          {
+            "cut": "leaf",
+            "paint": "5e3d8c39c108981cee2278338fa818ae80817e9afffc34f5e0a5493242b43e11",
+            "center": [
+              29,
+              -4
+            ],
+            "landmark": [
+              36.08797,
+              0.77082
+            ],
+            "width": 20,
+            "height": 11.119999885559082
+          }
+        ],
+        "pattern": "2d5a401a93a3d0ce48a8ff1ef92e80f7dd48191f07246a5b3943be3f7c468e3a"
+      },
+      {
+        "sectors": 8,
+        "gap": 7.105427357601002e-15,
+        "cuts": [
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              47.00001,
+              13.13402
+            ],
+            "landmark": [
+              53.96066,
+              18.08875
+            ],
+            "width": 30,
+            "height": 17.639999389648438
+          },
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              29,
+              4
+            ],
+            "landmark": [
+              36.67563,
+              0.24705
+            ],
+            "width": 20,
+            "height": 11.760000228881836
+          }
+        ],
+        "pattern": "6b62ddd0e7578e41c3e779a661f0f38efd81b49e85b2af61d7ec0915906ebfd9"
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "sectors": 6,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "petal",
+            "paint": "a69fe9efad72863e5fbb0c257b82e23d4d0f1226ebd078298461f2bd3ed29643",
+            "center": [
+              49,
+              -17.97524
+            ],
+            "landmark": [
+              50.69521,
+              -26.34938
+            ],
+            "width": 30,
+            "height": 18.600000381469727
+          },
+          {
+            "cut": "leaf",
+            "paint": "5e3d8c39c108981cee2278338fa818ae80817e9afffc34f5e0a5493242b43e11",
+            "center": [
+              29,
+              -4
+            ],
+            "landmark": [
+              36.08797,
+              0.77082
+            ],
+            "width": 20,
+            "height": 11.119999885559082
+          }
+        ],
+        "pattern": "1ac509ad8deeda385d8615dd7aff624f9589205262d958f3db928b94bbbb4660"
+      },
+      {
+        "sectors": 8,
+        "gap": 7.105427357601002e-15,
+        "cuts": [
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              49,
+              13.96245
+            ],
+            "landmark": [
+              55.96066,
+              18.91717
+            ],
+            "width": 30,
+            "height": 17.639999389648438
+          },
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              29,
+              4
+            ],
+            "landmark": [
+              36.67563,
+              0.24705
+            ],
+            "width": 20,
+            "height": 11.760000228881836
+          }
+        ],
+        "pattern": "b8eff796999167ade98efea4a454fded0294ba6a1a5e1df174bbcd52442510eb"
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "sectors": 8,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "petal",
+            "paint": "a69fe9efad72863e5fbb0c257b82e23d4d0f1226ebd078298461f2bd3ed29643",
+            "center": [
+              46.99999,
+              -8.19106
+            ],
+            "landmark": [
+              48.6952,
+              -16.5652
+            ],
+            "width": 30,
+            "height": 18.600000381469727
+          },
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              29,
+              -4
+            ],
+            "landmark": [
+              36.08797,
+              0.77082
+            ],
+            "width": 20,
+            "height": 11.760000228881836
+          }
+        ],
+        "pattern": "eeb9b6613383e4156f583f5025f8d46185498a85080b704e3b9a647786fb1035"
+      },
+      {
+        "sectors": 6,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              46.99998,
+              22.52009
+            ],
+            "landmark": [
+              53.96064,
+              27.47481
+            ],
+            "width": 30,
+            "height": 17.639999389648438
+          },
+          {
+            "cut": "leaf",
+            "paint": "5e3d8c39c108981cee2278338fa818ae80817e9afffc34f5e0a5493242b43e11",
+            "center": [
+              29,
+              4
+            ],
+            "landmark": [
+              36.67563,
+              0.24705
+            ],
+            "width": 20,
+            "height": 11.119999885559082
+          }
+        ],
+        "pattern": "ed4899dc1e54b7eb03809047e9d171ad8ac8c7fcd7178418dc5320314aa72dfb"
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "sectors": 8,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "petal",
+            "paint": "a69fe9efad72863e5fbb0c257b82e23d4d0f1226ebd078298461f2bd3ed29643",
+            "center": [
+              46.99999,
+              -8.19106
+            ],
+            "landmark": [
+              48.6952,
+              -16.5652
+            ],
+            "width": 30,
+            "height": 18.600000381469727
+          },
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              29,
+              -4
+            ],
+            "landmark": [
+              36.08797,
+              0.77082
+            ],
+            "width": 20,
+            "height": 11.760000228881836
+          }
+        ],
+        "pattern": "eeb9b6613383e4156f583f5025f8d46185498a85080b704e3b9a647786fb1035"
+      },
+      {
+        "sectors": 6,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              47,
+              22.5201
+            ],
+            "landmark": [
+              53.96066,
+              27.47482
+            ],
+            "width": 30,
+            "height": 17.639999389648438
+          },
+          {
+            "cut": "leaf",
+            "paint": "5e3d8c39c108981cee2278338fa818ae80817e9afffc34f5e0a5493242b43e11",
+            "center": [
+              29,
+              4
+            ],
+            "landmark": [
+              36.67563,
+              0.24705
+            ],
+            "width": 20,
+            "height": 11.119999885559082
+          }
+        ],
+        "pattern": "ed4899dc1e54b7eb03809047e9d171ad8ac8c7fcd7178418dc5320314aa72dfb"
+      }
+    ]
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "sectors": 8,
+        "gap": 0.09040461383109744,
+        "cuts": [
+          {
+            "cut": "petal",
+            "paint": "a69fe9efad72863e5fbb0c257b82e23d4d0f1226ebd078298461f2bd3ed29643",
+            "center": [
+              37,
+              -4
+            ],
+            "landmark": [
+              38.69521,
+              -12.37414
+            ],
+            "width": 30,
+            "height": 18.600000381469727
+          },
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              29,
+              -4
+            ],
+            "landmark": [
+              36.08797,
+              0.77082
+            ],
+            "width": 20,
+            "height": 11.760000228881836
+          }
+        ],
+        "pattern": "4fd8f8ebe7016453fd24e08809295e4ffc0f121e1d99e1fb6aeca37fe0dfdcbf"
+      },
+      {
+        "sectors": 6,
+        "gap": 0,
+        "cuts": [
+          {
+            "cut": "wing",
+            "paint": "ca0853219dd38dbae92105d29b3bd85ed16e8810b5f20fe0f2300297d41c7aa9",
+            "center": [
+              37,
+              16.7466
+            ],
+            "landmark": [
+              43.96066,
+              21.70132
+            ],
+            "width": 30,
+            "height": 17.639999389648438
+          },
+          {
+            "cut": "leaf",
+            "paint": "5e3d8c39c108981cee2278338fa818ae80817e9afffc34f5e0a5493242b43e11",
+            "center": [
+              29,
+              4
+            ],
+            "landmark": [
+              36.67563,
+              0.24705
+            ],
+            "width": 20,
+            "height": 11.119999885559082
+          }
+        ],
+        "pattern": "5829e5ce0d3b5841783cef003c263deb785866a8671f6b232103f8d51c2e3be9"
+      }
+    ]
+  }
+]

@@ -1,0 +1,583 @@
+{
+  "sourceRevision": "2bbd3457c82983adef2f1aa1619e33dfa9432e25",
+  "executableSHA256": "153688031df9102f14caa44ce6d06c561f590e1d184c10c74bfb0ed0babb75c2",
+  "boards": [
+    {
+      "name": "ribbon-swings",
+      "passed": [],
+      "screenshots": [],
+      "startedAt": "2026-12-12T02:54:44.934Z",
+      "hostLaunches": [
+        {
+          "startedAt": "2026-12-12T02:54:45.312Z",
+          "hostPid": 93840,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 0,
+          "listenerVerificationIssue": "Cannot access 'port' before initialization",
+          "lastEndpointIssue": "unavailable",
+          "nativePaintClock": {
+            "nativeVisibleByMs": 898,
+            "previousSimpleSampleMs": 2384,
+            "firstRichPaintByMs": 2653,
+            "firstSampleColours": 1,
+            "lastSampleColours": 61
+          },
+          "firstPaintScreenshot": "ribbon-swings-cold-1-first-painted.png",
+          "hostExitBeforeCleanup": null,
+          "hostSignalBeforeCleanup": null,
+          "nativeWindow": {
+            "observedAt": "2026-12-12T02:55:45.6629499+00:00",
+            "pid": 93840,
+            "hostAlive": true,
+            "windows": [
+              {
+                "handle": 153363378,
+                "visible": true,
+                "title": "Infinity Galaxy",
+                "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+                "width": 1140,
+                "height": 850,
+                "printWindowSucceeded": true,
+                "interiorSampleColours": 99,
+                "screenshot": "ribbon-swings-cold-1-0.png",
+                "accessibleActions": {
+                  "gullsTrial": {
+                    "opening": "Παίξε με τους γλάρους",
+                    "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+                    "opened": true,
+                    "returned": true,
+                    "screenshot": "ribbon-swings-cold-1-gulls-on-original-host.png"
+                  },
+                  "buttonCount": 135,
+                  "visible": [
+                    {
+                      "focusable": true,
+                      "name": " Ήχος",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Παίξε με τους γλάρους",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε το σκάφος σου",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε με εικόνες",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πινακίδες της Μπόντιλ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Το σπιράλ στο ρυάκι του Φριτς",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Τα εισιτήρια της Γκουέν",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πιτούλες της Μάγδας",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κάρτες της Λότας με κορδόνια",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κρυφές εικόνες της Ανούκ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    }
+                  ],
+                  "providerTree": []
+                },
+                "privateTab": {
+                  "eligibleSurfaces": 1,
+                  "sent": true,
+                  "targetHandle": 170863548,
+                  "screenshot": "ribbon-swings-cold-1-after-private-tab.png",
+                  "different": true
+                }
+              }
+            ],
+            "webViewChildren": [
+              {
+                "pid": 115808,
+                "childCount": 5,
+                "portArgumentPresent": true,
+                "requestedPort": 65247,
+                "privateProfileArgument": true
+              }
+            ],
+            "parentAndPathVerified": true,
+            "creationMs": 1797044085308,
+            "mainWindowHandle": 153363378,
+            "mainWindowTitle": "Infinity Galaxy",
+            "responding": true
+          },
+          "hostExit": 0
+        }
+      ],
+      "status": "fail",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages).",
+      "elapsedSeconds": 73.5
+    },
+    {
+      "name": "curling-pond",
+      "passed": [],
+      "screenshots": [],
+      "startedAt": "2026-12-12T02:55:58.412Z",
+      "hostLaunches": [
+        {
+          "startedAt": "2026-12-12T02:55:58.716Z",
+          "hostPid": 160336,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 0,
+          "listenerVerificationIssue": "Cannot access 'port' before initialization",
+          "lastEndpointIssue": "unavailable",
+          "nativePaintClock": {
+            "nativeVisibleByMs": 724,
+            "previousSimpleSampleMs": 1871,
+            "firstRichPaintByMs": 2138,
+            "firstSampleColours": 1,
+            "lastSampleColours": 61
+          },
+          "firstPaintScreenshot": "curling-pond-cold-1-first-painted.png",
+          "hostExitBeforeCleanup": null,
+          "hostSignalBeforeCleanup": null,
+          "nativeWindow": {
+            "observedAt": "2026-12-12T02:56:59.0354491+00:00",
+            "pid": 160336,
+            "hostAlive": true,
+            "windows": [
+              {
+                "handle": 143469080,
+                "visible": true,
+                "title": "Infinity Galaxy",
+                "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+                "width": 1140,
+                "height": 850,
+                "printWindowSucceeded": true,
+                "interiorSampleColours": 99,
+                "screenshot": "curling-pond-cold-1-0.png",
+                "accessibleActions": {
+                  "gullsTrial": {
+                    "opening": "Παίξε με τους γλάρους",
+                    "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+                    "opened": true,
+                    "returned": true,
+                    "screenshot": "curling-pond-cold-1-gulls-on-original-host.png"
+                  },
+                  "buttonCount": 135,
+                  "visible": [
+                    {
+                      "focusable": true,
+                      "name": " Ήχος",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Παίξε με τους γλάρους",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε το σκάφος σου",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε με εικόνες",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πινακίδες της Μπόντιλ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Το σπιράλ στο ρυάκι του Φριτς",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Τα εισιτήρια της Γκουέν",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πιτούλες της Μάγδας",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κάρτες της Λότας με κορδόνια",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κρυφές εικόνες της Ανούκ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    }
+                  ],
+                  "providerTree": []
+                },
+                "privateTab": {
+                  "eligibleSurfaces": 1,
+                  "sent": true,
+                  "targetHandle": 376442056,
+                  "screenshot": "curling-pond-cold-1-after-private-tab.png",
+                  "different": true
+                }
+              }
+            ],
+            "webViewChildren": [
+              {
+                "pid": 126140,
+                "childCount": 5,
+                "portArgumentPresent": true,
+                "requestedPort": 60482,
+                "privateProfileArgument": true
+              }
+            ],
+            "parentAndPathVerified": true,
+            "creationMs": 1797044158712,
+            "mainWindowHandle": 143469080,
+            "mainWindowTitle": "Infinity Galaxy",
+            "responding": true
+          },
+          "hostExit": 0
+        }
+      ],
+      "status": "fail",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages).",
+      "elapsedSeconds": 71.7
+    },
+    {
+      "name": "pin-pictures",
+      "passed": [],
+      "screenshots": [],
+      "startedAt": "2026-12-12T02:57:10.114Z",
+      "hostLaunches": [
+        {
+          "startedAt": "2026-12-12T02:57:10.902Z",
+          "hostPid": 7900,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 0,
+          "listenerVerificationIssue": "Cannot access 'port' before initialization",
+          "lastEndpointIssue": "unavailable",
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1252,
+            "previousSimpleSampleMs": 2991,
+            "firstRichPaintByMs": 3258,
+            "firstSampleColours": 1,
+            "lastSampleColours": 61
+          },
+          "firstPaintScreenshot": "pin-pictures-cold-1-first-painted.png",
+          "hostExitBeforeCleanup": null,
+          "hostSignalBeforeCleanup": null,
+          "nativeWindow": {
+            "observedAt": "2026-12-12T02:58:11.2718525+00:00",
+            "pid": 7900,
+            "hostAlive": true,
+            "windows": [
+              {
+                "handle": 138743918,
+                "visible": true,
+                "title": "Infinity Galaxy",
+                "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+                "width": 1140,
+                "height": 850,
+                "printWindowSucceeded": true,
+                "interiorSampleColours": 99,
+                "screenshot": "pin-pictures-cold-1-0.png",
+                "accessibleActions": {
+                  "gullsTrial": {
+                    "opening": "Παίξε με τους γλάρους",
+                    "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+                    "opened": true,
+                    "returned": true,
+                    "screenshot": "pin-pictures-cold-1-gulls-on-original-host.png"
+                  },
+                  "buttonCount": 135,
+                  "visible": [
+                    {
+                      "focusable": true,
+                      "name": " Ήχος",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Παίξε με τους γλάρους",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε το σκάφος σου",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε με εικόνες",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πινακίδες της Μπόντιλ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Το σπιράλ στο ρυάκι του Φριτς",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Τα εισιτήρια της Γκουέν",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πιτούλες της Μάγδας",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κάρτες της Λότας με κορδόνια",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κρυφές εικόνες της Ανούκ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    }
+                  ],
+                  "providerTree": []
+                },
+                "privateTab": {
+                  "eligibleSurfaces": 1,
+                  "sent": true,
+                  "targetHandle": 198380666,
+                  "screenshot": "pin-pictures-cold-1-after-private-tab.png",
+                  "different": true
+                }
+              }
+            ],
+            "webViewChildren": [
+              {
+                "pid": 150004,
+                "childCount": 5,
+                "portArgumentPresent": true,
+                "requestedPort": 49296,
+                "privateProfileArgument": true
+              }
+            ],
+            "parentAndPathVerified": true,
+            "creationMs": 1797044230898,
+            "mainWindowHandle": 138743918,
+            "mainWindowTitle": "Infinity Galaxy",
+            "responding": true
+          },
+          "hostExit": 0
+        }
+      ],
+      "status": "fail",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages).",
+      "elapsedSeconds": 73.3
+    },
+    {
+      "name": "grain-mill",
+      "passed": [],
+      "screenshots": [],
+      "startedAt": "2026-12-12T02:58:23.453Z",
+      "hostLaunches": [
+        {
+          "startedAt": "2026-12-12T02:58:23.762Z",
+          "hostPid": 167280,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 0,
+          "listenerVerificationIssue": "Cannot access 'port' before initialization",
+          "lastEndpointIssue": "unavailable",
+          "nativePaintClock": {
+            "nativeVisibleByMs": 873,
+            "previousSimpleSampleMs": 2319,
+            "firstRichPaintByMs": 2581,
+            "firstSampleColours": 1,
+            "lastSampleColours": 61
+          },
+          "firstPaintScreenshot": "grain-mill-cold-1-first-painted.png",
+          "hostExitBeforeCleanup": null,
+          "hostSignalBeforeCleanup": null,
+          "nativeWindow": {
+            "observedAt": "2026-12-12T02:59:24.0455856+00:00",
+            "pid": 167280,
+            "hostAlive": true,
+            "windows": [
+              {
+                "handle": 194128154,
+                "visible": true,
+                "title": "Infinity Galaxy",
+                "class": "WindowsForms10.Window.8.app.0.34f5582_r6_ad1",
+                "width": 1140,
+                "height": 850,
+                "printWindowSucceeded": true,
+                "interiorSampleColours": 99,
+                "screenshot": "grain-mill-cold-1-0.png",
+                "accessibleActions": {
+                  "gullsTrial": {
+                    "opening": "Παίξε με τους γλάρους",
+                    "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+                    "opened": true,
+                    "returned": true,
+                    "screenshot": "grain-mill-cold-1-gulls-on-original-host.png"
+                  },
+                  "buttonCount": 135,
+                  "visible": [
+                    {
+                      "focusable": true,
+                      "name": " Ήχος",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Παίξε με τους γλάρους",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε το σκάφος σου",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Διάλεξε με εικόνες",
+                      "offersInvoke": false,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πινακίδες της Μπόντιλ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Το σπιράλ στο ρυάκι του Φριτς",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Τα εισιτήρια της Γκουέν",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι πιτούλες της Μάγδας",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κάρτες της Λότας με κορδόνια",
+                      "offersInvoke": true,
+                      "enabled": true
+                    },
+                    {
+                      "focusable": true,
+                      "name": "Οι κρυφές εικόνες της Ανούκ",
+                      "offersInvoke": true,
+                      "enabled": true
+                    }
+                  ],
+                  "providerTree": []
+                },
+                "privateTab": {
+                  "eligibleSurfaces": 1,
+                  "sent": true,
+                  "targetHandle": 73799036,
+                  "screenshot": "grain-mill-cold-1-after-private-tab.png",
+                  "different": true
+                }
+              }
+            ],
+            "webViewChildren": [
+              {
+                "pid": 90868,
+                "childCount": 5,
+                "portArgumentPresent": true,
+                "requestedPort": 58535,
+                "privateProfileArgument": true
+              }
+            ],
+            "parentAndPathVerified": true,
+            "creationMs": 1797044303756,
+            "mainWindowHandle": 194128154,
+            "mainWindowTitle": "Infinity Galaxy",
+            "responding": true
+          },
+          "hostExit": 0
+        }
+      ],
+      "status": "fail",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages).",
+      "elapsedSeconds": 72.6
+    }
+  ],
+  "status": "withdrawn after the last completed story"
+}

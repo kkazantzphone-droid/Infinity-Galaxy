@@ -1,0 +1,242 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "ferry": {
+        "duck": {
+          "x": 333,
+          "y": 147,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "sun": {
+          "x": 477,
+          "y": 156,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      },
+      "orchard": {
+        "apple": {
+          "x": 333,
+          "y": 147,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "leaf": {
+          "x": 477,
+          "y": 156,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "ferry": {
+        "duck": {
+          "x": 333,
+          "y": 147,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "sun": {
+          "x": 477,
+          "y": 156,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      },
+      "orchard": {
+        "apple": {
+          "x": 333,
+          "y": 147,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "leaf": {
+          "x": 477,
+          "y": 156,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "ferry": {
+        "duck": {
+          "x": 333,
+          "y": 147,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "sun": {
+          "x": 477,
+          "y": 156,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      },
+      "orchard": {
+        "apple": {
+          "x": 333,
+          "y": 147,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "leaf": {
+          "x": 477,
+          "y": 156,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "orchard": {
+        "apple": {
+          "x": 477,
+          "y": 168,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "leaf": {
+          "x": 333,
+          "y": 159,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      },
+      "ferry": {
+        "duck": {
+          "x": 477,
+          "y": 168,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "sun": {
+          "x": 333,
+          "y": 159,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "orchard": {
+        "apple": {
+          "x": 477,
+          "y": 168,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "leaf": {
+          "x": 333,
+          "y": 159,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      },
+      "ferry": {
+        "duck": {
+          "x": 477,
+          "y": 168,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "sun": {
+          "x": 333,
+          "y": 159,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      }
+    }
+  },
+  {
+    "from": "three-beacon map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "orchard": {
+        "apple": {
+          "x": 477,
+          "y": 168,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "leaf": {
+          "x": 333,
+          "y": 159,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      },
+      "ferry": {
+        "duck": {
+          "x": 477,
+          "y": 168,
+          "layer": 3,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        },
+        "sun": {
+          "x": 333,
+          "y": 159,
+          "layer": 2,
+          "art": 85939,
+          "notch": "M24 -45V45"
+        }
+      }
+    }
+  }
+]
