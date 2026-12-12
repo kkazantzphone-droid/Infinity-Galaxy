@@ -153,6 +153,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Hilde and Poppy in yellow and pink winter hats                         | Give a penguin a push. Its soft ring glides until it meets a friend or a snowbank. Put a friend in the way to stop beside a lantern. Follow your coloured skate tracks on both finished postcards.                              |
 | Tiril the squirrel with a wooden brace at the summer market            | Push the top corner and watch the stall lean. Hook a brace to one bottom corner and lift it to the opposite pin. Hang the awning and pull the basket to try the sturdy frame. Visit your berry and flower stalls again.         |
 | Sanna at a duckpond with a cork boat and cotton wand                   | Dab the water in the notch at the back of the cork. Touch a rear corner to turn. Blot a soapy spot to make it fresh again. Tie up at the duck and kingfisher landings, then follow both of your winding boat trails.            |
+| Rikke with a wooden ribbon ladder and little painted garden pictures   | Tip the top board to tumble the pictures. Catch a block and let the next ribbon hinge turn. Try the other side, then revisit the two painted ladders and the catches you chose.                                                 |
 
 ## Night Watch stories
 

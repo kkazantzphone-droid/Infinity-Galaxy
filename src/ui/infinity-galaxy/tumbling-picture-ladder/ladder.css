@@ -1,0 +1,164 @@
+.rikke {
+  width: min(43rem, calc(100vw - 1.25rem));
+  box-sizing: border-box;
+  padding: clamp(0.4rem, 1.4vw, 0.8rem);
+  border-radius: 1rem;
+  background: #294a45;
+  color: #fff4d8;
+  text-align: center;
+  overflow: hidden;
+}
+.rikke header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.rikke h2 {
+  flex: 1;
+  margin: 0;
+  text-align: start;
+  font-size: clamp(1.05rem, 3.8vw, 1.5rem);
+  line-height: 1.1;
+}
+.rikke h2:focus {
+  outline: none;
+}
+.rikke .rikke-field {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 47vh;
+  touch-action: none;
+  user-select: none;
+  border: 1px solid #9a805c;
+  border-radius: 0.65rem;
+  box-sizing: border-box;
+}
+.rikke button {
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1.6px solid #c5a36d;
+  border-radius: 0.55rem;
+  color: #fff5d5;
+  background: #294143;
+  line-height: 1.05;
+  padding: 0.16rem 0.25rem;
+  font-size: 1.2rem;
+  touch-action: manipulation;
+}
+.rikke button[aria-pressed='true'] {
+  border: 2px solid #ffe6a0;
+  background: #505940;
+}
+.rikke button:disabled {
+  opacity: 0.52;
+}
+.rikke button:focus-visible {
+  outline: 3px solid #99f5e7;
+  outline-offset: -3px;
+}
+.rikke-projects,
+.rikke-catches,
+.rikke-tools {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.25rem 0;
+}
+.rikke-projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.rikke-projects button {
+  display: flex;
+  gap: 0.4rem;
+}
+.rikke-projects svg {
+  width: 37px;
+  height: 34px;
+}
+.rikke-catches,
+.rikke-tools {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.rikke .rikke-catches button {
+  padding: 0;
+}
+.rikke-catches svg {
+  display: block;
+  width: 100%;
+  height: 34px;
+}
+.rikke .rikke-tools button {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  white-space: normal;
+  overflow-wrap: normal;
+  padding: 0.16rem 0.1rem;
+}
+.rikke button small {
+  font-size: clamp(0.67rem, 2.4vw, 0.82rem);
+  font-family: inherit;
+  line-height: 1.04;
+}
+.rikke p {
+  margin: 0.35rem 0.15rem 0;
+  min-height: 2.55em;
+  line-height: 1.2;
+  font-size: clamp(0.8rem, 2.3vw, 0.98rem);
+}
+.rikke-fair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem;
+  margin: 0.4rem 0;
+}
+.rikke .rikke-fair button {
+  padding: 0;
+  overflow: hidden;
+}
+.rikke-fair svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.rikke-fair b {
+  display: block;
+  font-size: 0.92rem;
+  padding: 0.23rem;
+}
+@media (min-width: 650px) {
+  .rikke .rikke-catches svg {
+    width: 3.3rem;
+    margin: auto;
+  }
+  .rikke-tools {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+.rikke-fair {
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  padding: 0.36rem 0.12rem 0.08rem;
+}
+.rikke .rikke-fair button {
+  background: transparent;
+  border-color: transparent;
+}
+.rikke .rikke-fair b {
+  color: #fff3cb;
+  background: #293b3ed9;
+  border-radius: 0.4rem;
+}
+.rikke > button[data-ladder-action='replay'] {
+  display: inline-flex;
+  gap: 0.45rem;
+  align-items: center;
+  padding: 0.1rem 0.7rem;
+}

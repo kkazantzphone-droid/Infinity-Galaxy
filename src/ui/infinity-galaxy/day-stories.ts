@@ -495,7 +495,17 @@ import { SoapSkiffs } from './soap-skiffs/SoapSkiffs';
 import { skiffCopy } from './soap-skiffs/copy';
 import skiffCopyInvitation from './soap-skiffs/invitation.webp';
 
+import { TumblingPictureLadder } from './tumbling-picture-ladder/TumblingPictureLadder';
+import { ladderCopy } from './tumbling-picture-ladder/copy';
+import ladderCopyInvitation from './tumbling-picture-ladder/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'tumbling-picture-ladder',
+    Board: TumblingPictureLadder,
+    copy: ladderCopy,
+    image: ladderCopyInvitation,
+  },
   {
     id: 'soap-skiffs',
     Board: SoapSkiffs,
