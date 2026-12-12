@@ -1,0 +1,76 @@
+.runa {
+  width: min(35rem, 100%);
+  box-sizing: border-box;
+  padding: 0.8rem;
+  border-radius: 1rem;
+  background: #33443b;
+  color: #fff4db;
+  text-align: center;
+}
+.runa header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: start;
+}
+.runa header img {
+  width: 26%;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+.runa h2 {
+  flex: 1;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+}
+.runa-table {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4%;
+  border-radius: 0.7rem;
+  background: linear-gradient(150deg, #817451, #634632);
+  margin: 0.55rem 0;
+  padding: 0.5rem;
+}
+.runa-wheel {
+  width: 67%;
+  max-height: 14rem;
+  touch-action: none;
+  cursor: grab;
+}
+.runa-jar {
+  width: 16%;
+  max-height: 5rem;
+}
+.runa button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.55rem;
+  background: #304e48;
+  color: #ffe4a8;
+  border: 2px solid #caaf75;
+  border-radius: 0.6rem;
+}
+.runa button:focus-visible {
+  outline: 3px solid #b9f4dc;
+  outline-offset: 2px;
+}
+.runa-tools,
+.runa-plates {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.45rem 0;
+}
+.runa-plates button {
+  width: 30%;
+  padding: 0.2rem;
+  background: #6c5946;
+  opacity: 1;
+}
+.runa-plates svg {
+  display: block;
+  width: 100%;
+}
