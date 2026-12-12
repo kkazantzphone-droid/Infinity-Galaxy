@@ -1,0 +1,33 @@
+? Verifying lockfile against supply-chain policies (203 entries)...
+Progress: resolved 178, reused 0, downloaded 1, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /workspace/scratch/d79ac3335161/pump/.pnpm-store/v11
+  Virtual store is at:             node_modules/.pnpm
+Downloading @rolldown/binding-linux-x64-gnu@1.2.12: 0.00 B/8.07 MB
+✓ Lockfile passes supply-chain policies (203 entries in 7.6s)
+Lockfile is up to date, resolution step is skipped
+Packages: +178
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 178, reused 0, downloaded 178, added 178, done
+
+dependencies:
++ react 19.3.0
++ react-dom 19.3.0
+
+devDependencies:
++ @eslint/js 10.0.1
++ @types/node 24.19.1
++ @types/react 19.3.0
++ @types/react-dom 19.3.0
++ @vitejs/plugin-react 6.1.1
++ eslint 10.15.0
++ eslint-plugin-react-hooks 7.1.1
++ eslint-plugin-react-refresh 0.5.7
++ playwright-core 1.63.0
++ prettier 3.9.9
++ typescript 6.0.3
++ typescript-eslint 8.73.0
++ vite 8.3.3
++ vitest 5.0.3
+
+Done in 7.6s using pnpm v12.9.1

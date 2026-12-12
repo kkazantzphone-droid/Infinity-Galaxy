@@ -1,0 +1,3 @@
+Aino’s Flower Pump was tested at b025865edf0d4b7e04d53ed5f899304de5e95b05. Turning a real mouse or touch sweep around the painted rotor advanced its trapped pockets. One revolution primed all three empty pockets before any water arrived. The child can recover from overfilling by reversing the rotor. Both vases kept their actual water and selected blossoms.
+
+The pinned gate passed including 130 unit tests. Ordinary and saved-map routes in all three game locales passed on the offline HTML and desktop HTML payload, including cold reopening and preserved synthetic progress. Work tested the desktop payload in Chromium. Native Windows acceptance on an integrated build is pending.
