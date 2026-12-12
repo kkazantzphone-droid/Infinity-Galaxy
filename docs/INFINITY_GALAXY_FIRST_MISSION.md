@@ -164,6 +164,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Asta with two wooden counting wheels beside a firefly pond             | Move the handle one notch for each firefly. Turn across the seam to carry a full group into a lantern, or turn back to borrow it. Open both pond records to count the lights inside.                                            |
 | Mei with her bamboo basket and a folded dumpling                       | Place the vegetables inside a round wrapper. Lift one edge over the filling and pinch the open parts of the rim. Give each guest a dumpling and open it to find the filling you chose.                                          |
 | Oda stretching an elastic loop around wooden pegs                      | Pull the loop over high and low pegs to make a kite. Turn the hook and bring the far edge into its mouth to make a swallowtail flag. Fly both outlines in your own colours.                                                     |
+| Brina hanging a fox scarf beside a swallow pennant                     | Squeeze the wooden peg open and slip its jaws over the cloth and line. Let go to see how the scarf hangs. Give the pennant two pegs and watch both pieces sway in the wind.                                                     |
 
 ## Night Watch stories
 

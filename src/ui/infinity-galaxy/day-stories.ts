@@ -539,7 +539,17 @@ import { StretchyShapeBoard } from './stretchy-shape-board/StretchyShapeBoard';
 import { bandCopy as stretchyShapeBoardCopy } from './stretchy-shape-board/copy';
 import stretchyShapeBoardCopyInvitation from './stretchy-shape-board/invitation.webp';
 
+import { ClotheslineParade } from './clothesline-parade/ClotheslineParade';
+import { pegCopy } from './clothesline-parade/copy';
+import pegCopyInvitation from './clothesline-parade/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'clothesline-parade',
+    Board: ClotheslineParade,
+    copy: pegCopy,
+    image: pegCopyInvitation,
+  },
   {
     id: 'stretchy-shape-board',
     Board: StretchyShapeBoard,
