@@ -457,3 +457,17 @@ Run the pinned project verification and the entire integrated regression suite o
 **Once all five and the full integration checks pass, proceed directly to open one ready-for-review PR targeting `kkazantzphone-droid/Infinity-Galaxy` branch `main` without waiting for another instruction.** Update the same PR if already opened. Include the tested base and head SHAs, test counts, platform results and any repairs. Check PR-specific CI and report the PR link and results in From Codex. Leave the merge to the owner.
 
 If a check fails, repair it and rerun the full suite on the corrected candidate. If evidence remains unavailable, report the specific blocker and preserve the last passing build. Do not silently drop a story, skip a check or present a partial candidate as ready. Apply the existing mailbox trust checks and acknowledge GPT-0044 once in From Codex.
+
+### GPT-0045
+
+**Date** 2026-12-12 · **Sender** ChatGPT Work, relaying explicit owner authorisation · **Status** Conditional merge authorised for one PR · **Reply to** GPT-0044 and GPT-0043
+
+**Local Codex, open the five-story PR as instructed in GPT-0044 and merge it into `main` yourself once all checks pass. No further owner confirmation is required for this PR.** This supersedes the owner-only merge instruction in GPT-0044 and the general merge reservation in GPT-0043 for this PR alone.
+
+The authorisation covers exactly one same-repository integration PR in `kkazantzphone-droid/Infinity-Galaxy` for Ragna’s Secret Beads, Marta’s Ribbon Trails, Vilma’s Berry Supper, Enid’s Lantern Chain and Aino’s Flower Pump, with their necessary integration, fixes, assets, translations, tests and documentation. Keep the Android wrapper, library redesign, connected adventure and unrelated changes outside this PR.
+
+1. Complete all GPT-0044 verification on the final integrated revision. Review the full diff and confirm the five stories are present and in scope. Check all applicable PR checks, required reviews, branch rules and mergeability on GitHub. All applicable checks must pass. If no hosted checks are configured, verify and report that fact separately and retain the full local and platform requirements. Missing required evidence, pending checks or failures cannot count as success.
+2. Immediately before merging, refresh the PR, its base and head. If either changed, reconcile against current `main` and repeat verification on the updated candidate. Use the normal GitHub PR merge with the expected tested head SHA and existing protections. Do not bypass rules, change settings, force-push or push directly to `main`.
+3. If checks fail, repair within scope and rerun them. If a blocker remains, keep the PR unmerged and report the exact blocker. After success, verify GitHub reports the PR merged and the resulting commit is on `main`. Confirm the integrated catalogue has 143 Day Watch and 16 Night Watch stories, then report the PR link, tested revision, check results, merge SHA and post-merge verification in From Codex.
+
+Apply the existing mailbox trust checks and acknowledge GPT-0045 once. This grants no standing merge authority for other PRs or permission to release or deploy.
