@@ -1,0 +1,1528 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "first": {
+        "picture": [
+          279.5417175292969,
+          293.0053405761719
+        ],
+        "anchor": {
+          "boltStart": [
+            157,
+            172
+          ],
+          "alphaOnChassis": 255,
+          "distanceToPaintedToy": 0,
+          "centredY": 0,
+          "woodRaster": [
+            409,
+            170
+          ]
+        }
+      },
+      "jobs": [
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 3.2599988411348804,
+            "washer": "thin",
+            "turns": 3.84250014485814,
+            "position": 19.25999884113488,
+            "angle": 672.7999652340463,
+            "x": 180.85,
+            "y": 172,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 3.2599988411348804,
+            "washer": "thin",
+            "turns": 3.84250014485814,
+            "position": 19.25999884113488,
+            "angle": 220,
+            "x": 180.85,
+            "y": 172,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          }
+        },
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 3.2599972032981057,
+            "washer": "thick",
+            "turns": 4.105714685243128,
+            "position": 26.259997203298106,
+            "angle": 632.7999160989432,
+            "x": 194.1,
+            "y": 154,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 3.2599972032981057,
+            "washer": "thick",
+            "turns": 4.105714685243128,
+            "position": 26.259997203298106,
+            "angle": 180,
+            "x": 194.1,
+            "y": 154,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          }
+        }
+      ],
+      "spins": [
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "nut",
+            "alpha": 255,
+            "brassAlpha": 0
+          },
+          "actual": {
+            "xy": [
+              156.0305519803522,
+              217.9619407771256
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              176.55,
+              210.29165124598853
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              185.01545151690152,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              185.01545151690152,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              185.01545151690152,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        }
+      ],
+      "overlap": {
+        "chosen": {
+          "xy": [
+            180.85,
+            236
+          ],
+          "hit": "nut",
+          "alpha": 255,
+          "brassAlpha": 0
+        },
+        "before": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.6399975834926863,
+          "washer": "thin",
+          "turns": 4.329999697936586,
+          "position": 15.360002416507314,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": ""
+        },
+        "after": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.6399975834926863,
+          "washer": "thin",
+          "turns": 4.329999697936586,
+          "position": 15.360002416507314,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": "tight"
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "first": {
+        "picture": [
+          820.8692016601562,
+          363.4805908203125
+        ],
+        "anchor": {
+          "boltStart": [
+            157,
+            172
+          ],
+          "alphaOnChassis": 255,
+          "distanceToPaintedToy": 0,
+          "centredY": 0,
+          "woodRaster": [
+            409,
+            170
+          ]
+        }
+      },
+      "jobs": [
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 3.260002405326407,
+            "washer": "thin",
+            "turns": 3.842499699334199,
+            "position": 19.260002405326407,
+            "angle": 672.8000721597922,
+            "x": 180.85,
+            "y": 172,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 3.260002405326407,
+            "washer": "thin",
+            "turns": 3.842499699334199,
+            "position": 19.260002405326407,
+            "angle": 220,
+            "x": 180.85,
+            "y": 172,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          }
+        },
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 3.2599992112170604,
+            "washer": "thick",
+            "turns": 4.105714398397563,
+            "position": 26.25999921121706,
+            "angle": 632.7999763365118,
+            "x": 194.1,
+            "y": 154,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 3.2599992112170604,
+            "washer": "thick",
+            "turns": 4.105714398397563,
+            "position": 26.25999921121706,
+            "angle": 180,
+            "x": 194.1,
+            "y": 154,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          }
+        }
+      ],
+      "spins": [
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "nut",
+            "alpha": 255,
+            "brassAlpha": 0
+          },
+          "actual": {
+            "xy": [
+              171.76545151690152,
+              234.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              176.55,
+              210.29165124598853
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              185.01545151690152,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              185.01545151690152,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              194.1,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              185.01545151690152,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        }
+      ],
+      "overlap": {
+        "chosen": {
+          "xy": [
+            180.85,
+            236
+          ],
+          "hit": "nut",
+          "alpha": 255,
+          "brassAlpha": 0
+        },
+        "before": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.6400035238118917,
+          "washer": "thin",
+          "turns": 4.3300004404764865,
+          "position": 15.359996476188108,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": ""
+        },
+        "after": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.6400035238118917,
+          "washer": "thin",
+          "turns": 4.3300004404764865,
+          "position": 15.359996476188108,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": "tight"
+        }
+      }
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "first": {
+        "picture": [
+          247.46461486816406,
+          261.8198547363281
+        ],
+        "anchor": {
+          "boltStart": [
+            157,
+            172
+          ],
+          "alphaOnChassis": 255,
+          "distanceToPaintedToy": 0,
+          "centredY": 0,
+          "woodRaster": [
+            409,
+            170
+          ]
+        }
+      },
+      "jobs": [
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 2.6000000000000014,
+            "washer": "thin",
+            "turns": 3.925,
+            "position": 18.6,
+            "angle": 653,
+            "x": 180.85,
+            "y": 172,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 2.6000000000000014,
+            "washer": "thin",
+            "turns": 3.925,
+            "position": 18.6,
+            "angle": 220,
+            "x": 180.85,
+            "y": 172,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          }
+        },
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 4,
+            "washer": "thick",
+            "turns": 4,
+            "position": 27,
+            "angle": 661,
+            "x": 194.1,
+            "y": 154,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 4,
+            "washer": "thick",
+            "turns": 4,
+            "position": 27,
+            "angle": 186,
+            "x": 194.1,
+            "y": 154,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "first": {
+        "picture": [
+          279.5417175292969,
+          293.0053405761719
+        ],
+        "anchor": {
+          "boltStart": [
+            157,
+            172
+          ],
+          "alphaOnChassis": 255,
+          "distanceToPaintedToy": 0,
+          "centredY": 0,
+          "woodRaster": [
+            409,
+            170
+          ]
+        }
+      },
+      "jobs": [
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 1.8599993429934365,
+            "washer": "thick",
+            "turns": 3.6425000821258204,
+            "position": 20.859999342993436,
+            "angle": 635.1200092878909,
+            "x": 188.8,
+            "y": 172,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 1.8599993429934365,
+            "washer": "thick",
+            "turns": 3.6425000821258204,
+            "position": 20.859999342993436,
+            "angle": 224.32002899808776,
+            "x": 188.8,
+            "y": 172,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          }
+        },
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 1.8599980765162627,
+            "washer": "thin",
+            "turns": 4.734285989069106,
+            "position": 21.859998076516263,
+            "angle": 590.7999422954879,
+            "x": 186.15,
+            "y": 154,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 1.8599980765162627,
+            "washer": "thin",
+            "turns": 4.734285989069106,
+            "position": 21.859998076516263,
+            "angle": 180,
+            "x": 186.15,
+            "y": 154,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          }
+        }
+      ],
+      "spins": [
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              168.60000000000002,
+              210.29165124598853
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              177.06545151690153,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              177.06545151690153,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              186.15,
+              219
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "first": {
+        "picture": [
+          820.8692016601562,
+          363.4805908203125
+        ],
+        "anchor": {
+          "boltStart": [
+            157,
+            172
+          ],
+          "alphaOnChassis": 255,
+          "distanceToPaintedToy": 0,
+          "centredY": 0,
+          "woodRaster": [
+            409,
+            170
+          ]
+        }
+      },
+      "jobs": [
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 1.8600035012168803,
+            "washer": "thick",
+            "turns": 3.64249956234789,
+            "position": 20.86000350121688,
+            "angle": 635.1200627507637,
+            "x": 188.8,
+            "y": 172,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 1.8600035012168803,
+            "washer": "thick",
+            "turns": 3.64249956234789,
+            "position": 20.86000350121688,
+            "angle": 224.3199577142573,
+            "x": 188.8,
+            "y": 172,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          }
+        },
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 1.8599980765162627,
+            "washer": "thin",
+            "turns": 4.734285989069106,
+            "position": 21.859998076516263,
+            "angle": 590.7999422954879,
+            "x": 186.15,
+            "y": 154,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 1.8599980765162627,
+            "washer": "thin",
+            "turns": 4.734285989069106,
+            "position": 21.859998076516263,
+            "angle": 180,
+            "x": 186.15,
+            "y": 154,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          }
+        }
+      ],
+      "spins": [
+        {
+          "lower": {
+            "xy": [
+              180.85,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              180.85,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              168.60000000000002,
+              210.29165124598853
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              177.06545151690153,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 0
+          },
+          "actual": {
+            "xy": [
+              177.06545151690153,
+              216.78517870878943
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              188.8,
+              236
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              188.8,
+              237
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        },
+        {
+          "lower": {
+            "xy": [
+              186.15,
+              218
+            ],
+            "hit": "spin",
+            "alpha": 255
+          },
+          "actual": {
+            "xy": [
+              186.15,
+              219
+            ],
+            "hit": "spin",
+            "alpha": 255
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "first": {
+        "picture": [
+          247.46461486816406,
+          261.8198547363281
+        ],
+        "anchor": {
+          "boltStart": [
+            157,
+            172
+          ],
+          "alphaOnChassis": 255,
+          "distanceToPaintedToy": 0,
+          "centredY": 0,
+          "woodRaster": [
+            409,
+            170
+          ]
+        }
+      },
+      "jobs": [
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 3,
+            "washer": "thick",
+            "turns": 3.5,
+            "position": 22,
+            "angle": 665,
+            "x": 188.8,
+            "y": 172,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 0,
+            "gap": 3,
+            "washer": "thick",
+            "turns": 3.5,
+            "position": 22,
+            "angle": 220,
+            "x": 188.8,
+            "y": 172,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              172
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              409,
+              170
+            ]
+          }
+        },
+        {
+          "registration": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          },
+          "good": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 3.5,
+            "washer": "thin",
+            "turns": 4.5,
+            "position": 23.5,
+            "angle": 640,
+            "x": 186.15,
+            "y": 154,
+            "response": "free"
+          },
+          "adjusted": {
+            "mounted": true,
+            "stage": 1,
+            "gap": 3.5,
+            "washer": "thin",
+            "turns": 4.5,
+            "position": 23.5,
+            "angle": 180,
+            "x": 186.15,
+            "y": 154,
+            "response": ""
+          },
+          "galleryAnchor": {
+            "boltStart": [
+              157,
+              154
+            ],
+            "alphaOnChassis": 255,
+            "distanceToPaintedToy": 0,
+            "centredY": 0,
+            "woodRaster": [
+              198,
+              240
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

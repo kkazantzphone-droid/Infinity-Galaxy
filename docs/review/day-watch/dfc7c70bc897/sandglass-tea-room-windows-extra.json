@@ -1,0 +1,599 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "targets": {
+        "small": 46,
+        "large": 46,
+        "next": 45.99993896484375,
+        "serve": 46
+      },
+      "recipes": [
+        {
+          "guest": "mouse",
+          "events": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 3
+            }
+          ],
+          "time": 6,
+          "cup": {
+            "ink": "#b57142",
+            "glassWindow": "#b57142",
+            "stamp": "leaf",
+            "marks": [
+              {
+                "kind": "flow",
+                "amount": 3,
+                "dots": 3,
+                "paths": 1
+              },
+              {
+                "kind": "large",
+                "amount": 1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 3,
+                "dots": 3,
+                "paths": 1
+              }
+            ]
+          },
+          "descendingGrain": [
+            {
+              "t": 0.03,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.582679748535156
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.749061584472656
+                }
+              ]
+            },
+            {
+              "t": 0.06,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.1699104309082
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.49977111816406
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "guest": "owl",
+          "events": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "time": 7,
+          "cup": {
+            "ink": "#965d6b",
+            "glassWindow": "#965d6b",
+            "stamp": "leaf",
+            "marks": [
+              {
+                "kind": "flow",
+                "amount": 3,
+                "dots": 3,
+                "paths": 1
+              },
+              {
+                "kind": "small",
+                "amount": 1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 2,
+                "dots": 2,
+                "paths": 1
+              },
+              {
+                "kind": "small",
+                "amount": 1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 2,
+                "dots": 2,
+                "paths": 1
+              }
+            ]
+          },
+          "descendingGrain": [
+            {
+              "t": 0.03,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.582679748535156
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.749061584472656
+                }
+              ]
+            },
+            {
+              "t": 0.06,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.1699104309082
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.49977111816406
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "pour": {
+        "t": 0.141504425031948,
+        "areas": [
+          1999.2316716457717,
+          3398.0315699379134
+        ]
+      },
+      "openingGripFrames": [
+        {
+          "viewport": 1124,
+          "grips": [
+            {
+              "name": "small",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "large",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "next",
+              "width": 45.99993896484375,
+              "height": 46
+            },
+            {
+              "name": "serve",
+              "width": 46,
+              "height": 46
+            }
+          ]
+        },
+        {
+          "viewport": 1124,
+          "grips": [
+            {
+              "name": "small",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "large",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "next",
+              "width": 45.99993896484375,
+              "height": 46
+            },
+            {
+              "name": "serve",
+              "width": 46,
+              "height": 46
+            }
+          ]
+        },
+        {
+          "viewport": 1124,
+          "grips": [
+            {
+              "name": "small",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "large",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "next",
+              "width": 45.99993896484375,
+              "height": 46
+            },
+            {
+              "name": "serve",
+              "width": 46,
+              "height": 46
+            }
+          ]
+        }
+      ],
+      "stationaryFoot": {
+        "x": 228,
+        "y": 287,
+        "events": 0
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "targets": {
+        "small": 45.99998474121094,
+        "large": 46,
+        "next": 45.999969482421875,
+        "serve": 46
+      },
+      "recipes": [
+        {
+          "guest": "owl",
+          "events": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "time": 7,
+          "cup": {
+            "ink": "#965d6b",
+            "glassWindow": "#965d6b",
+            "stamp": "leaf",
+            "marks": [
+              {
+                "kind": "flow",
+                "amount": 3,
+                "dots": 3,
+                "paths": 1
+              },
+              {
+                "kind": "small",
+                "amount": -1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 2,
+                "dots": 2,
+                "paths": 1
+              },
+              {
+                "kind": "small",
+                "amount": -1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "large",
+                "amount": -1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 2,
+                "dots": 2,
+                "paths": 1
+              }
+            ]
+          },
+          "descendingGrain": [
+            {
+              "t": 0.03,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.582679748535156
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.749061584472656
+                }
+              ]
+            },
+            {
+              "t": 0.06,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.1699104309082
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.49977111816406
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "guest": "mouse",
+          "events": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 1
+            }
+          ],
+          "time": 6,
+          "cup": {
+            "ink": "#b57142",
+            "glassWindow": "#b57142",
+            "stamp": "sun",
+            "marks": [
+              {
+                "kind": "flow",
+                "amount": 3,
+                "dots": 3,
+                "paths": 1
+              },
+              {
+                "kind": "small",
+                "amount": -1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 2,
+                "dots": 2,
+                "paths": 1
+              },
+              {
+                "kind": "large",
+                "amount": -1,
+                "dots": 0,
+                "paths": 2
+              },
+              {
+                "kind": "flow",
+                "amount": 1,
+                "dots": 1,
+                "paths": 1
+              }
+            ]
+          },
+          "descendingGrain": [
+            {
+              "t": 0.03,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.582679748535156
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.845200061798096,
+                  "surface": 63.749061584472656
+                }
+              ]
+            },
+            {
+              "t": 0.06,
+              "drops": [
+                {
+                  "size": "small",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.1699104309082
+                },
+                {
+                  "size": "large",
+                  "x": 0,
+                  "y": -4.380799770355225,
+                  "surface": 63.49977111816406
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "pour": null,
+      "openingGripFrames": [
+        {
+          "viewport": 320,
+          "grips": [
+            {
+              "name": "small",
+              "width": 45.99998474121094,
+              "height": 46
+            },
+            {
+              "name": "large",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "next",
+              "width": 46,
+              "height": 45.999969482421875
+            },
+            {
+              "name": "serve",
+              "width": 46,
+              "height": 46
+            }
+          ]
+        },
+        {
+          "viewport": 320,
+          "grips": [
+            {
+              "name": "small",
+              "width": 45.99998474121094,
+              "height": 46
+            },
+            {
+              "name": "large",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "next",
+              "width": 46,
+              "height": 45.999969482421875
+            },
+            {
+              "name": "serve",
+              "width": 46,
+              "height": 46
+            }
+          ]
+        },
+        {
+          "viewport": 320,
+          "grips": [
+            {
+              "name": "small",
+              "width": 45.99998474121094,
+              "height": 46
+            },
+            {
+              "name": "large",
+              "width": 46,
+              "height": 46
+            },
+            {
+              "name": "next",
+              "width": 46,
+              "height": 45.999969482421875
+            },
+            {
+              "name": "serve",
+              "width": 46,
+              "height": 46
+            }
+          ]
+        }
+      ],
+      "stationaryFoot": {
+        "x": 228,
+        "y": 287,
+        "events": 0
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

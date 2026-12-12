@@ -1,0 +1,4649 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "firstSpoon": {
+        "x": 275.839599609375,
+        "y": 375.46600341796875,
+        "width": 46.000030517578125,
+        "height": 46
+      },
+      "records": [
+        {
+          "guest": "mouse",
+          "stamp": "leaf",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 3
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.000000333316844
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000041017204
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 6,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      },
+                      {
+                        "name": "b",
+                        "mass": 0,
+                        "measured": 0
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#b57142"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 101.80730438232422,
+            "y": 263.37890625,
+            "width": 168.79007720947266,
+            "height": 84.39501953125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "guest": "owl",
+          "stamp": "sun",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 7,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#965d6b"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 153.1101531982422,
+            "y": 263.37890625,
+            "width": 168.7900848388672,
+            "height": 84.39501953125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "firstSpoon": {
+        "x": 833.0899658203125,
+        "y": 473.08123779296875,
+        "width": 46.00006103515625,
+        "height": 46.00006103515625
+      },
+      "records": [
+        {
+          "guest": "mouse",
+          "stamp": "leaf",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 3
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.000000333316844
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000041017204
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 6,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      },
+                      {
+                        "name": "b",
+                        "mass": 0,
+                        "measured": 0
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#b57142"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 469.0565185546875,
+            "y": 212.15286254882812,
+            "width": 331.1015625,
+            "height": 165.55078125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "guest": "owl",
+          "stamp": "sun",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 7,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#965d6b"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 569.6854248046875,
+            "y": 212.15286254882812,
+            "width": 331.1015625,
+            "height": 165.55078125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "firstSpoon": {
+        "x": 241.57015991210938,
+        "y": 336.78985595703125,
+        "width": 46,
+        "height": 45.999969482421875
+      },
+      "records": [
+        {
+          "guest": "mouse",
+          "stamp": "leaf",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 3
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.000000333316844
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000041017204
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 6,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      },
+                      {
+                        "name": "b",
+                        "mass": 0,
+                        "measured": 0
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "leaf",
+                    "ink": "#b57142"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 91.35367584228516,
+            "y": 242.43972778320312,
+            "width": 148.3860855102539,
+            "height": 74.19305419921875
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "guest": "owl",
+          "stamp": "sun",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 7,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "sun",
+                    "ink": "#965d6b"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 136.459228515625,
+            "y": 242.43972778320312,
+            "width": 148.38607788085938,
+            "height": 74.19305419921875
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "firstSpoon": {
+        "x": 275.839599609375,
+        "y": 375.46600341796875,
+        "width": 46.000030517578125,
+        "height": 46
+      },
+      "records": [
+        {
+          "guest": "owl",
+          "stamp": "leaf",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": -6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": -6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 5.000000453659625
+                      }
+                    ],
+                    "upper": 5,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 7,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": -6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.000000333316844
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000041017204
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#965d6b"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 17.41226577758789,
+            "y": 263.37890625,
+            "width": 168.79008102416992,
+            "height": 84.39501953125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "guest": "mouse",
+          "stamp": "sun",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 1
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#bc7c4c"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 5.000000453659625
+                      }
+                    ],
+                    "upper": 5,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#bc7c4c"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 6,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      },
+                      {
+                        "name": "b",
+                        "mass": 0,
+                        "measured": 0
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 1,
+                        "measured": 0.999999524035974
+                      },
+                      {
+                        "name": "b",
+                        "mass": 4,
+                        "measured": 3.999999920739711
+                      }
+                    ],
+                    "upper": 4,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#b57142"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 237.50518798828125,
+            "y": 263.37890625,
+            "width": 168.79010009765625,
+            "height": 84.39501953125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "firstSpoon": {
+        "x": 833.0899658203125,
+        "y": 473.08123779296875,
+        "width": 46.00006103515625,
+        "height": 46.00006103515625
+      },
+      "records": [
+        {
+          "guest": "owl",
+          "stamp": "leaf",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": -6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": -6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 5.000000453659625
+                      }
+                    ],
+                    "upper": 5,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 7,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": -6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.000000333316844
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000041017204
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#965d6b"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 303.5057373046875,
+            "y": 212.15286254882812,
+            "width": 331.1015625,
+            "height": 165.55078125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "guest": "mouse",
+          "stamp": "sun",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": -1
+            },
+            {
+              "kind": "flow",
+              "duration": 1
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#bc7c4c"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 5.000000453659625
+                      }
+                    ],
+                    "upper": 5,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#bc7c4c"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 6,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      },
+                      {
+                        "name": "b",
+                        "mass": 0,
+                        "measured": 0
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": -3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 1,
+                        "measured": 0.999999524035974
+                      },
+                      {
+                        "name": "b",
+                        "mass": 4,
+                        "measured": 3.999999920739711
+                      }
+                    ],
+                    "upper": 4,
+                    "angle": -3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#b57142"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 735.2362060546875,
+            "y": 212.15286254882812,
+            "width": 331.1015625,
+            "height": 165.55078125
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "firstSpoon": {
+        "x": 241.57015991210938,
+        "y": 336.78985595703125,
+        "width": 46,
+        "height": 45.999969482421875
+      },
+      "records": [
+        {
+          "guest": "owl",
+          "stamp": "leaf",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#c09282"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.0000002093748597
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 1.000000290180682
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 5.000000453659625
+                      }
+                    ],
+                    "upper": 5,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#a77375"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 7,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 6.283185307179586
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 2.000000333316844
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000041017204
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "owl",
+                    "stamp": "leaf",
+                    "ink": "#965d6b"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 17.160627365112305,
+            "y": 242.43972778320312,
+            "width": 148.38609504699707,
+            "height": 74.19305419921875
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "guest": "mouse",
+          "stamp": "sun",
+          "steps": [
+            {
+              "kind": "flow",
+              "duration": 3
+            },
+            {
+              "kind": "flip",
+              "size": "small",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 2
+            },
+            {
+              "kind": "flip",
+              "size": "large",
+              "sign": 1
+            },
+            {
+              "kind": "flow",
+              "duration": 1
+            }
+          ],
+          "frames": [
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 3,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.0000002797028076
+                      }
+                    ],
+                    "upper": 3,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.999999537403501
+                      },
+                      {
+                        "name": "b",
+                        "mass": 3,
+                        "measured": 3.000000426807641
+                      }
+                    ],
+                    "upper": 2,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#ce9865"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 4.999999606387616
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 0
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#bc7c4c"
+                  }
+                ]
+              },
+              "gripped": false
+            },
+            {
+              "t": 5,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 2,
+                        "measured": 1.9999996677948846
+                      },
+                      {
+                        "name": "b",
+                        "mass": 1,
+                        "measured": 0.9999997317053588
+                      }
+                    ],
+                    "upper": 1,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 0,
+                        "measured": 0
+                      },
+                      {
+                        "name": "b",
+                        "mass": 5,
+                        "measured": 5.000000453659625
+                      }
+                    ],
+                    "upper": 5,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#bc7c4c"
+                  }
+                ]
+              },
+              "gripped": true
+            },
+            {
+              "t": 6,
+              "picture": {
+                "glasses": [
+                  {
+                    "size": "small",
+                    "capacity": 3,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 3,
+                        "measured": 2.9999997888012504
+                      },
+                      {
+                        "name": "b",
+                        "mass": 0,
+                        "measured": 0
+                      }
+                    ],
+                    "upper": 0,
+                    "angle": 3.141592653589793
+                  },
+                  {
+                    "size": "large",
+                    "capacity": 5,
+                    "grams": [
+                      {
+                        "name": "a",
+                        "mass": 1,
+                        "measured": 0.999999524035974
+                      },
+                      {
+                        "name": "b",
+                        "mass": 4,
+                        "measured": 3.999999920739711
+                      }
+                    ],
+                    "upper": 4,
+                    "angle": 3.141592653589793
+                  }
+                ],
+                "cups": [
+                  {
+                    "guest": "mouse",
+                    "stamp": "sun",
+                    "ink": "#b57142"
+                  }
+                ]
+              },
+              "gripped": false
+            }
+          ],
+          "visibleGuest": {
+            "x": 210.6522674560547,
+            "y": 242.43972778320312,
+            "width": 148.38609313964844,
+            "height": 74.19305419921875
+          },
+          "fallingGrains": {
+            "early": [
+              {
+                "id": "small",
+                "level": 60.396385192871094,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.798561096191406,
+                "drops": [
+                  [
+                    3,
+                    -4.9312
+                  ],
+                  [
+                    2,
+                    -3.1634222222222217
+                  ],
+                  [
+                    1,
+                    0.9932444444444473
+                  ],
+                  [
+                    0,
+                    7.538800000000002
+                  ]
+                ]
+              }
+            ],
+            "later": [
+              {
+                "id": "small",
+                "level": 59.263450622558594,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              },
+              {
+                "id": "large",
+                "level": 61.091392517089844,
+                "drops": [
+                  [
+                    4,
+                    -4.877688888888889
+                  ],
+                  [
+                    3,
+                    -2.9188000000000005
+                  ],
+                  [
+                    2,
+                    1.428977777777777
+                  ],
+                  [
+                    1,
+                    8.165644444444444
+                  ],
+                  [
+                    0,
+                    17.291199999999996
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

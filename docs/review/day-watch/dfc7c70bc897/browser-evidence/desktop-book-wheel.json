@@ -1,0 +1,623 @@
+{
+  "firstBookReceiptSha256": "ec03c760c7ade2e56974a33c7fe00da7e62060368a7257990cba97cb195a1c10",
+  "repeatedBookReceiptSha256": "2b326d9967d29fbcfa455e0befc4f97bb99d8480f332c90a109ab0f52df9ac26",
+  "samplePreparation": {
+    "rawSha256": "e20176e4ef7b52078327066fa18829c1513b5cb5303b110528082c74f7f1136a",
+    "attemptedWheelInputs": 0,
+    "observation": "The first diagnostic read the saved flight code as visible text before sending any wheel input. The code is exposed as the existing saved field value. Each sample below read that value before opening the book."
+  },
+  "sampleReceiptSha256": "35ffe793572085c18c500555922f561393a21597e942972131357bd7639723e4",
+  "revision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "sha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+  "savedSha256": "31d30a0f19ac5a3b6d5d77537f16856796f5f6917cffd82e997e1e4fa5ec811d",
+  "viewport": [
+    1280,
+    800
+  ],
+  "story": "woodland-camera",
+  "trials": [
+    {
+      "trial": 1,
+      "gestures": [
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 0,
+            "max": 848,
+            "cardTop": 1453.546875,
+            "cardBottom": 1606.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "settled": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "elapsedMs": 226
+        },
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "settled": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "elapsedMs": 185
+        }
+      ],
+      "fullyVisible": true,
+      "focusRestored": true,
+      "scrollRestored": true
+    },
+    {
+      "trial": 2,
+      "gestures": [
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 0,
+            "max": 848,
+            "cardTop": 1453.546875,
+            "cardBottom": 1606.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "settled": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "elapsedMs": 211
+        },
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "settled": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "elapsedMs": 188
+        }
+      ],
+      "fullyVisible": true,
+      "focusRestored": true,
+      "scrollRestored": true
+    },
+    {
+      "trial": 3,
+      "gestures": [
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 0,
+            "max": 848,
+            "cardTop": 1453.546875,
+            "cardBottom": 1606.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "settled": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "elapsedMs": 212
+        },
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "settled": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "elapsedMs": 176
+        }
+      ],
+      "fullyVisible": true,
+      "focusRestored": true,
+      "scrollRestored": true
+    },
+    {
+      "trial": 4,
+      "gestures": [
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 0,
+            "max": 848,
+            "cardTop": 1453.546875,
+            "cardBottom": 1606.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "settled": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "elapsedMs": 207
+        },
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "settled": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "elapsedMs": 193
+        }
+      ],
+      "fullyVisible": true,
+      "focusRestored": true,
+      "scrollRestored": true
+    },
+    {
+      "trial": 5,
+      "gestures": [
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 0,
+            "max": 848,
+            "cardTop": 1453.546875,
+            "cardBottom": 1606.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "settled": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "elapsedMs": 213
+        },
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "settled": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "elapsedMs": 178
+        }
+      ],
+      "fullyVisible": true,
+      "focusRestored": true,
+      "scrollRestored": true
+    },
+    {
+      "trial": 6,
+      "gestures": [
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 0,
+            "max": 848,
+            "cardTop": 1453.546875,
+            "cardBottom": 1606.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "settled": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "elapsedMs": 216
+        },
+        {
+          "delta": 425.9775,
+          "box": {
+            "scrollTop": 426,
+            "max": 848,
+            "cardTop": 1027.546875,
+            "cardBottom": 1180.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": false
+          },
+          "first": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "settled": {
+            "scrollTop": 847,
+            "max": 848,
+            "cardTop": 606.546875,
+            "cardBottom": 759.859375,
+            "top": 137.171875,
+            "bottom": 763.609375,
+            "point": [
+              729.5999999999999,
+              669.64375
+            ],
+            "anchorHit": true,
+            "fullyVisible": true
+          },
+          "elapsedMs": 187
+        }
+      ],
+      "fullyVisible": true,
+      "focusRestored": true,
+      "scrollRestored": true
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "passed": true
+}

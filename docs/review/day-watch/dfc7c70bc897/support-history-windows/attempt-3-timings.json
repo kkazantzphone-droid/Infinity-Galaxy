@@ -1,0 +1,79 @@
+[
+  {
+    "test": "cable-passengers",
+    "exitCode": 0,
+    "seconds": 69.9,
+    "start": "2026-12-12T08:14:17.5669171Z",
+    "finish": "2026-12-12T08:15:27.4996959Z"
+  },
+  {
+    "test": "disc-light",
+    "exitCode": 0,
+    "seconds": 36.0,
+    "start": "2026-12-12T08:15:27.8558339Z",
+    "finish": "2026-12-12T08:16:03.8379972Z"
+  },
+  {
+    "test": "spool-torque",
+    "exitCode": 0,
+    "seconds": 42.6,
+    "start": "2026-12-12T08:16:03.8411738Z",
+    "finish": "2026-12-12T08:16:46.3962875Z"
+  },
+  {
+    "test": "garden-neighbours",
+    "exitCode": 0,
+    "seconds": 34.2,
+    "start": "2026-12-12T08:16:46.3995177Z",
+    "finish": "2026-12-12T08:17:20.5772567Z"
+  },
+  {
+    "test": "ladder-hinges",
+    "exitCode": 0,
+    "seconds": 47.4,
+    "start": "2026-12-12T08:17:20.5814622Z",
+    "finish": "2026-12-12T08:18:08.0307703Z"
+  },
+  {
+    "test": "direct-shelf",
+    "exitCode": 0,
+    "seconds": 40.3,
+    "start": "2026-12-12T08:18:08.0355585Z",
+    "finish": "2026-12-12T08:18:48.3006993Z"
+  },
+  {
+    "test": "picture-story-shortcut",
+    "exitCode": 0,
+    "seconds": 62.6,
+    "start": "2026-12-12T08:18:48.3036660Z",
+    "finish": "2026-12-12T08:19:50.8900129Z"
+  },
+  {
+    "test": "window-rapid-return",
+    "exitCode": 0,
+    "seconds": 25.3,
+    "start": "2026-12-12T08:19:50.8935525Z",
+    "finish": "2026-12-12T08:20:16.1699696Z"
+  },
+  {
+    "test": "title-and-gulls",
+    "exitCode": 0,
+    "seconds": 56.2,
+    "start": "2026-12-12T08:20:16.1776696Z",
+    "finish": "2026-12-12T08:21:12.3957564Z"
+  },
+  {
+    "test": "old-flights",
+    "exitCode": 0,
+    "seconds": 91.6,
+    "start": "2026-12-12T08:21:12.3996462Z",
+    "finish": "2026-12-12T08:22:43.9526175Z"
+  },
+  {
+    "test": "owner-map",
+    "exitCode": 0,
+    "seconds": 51.3,
+    "start": "2026-12-12T08:22:43.9594436Z",
+    "finish": "2026-12-12T08:23:35.3048854Z"
+  }
+]

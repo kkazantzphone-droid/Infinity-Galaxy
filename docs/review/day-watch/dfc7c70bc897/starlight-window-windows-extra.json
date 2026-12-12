@@ -1,0 +1,441 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "el-GR",
+      "trials": [
+        {
+          "delayMs": 155.69999980926514,
+          "firstClosed": true,
+          "events": [
+            {
+              "type": "pointerdown",
+              "ms": 5001.099999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "touchstart",
+              "ms": 5001.699999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "pointerup",
+              "ms": 5296.900000095367,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "touchend",
+              "ms": 5298.099999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "pointerdown",
+              "ms": 5452.599999904633,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "touchstart",
+              "ms": 5452.699999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "pointerup",
+              "ms": 5484.099999904633,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "touchend",
+              "ms": 5484.199999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            }
+          ]
+        },
+        {
+          "delayMs": 219.59999990463257,
+          "firstClosed": true,
+          "events": [
+            {
+              "type": "pointerdown",
+              "ms": 5827.099999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "touchstart",
+              "ms": 5827.199999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "pointerup",
+              "ms": 6140.099999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "touchend",
+              "ms": 6141.599999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "pointerdown",
+              "ms": 6359.699999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "touchstart",
+              "ms": 6359.799999713898,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "pointerup",
+              "ms": 6389.599999904633,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "touchend",
+              "ms": 6389.900000095367,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            }
+          ]
+        },
+        {
+          "delayMs": 781.5,
+          "firstClosed": true,
+          "events": [
+            {
+              "type": "pointerdown",
+              "ms": 6702.5,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "touchstart",
+              "ms": 6702.699999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "pointerup",
+              "ms": 7015.699999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "touchend",
+              "ms": 7016.5,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "pointerdown",
+              "ms": 7797.199999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "touchstart",
+              "ms": 7797.199999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "pointerup",
+              "ms": 7827.099999904633,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            },
+            {
+              "type": "touchend",
+              "ms": 7827.299999713898,
+              "trusted": true,
+              "target": "Map",
+              "x": 312.5,
+              "y": 244.578125
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "trials": [
+        {
+          "delayMs": 157.2000002861023,
+          "firstClosed": true,
+          "events": [
+            {
+              "type": "pointerdown",
+              "ms": 8672.5,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "touchstart",
+              "ms": 8672.599999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "pointerup",
+              "ms": 8983.699999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "touchend",
+              "ms": 8984.900000095367,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "pointerdown",
+              "ms": 9140.900000095367,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "touchstart",
+              "ms": 9140.900000095367,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "pointerup",
+              "ms": 9170.900000095367,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "touchend",
+              "ms": 9171.099999904633,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            }
+          ]
+        },
+        {
+          "delayMs": 216.7000002861023,
+          "firstClosed": true,
+          "events": [
+            {
+              "type": "pointerdown",
+              "ms": 9514.799999713898,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "touchstart",
+              "ms": 9515,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "pointerup",
+              "ms": 9829.299999713898,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "touchend",
+              "ms": 9830.5,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "pointerdown",
+              "ms": 10046,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "touchstart",
+              "ms": 10046,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "pointerup",
+              "ms": 10078.199999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "touchend",
+              "ms": 10078.400000095367,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            }
+          ]
+        },
+        {
+          "delayMs": 781.3999996185303,
+          "firstClosed": true,
+          "events": [
+            {
+              "type": "pointerdown",
+              "ms": 10389.599999904633,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "touchstart",
+              "ms": 10389.699999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 320.78125
+            },
+            {
+              "type": "pointerup",
+              "ms": 10702.400000095367,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "touchend",
+              "ms": 10703.199999809265,
+              "trusted": true,
+              "target": "pane-0",
+              "x": 53.5390625,
+              "y": 446.40625
+            },
+            {
+              "type": "pointerdown",
+              "ms": 11483.799999713898,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "touchstart",
+              "ms": 11483.799999713898,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "pointerup",
+              "ms": 11515.699999809265,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            },
+            {
+              "type": "touchend",
+              "ms": 11515.799999713898,
+              "trusted": true,
+              "target": "Map",
+              "x": 309.3125,
+              "y": 244.578125
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

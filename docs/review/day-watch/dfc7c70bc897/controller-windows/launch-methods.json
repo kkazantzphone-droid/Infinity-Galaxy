@@ -1,0 +1,14 @@
+{
+  "revision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "at": "2026-12-12T06:35:03.3608501Z",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "qualifiedBy": "a988f355b48b3e95bdc179c217b79300e9cd6db7",
+  "sampleSHA256": "cc7722c6204d1fe6f8ac9f3bca640cd791603f2658d72965be6be0a8568ac128",
+  "listenerMethod": "scoped-wmi",
+  "lifecycleMethod": "scoped-native",
+  "keyboardMethod": "framed",
+  "listenerOldTotalMs": 24079,
+  "listenerNewTotalMs": 20954,
+  "hundredRealKeysOldMs": 5920,
+  "hundredRealKeysNewMs": 1946
+}

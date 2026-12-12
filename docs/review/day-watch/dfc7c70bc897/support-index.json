@@ -1,0 +1,87 @@
+{
+  "revision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "run": "support-20261212T081417504Z",
+  "exe": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "extra": [
+    {
+      "name": "toy-wheel-workshop",
+      "file": "toy-wheel-workshop-windows-extra.json",
+      "run": "support-20261212T063505083Z"
+    },
+    {
+      "name": "clothesline-parade",
+      "file": "clothesline-parade-windows-extra.json",
+      "run": "support-20261212T063505083Z"
+    },
+    {
+      "name": "stretchy-shape-board",
+      "file": "stretchy-shape-board-windows-extra.json",
+      "run": "support-20261212T063505083Z"
+    },
+    {
+      "name": "dumpling-basket",
+      "file": "dumpling-basket-windows-extra.json",
+      "run": "support-20261212T063505083Z"
+    },
+    {
+      "name": "firefly-counter",
+      "file": "firefly-counter-windows-extra.json",
+      "run": "support-20261212T063505083Z"
+    },
+    {
+      "name": "sandglass-tea-room",
+      "file": "sandglass-tea-room-windows-extra.json",
+      "run": "support-20261212T080953796Z"
+    },
+    {
+      "name": "listening-loops",
+      "file": "listening-loops-windows-extra.json",
+      "run": "support-20261212T080953796Z"
+    },
+    {
+      "name": "peg-knit-caterpillars",
+      "file": "peg-knit-caterpillars-windows-extra.json",
+      "run": "support-20261212T080953796Z"
+    },
+    {
+      "name": "picnic-cable-car",
+      "file": "picnic-cable-car-windows-extra.json"
+    },
+    {
+      "name": "spinning-colour-discs",
+      "file": "spinning-colour-discs-windows-extra.json"
+    },
+    {
+      "name": "ribbon-reels",
+      "file": "ribbon-reels-windows-extra.json"
+    },
+    {
+      "name": "neighbour-gardens",
+      "file": "neighbour-gardens-windows-extra.json"
+    },
+    {
+      "name": "tumbling-picture-ladder",
+      "file": "tumbling-picture-ladder-windows-extra.json"
+    },
+    {
+      "name": "shelf-first-card",
+      "file": "shelf-first-card-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}

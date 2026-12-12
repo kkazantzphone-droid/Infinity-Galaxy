@@ -1,0 +1,241 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "discs": [
+        {
+          "d": "fox",
+          "f": 0.6420000048033235,
+          "pair": 0,
+          "mix": 0.617528004246138,
+          "ink": "#d9ae6c",
+          "shaft": 8.542927952567974,
+          "sampledSpeed": 6.639999207428434,
+          "optical": {
+            "rgb": [
+              217,
+              174,
+              108
+            ],
+            "shares": {
+              "dark": {
+                "full": 0.35799999519667647,
+                "accent": 0.05999999999999994
+              },
+              "bright": {
+                "full": 0.6420000048033235,
+                "accent": 0.1000000000000003
+              }
+            }
+          },
+          "uniformPixelCount": 16,
+          "gripWidth": 46
+        },
+        {
+          "d": "moth",
+          "f": 0.23699999854866918,
+          "pair": 0,
+          "mix": 0.2835079987170236,
+          "ink": "#598c97",
+          "shaft": -5.91274691592111,
+          "sampledSpeed": -7.359998683039771,
+          "optical": {
+            "rgb": [
+              89,
+              140,
+              151
+            ],
+            "shares": {
+              "dark": {
+                "full": 0.7630000014513308,
+                "accent": 0.12000000000000047
+              },
+              "bright": {
+                "full": 0.23699999854866918,
+                "accent": 0.03999999999999991
+              }
+            }
+          },
+          "uniformPixelCount": 16,
+          "gripWidth": 46
+        }
+      ],
+      "picturedKeep": [
+        {
+          "events": [
+            [
+              "pointerdown",
+              "badge",
+              "edit",
+              null
+            ],
+            [
+              "pointerup",
+              "svg",
+              "edit",
+              null
+            ],
+            [
+              "state",
+              "moth",
+              "edit",
+              null
+            ]
+          ],
+          "phase": "edit",
+          "loupe": null
+        },
+        {
+          "events": [
+            [
+              "pointerdown",
+              "badge",
+              "edit",
+              null
+            ],
+            [
+              "pointerup",
+              "svg",
+              "edit",
+              null
+            ],
+            [
+              "state",
+              "moth",
+              "fair",
+              null
+            ]
+          ],
+          "phase": "fair",
+          "loupe": null
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "discs": [
+        {
+          "d": "moth",
+          "f": 0.17399995845210459,
+          "pair": 1,
+          "mix": 0.2819959811372555,
+          "ink": "#598c97",
+          "shaft": -3.2322447523702125,
+          "sampledSpeed": -6.983993086865681,
+          "optical": {
+            "rgb": [
+              89,
+              140,
+              151
+            ],
+            "shares": {
+              "dark": {
+                "full": 0.8260000415478954,
+                "accent": 0.12100004154789593
+              },
+              "bright": {
+                "full": 0.17399995845210453,
+                "accent": 0.020000000000000028
+              }
+            }
+          },
+          "uniformPixelCount": 16,
+          "gripWidth": 46
+        },
+        {
+          "d": "fox",
+          "f": 0.7449999913789119,
+          "pair": 1,
+          "mix": 0.6192299943618084,
+          "ink": "#d9ae6d",
+          "shaft": 4.535177544748823,
+          "sampledSpeed": 6.405213564920466,
+          "optical": {
+            "rgb": [
+              217,
+              174,
+              109
+            ],
+            "shares": {
+              "dark": {
+                "full": 0.25500000862108824,
+                "accent": 0.040000000000000056
+              },
+              "bright": {
+                "full": 0.7449999913789118,
+                "accent": 0.12000000000000016
+              }
+            }
+          },
+          "uniformPixelCount": 16,
+          "gripWidth": 46
+        }
+      ],
+      "picturedKeep": [
+        {
+          "events": [
+            [
+              "pointerdown",
+              "badge",
+              "edit",
+              null
+            ],
+            [
+              "pointerup",
+              "svg",
+              "edit",
+              null
+            ],
+            [
+              "state",
+              "fox",
+              "edit",
+              null
+            ]
+          ],
+          "phase": "edit",
+          "loupe": null
+        },
+        {
+          "events": [
+            [
+              "pointerdown",
+              "badge",
+              "edit",
+              null
+            ],
+            [
+              "pointerup",
+              "svg",
+              "edit",
+              null
+            ],
+            [
+              "state",
+              "fox",
+              "fair",
+              null
+            ]
+          ],
+          "phase": "fair",
+          "loupe": null
+        }
+      ],
+      "weakSpin": {
+        "omega": -2.4399993840879457,
+        "hit": "drive",
+        "knob": [
+          324.3306884765625,
+          232.47950744628906
+        ]
+      },
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

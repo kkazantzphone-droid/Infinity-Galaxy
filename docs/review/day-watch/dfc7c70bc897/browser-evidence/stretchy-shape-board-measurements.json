@@ -1,0 +1,170 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "records": [
+        {
+          "stage": 0,
+          "shape": "a,sun,b,leaf",
+          "length": 742.0602039948986,
+          "ready": true,
+          "latched": false,
+          "colour": "honey",
+          "fabric": "105.00 152.00 188.00 55.00 414.00 152.00 195.00 246.00"
+        },
+        {
+          "stage": 1,
+          "shape": "a,sun,hook,shell,b",
+          "length": 971.8980417854079,
+          "ready": true,
+          "latched": true,
+          "colour": "berry",
+          "fabric": "121.00 72.00 314.00 63.00 230.00 153.00 409.00 228.00 121.00 245.00"
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "records": [
+        {
+          "stage": 0,
+          "shape": "a,sun,b,leaf",
+          "length": 742.0602039948986,
+          "ready": true,
+          "latched": false,
+          "colour": "honey",
+          "fabric": "105.00 152.00 188.00 55.00 414.00 152.00 195.00 246.00"
+        },
+        {
+          "stage": 1,
+          "shape": "a,sun,hook,shell,b",
+          "length": 971.8980417854079,
+          "ready": true,
+          "latched": true,
+          "colour": "berry",
+          "fabric": "121.00 72.00 314.00 63.00 230.00 153.00 409.00 228.00 121.00 245.00"
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "records": [
+        {
+          "stage": 0,
+          "shape": "a,sun,b,leaf",
+          "length": 742.0602039948986,
+          "ready": true,
+          "latched": false,
+          "colour": "honey",
+          "fabric": "105.00 152.00 188.00 55.00 414.00 152.00 195.00 246.00"
+        },
+        {
+          "stage": 1,
+          "shape": "a,sun,hook,shell,b",
+          "length": 971.8980417854079,
+          "ready": true,
+          "latched": true,
+          "colour": "berry",
+          "fabric": "121.00 72.00 314.00 63.00 230.00 153.00 409.00 228.00 121.00 245.00"
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "records": [
+        {
+          "stage": 0,
+          "shape": "a,moon,b,shell",
+          "length": 730.3016463054727,
+          "ready": true,
+          "latched": false,
+          "colour": "berry",
+          "fabric": "105.00 152.00 291.00 58.00 414.00 152.00 297.00 249.00"
+        },
+        {
+          "stage": 1,
+          "shape": "a,moon,hook,leaf,b",
+          "length": 975.6741047820159,
+          "ready": true,
+          "latched": true,
+          "colour": "sky",
+          "fabric": "121.00 72.00 409.00 83.00 230.00 153.00 315.00 249.00 121.00 245.00"
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "records": [
+        {
+          "stage": 0,
+          "shape": "a,moon,b,shell",
+          "length": 730.3016463054727,
+          "ready": true,
+          "latched": false,
+          "colour": "berry",
+          "fabric": "105.00 152.00 291.00 58.00 414.00 152.00 297.00 249.00"
+        },
+        {
+          "stage": 1,
+          "shape": "a,moon,hook,leaf,b",
+          "length": 975.6741047820159,
+          "ready": true,
+          "latched": true,
+          "colour": "sky",
+          "fabric": "121.00 72.00 409.00 83.00 230.00 153.00 315.00 249.00 121.00 245.00"
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "records": [
+        {
+          "stage": 0,
+          "shape": "a,moon,b,shell",
+          "length": 730.3016463054727,
+          "ready": true,
+          "latched": false,
+          "colour": "berry",
+          "fabric": "105.00 152.00 291.00 58.00 414.00 152.00 297.00 249.00"
+        },
+        {
+          "stage": 1,
+          "shape": "a,moon,hook,leaf,b",
+          "length": 975.6741047820159,
+          "ready": true,
+          "latched": true,
+          "colour": "sky",
+          "fabric": "121.00 72.00 409.00 83.00 230.00 153.00 315.00 249.00 121.00 245.00"
+        }
+      ]
+    }
+  }
+]

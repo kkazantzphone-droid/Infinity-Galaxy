@@ -1,0 +1,884 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "cue": {
+        "grip": 46.0000019299984,
+        "startGap": 0,
+        "arc": 50.38321732997894
+      },
+      "openingCaptions": [
+        {
+          "text": "Αλεπού",
+          "lines": 1,
+          "pictureTop": 200.25,
+          "inside": true
+        },
+        {
+          "text": "Νυχτοπεταλούδα",
+          "lines": 1,
+          "pictureTop": 200.25,
+          "inside": true
+        }
+      ],
+      "fairCaptions": [
+        {
+          "text": "Αλεπού ⤢",
+          "lines": 2,
+          "pictureTop": 231.171875,
+          "inside": true
+        },
+        {
+          "text": "Νυχτοπεταλούδα ⤢",
+          "lines": 2,
+          "pictureTop": 231.171875,
+          "inside": true
+        }
+      ],
+      "jobs": [
+        {
+          "id": "fox",
+          "pair": 0,
+          "fraction": 0.6499999943763732,
+          "ink": "#d9af6d",
+          "geometry": {
+            "rgb": [
+              217,
+              175,
+              109
+            ],
+            "area": {
+              "#894451": 889,
+              "#ab785c": 186,
+              "#f9d179": 1692,
+              "#e6bc71": 305
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#f9d179",
+              189
+            ],
+            [
+              "#894451",
+              100
+            ],
+            [
+              "#e6bc71",
+              31
+            ],
+            [
+              "#ab785c",
+              18
+            ],
+            [
+              "#f0c775",
+              2
+            ],
+            [
+              "#935454",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#d9af6d",
+              360
+            ]
+          ]
+        },
+        {
+          "id": "moth",
+          "pair": 0,
+          "fraction": 0.23000001863287817,
+          "ink": "#588b96",
+          "geometry": {
+            "rgb": [
+              88,
+              139,
+              150
+            ],
+            "area": {
+              "#365273": 1993,
+              "#568793": 372,
+              "#91e5db": 585,
+              "#83cfca": 122
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#365273",
+              225
+            ],
+            [
+              "#91e5db",
+              61
+            ],
+            [
+              "#568793",
+              35
+            ],
+            [
+              "#83cfca",
+              12
+            ],
+            [
+              "#375373",
+              1
+            ],
+            [
+              "#497187",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#588b96",
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "cue": {
+        "grip": 45.999998493194575,
+        "startGap": 0,
+        "arc": 88.76973892211913
+      },
+      "openingCaptions": [
+        {
+          "text": "Fox",
+          "lines": 1,
+          "pictureTop": 158.59375,
+          "inside": true
+        },
+        {
+          "text": "Moth",
+          "lines": 1,
+          "pictureTop": 158.59375,
+          "inside": true
+        }
+      ],
+      "fairCaptions": [
+        {
+          "text": "Fox ⤢",
+          "lines": 2,
+          "pictureTop": 143.375,
+          "inside": true
+        },
+        {
+          "text": "Moth ⤢",
+          "lines": 2,
+          "pictureTop": 143.375,
+          "inside": true
+        }
+      ],
+      "jobs": [
+        {
+          "id": "fox",
+          "pair": 0,
+          "fraction": 0.6500000034725427,
+          "ink": "#d9af6d",
+          "geometry": {
+            "rgb": [
+              217,
+              175,
+              109
+            ],
+            "area": {
+              "#894451": 892,
+              "#f9d179": 1692,
+              "#e6bc71": 305,
+              "#ab785c": 183
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#f9d179",
+              185
+            ],
+            [
+              "#894451",
+              101
+            ],
+            [
+              "#e6bc71",
+              32
+            ],
+            [
+              "#ab785c",
+              19
+            ],
+            [
+              "#ecc674",
+              1
+            ],
+            [
+              "#f0c776",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#d9af6d",
+              360
+            ]
+          ]
+        },
+        {
+          "id": "moth",
+          "pair": 0,
+          "fraction": 0.23000001776604828,
+          "ink": "#588b96",
+          "geometry": {
+            "rgb": [
+              88,
+              139,
+              150
+            ],
+            "area": {
+              "#365273": 1993,
+              "#568793": 372,
+              "#91e5db": 585,
+              "#83cfca": 122
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#365273",
+              219
+            ],
+            [
+              "#91e5db",
+              63
+            ],
+            [
+              "#568793",
+              38
+            ],
+            [
+              "#83cfca",
+              12
+            ],
+            [
+              "#503c37",
+              3
+            ],
+            [
+              "#41657e",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#588b96",
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "cue": {
+        "grip": 46.0000012126565,
+        "startGap": 0,
+        "arc": 44.18516659617424
+      },
+      "openingCaptions": [
+        {
+          "text": "Fuchs",
+          "lines": 1,
+          "pictureTop": 183.59375,
+          "inside": true
+        },
+        {
+          "text": "Falter",
+          "lines": 1,
+          "pictureTop": 183.59375,
+          "inside": true
+        }
+      ],
+      "fairCaptions": [
+        {
+          "text": "Fuchs ⤢",
+          "lines": 2,
+          "pictureTop": 214.5,
+          "inside": true
+        },
+        {
+          "text": "Falter ⤢",
+          "lines": 2,
+          "pictureTop": 214.5,
+          "inside": true
+        }
+      ],
+      "jobs": [
+        {
+          "id": "fox",
+          "pair": 0,
+          "fraction": 0.67,
+          "ink": "#dbb16d",
+          "geometry": {
+            "rgb": [
+              219,
+              177,
+              109
+            ],
+            "area": {
+              "#f9d179": 1753,
+              "#e6bc71": 305,
+              "#ab785c": 140,
+              "#894451": 874
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#f9d179",
+              190
+            ],
+            [
+              "#894451",
+              99
+            ],
+            [
+              "#e6bc71",
+              24
+            ],
+            [
+              "#ab785c",
+              13
+            ],
+            [
+              "#f1c876",
+              4
+            ],
+            [
+              "#8b4852",
+              2
+            ]
+          ],
+          "spinning": [
+            [
+              "#dbb16d",
+              360
+            ]
+          ]
+        },
+        {
+          "id": "moth",
+          "pair": 0,
+          "fraction": 0.21999999999999997,
+          "ink": "#578995",
+          "geometry": {
+            "rgb": [
+              87,
+              137,
+              149
+            ],
+            "area": {
+              "#365273": 2024,
+              "#568793": 372,
+              "#91e5db": 552,
+              "#83cfca": 124
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#365273",
+              226
+            ],
+            [
+              "#91e5db",
+              55
+            ],
+            [
+              "#568793",
+              32
+            ],
+            [
+              "#83cfca",
+              12
+            ],
+            [
+              "#594a44",
+              2
+            ],
+            [
+              "#446a82",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#578995",
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "cue": {
+        "grip": 46.0000019299984,
+        "startGap": 0,
+        "arc": 50.38321732997894
+      },
+      "openingCaptions": [
+        {
+          "text": "Αλεπού",
+          "lines": 1,
+          "pictureTop": 200.25,
+          "inside": true
+        },
+        {
+          "text": "Νυχτοπεταλούδα",
+          "lines": 1,
+          "pictureTop": 200.25,
+          "inside": true
+        }
+      ],
+      "fairCaptions": [
+        {
+          "text": "Νυχτοπεταλούδα ⤢",
+          "lines": 2,
+          "pictureTop": 231.171875,
+          "inside": true
+        },
+        {
+          "text": "Αλεπού ⤢",
+          "lines": 2,
+          "pictureTop": 231.171875,
+          "inside": true
+        }
+      ],
+      "jobs": [
+        {
+          "id": "moth",
+          "pair": 1,
+          "fraction": 0.17000003254343832,
+          "ink": "#598c96",
+          "geometry": {
+            "rgb": [
+              89,
+              140,
+              150
+            ],
+            "area": {
+              "#476e83": 2162,
+              "#61989f": 388,
+              "#88d6cf": 461,
+              "#78bebc": 61
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#476e83",
+              247
+            ],
+            [
+              "#88d6cf",
+              48
+            ],
+            [
+              "#61989f",
+              35
+            ],
+            [
+              "#78bebc",
+              5
+            ],
+            [
+              "#568894",
+              1
+            ],
+            [
+              "#5a8c97",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#598c96",
+              360
+            ]
+          ]
+        },
+        {
+          "id": "fox",
+          "pair": 1,
+          "fraction": 0.7399999899967955,
+          "ink": "#d9ae6d",
+          "geometry": {
+            "rgb": [
+              217,
+              174,
+              109
+            ],
+            "area": {
+              "#ecc374": 1908,
+              "#d7ac6c": 366,
+              "#9a6057": 675,
+              "#b88861": 123
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#ecc374",
+              211
+            ],
+            [
+              "#9a6057",
+              72
+            ],
+            [
+              "#d7ac6c",
+              33
+            ],
+            [
+              "#b88861",
+              10
+            ],
+            [
+              "#dfb46f",
+              2
+            ],
+            [
+              "#ddb26e",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#d9ae6d",
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "cue": {
+        "grip": 45.999998493194575,
+        "startGap": 0,
+        "arc": 88.76973892211913
+      },
+      "openingCaptions": [
+        {
+          "text": "Fox",
+          "lines": 1,
+          "pictureTop": 158.59375,
+          "inside": true
+        },
+        {
+          "text": "Moth",
+          "lines": 1,
+          "pictureTop": 158.59375,
+          "inside": true
+        }
+      ],
+      "fairCaptions": [
+        {
+          "text": "Moth ⤢",
+          "lines": 2,
+          "pictureTop": 143.375,
+          "inside": true
+        },
+        {
+          "text": "Fox ⤢",
+          "lines": 2,
+          "pictureTop": 143.375,
+          "inside": true
+        }
+      ],
+      "jobs": [
+        {
+          "id": "moth",
+          "pair": 1,
+          "fraction": 0.17000000727813533,
+          "ink": "#598c96",
+          "geometry": {
+            "rgb": [
+              89,
+              140,
+              150
+            ],
+            "area": {
+              "#476e83": 2162,
+              "#61989f": 388,
+              "#88d6cf": 461,
+              "#78bebc": 61
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#476e83",
+              240
+            ],
+            [
+              "#88d6cf",
+              48
+            ],
+            [
+              "#61989f",
+              39
+            ],
+            [
+              "#78bebc",
+              8
+            ],
+            [
+              "#503c37",
+              3
+            ],
+            [
+              "#507d8d",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#598c96",
+              360
+            ]
+          ]
+        },
+        {
+          "id": "fox",
+          "pair": 1,
+          "fraction": 0.7400000237909365,
+          "ink": "#d9ae6d",
+          "geometry": {
+            "rgb": [
+              217,
+              174,
+              109
+            ],
+            "area": {
+              "#9a6057": 676,
+              "#b88861": 122,
+              "#ecc374": 1908,
+              "#d7ac6c": 366
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#ecc374",
+              222
+            ],
+            [
+              "#9a6057",
+              75
+            ],
+            [
+              "#d7ac6c",
+              36
+            ],
+            [
+              "#b88861",
+              13
+            ],
+            [
+              "#64483d",
+              3
+            ],
+            [
+              "#503c37",
+              2
+            ]
+          ],
+          "spinning": [
+            [
+              "#d9ae6d",
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "cue": {
+        "grip": 46.0000012126565,
+        "startGap": 0,
+        "arc": 44.18516659617424
+      },
+      "openingCaptions": [
+        {
+          "text": "Fuchs",
+          "lines": 1,
+          "pictureTop": 183.59375,
+          "inside": true
+        },
+        {
+          "text": "Falter",
+          "lines": 1,
+          "pictureTop": 183.59375,
+          "inside": true
+        }
+      ],
+      "fairCaptions": [
+        {
+          "text": "Falter ⤢",
+          "lines": 2,
+          "pictureTop": 214.5,
+          "inside": true
+        },
+        {
+          "text": "Fuchs ⤢",
+          "lines": 2,
+          "pictureTop": 214.5,
+          "inside": true
+        }
+      ],
+      "jobs": [
+        {
+          "id": "moth",
+          "pair": 1,
+          "fraction": 0.16999999999999998,
+          "ink": "#598c96",
+          "geometry": {
+            "rgb": [
+              89,
+              140,
+              150
+            ],
+            "area": {
+              "#476e83": 2162,
+              "#61989f": 388,
+              "#88d6cf": 461,
+              "#78bebc": 61
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#476e83",
+              245
+            ],
+            [
+              "#88d6cf",
+              48
+            ],
+            [
+              "#61989f",
+              32
+            ],
+            [
+              "#78bebc",
+              6
+            ],
+            [
+              "#594a44",
+              2
+            ],
+            [
+              "#53818f",
+              1
+            ]
+          ],
+          "spinning": [
+            [
+              "#598c96",
+              360
+            ]
+          ]
+        },
+        {
+          "id": "fox",
+          "pair": 1,
+          "fraction": 0.7200000000000001,
+          "ink": "#d7ac6c",
+          "geometry": {
+            "rgb": [
+              215,
+              172,
+              108
+            ],
+            "area": {
+              "#ecc374": 1840,
+              "#d7ac6c": 372,
+              "#9a6057": 736,
+              "#b88861": 124
+            },
+            "clippedRays": 16
+          },
+          "resting": [
+            [
+              "#ecc374",
+              201
+            ],
+            [
+              "#9a6057",
+              82
+            ],
+            [
+              "#d7ac6c",
+              33
+            ],
+            [
+              "#b88861",
+              13
+            ],
+            [
+              "#e3b971",
+              2
+            ],
+            [
+              "#e4ba71",
+              2
+            ]
+          ],
+          "spinning": [
+            [
+              "#d7ac6c",
+              360
+            ]
+          ]
+        }
+      ]
+    }
+  }
+]

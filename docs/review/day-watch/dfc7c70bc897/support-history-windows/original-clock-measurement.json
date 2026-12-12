@@ -1,0 +1,16 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "surface": "map",
+  "error": "The expression evaluated to a falsy value:\n\n  assert.ok(record.targets[name]>=44)\n",
+  "record": {
+    "surface": "map",
+    "locale": "el-GR",
+    "targets": {
+      "small": 40.4393310546875
+    },
+    "recipes": [],
+    "pour": null
+  },
+  "screenshot": "map-failure-1797062910870.png"
+}

@@ -1,0 +1,278 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "started": "2026-12-12T08:39:42.336Z",
+  "views": [
+    {
+      "size": "native",
+      "before": {
+        "width": 1124,
+        "height": 811,
+        "scrollY": 0,
+        "scale": 1
+      },
+      "windowSize": {
+        "clientWidth": 1920,
+        "windowHeight": 1100,
+        "clientHeight": 1061,
+        "scale": 1,
+        "windowWidth": 1936
+      },
+      "opening": {
+        "width": 1920,
+        "height": 1061,
+        "scrollY": 0,
+        "visualScale": 1,
+        "deviceScale": 1,
+        "x": 754.6328125,
+        "y": 516.375,
+        "left": 368.5,
+        "top": 466.375,
+        "right": 1140.765625,
+        "bottom": 566.375,
+        "centreHitsButton": true
+      },
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "title": {
+        "file": "native-saved-title.png",
+        "sha256": "3c55ec37b20423b1ac04c245b06bbf7a45953fad3eab8f06b27d7d9cb59c25cb"
+      },
+      "contacts": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "x": 754.6328125,
+          "y": 516.375
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "x": 754.6328125,
+          "y": 516.375
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "x": 754,
+          "y": 516
+        }
+      ],
+      "boat": {
+        "file": "native-gulls-boat.png",
+        "sha256": "faeac346ba53bcd43462d14c8f59151cf0cc2e0628503ac38be908d1ead99234"
+      },
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "size": "full-hd",
+      "before": {
+        "width": 1124,
+        "height": 811,
+        "scrollY": 0,
+        "scale": 1
+      },
+      "windowSize": {
+        "scale": 1,
+        "clientWidth": 1920,
+        "windowWidth": 1936,
+        "windowHeight": 1100,
+        "clientHeight": 1061
+      },
+      "opening": {
+        "width": 1920,
+        "height": 1080,
+        "scrollY": 0,
+        "visualScale": 1,
+        "deviceScale": 1,
+        "x": 754.6328125,
+        "y": 516.375,
+        "left": 368.5,
+        "top": 466.375,
+        "right": 1140.765625,
+        "bottom": 566.375,
+        "centreHitsButton": true
+      },
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "title": {
+        "file": "full-hd-saved-title.png",
+        "sha256": "6cd0b50c75f4d1ca1e02b1a927033eaee2e6dafc6bb1828d05a205e21a0f5abe"
+      },
+      "contacts": [
+        {
+          "type": "pointerdown",
+          "trusted": true,
+          "x": 754.6328125,
+          "y": 516.375
+        },
+        {
+          "type": "pointerup",
+          "trusted": true,
+          "x": 754.6328125,
+          "y": 516.375
+        },
+        {
+          "type": "click",
+          "trusted": true,
+          "x": 754,
+          "y": 516
+        }
+      ],
+      "boat": {
+        "file": "full-hd-gulls-boat.png",
+        "sha256": "9c47290d185dadb62afd3a5510187d5604a5f2788a92c464a6f0f4fd79dd450f"
+      },
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    }
+  ],
+  "hostLaunches": [
+    {
+      "startedAt": "2026-12-12T08:39:42.613Z",
+      "hostPid": 168180,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1626,
+        "previousSimpleSampleMs": 4564,
+        "firstRichPaintByMs": 4782,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "verifiedListener": {
+        "pid": 28000,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5033,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": false,
+      "freshEndpointByMs": 5060,
+      "connectedByMs": 5120,
+      "gameDocumentByMs": 5120,
+      "menuMs": 5180,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 4587,
+        "interactiveDocumentFromLaunchMs": 4269,
+        "loadEventFromLaunchMs": 4313
+      },
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2607,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 645
+    },
+    {
+      "startedAt": "2026-12-12T08:39:51.239Z",
+      "hostPid": 17444,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1650,
+        "previousSimpleSampleMs": 3689,
+        "firstRichPaintByMs": 3907,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "verifiedListener": {
+        "pid": 139296,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 4799,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": true,
+      "freshEndpointByMs": 4802,
+      "previousPortReused": false,
+      "connectedByMs": 4819,
+      "gameDocumentByMs": 4819,
+      "menuMs": 4862,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 3865,
+        "interactiveDocumentFromLaunchMs": 3740,
+        "loadEventFromLaunchMs": 3781
+      },
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2208,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 670
+    },
+    {
+      "startedAt": "2026-12-12T08:40:01.665Z",
+      "hostPid": 128788,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1484,
+        "previousSimpleSampleMs": 3543,
+        "firstRichPaintByMs": 3762,
+        "firstSampleColours": 1,
+        "lastSampleColours": 61
+      },
+      "verifiedListener": {
+        "pid": 161400,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 4762,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": true,
+      "freshEndpointByMs": 4765,
+      "previousPortReused": false,
+      "connectedByMs": 4776,
+      "gameDocumentByMs": 4776,
+      "menuMs": 4805,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 3660,
+        "interactiveDocumentFromLaunchMs": 3511,
+        "loadEventFromLaunchMs": 3552
+      },
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2848,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 743
+    }
+  ],
+  "status": "pass",
+  "finished": "2026-12-12T08:40:12.185Z"
+}

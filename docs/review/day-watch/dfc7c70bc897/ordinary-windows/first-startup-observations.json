@@ -1,0 +1,90 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "ordinaryResultsSHA256": "1fa7f63566af2d210cbc19d8e66c123cc7ef8c7ab195757680af8598569e4f29",
+  "ordinaryBoards": 138,
+  "launches": 414,
+  "launchTimingCoverage": {
+    "nativeVisible": 407,
+    "document": 414,
+    "actionableCheck": 414,
+    "sameProcessExtendedDeadline": 414
+  },
+  "launchToFreshEndpointReadMs": {
+    "samples": 414,
+    "min": 2481,
+    "median": 3722,
+    "p95": 4832,
+    "max": 8812
+  },
+  "launchToGameDocumentMs": {
+    "samples": 414,
+    "min": 2488,
+    "median": 3732,
+    "p95": 4923,
+    "max": 9875
+  },
+  "launchToVisibleWindowUpperBoundMs": {
+    "samples": 407,
+    "min": 840,
+    "median": 1187,
+    "p95": 1453,
+    "max": 4032
+  },
+  "launchToFirstRichWindowImageUpperBoundMs": {
+    "samples": 406,
+    "min": 2364,
+    "median": 3089,
+    "p95": 3916,
+    "max": 12012
+  },
+  "launchToWebViewFirstContentfulPaintMs": {
+    "samples": 412,
+    "min": 2248,
+    "median": 2937,
+    "p95": 3736,
+    "max": 11537
+  },
+  "launchToControllerConnectionMs": {
+    "samples": 414,
+    "min": 2488,
+    "median": 3732,
+    "p95": 4923,
+    "max": 8864
+  },
+  "endpointDiscoveryMethods": [
+    "verified fresh loopback listener"
+  ],
+  "verifiedSyntheticLoopbackListeners": 414,
+  "launchToVerifiedSyntheticListenerMs": {
+    "samples": 414,
+    "min": 2478,
+    "median": 3719,
+    "p95": 4828,
+    "max": 8788
+  },
+  "launchToVisibleMenuInDocumentMs": {
+    "samples": 414,
+    "min": 2510,
+    "median": 3766,
+    "p95": 5133,
+    "max": 14639
+  },
+  "launchToRealShipButtonActionabilityCheckMs": {
+    "samples": 414,
+    "min": 2549,
+    "median": 3802,
+    "p95": 5169,
+    "max": 14671
+  },
+  "separatelyObservedFreshPortFileCreationMs": {
+    "samples": 0
+  },
+  "stalePortLaterReplacedOnSameHost": [],
+  "emptyOrInheritedPortAtEndOfObservation": [],
+  "attachmentFailures": [],
+  "lateArrivalSameProcess": [],
+  "independentPaintFiles": [],
+  "independentEndpointSamples": 0,
+  "failedWindows": []
+}

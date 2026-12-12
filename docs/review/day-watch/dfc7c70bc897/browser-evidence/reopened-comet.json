@@ -1,0 +1,248 @@
+{
+  "locale": "el-GR",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0",
+  "savedSha256": "31d30a0f19ac5a3b6d5d77537f16856796f5f6917cffd82e997e1e4fa5ec811d",
+  "cold": {
+    "scrollY": 5830,
+    "documentHeight": 7360,
+    "documentWidth": 1920,
+    "savedBeacons": [
+      [
+        "numeria",
+        "false"
+      ],
+      [
+        "crystals",
+        "true"
+      ],
+      [
+        "robots",
+        "true"
+      ],
+      [
+        "geometry",
+        "true"
+      ]
+    ],
+    "unsolved": [
+      {
+        "text": "➜ Συνέχισε εδώΠλανήτης ΝουμερίαΤαξίδεψε στα αριθμημένα νησιά",
+        "id": "numeria",
+        "x": 471.390625,
+        "y": 768.125,
+        "width": 480.203125,
+        "height": 240,
+        "fullyInViewport": true,
+        "visibleHeight": 240,
+        "minimumScrollPxForFullVisibility": 0
+      }
+    ],
+    "gulls": {
+      "text": "Παίξε με τους γλάρους▶",
+      "id": "gulls",
+      "x": 471.390625,
+      "y": 629.734375,
+      "width": 977.21875,
+      "height": 124,
+      "fullyInViewport": true,
+      "visibleHeight": 124,
+      "minimumScrollPxForFullVisibility": 0
+    },
+    "firstOptionalStory": {
+      "text": "Το εργαστήρι της Ράκελ▶",
+      "id": "toy-wheel-workshop",
+      "x": 512,
+      "y": -5655.765625,
+      "width": 324.4375,
+      "height": 71.59375,
+      "fullyInViewport": false,
+      "visibleHeight": 0,
+      "minimumScrollPxForFullVisibility": -5655.765625
+    },
+    "storyCount": 154
+  },
+  "gulls": {
+    "wheelStops": [],
+    "reached": true,
+    "positions": {
+      "scrollY": 5830,
+      "documentHeight": 7360,
+      "documentWidth": 1920,
+      "savedBeacons": [
+        [
+          "numeria",
+          "false"
+        ],
+        [
+          "crystals",
+          "true"
+        ],
+        [
+          "robots",
+          "true"
+        ],
+        [
+          "geometry",
+          "true"
+        ]
+      ],
+      "unsolved": [
+        {
+          "text": "➜ Συνέχισε εδώΠλανήτης ΝουμερίαΤαξίδεψε στα αριθμημένα νησιά",
+          "id": "numeria",
+          "x": 471.390625,
+          "y": 768.125,
+          "width": 480.203125,
+          "height": 240,
+          "fullyInViewport": true,
+          "visibleHeight": 240,
+          "minimumScrollPxForFullVisibility": 0
+        }
+      ],
+      "gulls": {
+        "text": "Παίξε με τους γλάρους▶",
+        "id": "gulls",
+        "x": 471.390625,
+        "y": 629.734375,
+        "width": 977.21875,
+        "height": 124,
+        "fullyInViewport": true,
+        "visibleHeight": 124,
+        "minimumScrollPxForFullVisibility": 0
+      },
+      "firstOptionalStory": {
+        "text": "Το εργαστήρι της Ράκελ▶",
+        "id": "toy-wheel-workshop",
+        "x": 512,
+        "y": -5655.765625,
+        "width": 324.4375,
+        "height": 71.59375,
+        "fullyInViewport": false,
+        "visibleHeight": 0,
+        "minimumScrollPxForFullVisibility": -5655.765625
+      },
+      "storyCount": 154
+    },
+    "gullsReturnedToIdenticalCheckpoint": true,
+    "unfinishedNumeriaSequence": [
+      "4",
+      "5",
+      "?",
+      "7",
+      "8"
+    ]
+  },
+  "firstPicture": {
+    "wheelStops": [
+      {
+        "wheelInput": -620,
+        "scrollY": 5210
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 4590
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 3970
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 3350
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 2730
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 2110
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 1490
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 870
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 250
+      },
+      {
+        "wheelInput": -88,
+        "scrollY": 162
+      }
+    ],
+    "reached": true,
+    "positions": {
+      "scrollY": 162,
+      "documentHeight": 7360,
+      "documentWidth": 1920,
+      "savedBeacons": [
+        [
+          "numeria",
+          "false"
+        ],
+        [
+          "crystals",
+          "true"
+        ],
+        [
+          "robots",
+          "true"
+        ],
+        [
+          "geometry",
+          "true"
+        ]
+      ],
+      "unsolved": [
+        {
+          "text": "➜ Συνέχισε εδώΠλανήτης ΝουμερίαΤαξίδεψε στα αριθμημένα νησιά",
+          "id": "numeria",
+          "x": 471.390625,
+          "y": 6436.125,
+          "width": 480.203125,
+          "height": 240,
+          "fullyInViewport": false,
+          "visibleHeight": 0,
+          "minimumScrollPxForFullVisibility": 5596.125
+        }
+      ],
+      "gulls": {
+        "text": "Παίξε με τους γλάρους▶",
+        "id": "gulls",
+        "x": 471.390625,
+        "y": 6297.734375,
+        "width": 977.21875,
+        "height": 124,
+        "fullyInViewport": false,
+        "visibleHeight": 0,
+        "minimumScrollPxForFullVisibility": 5341.734375
+      },
+      "firstOptionalStory": {
+        "text": "Το εργαστήρι της Ράκελ▶",
+        "id": "toy-wheel-workshop",
+        "x": 512,
+        "y": 12.234375,
+        "width": 324.4375,
+        "height": 71.59375,
+        "fullyInViewport": true,
+        "visibleHeight": 71.59375,
+        "minimumScrollPxForFullVisibility": 0
+      },
+      "storyCount": 154
+    }
+  },
+  "pictures": {
+    "el-GR-1920x1080-cold-three-beacons": "saved-map-el-gr-1920x1080-cold-three-beacons.png",
+    "el-GR-1920x1080-gullsAndNumeria": "saved-map-el-gr-1920x1080-gullsandnumeria.png",
+    "el-GR-1920x1080-firstOptionalStory": "saved-map-el-gr-1920x1080-firstoptionalstory.png"
+  }
+}

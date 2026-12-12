@@ -1,0 +1,2916 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "opening": {
+        "targetWidth": 45,
+        "targetHeight": 45,
+        "source": "rabbit",
+        "cueLength": 14.64826080876012
+      },
+      "blocked": [
+        196.74,
+        177.5956
+      ],
+      "days": [
+        {
+          "order": [
+            "puppy",
+            "carrots",
+            "rabbit"
+          ],
+          "stops": [
+            {
+              "stage": 0,
+              "code": "0000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1010",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0010",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1110",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0100",
+              "load": "",
+              "count": 4,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1101",
+              "load": "",
+              "count": 5,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0101",
+              "load": "",
+              "count": 6,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1111",
+              "load": "",
+              "count": 7,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "puppy": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                330.9999895218616,
+                180.78655487076043
+              ],
+              "arrived": "1010"
+            },
+            {
+              "load": [],
+              "arrived": "0010"
+            },
+            {
+              "load": [
+                "puppy"
+              ],
+              "arrived": "1110"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                209.00001047813845,
+                180.78655487076043
+              ],
+              "arrived": "0100"
+            },
+            {
+              "load": [
+                "carrots"
+              ],
+              "arrived": "1101"
+            },
+            {
+              "load": [],
+              "arrived": "0101"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1111"
+            }
+          ]
+        },
+        {
+          "order": [
+            "yarn",
+            "puppy",
+            "kitten",
+            "bone"
+          ],
+          "stops": [
+            {
+              "stage": 1,
+              "code": "00000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "10110",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "00110",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11111",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "kitten": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 500,
+                  "y": 262,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "yarn",
+                "puppy"
+              ],
+              "mid": [
+                330.9999895218616,
+                180.78655487076043
+              ],
+              "arrived": "10110"
+            },
+            {
+              "load": [],
+              "arrived": "00110"
+            },
+            {
+              "load": [
+                "kitten",
+                "bone"
+              ],
+              "arrived": "11111"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "opening": {
+        "targetWidth": 73.23541259765625,
+        "targetHeight": 73.23538208007812,
+        "source": "rabbit",
+        "cueLength": 26.616165541833446
+      },
+      "blocked": [
+        196.74,
+        177.5956
+      ],
+      "days": [
+        {
+          "order": [
+            "puppy",
+            "carrots",
+            "rabbit"
+          ],
+          "stops": [
+            {
+              "stage": 0,
+              "code": "0000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1010",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0010",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1110",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0100",
+              "load": "",
+              "count": 4,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1101",
+              "load": "",
+              "count": 5,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0101",
+              "load": "",
+              "count": 6,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1111",
+              "load": "",
+              "count": 7,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "puppy": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                330.99996451283215,
+                180.78656078555568
+              ],
+              "arrived": "1010"
+            },
+            {
+              "load": [],
+              "arrived": "0010"
+            },
+            {
+              "load": [
+                "puppy"
+              ],
+              "arrived": "1110"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                209.0000354871679,
+                180.78656078555568
+              ],
+              "arrived": "0100"
+            },
+            {
+              "load": [
+                "carrots"
+              ],
+              "arrived": "1101"
+            },
+            {
+              "load": [],
+              "arrived": "0101"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1111"
+            }
+          ]
+        },
+        {
+          "order": [
+            "yarn",
+            "puppy",
+            "kitten",
+            "bone"
+          ],
+          "stops": [
+            {
+              "stage": 1,
+              "code": "00000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "10110",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "00110",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11111",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "kitten": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 500,
+                  "y": 262,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "yarn",
+                "puppy"
+              ],
+              "mid": [
+                330.99996451283215,
+                180.78656078555568
+              ],
+              "arrived": "10110"
+            },
+            {
+              "load": [],
+              "arrived": "00110"
+            },
+            {
+              "load": [
+                "kitten",
+                "bone"
+              ],
+              "arrived": "11111"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "opening": {
+        "targetWidth": 44.999996185302734,
+        "targetHeight": 45,
+        "source": "rabbit",
+        "cueLength": 12.871028769400812
+      },
+      "days": [
+        {
+          "order": [
+            "puppy",
+            "carrots",
+            "rabbit"
+          ],
+          "stops": [
+            {
+              "stage": 0,
+              "code": "0000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1010",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0010",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1110",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0100",
+              "load": "",
+              "count": 4,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1101",
+              "load": "",
+              "count": 5,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0101",
+              "load": "",
+              "count": 6,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1111",
+              "load": "",
+              "count": 7,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "puppy": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1010"
+            },
+            {
+              "load": [],
+              "arrived": "0010"
+            },
+            {
+              "load": [
+                "puppy"
+              ],
+              "arrived": "1110"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "0100"
+            },
+            {
+              "load": [
+                "carrots"
+              ],
+              "arrived": "1101"
+            },
+            {
+              "load": [],
+              "arrived": "0101"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1111"
+            }
+          ]
+        },
+        {
+          "order": [
+            "yarn",
+            "puppy",
+            "kitten",
+            "bone"
+          ],
+          "stops": [
+            {
+              "stage": 1,
+              "code": "00000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "10110",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "00110",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11111",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "kitten": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 500,
+                  "y": 262,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "yarn",
+                "puppy"
+              ],
+              "arrived": "10110"
+            },
+            {
+              "load": [],
+              "arrived": "00110"
+            },
+            {
+              "load": [
+                "kitten",
+                "bone"
+              ],
+              "arrived": "11111"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "opening": {
+        "targetWidth": 45,
+        "targetHeight": 45,
+        "source": "rabbit",
+        "cueLength": 14.64826080876012
+      },
+      "blocked": [
+        196.74,
+        177.5956
+      ],
+      "days": [
+        {
+          "order": [
+            "carrots",
+            "puppy",
+            "rabbit"
+          ],
+          "stops": [
+            {
+              "stage": 0,
+              "code": "0000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1010",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0010",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1011",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0001",
+              "load": "",
+              "count": 4,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1101",
+              "load": "",
+              "count": 5,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0101",
+              "load": "",
+              "count": 6,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1111",
+              "load": "",
+              "count": 7,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "puppy": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                330.9999895218616,
+                180.78655487076043
+              ],
+              "arrived": "1010"
+            },
+            {
+              "load": [],
+              "arrived": "0010"
+            },
+            {
+              "load": [
+                "carrots"
+              ],
+              "arrived": "1011"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                209.00001047813845,
+                180.78655487076043
+              ],
+              "arrived": "0001"
+            },
+            {
+              "load": [
+                "puppy"
+              ],
+              "arrived": "1101"
+            },
+            {
+              "load": [],
+              "arrived": "0101"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1111"
+            }
+          ]
+        },
+        {
+          "order": [
+            "kitten",
+            "bone",
+            "puppy",
+            "yarn"
+          ],
+          "stops": [
+            {
+              "stage": 1,
+              "code": "00000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11001",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 421,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "01001",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 421,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11111",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "kitten": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 500,
+                  "y": 262,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "kitten",
+                "bone"
+              ],
+              "mid": [
+                330.9999895218616,
+                180.78655487076043
+              ],
+              "arrived": "11001"
+            },
+            {
+              "load": [],
+              "arrived": "01001"
+            },
+            {
+              "load": [
+                "puppy",
+                "yarn"
+              ],
+              "arrived": "11111"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "opening": {
+        "targetWidth": 73.23541259765625,
+        "targetHeight": 73.23538208007812,
+        "source": "rabbit",
+        "cueLength": 26.616165541833446
+      },
+      "blocked": [
+        196.74,
+        177.5956
+      ],
+      "days": [
+        {
+          "order": [
+            "carrots",
+            "puppy",
+            "rabbit"
+          ],
+          "stops": [
+            {
+              "stage": 0,
+              "code": "0000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1010",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0010",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1011",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0001",
+              "load": "",
+              "count": 4,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1101",
+              "load": "",
+              "count": 5,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0101",
+              "load": "",
+              "count": 6,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1111",
+              "load": "",
+              "count": 7,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "puppy": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                330.99996451283215,
+                180.78656078555568
+              ],
+              "arrived": "1010"
+            },
+            {
+              "load": [],
+              "arrived": "0010"
+            },
+            {
+              "load": [
+                "carrots"
+              ],
+              "arrived": "1011"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "mid": [
+                209.0000354871679,
+                180.78656078555568
+              ],
+              "arrived": "0001"
+            },
+            {
+              "load": [
+                "puppy"
+              ],
+              "arrived": "1101"
+            },
+            {
+              "load": [],
+              "arrived": "0101"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1111"
+            }
+          ]
+        },
+        {
+          "order": [
+            "kitten",
+            "bone",
+            "puppy",
+            "yarn"
+          ],
+          "stops": [
+            {
+              "stage": 1,
+              "code": "00000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11001",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 421,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "01001",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 421,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11111",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "kitten": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 500,
+                  "y": 262,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "kitten",
+                "bone"
+              ],
+              "mid": [
+                330.99996451283215,
+                180.78656078555568
+              ],
+              "arrived": "11001"
+            },
+            {
+              "load": [],
+              "arrived": "01001"
+            },
+            {
+              "load": [
+                "puppy",
+                "yarn"
+              ],
+              "arrived": "11111"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "opening": {
+        "targetWidth": 44.999996185302734,
+        "targetHeight": 45,
+        "source": "rabbit",
+        "cueLength": 12.871028769400812
+      },
+      "days": [
+        {
+          "order": [
+            "carrots",
+            "puppy",
+            "rabbit"
+          ],
+          "stops": [
+            {
+              "stage": 0,
+              "code": "0000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1010",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0010",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1011",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 421,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0001",
+              "load": "",
+              "count": 4,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1101",
+              "load": "",
+              "count": 5,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "0101",
+              "load": "",
+              "count": 6,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "puppy": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 498,
+                  "y": 242,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 0,
+              "code": "1111",
+              "load": "",
+              "count": 7,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "puppy": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 28407
+                },
+                "rabbit": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 22127
+                },
+                "carrots": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 26647
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1010"
+            },
+            {
+              "load": [],
+              "arrived": "0010"
+            },
+            {
+              "load": [
+                "carrots"
+              ],
+              "arrived": "1011"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "0001"
+            },
+            {
+              "load": [
+                "puppy"
+              ],
+              "arrived": "1101"
+            },
+            {
+              "load": [],
+              "arrived": "0101"
+            },
+            {
+              "load": [
+                "rabbit"
+              ],
+              "arrived": "1111"
+            }
+          ]
+        },
+        {
+          "order": [
+            "kitten",
+            "bone",
+            "puppy",
+            "yarn"
+          ],
+          "stops": [
+            {
+              "stage": 1,
+              "code": "00000",
+              "load": "",
+              "count": 0,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 42,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 119,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11001",
+              "load": "",
+              "count": 1,
+              "car": [
+                369,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 421,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "01001",
+              "load": "",
+              "count": 2,
+              "car": [
+                171,
+                169
+              ],
+              "ready": false,
+              "rug": false,
+              "guests": {
+                "kitten": {
+                  "x": 498,
+                  "y": 149,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 119,
+                  "y": 149,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 42,
+                  "y": 242,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 421,
+                  "y": 242,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            },
+            {
+              "stage": 1,
+              "code": "11111",
+              "load": "",
+              "count": 3,
+              "car": [
+                369,
+                169
+              ],
+              "ready": true,
+              "rug": true,
+              "guests": {
+                "kitten": {
+                  "x": 438,
+                  "y": 213,
+                  "bytes": 27119
+                },
+                "yarn": {
+                  "x": 500,
+                  "y": 262,
+                  "bytes": 17703
+                },
+                "puppy": {
+                  "x": 438,
+                  "y": 262,
+                  "bytes": 28407
+                },
+                "bone": {
+                  "x": 500,
+                  "y": 213,
+                  "bytes": 9887
+                }
+              },
+              "warn": []
+            }
+          ],
+          "trips": [
+            {
+              "load": [
+                "kitten",
+                "bone"
+              ],
+              "arrived": "11001"
+            },
+            {
+              "load": [],
+              "arrived": "01001"
+            },
+            {
+              "load": [
+                "puppy",
+                "yarn"
+              ],
+              "arrived": "11111"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

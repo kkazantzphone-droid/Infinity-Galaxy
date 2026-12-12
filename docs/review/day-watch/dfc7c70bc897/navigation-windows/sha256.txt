@@ -1,0 +1,16 @@
+54e4658b896a982c984cd095e14aa90ef86769051d4d9b82c4449c7fb2c27955  high-zoom-de-DE-old-save-ship-picture.png
+1193d1cd0f44f5cefdfca5ad05ce4c7ee8b519be842883cd285c9ca2b23b0eae  high-zoom-de-DE-old-save-ship.png
+a8fbbe22a64a79fd4b337d210b5af377f8f39ce64e4992e383d8f5738282b9dc  high-zoom-de-DE-old-save-title.png
+4d25004632ec74e21212c5d4213fdcde206a5654885ff6bc1aed4b65ed3a8c1e  high-zoom-el-GR-pristine-ship-picture.png
+d996082dd43e759468b477310377b64d8ee7722627655284fb85acf6f5bdfb72  high-zoom-el-GR-pristine-ship.png
+5ab1b697799fd29c8d519efdf6d56439271a4c64961a7b803cdde1eb05be8722  high-zoom-el-GR-pristine-title.png
+c5fcf49dca79acd259586a41763bd61be529b5d670825f81cb08764feb78aec4  picture-story-shortcut-360-touch-cold-map.png
+81d5aaf0b13721e986cdcf91f8aff9ee76d2b4ca377e3aa475ea93c82ad5e306  picture-story-shortcut-360-touch-first-direct-title.png
+c17408196fdb4cf9a2a3e3fc0e1faefc00a4d75a26288f8e9967af0a4dfb69f7  picture-story-shortcut-360-touch-map-returned.png
+ddea9ce89be6cb6dde1ed9cd5d252971fbea94c31a043c268a93def55f9dac02  README.md
+1ef8923dc41b6eb75c7e18014a7efa0f5873a1fda35fc88c91e51bbef09706ed  shelf-first-card-map-direct-return.png
+6405cd37ed550de89709e9eef649d94671d117da093f559f10eef742f3652857  shelf-first-card-map-picture-topics.png
+878c35f191cd9455df2daf127ead865f36aec60fbb583b28c9e42cb8b0936c67  shelf-first-card-map-swiped-return.png
+fda11463495cbf635a60581b4a12ecfbfee43354944e01c41fc0b4fc01037373  shelf-first-card-title-direct-return.png
+7eeed6bdbf41e57ee01413e8d1eef81880fe00be497dd4148d5c615652840d47  shelf-first-card-title-picture-topics.png
+ebbe1349796c71dd08da6864c527f1688e4c82a6093cc6d40e3f46bf258ecbc3  shelf-first-card-title-swiped-return.png

@@ -1,0 +1,260 @@
+{
+  "sourceRevision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "executableSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "surfaces": [
+    {
+      "entry": "title",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 154,
+      "atEntry": {
+        "top": -5236.125,
+        "bottom": -5170.53125,
+        "width": 317.640625,
+        "scroll": [
+          [
+            "window",
+            5836
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": -5236.125,
+        "bottom": -5170.53125,
+        "width": 317.640625,
+        "scroll": [
+          [
+            "window",
+            5836
+          ]
+        ]
+      },
+      "first": {
+        "id": "toy-wheel-workshop",
+        "timing": {
+          "ms": 61.90000009536743,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 336.875,
+          "bottom": 402.46875,
+          "width": 317.640625,
+          "scroll": [
+            [
+              "window",
+              263
+            ]
+          ]
+        },
+        "after": {
+          "top": 336.875,
+          "bottom": 402.46875,
+          "width": 317.640625,
+          "scroll": [
+            [
+              "window",
+              263
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 336.875,
+          "bottom": 402.46875,
+          "width": 317.640625,
+          "scroll": [
+            [
+              "window",
+              263
+            ]
+          ]
+        },
+        "after": {
+          "top": 34.875,
+          "bottom": 100.46875,
+          "width": 317.640625,
+          "scroll": [
+            [
+              "window",
+              565
+            ]
+          ]
+        },
+        "returned": {
+          "id": "picnic-cable-car",
+          "timing": {
+            "ms": 61.5,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 617.125,
+            "bottom": 682.71875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                565
+              ]
+            ]
+          },
+          "after": {
+            "top": 617.125,
+            "bottom": 682.71875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                565
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 154
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "entry": "map",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 154,
+      "atEntry": {
+        "top": -11835.75,
+        "bottom": -11764.15625,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            12339
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 110.25,
+        "bottom": 181.84375,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            393
+          ]
+        ]
+      },
+      "first": {
+        "id": "toy-wheel-workshop",
+        "timing": {
+          "ms": 61.5,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": -54.75,
+          "bottom": 16.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              558
+            ]
+          ]
+        },
+        "returned": {
+          "id": "spinning-colour-discs",
+          "timing": {
+            "ms": 62.5,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 654.28125,
+            "bottom": 725.875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                558
+              ]
+            ]
+          },
+          "after": {
+            "top": 654.28125,
+            "bottom": 725.875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                558
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 154
+      },
+      "rawSlotsUnchanged": true
+    }
+  ]
+}

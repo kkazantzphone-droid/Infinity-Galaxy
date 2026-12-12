@@ -1,0 +1,158 @@
+[
+  {
+    "id": "clothesline-parade",
+    "pictures": [
+      "clothesline-parade-harbour-de-de-pictured-clothesline.png",
+      "clothesline-parade-de-de-first-screen.png",
+      "clothesline-parade-de-de-ending.png",
+      "clothesline-parade-el-gr-ending.png",
+      "clothesline-parade-en-gb-ending.png"
+    ],
+    "measurements": "clothesline-parade-measurements.json",
+    "rawReceiptSha256": "74a2ec5f42c739698e471c4301f822faec5e0a265b3334a3705fcc85065533f3"
+  },
+  {
+    "id": "dumpling-basket",
+    "pictures": [
+      "dumpling-basket-harbour-de-de-pictured-dumpling-basket.png",
+      "dumpling-basket-de-de-first-screen.png",
+      "dumpling-basket-de-de-ending.png",
+      "dumpling-basket-el-gr-ending.png",
+      "dumpling-basket-en-gb-ending.png"
+    ],
+    "measurements": "dumpling-basket-measurements.json",
+    "rawReceiptSha256": "ace7dfc12f9ac80c6b5e0e0559bc1f7a679227e72a4a78ac8014343128716516"
+  },
+  {
+    "id": "firefly-counter",
+    "pictures": [
+      "firefly-counter-harbour-de-de-pictured-counter.png",
+      "firefly-counter-de-de-first-screen.png",
+      "firefly-counter-de-de-ending.png",
+      "firefly-counter-el-gr-ending.png",
+      "firefly-counter-en-gb-ending.png"
+    ],
+    "measurements": "firefly-counter-measurements.json",
+    "rawReceiptSha256": "6086f6db44c78f4adfa6c43abeaf223ee3badd3e97b41aabc391c90b54b8a166"
+  },
+  {
+    "id": "listening-loops",
+    "pictures": [
+      "listening-loops-harbour-de-de-pictured-loop-instrument.png",
+      "listening-loops-de-de-first-screen.png",
+      "listening-loops-de-de-ending.png",
+      "listening-loops-el-gr-ending.png",
+      "listening-loops-en-gb-ending.png"
+    ],
+    "measurements": "listening-loops-measurements.json",
+    "rawReceiptSha256": "20ed202b9a41239ec65a86adbb333483551efb7400e86f9062c34f5543d7a2df"
+  },
+  {
+    "id": "neighbour-gardens",
+    "pictures": [
+      "neighbour-gardens-harbour-de-de-pictured-gardens.png",
+      "neighbour-gardens-de-de-first-screen.png",
+      "neighbour-gardens-de-de-ending.png",
+      "neighbour-gardens-el-gr-ending.png",
+      "neighbour-gardens-en-gb-ending.png"
+    ],
+    "measurements": "neighbour-gardens-measurements.json",
+    "rawReceiptSha256": "ab987e69dac301dff1161c541a5764741bb7dca6c58d04da2e97c2b78e447894"
+  },
+  {
+    "id": "peg-knit-caterpillars",
+    "pictures": [
+      "peg-knit-caterpillars-harbour-de-de-pictured-wool-and-wood.png",
+      "peg-knit-caterpillars-de-de-first-screen.png",
+      "peg-knit-caterpillars-de-de-ending.png",
+      "peg-knit-caterpillars-el-gr-ending.png",
+      "peg-knit-caterpillars-en-gb-ending.png"
+    ],
+    "measurements": "peg-knit-caterpillars-measurements.json",
+    "rawReceiptSha256": "1dae79cc7406ee8d37f6b5b02517bfdf764ad35a081699546a1128d80fae410c"
+  },
+  {
+    "id": "picnic-cable-car",
+    "pictures": [
+      "picnic-cable-car-harbour-de-de-pictured-cable-car.png",
+      "picnic-cable-car-de-de-first-screen.png",
+      "picnic-cable-car-de-de-ending.png",
+      "picnic-cable-car-el-gr-ending.png",
+      "picnic-cable-car-en-gb-ending.png"
+    ],
+    "measurements": "picnic-cable-car-measurements.json",
+    "rawReceiptSha256": "6f4ba2407c848231ccaec286d0a5f3127d5127c2e240a3f22ad738e9bb06c650"
+  },
+  {
+    "id": "ribbon-reels",
+    "pictures": [
+      "ribbon-reels-harbour-de-de-pictured-reel.png",
+      "ribbon-reels-de-de-first-screen.png",
+      "ribbon-reels-de-de-ending.png",
+      "ribbon-reels-el-gr-ending.png",
+      "ribbon-reels-en-gb-ending.png"
+    ],
+    "measurements": "ribbon-reels-measurements.json",
+    "rawReceiptSha256": "8d4bd306cd38d75d829c9cff6393b2fb6891acfb1efd55af0939b8bf15d24efd"
+  },
+  {
+    "id": "sandglass-tea-room",
+    "pictures": [
+      "sandglass-tea-room-harbour-de-de-pictured-sandglass-tea-room.png",
+      "sandglass-tea-room-de-de-first-screen.png",
+      "sandglass-tea-room-de-de-ending.png",
+      "sandglass-tea-room-el-gr-ending.png",
+      "sandglass-tea-room-en-gb-ending.png"
+    ],
+    "measurements": "sandglass-tea-room-measurements.json",
+    "rawReceiptSha256": "84d015bed3239a3185445e908981a35847668181a9cc6f925aa5af9f7dbbfdc7"
+  },
+  {
+    "id": "spinning-colour-discs",
+    "pictures": [
+      "spinning-colour-discs-harbour-de-de-pictured-colour-discs.png",
+      "spinning-colour-discs-de-de-first-screen.png",
+      "spinning-colour-discs-de-de-ending.png",
+      "spinning-colour-discs-el-gr-ending.png",
+      "spinning-colour-discs-en-gb-ending.png"
+    ],
+    "measurements": "spinning-colour-discs-measurements.json",
+    "rawReceiptSha256": "0933a50c689ad05f01d4415aa705c89f72f5474d03e5c7af95105c417196389c"
+  },
+  {
+    "id": "stretchy-shape-board",
+    "pictures": [
+      "stretchy-shape-board-harbour-de-de-pictured-shape-board.png",
+      "stretchy-shape-board-de-de-first-screen.png",
+      "stretchy-shape-board-de-de-ending.png",
+      "stretchy-shape-board-el-gr-ending.png",
+      "stretchy-shape-board-en-gb-ending.png"
+    ],
+    "measurements": "stretchy-shape-board-measurements.json",
+    "rawReceiptSha256": "777716be9aec5571dbfd199faff478c0b863d0da7d63e35e68dc76832efb8a93"
+  },
+  {
+    "id": "toy-wheel-workshop",
+    "pictures": [
+      "toy-wheel-workshop-harbour-de-de-pictured-toy-wheel-workshop.png",
+      "toy-wheel-workshop-de-de-first-screen.png",
+      "toy-wheel-workshop-de-de-ending.png",
+      "toy-wheel-workshop-el-gr-ending.png",
+      "toy-wheel-workshop-en-gb-ending.png"
+    ],
+    "measurements": "toy-wheel-workshop-measurements.json",
+    "rawReceiptSha256": "3c1007d0afb225ca69bd24dc0d6a7070dfaeac3af3f278bb18e13aa175aa017d"
+  },
+  {
+    "id": "tumbling-picture-ladder",
+    "pictures": [
+      "tumbling-picture-ladder-harbour-de-de-pictured-ladder.png",
+      "tumbling-picture-ladder-de-de-first-screen.png",
+      "tumbling-picture-ladder-de-de-ending.png",
+      "tumbling-picture-ladder-el-gr-ending.png",
+      "tumbling-picture-ladder-en-gb-ending.png"
+    ],
+    "measurements": "tumbling-picture-ladder-measurements.json",
+    "rawReceiptSha256": "875ca8e2517afbf781759e048119b92dc24f8a575d1eea82ed72c09ce570c2ee"
+  }
+]

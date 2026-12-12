@@ -1,0 +1,30 @@
+[
+  {
+    "test": "gravity-sand",
+    "exitCode": 0,
+    "seconds": 50.2,
+    "start": "2026-12-12T08:09:53.8573252Z",
+    "finish": "2026-12-12T08:10:44.1010657Z"
+  },
+  {
+    "test": "acoustic-pipes",
+    "exitCode": 0,
+    "seconds": 34.3,
+    "start": "2026-12-12T08:10:44.1270485Z",
+    "finish": "2026-12-12T08:11:18.3998846Z"
+  },
+  {
+    "test": "spool-stitches",
+    "exitCode": 0,
+    "seconds": 49.6,
+    "start": "2026-12-12T08:11:18.4063230Z",
+    "finish": "2026-12-12T08:12:07.9944312Z"
+  },
+  {
+    "test": "cable-passengers",
+    "exitCode": 1,
+    "seconds": 26.1,
+    "start": "2026-12-12T08:12:08.0001974Z",
+    "finish": "2026-12-12T08:12:34.1461986Z"
+  }
+]

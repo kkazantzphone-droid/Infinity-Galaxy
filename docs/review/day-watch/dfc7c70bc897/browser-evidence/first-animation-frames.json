@@ -1,0 +1,27 @@
+{
+  "revision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "htmlSha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+  "passed": true,
+  "tests": 17,
+  "tool": "Chrome",
+  "rawLogSha256": "42a13305ad9de23d923dff9f09f1fb9483d7f588c52102a7089043b5e1b15a01",
+  "cases": [
+    "the first cart frame cannot unwind the spring beyond its starting length (12159.0399ms)",
+    "a late first buzz frame keeps the grain on its current side of the pattern (12086.4442ms)",
+    "a late first canoe frame continues from the last paddle stroke (7917.7881ms)",
+    "a late first roller frame starts at the last deposited prints (7442.493ms)",
+    "the first ibex frame stays inside the recorded walking film (11522.4049ms)",
+    "a late first railway frame holds the departure pose (19424.2867ms)",
+    "rainwheel holds its painted starting pose on an early animation frame (9826.4135ms)",
+    "moon-bakery holds its painted starting pose on an early animation frame (7749.7896ms)",
+    "ribbon-loom holds its painted starting pose on an early animation frame (7678.1185ms)",
+    "harbour-chimes holds its painted starting pose on an early animation frame (8468.7864ms)",
+    "sail-loft holds its painted starting pose on an early animation frame (11705.0872ms)",
+    "paper-fox holds its painted starting pose on an early animation frame (7377.5084ms)",
+    "pinecone-alley holds its painted starting pose on an early animation frame (7559.9625ms)",
+    "bubble-garden holds its painted starting pose on an early animation frame (7301.7267ms)",
+    "whisker-tunnel holds its painted starting pose on an early animation frame (13855.5275ms)",
+    "confetti-parade holds its painted starting pose on an early animation frame (13872.32ms)",
+    "a late first scout flight frame leaves the hive in the indicated direction (9416.6449ms)"
+  ]
+}

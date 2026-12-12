@@ -1,0 +1,1776 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "opening": {
+        "grip": 45.40000915527344,
+        "cue": "circle",
+        "paintedCueWidth": 15.877822580645162,
+        "pegs": 4,
+        "literalGuide": {
+          "centre": {
+            "x": 260.61048387096776,
+            "y": 273.28235887096776,
+            "hit": "wool"
+          },
+          "actual": [
+            {
+              "x": 104.27500000000002,
+              "y": 259.84727822580646,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 172.6717741935484,
+              "y": 242.74808467741934,
+              "index": 1,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 217.25181451612906,
+              "y": 269.007560483871,
+              "index": 2,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 140.91612903225808,
+              "y": 289.1601814516129,
+              "index": 3,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 104.27500000000002,
+              "y": 259.84727822580646,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            }
+          ]
+        }
+      },
+      "cast": {
+        "pegImageTop": 60,
+        "loopTop": 48.987342834472656,
+        "hookPresent": true,
+        "upperPresent": true
+      },
+      "coats": [
+        {
+          "knitted": {
+            "yarns": "pool,honey,berry",
+            "stitches": [
+              [
+                0,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                1,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                2,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                3,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                4,
+                "0",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                5,
+                "1",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                6,
+                "2",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                7,
+                "3",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                8,
+                "4",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                9,
+                "5",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                10,
+                "6",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                11,
+                "7",
+                "berry",
+                "#bc4e78"
+              ]
+            ]
+          },
+          "rounds": "1302/1302",
+          "colours": [
+            "honey",
+            "berry"
+          ],
+          "heldFit": {
+            "coatWidth": 93.36441802978516,
+            "coatHeight": 36.736724853515625,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 43,
+            "samples": 64,
+            "overlapStart": 21,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 93.36441040039062,
+            "coatHeight": 36.736724853515625,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 104.56813049316406,
+            "coatHeight": 36.736724853515625,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        },
+        {
+          "knitted": {
+            "yarns": "honey,honey,berry,leaf",
+            "stitches": [
+              [
+                0,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                1,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                2,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                3,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                4,
+                "0",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                5,
+                "1",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                6,
+                "2",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                7,
+                "3",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                8,
+                "4",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                9,
+                "5",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                10,
+                "6",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                11,
+                "7",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                12,
+                "8",
+                "leaf",
+                "#699043"
+              ],
+              [
+                13,
+                "9",
+                "leaf",
+                "#699043"
+              ],
+              [
+                14,
+                "10",
+                "leaf",
+                "#699043"
+              ],
+              [
+                15,
+                "11",
+                "leaf",
+                "#699043"
+              ]
+            ]
+          },
+          "rounds": "1302/1302/1302",
+          "colours": [
+            "honey",
+            "berry",
+            "leaf"
+          ],
+          "heldFit": {
+            "coatWidth": 97.89347839355469,
+            "coatHeight": 39.798126220703125,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 43,
+            "samples": 64,
+            "overlapStart": 21,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 97.89347839355469,
+            "coatHeight": 39.798126220703125,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 109.64068603515625,
+            "coatHeight": 39.798126220703125,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "opening": {
+        "grip": 68.796875,
+        "cue": "circle",
+        "paintedCueWidth": 28.85030241935484,
+        "pegs": 4,
+        "literalGuide": {
+          "centre": {
+            "x": 786.4707661290323,
+            "y": 322.50201612903226,
+            "hit": "wool"
+          },
+          "actual": [
+            {
+              "x": 502.40625,
+              "y": 298.09022177419354,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 626.6844758064516,
+              "y": 267.0206653225806,
+              "index": 1,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 707.687247983871,
+              "y": 314.734627016129,
+              "index": 2,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 568.983870967742,
+              "y": 351.3523185483871,
+              "index": 3,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 502.40625,
+              "y": 298.09022177419354,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            }
+          ]
+        }
+      },
+      "cast": {
+        "pegImageTop": 60,
+        "loopTop": 48.987342834472656,
+        "hookPresent": true,
+        "upperPresent": true
+      },
+      "coats": [
+        {
+          "knitted": {
+            "yarns": "pool,honey,berry",
+            "stitches": [
+              [
+                0,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                1,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                2,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                3,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                4,
+                "0",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                5,
+                "1",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                6,
+                "2",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                7,
+                "3",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                8,
+                "4",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                9,
+                "5",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                10,
+                "6",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                11,
+                "7",
+                "berry",
+                "#bc4e78"
+              ]
+            ]
+          },
+          "rounds": "1302/1302",
+          "colours": [
+            "honey",
+            "berry"
+          ],
+          "heldFit": {
+            "coatWidth": 169.6448974609375,
+            "coatHeight": 66.75128173828125,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 169.6448974609375,
+            "coatHeight": 66.75128173828125,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 190.00225830078125,
+            "coatHeight": 66.75128173828125,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        },
+        {
+          "knitted": {
+            "yarns": "honey,honey,berry,leaf",
+            "stitches": [
+              [
+                0,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                1,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                2,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                3,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                4,
+                "0",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                5,
+                "1",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                6,
+                "2",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                7,
+                "3",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                8,
+                "4",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                9,
+                "5",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                10,
+                "6",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                11,
+                "7",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                12,
+                "8",
+                "leaf",
+                "#699043"
+              ],
+              [
+                13,
+                "9",
+                "leaf",
+                "#699043"
+              ],
+              [
+                14,
+                "10",
+                "leaf",
+                "#699043"
+              ],
+              [
+                15,
+                "11",
+                "leaf",
+                "#699043"
+              ]
+            ]
+          },
+          "rounds": "1302/1302/1302",
+          "colours": [
+            "honey",
+            "berry",
+            "leaf"
+          ],
+          "heldFit": {
+            "coatWidth": 177.87432861328125,
+            "coatHeight": 72.31393432617188,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 177.87432861328125,
+            "coatHeight": 72.31393432617188,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 199.21923828125,
+            "coatHeight": 72.31393432617188,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "opening": {
+        "grip": 45.4000244140625,
+        "cue": "circle",
+        "paintedCueWidth": 13.951411290322582,
+        "pegs": 4
+      },
+      "coats": [
+        {
+          "knitted": {
+            "yarns": "pool,honey,berry",
+            "stitches": [
+              [
+                0,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                1,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                2,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                3,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                4,
+                "0",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                5,
+                "1",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                6,
+                "2",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                7,
+                "3",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                8,
+                "4",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                9,
+                "5",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                10,
+                "6",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                11,
+                "7",
+                "berry",
+                "#bc4e78"
+              ]
+            ]
+          },
+          "rounds": "0123/0123",
+          "colours": [
+            "honey",
+            "berry"
+          ],
+          "fit": {
+            "coatWidth": 82.03678131103516,
+            "coatHeight": 32.279541015625,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 91.88117980957031,
+            "coatHeight": 32.279541015625,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        },
+        {
+          "knitted": {
+            "yarns": "honey,honey,berry,leaf",
+            "stitches": [
+              [
+                0,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                1,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                2,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                3,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                4,
+                "0",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                5,
+                "1",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                6,
+                "2",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                7,
+                "3",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                8,
+                "4",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                9,
+                "5",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                10,
+                "6",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                11,
+                "7",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                12,
+                "8",
+                "leaf",
+                "#699043"
+              ],
+              [
+                13,
+                "9",
+                "leaf",
+                "#699043"
+              ],
+              [
+                14,
+                "10",
+                "leaf",
+                "#699043"
+              ],
+              [
+                15,
+                "11",
+                "leaf",
+                "#699043"
+              ]
+            ]
+          },
+          "rounds": "0123/0123/0123",
+          "colours": [
+            "honey",
+            "berry",
+            "leaf"
+          ],
+          "fit": {
+            "coatWidth": 86.0163345336914,
+            "coatHeight": 34.969512939453125,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 96.33829498291016,
+            "coatHeight": 34.969512939453125,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "opening": {
+        "grip": 45.40000915527344,
+        "cue": "circle",
+        "paintedCueWidth": 15.877822580645162,
+        "pegs": 4,
+        "literalGuide": {
+          "centre": {
+            "x": 260.61048387096776,
+            "y": 273.28235887096776,
+            "hit": "wool"
+          },
+          "actual": [
+            {
+              "x": 104.27500000000002,
+              "y": 259.84727822580646,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 172.6717741935484,
+              "y": 242.74808467741934,
+              "index": 1,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 217.25181451612906,
+              "y": 269.007560483871,
+              "index": 2,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 140.91612903225808,
+              "y": 289.1601814516129,
+              "index": 3,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            },
+            {
+              "x": 104.27500000000002,
+              "y": 259.84727822580646,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 21.98467741935484
+            }
+          ]
+        }
+      },
+      "cast": {
+        "pegImageTop": 60,
+        "loopTop": 48.987342834472656,
+        "hookPresent": true,
+        "upperPresent": true
+      },
+      "coats": [
+        {
+          "knitted": {
+            "yarns": "pool,leaf,pool",
+            "stitches": [
+              [
+                0,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                1,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                2,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                3,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                4,
+                "0",
+                "leaf",
+                "#699043"
+              ],
+              [
+                5,
+                "1",
+                "leaf",
+                "#699043"
+              ],
+              [
+                6,
+                "2",
+                "leaf",
+                "#699043"
+              ],
+              [
+                7,
+                "3",
+                "leaf",
+                "#699043"
+              ],
+              [
+                8,
+                "4",
+                "pool",
+                "#36899c"
+              ],
+              [
+                9,
+                "5",
+                "pool",
+                "#36899c"
+              ],
+              [
+                10,
+                "6",
+                "pool",
+                "#36899c"
+              ],
+              [
+                11,
+                "7",
+                "pool",
+                "#36899c"
+              ]
+            ]
+          },
+          "rounds": "3120/3120",
+          "colours": [
+            "leaf",
+            "pool"
+          ],
+          "heldFit": {
+            "coatWidth": 93.36441040039062,
+            "coatHeight": 36.736724853515625,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 93.36441040039062,
+            "coatHeight": 36.736724853515625,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 104.56813049316406,
+            "coatHeight": 36.736724853515625,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        },
+        {
+          "knitted": {
+            "yarns": "honey,leaf,pool,berry",
+            "stitches": [
+              [
+                0,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                1,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                2,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                3,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                4,
+                "0",
+                "leaf",
+                "#699043"
+              ],
+              [
+                5,
+                "1",
+                "leaf",
+                "#699043"
+              ],
+              [
+                6,
+                "2",
+                "leaf",
+                "#699043"
+              ],
+              [
+                7,
+                "3",
+                "leaf",
+                "#699043"
+              ],
+              [
+                8,
+                "4",
+                "pool",
+                "#36899c"
+              ],
+              [
+                9,
+                "5",
+                "pool",
+                "#36899c"
+              ],
+              [
+                10,
+                "6",
+                "pool",
+                "#36899c"
+              ],
+              [
+                11,
+                "7",
+                "pool",
+                "#36899c"
+              ],
+              [
+                12,
+                "8",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                13,
+                "9",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                14,
+                "10",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                15,
+                "11",
+                "berry",
+                "#bc4e78"
+              ]
+            ]
+          },
+          "rounds": "3120/3120/3120",
+          "colours": [
+            "leaf",
+            "pool",
+            "berry"
+          ],
+          "heldFit": {
+            "coatWidth": 97.89347839355469,
+            "coatHeight": 39.798126220703125,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 43,
+            "samples": 64,
+            "overlapStart": 21,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 97.89347839355469,
+            "coatHeight": 39.798126220703125,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 109.64068603515625,
+            "coatHeight": 39.798126220703125,
+            "sceneScale": 0.6106854838709678,
+            "toyWidth": 150.22862243652344,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "opening": {
+        "grip": 68.796875,
+        "cue": "circle",
+        "paintedCueWidth": 28.85030241935484,
+        "pegs": 4,
+        "literalGuide": {
+          "centre": {
+            "x": 786.4707661290323,
+            "y": 322.50201612903226,
+            "hit": "wool"
+          },
+          "actual": [
+            {
+              "x": 502.40625,
+              "y": 298.09022177419354,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 626.6844758064516,
+              "y": 267.0206653225806,
+              "index": 1,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 707.687247983871,
+              "y": 314.734627016129,
+              "index": 2,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 568.983870967742,
+              "y": 351.3523185483871,
+              "index": 3,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            },
+            {
+              "x": 502.40625,
+              "y": 298.09022177419354,
+              "index": 0,
+              "join": 0,
+              "cssDiameter": 39.94657258064516
+            }
+          ]
+        }
+      },
+      "cast": {
+        "pegImageTop": 60,
+        "loopTop": 48.987342834472656,
+        "hookPresent": true,
+        "upperPresent": true
+      },
+      "coats": [
+        {
+          "knitted": {
+            "yarns": "pool,leaf,pool",
+            "stitches": [
+              [
+                0,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                1,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                2,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                3,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                4,
+                "0",
+                "leaf",
+                "#699043"
+              ],
+              [
+                5,
+                "1",
+                "leaf",
+                "#699043"
+              ],
+              [
+                6,
+                "2",
+                "leaf",
+                "#699043"
+              ],
+              [
+                7,
+                "3",
+                "leaf",
+                "#699043"
+              ],
+              [
+                8,
+                "4",
+                "pool",
+                "#36899c"
+              ],
+              [
+                9,
+                "5",
+                "pool",
+                "#36899c"
+              ],
+              [
+                10,
+                "6",
+                "pool",
+                "#36899c"
+              ],
+              [
+                11,
+                "7",
+                "pool",
+                "#36899c"
+              ]
+            ]
+          },
+          "rounds": "3120/3120",
+          "colours": [
+            "leaf",
+            "pool"
+          ],
+          "heldFit": {
+            "coatWidth": 169.6448974609375,
+            "coatHeight": 66.75128173828125,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 169.6448974609375,
+            "coatHeight": 66.75128173828125,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 190.00225830078125,
+            "coatHeight": 66.75128173828125,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        },
+        {
+          "knitted": {
+            "yarns": "honey,leaf,pool,berry",
+            "stitches": [
+              [
+                0,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                1,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                2,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                3,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                4,
+                "0",
+                "leaf",
+                "#699043"
+              ],
+              [
+                5,
+                "1",
+                "leaf",
+                "#699043"
+              ],
+              [
+                6,
+                "2",
+                "leaf",
+                "#699043"
+              ],
+              [
+                7,
+                "3",
+                "leaf",
+                "#699043"
+              ],
+              [
+                8,
+                "4",
+                "pool",
+                "#36899c"
+              ],
+              [
+                9,
+                "5",
+                "pool",
+                "#36899c"
+              ],
+              [
+                10,
+                "6",
+                "pool",
+                "#36899c"
+              ],
+              [
+                11,
+                "7",
+                "pool",
+                "#36899c"
+              ],
+              [
+                12,
+                "8",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                13,
+                "9",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                14,
+                "10",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                15,
+                "11",
+                "berry",
+                "#bc4e78"
+              ]
+            ]
+          },
+          "rounds": "3120/3120/3120",
+          "colours": [
+            "leaf",
+            "pool",
+            "berry"
+          ],
+          "heldFit": {
+            "coatWidth": 177.87432861328125,
+            "coatHeight": 72.31393432617188,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "fit": {
+            "coatWidth": 177.87432861328125,
+            "coatHeight": 72.31393432617188,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 199.21923828125,
+            "coatHeight": 72.31393432617188,
+            "sceneScale": 1.1096270161290323,
+            "toyWidth": 272.96826171875,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "opening": {
+        "grip": 45.4000244140625,
+        "cue": "circle",
+        "paintedCueWidth": 13.951411290322582,
+        "pegs": 4
+      },
+      "coats": [
+        {
+          "knitted": {
+            "yarns": "pool,leaf,pool",
+            "stitches": [
+              [
+                0,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                1,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                2,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                3,
+                "",
+                "pool",
+                "#36899c"
+              ],
+              [
+                4,
+                "0",
+                "leaf",
+                "#699043"
+              ],
+              [
+                5,
+                "1",
+                "leaf",
+                "#699043"
+              ],
+              [
+                6,
+                "2",
+                "leaf",
+                "#699043"
+              ],
+              [
+                7,
+                "3",
+                "leaf",
+                "#699043"
+              ],
+              [
+                8,
+                "4",
+                "pool",
+                "#36899c"
+              ],
+              [
+                9,
+                "5",
+                "pool",
+                "#36899c"
+              ],
+              [
+                10,
+                "6",
+                "pool",
+                "#36899c"
+              ],
+              [
+                11,
+                "7",
+                "pool",
+                "#36899c"
+              ]
+            ]
+          },
+          "rounds": "0123/0123",
+          "colours": [
+            "leaf",
+            "pool"
+          ],
+          "fit": {
+            "coatWidth": 82.03678131103516,
+            "coatHeight": 32.279541015625,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 91.88117980957031,
+            "coatHeight": 32.279541015625,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        },
+        {
+          "knitted": {
+            "yarns": "honey,leaf,pool,berry",
+            "stitches": [
+              [
+                0,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                1,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                2,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                3,
+                "",
+                "honey",
+                "#dc9b3d"
+              ],
+              [
+                4,
+                "0",
+                "leaf",
+                "#699043"
+              ],
+              [
+                5,
+                "1",
+                "leaf",
+                "#699043"
+              ],
+              [
+                6,
+                "2",
+                "leaf",
+                "#699043"
+              ],
+              [
+                7,
+                "3",
+                "leaf",
+                "#699043"
+              ],
+              [
+                8,
+                "4",
+                "pool",
+                "#36899c"
+              ],
+              [
+                9,
+                "5",
+                "pool",
+                "#36899c"
+              ],
+              [
+                10,
+                "6",
+                "pool",
+                "#36899c"
+              ],
+              [
+                11,
+                "7",
+                "pool",
+                "#36899c"
+              ],
+              [
+                12,
+                "8",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                13,
+                "9",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                14,
+                "10",
+                "berry",
+                "#bc4e78"
+              ],
+              [
+                15,
+                "11",
+                "berry",
+                "#bc4e78"
+              ]
+            ]
+          },
+          "rounds": "0123/0123/0123",
+          "colours": [
+            "leaf",
+            "pool",
+            "berry"
+          ],
+          "fit": {
+            "coatWidth": 86.0163345336914,
+            "coatHeight": 34.969512939453125,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 63,
+            "samples": 64,
+            "overlapStart": 1,
+            "overlapEnd": 63
+          },
+          "stretched": {
+            "coatWidth": 96.33829498291016,
+            "coatHeight": 34.969512939453125,
+            "sceneScale": 0.5365927419354839,
+            "toyWidth": 132.00181579589844,
+            "centresOnWood": 60,
+            "samples": 64,
+            "overlapStart": 4,
+            "overlapEnd": 63
+          }
+        }
+      ]
+    }
+  }
+]

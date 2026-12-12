@@ -1,0 +1,208 @@
+{
+  "independentFeaturePreviews": [
+    {
+      "story": "neighbour-gardens",
+      "edition": "original",
+      "locale": "el-GR",
+      "width": 320,
+      "htmlSha256": "bafbb9e86fccdc9d2deb2e0e66a0f4726e559684021bc6906a6ac0a3406d764e",
+      "receiptSha256": "e58c38b0eaa48d08cb688a05f5099f89615115418efd9bfd7214c16b9ac4e870",
+      "first": "tuva-original-first.png",
+      "ending": "tuva-original-garden.png"
+    },
+    {
+      "story": "neighbour-gardens",
+      "edition": "painted",
+      "locale": "el-GR",
+      "width": 320,
+      "htmlSha256": "e6d1c20ac23186bd370d8cea0e729a9bc2b99894307523b1c810c55facce61a6",
+      "receiptSha256": "4fc7d72696472cd63a88734f66db0a35162bfd7c552fb645a08e2715845e7838",
+      "first": "tuva-painted-first.png",
+      "ending": "tuva-painted-garden.png"
+    },
+    {
+      "story": "firefly-counter",
+      "edition": "original",
+      "locale": "el-GR",
+      "width": 360,
+      "htmlSha256": "4d07ee413f85173b8e8a423b54211a14651b3c10b3dbb48d624a2cccf3ac55bc",
+      "physicalReceiptSha256": "d42fa7d2a0ec36ea079e0f5bc55938b8973e8fe851019641ea76c52e59f48ac2",
+      "first": "asta-original-first.png",
+      "ending": "asta-original-swarms.png",
+      "firstPicturedTap": [
+        0,
+        0
+      ],
+      "emptyStageSweep": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "canceledTouch": [
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "story": "firefly-counter",
+      "edition": "painted",
+      "locale": "el-GR",
+      "width": 320,
+      "htmlSha256": "bf8d9ee2afbbb08fd2b08b41e1e3dfe9892dda21563a650e30ee786c88af9801",
+      "receiptSha256": "21121200ad691abb1918dd3c2f58e715b20ee3f175c9cc15030e1ef77dde03cb",
+      "physicalReceiptSha256": "d8c1425c92982195fb5ed419e169021d8d2fd88b58c9b1a33a0f7a60a4c08320",
+      "first": "asta-painted-first.png",
+      "ending": "asta-painted-swarms.png",
+      "inputDuringCarry": "asta-peg-and-slot.png",
+      "engagedSamples": 42,
+      "physicalGripCssDiameter": 47.393310546875,
+      "actualSlotIntersections": [
+        {
+          "angle": 305.0000147150782,
+          "slow": -34.574776978812785,
+          "pin": [
+            95.67404821078128,
+            62.39477114508651
+          ],
+          "slot": {
+            "along": 24.333479661121544,
+            "apart": 5.448944193631178e-7,
+            "first": 24.320670114744082,
+            "end": 47.7320026681219
+          }
+        },
+        {
+          "angle": 305.0000147926824,
+          "slow": -34.57477708931294,
+          "pin": [
+            95.67404821160102,
+            62.39477119205077
+          ],
+          "slot": {
+            "along": 24.33347965913393,
+            "apart": 5.918237206969934e-7,
+            "first": 24.320670114744082,
+            "end": 47.7320026681219
+          }
+        }
+      ],
+      "savedSlotIntersections": [
+        {
+          "angle": 293.99999340274763,
+          "slow": -19.959689545212775,
+          "pin": [
+            94.92150249210498,
+            55.78975798127969
+          ],
+          "slot": {
+            "along": 26.09441754900874,
+            "apart": 2.499333504601964e-7,
+            "first": 24.320670114744082,
+            "end": 47.7320026681219
+          }
+        },
+        {
+          "angle": 316.0000048115561,
+          "slow": -49.623427969551,
+          "pin": [
+            95.1524724345552,
+            69.02200530532413
+          ],
+          "slot": {
+            "along": 25.56685694435066,
+            "apart": 1.674130203355162e-7,
+            "first": 24.320670114744082,
+            "end": 47.7320026681219
+          }
+        }
+      ]
+    }
+  ],
+  "paintedWheelEdge": [
+    {
+      "edition": "original",
+      "htmlSha256": "84056f508ef8ece21322663a84c4fb30952ff37dd5cef2b74d10cb857b7a0953",
+      "receiptSha256": "72130b42896834d2d5c23dc6f8617bfb8336931204a888d750dc01ca11231250",
+      "paintedContact": {
+        "chosen": {
+          "xy": [
+            180.85,
+            236
+          ],
+          "hit": "nut",
+          "alpha": 255,
+          "brassAlpha": 0
+        },
+        "before": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.8257506695125869,
+          "washer": "thin",
+          "turns": 4.353218833689073,
+          "position": 15.174249330487413,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": ""
+        },
+        "after": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -1.3999999999999986,
+          "washer": "thin",
+          "turns": 4.425,
+          "position": 14.600000000000001,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": ""
+        }
+      },
+      "screen": "rakel-original-painted-rim.png"
+    },
+    {
+      "edition": "corrected",
+      "htmlSha256": "9ef72a46302fea60d05be31d294f8a4be905b7dea69d09d41756e2bbc8d4bb5a",
+      "receiptSha256": "b8b6dfca85662daf43635c8421b677745267d4fe174328f0e6f647b23d276f9a",
+      "paintedContact": {
+        "chosen": {
+          "xy": [
+            180.85,
+            236
+          ],
+          "hit": "nut",
+          "alpha": 255,
+          "brassAlpha": 0
+        },
+        "before": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.6399975834926863,
+          "washer": "thin",
+          "turns": 4.329999697936586,
+          "position": 15.360002416507314,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": ""
+        },
+        "after": {
+          "mounted": true,
+          "stage": 0,
+          "gap": -0.6399975834926863,
+          "washer": "thin",
+          "turns": 4.329999697936586,
+          "position": 15.360002416507314,
+          "angle": 220,
+          "x": 180.85,
+          "y": 172,
+          "response": "tight"
+        }
+      },
+      "screen": "rakel-corrected-painted-rim.png"
+    }
+  ]
+}

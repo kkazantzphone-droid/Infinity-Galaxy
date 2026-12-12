@@ -1,0 +1,31 @@
+{
+  "revision": "a988f355b48b3e95bdc179c217b79300e9cd6db7",
+  "original": {
+    "hits": 0,
+    "measureMs": 298,
+    "targets": [
+      "play",
+      "home",
+      "play",
+      "home",
+      "play",
+      "home",
+      "play",
+      "home"
+    ]
+  },
+  "guarded": {
+    "hits": 8,
+    "measureMs": 109,
+    "targets": [
+      "play",
+      "home",
+      "play",
+      "home",
+      "play",
+      "home",
+      "play",
+      "home"
+    ]
+  }
+}

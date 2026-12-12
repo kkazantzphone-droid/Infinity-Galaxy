@@ -1,0 +1,116 @@
+{
+  "previous": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+  "current": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+  "rawReceiptSha256": "109dd36d4fd666e32d55d93936b43ef8c6703ee82cabddb032aff1660d7fd90e",
+  "profiles": [
+    {
+      "level": "explorer",
+      "locale": "el-GR",
+      "seed": "IG2-E-0-0-0-0-0-6-1-1-9",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystalsMoved": 1,
+      "files": {
+        "prior": {
+          "baseSha256": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+          "savedSha256": "61fc3bd3b13931e2022132f7280066d8f681aeadae2f175a7bc5a3ade52ce6e7",
+          "savedBytes": 82284448,
+          "change": {
+            "offset": 17,
+            "remove": 0,
+            "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-0-0-0-0-0-5-1-1-9-->\n<"
+          }
+        },
+        "current": {
+          "baseSha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+          "savedSha256": "f55aed1ef3f1a352584dcdd20d71bdd49d3af025ca9e05c032ab65478495082e",
+          "savedBytes": 90188214,
+          "change": {
+            "offset": 17,
+            "remove": 0,
+            "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-0-0-0-0-0-5-1-1-9-->\n<"
+          }
+        }
+      },
+      "archivedInput": {
+        "source": "27ab920f68e2",
+        "originalExport": "explorer-current.html",
+        "sha256": "61fc3bd3b13931e2022132f7280066d8f681aeadae2f175a7bc5a3ade52ce6e7",
+        "rereadAfterImport": true
+      },
+      "screenshot": "flight-125-explorer.png"
+    },
+    {
+      "level": "navigator",
+      "locale": "en-GB",
+      "seed": "IG2-E-1-1-0-0-0-C-1-1-4E",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystalsMoved": 2,
+      "files": {
+        "prior": {
+          "baseSha256": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+          "savedSha256": "ca626f7166a6a242b57c0a68f841e70d887e0719483d8e665eb0bfb5959da0e2",
+          "savedBytes": 82284449,
+          "change": {
+            "offset": 17,
+            "remove": 16,
+            "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-1-1-0-0-0-A-1-1-4E-->\n<html lang=\"en-GB"
+          }
+        },
+        "current": {
+          "baseSha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+          "savedSha256": "e09887c6bca6362b46f50bc14e8f3d24f3dbb688d78bb496573ecb37d31de3fe",
+          "savedBytes": 90188215,
+          "change": {
+            "offset": 17,
+            "remove": 16,
+            "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-1-1-0-0-0-A-1-1-4E-->\n<html lang=\"en-GB"
+          }
+        }
+      },
+      "archivedInput": {
+        "source": "27ab920f68e2",
+        "originalExport": "navigator-current.html",
+        "sha256": "ca626f7166a6a242b57c0a68f841e70d887e0719483d8e665eb0bfb5959da0e2",
+        "rereadAfterImport": true
+      },
+      "screenshot": "flight-125-navigator.png"
+    },
+    {
+      "level": "captain",
+      "locale": "de-DE",
+      "seed": "IG2-E-2-2-0-0-0-I-1-1-1YF",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystalsMoved": 3,
+      "files": {
+        "prior": {
+          "baseSha256": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+          "savedSha256": "5138140a139d8c4e599d17658e871da96e5db860b0ec373215b6f8e060f21b90",
+          "savedBytes": 82284450,
+          "change": {
+            "offset": 17,
+            "remove": 16,
+            "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-2-2-0-0-0-F-1-1-1YF-->\n<html lang=\"de-DE"
+          }
+        },
+        "current": {
+          "baseSha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+          "savedSha256": "c12e6419bc473d2839def1b4cd157de27db50fcd217a7c5aeff8d7561173082d",
+          "savedBytes": 90188216,
+          "change": {
+            "offset": 17,
+            "remove": 16,
+            "insertUtf8": "!--INFINITY-GALAXY-CHECKPOINT:IG2-E-2-2-0-0-0-F-1-1-1YF-->\n<html lang=\"de-DE"
+          }
+        }
+      },
+      "archivedInput": {
+        "source": "27ab920f68e2",
+        "originalExport": "captain-current.html",
+        "sha256": "5138140a139d8c4e599d17658e871da96e5db860b0ec373215b6f8e060f21b90",
+        "rereadAfterImport": true
+      },
+      "screenshot": "flight-125-captain.png"
+    }
+  ],
+  "restore": "At the zero-based byte offset in the HTML matching baseSha256, remove the indicated number of bytes and insert the UTF-8 bytes of insertUtf8. The result hashes to savedSha256."
+}

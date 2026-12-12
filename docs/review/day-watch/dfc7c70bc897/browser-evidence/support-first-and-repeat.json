@@ -1,0 +1,319 @@
+{
+  "checks": [
+    {
+      "name": "tideglass",
+      "passed": true
+    },
+    {
+      "name": "cometKeepEscape",
+      "passed": true
+    },
+    {
+      "name": "wagonEdgePickup",
+      "passed": true
+    },
+    {
+      "name": "sorrelQuickMap",
+      "passed": true
+    },
+    {
+      "name": "pictureStoryShortcut",
+      "passed": true
+    },
+    {
+      "name": "carouselKeyboard",
+      "passed": true
+    },
+    {
+      "name": "telephoneTwigDrop",
+      "passed": true
+    },
+    {
+      "name": "sorrelSwipe",
+      "passed": true
+    },
+    {
+      "name": "railwayConsists",
+      "passed": true
+    },
+    {
+      "name": "cinemaGermanTouch",
+      "passed": true
+    },
+    {
+      "name": "windKeyboardFocus",
+      "passed": true
+    },
+    {
+      "name": "loomKeyboardFocus",
+      "passed": true
+    },
+    {
+      "name": "title",
+      "passed": true
+    },
+    {
+      "name": "bramble",
+      "passed": true
+    },
+    {
+      "name": "orla",
+      "passed": true
+    },
+    {
+      "name": "ferry",
+      "passed": true
+    },
+    {
+      "name": "integrity",
+      "passed": true
+    },
+    {
+      "name": "portableDifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published111DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published90DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published80DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "coverFirstPictures",
+      "passed": true
+    },
+    {
+      "name": "visibleFirstActions",
+      "passed": true
+    },
+    {
+      "name": "desktopTitleRoutes",
+      "passed": true
+    },
+    {
+      "name": "published72DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published60DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "pictureBookComparison",
+      "passed": true
+    },
+    {
+      "name": "pictureBookTracked",
+      "passed": true
+    },
+    {
+      "name": "reopenedThreeBeaconComet",
+      "passed": true
+    },
+    {
+      "name": "firstAnimationFrames",
+      "passed": true
+    }
+  ],
+  "repeated": [
+    {
+      "support": "picture book",
+      "firstReceiptSha256": "ec03c760c7ade2e56974a33c7fe00da7e62060368a7257990cba97cb195a1c10",
+      "finalReceiptSha256": "2b326d9967d29fbcfa455e0befc4f97bb99d8480f332c90a109ab0f52df9ac26",
+      "firstError": "AssertionError [ERR_ASSERTION]: Scroll did not reach actual book page",
+      "loads": [
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4378
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3953
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 5216
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3724
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 5609
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4083
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 5070
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4677
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 5923
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3800
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4114
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4804
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4139
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4875
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4491
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3405
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4112
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4866
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4491
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4169
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3856
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4700
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 5098
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4507
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4360
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4083
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4445
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 3958
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4030
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4554
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4160
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4559
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4182
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 6655
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 3788
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4764
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 3580
+        }
+      ]
+    }
+  ]
+}

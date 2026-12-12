@@ -1,0 +1,51 @@
+[
+  {
+    "test": "day-matrix",
+    "exitCode": 0,
+    "seconds": 5348.4,
+    "start": "2026-12-12T06:35:05.1945179Z",
+    "finish": "2026-12-12T08:04:13.6273499Z"
+  },
+  {
+    "test": "threaded-toys",
+    "exitCode": 0,
+    "seconds": 81.0,
+    "start": "2026-12-12T08:04:13.6783467Z",
+    "finish": "2026-12-12T08:05:34.6612573Z"
+  },
+  {
+    "test": "peg-clamps",
+    "exitCode": 0,
+    "seconds": 36.8,
+    "start": "2026-12-12T08:05:34.6722457Z",
+    "finish": "2026-12-12T08:06:11.4368558Z"
+  },
+  {
+    "test": "elastic-pegs",
+    "exitCode": 0,
+    "seconds": 32.2,
+    "start": "2026-12-12T08:06:11.4413246Z",
+    "finish": "2026-12-12T08:06:43.6052328Z"
+  },
+  {
+    "test": "dumpling-seams",
+    "exitCode": 0,
+    "seconds": 33.2,
+    "start": "2026-12-12T08:06:43.6089809Z",
+    "finish": "2026-12-12T08:07:16.8542932Z"
+  },
+  {
+    "test": "firefly-wheels",
+    "exitCode": 0,
+    "seconds": 38.6,
+    "start": "2026-12-12T08:07:16.8597776Z",
+    "finish": "2026-12-12T08:07:55.4259012Z"
+  },
+  {
+    "test": "gravity-sand",
+    "exitCode": 1,
+    "seconds": 39.2,
+    "start": "2026-12-12T08:07:55.4306053Z",
+    "finish": "2026-12-12T08:08:34.6350465Z"
+  }
+]

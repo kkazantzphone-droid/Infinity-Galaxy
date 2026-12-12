@@ -1,0 +1,38 @@
+{
+  "revision": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "checks": {
+    "canonical": {
+      "bytes": 90188156,
+      "sha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249"
+    },
+    "independentlyBuilt": {
+      "bytes": 90188156,
+      "sha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249"
+    },
+    "independentlyTested": {
+      "bytes": 90188156,
+      "sha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249"
+    },
+    "independentDesktop": {
+      "bytes": 90278401,
+      "sha256": "3fb8fe595a864ca0f5315f52025fb77999c6e03e7ceb6880a99fdf6c5fd739e4"
+    },
+    "archiveDesktop": {
+      "bytes": 90278401,
+      "sha256": "3fb8fe595a864ca0f5315f52025fb77999c6e03e7ceb6880a99fdf6c5fd739e4"
+    },
+    "archivePortable": {
+      "bytes": 90188156,
+      "sha256": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249"
+    },
+    "zip": {
+      "bytes": 67285031,
+      "sha256": "dec40cc926e13d2710a3f63c0dfd1797952ff61fe249be53acedc02ef07f1fec"
+    },
+    "executable": {
+      "bytes": 90381824,
+      "sha256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82"
+    }
+  },
+  "embeddedResourceSha256": "3fb8fe595a864ca0f5315f52025fb77999c6e03e7ceb6880a99fdf6c5fd739e4"
+}

@@ -1,0 +1,244 @@
+{
+  "exeSHA256": "267d13f9fd99aa81e1ce4dafbc4e58e0d402a291b5b8e4b66ff49143f51adc82",
+  "cases": [
+    {
+      "locale": "el-GR",
+      "width": 360,
+      "height": 740,
+      "input": "touch",
+      "gulls": {
+        "x": 13,
+        "top": 383,
+        "bottom": 459,
+        "right": 332,
+        "width": 320,
+        "onScreen": true
+      },
+      "shortcut": {
+        "x": 13,
+        "top": 469,
+        "bottom": 534,
+        "right": 332,
+        "width": 320,
+        "onScreen": true
+      },
+      "firstStory": {
+        "x": 13,
+        "top": 600,
+        "bottom": 665,
+        "right": 330,
+        "width": 318,
+        "onScreen": true
+      },
+      "savedCometBefore": {
+        "x": 16,
+        "top": 11974,
+        "bottom": 12043,
+        "right": 329,
+        "width": 313,
+        "onScreen": false
+      },
+      "returnFromLandingFocusedGulls": true,
+      "headingAfterJump": {
+        "x": 16,
+        "top": 353,
+        "bottom": 387,
+        "right": 329,
+        "width": 313,
+        "onScreen": true
+      },
+      "savedCometAfterJump": {
+        "x": 16,
+        "top": 454,
+        "bottom": 523,
+        "right": 329,
+        "width": 313,
+        "onScreen": true
+      },
+      "tabToCometWithoutSelecting": true
+    },
+    {
+      "locale": "de-DE",
+      "width": 320,
+      "height": 640,
+      "input": "keyboard",
+      "gulls": {
+        "x": 11,
+        "top": 397,
+        "bottom": 473,
+        "right": 294,
+        "width": 283,
+        "onScreen": true
+      },
+      "shortcut": {
+        "x": 11,
+        "top": 482,
+        "bottom": 548,
+        "right": 294,
+        "width": 283,
+        "onScreen": true
+      },
+      "firstStory": {
+        "x": 11,
+        "top": 614,
+        "bottom": 679,
+        "right": 294,
+        "width": 283,
+        "onScreen": false
+      },
+      "savedCometBefore": {
+        "x": 14,
+        "top": 12231,
+        "bottom": 12300,
+        "right": 291,
+        "width": 276,
+        "onScreen": false
+      },
+      "returnFromLandingFocusedGulls": true,
+      "headingAfterJump": {
+        "x": 14,
+        "top": 304,
+        "bottom": 337,
+        "right": 291,
+        "width": 276,
+        "onScreen": true
+      },
+      "savedCometAfterJump": {
+        "x": 14,
+        "top": 404,
+        "bottom": 473,
+        "right": 291,
+        "width": 276,
+        "onScreen": true
+      },
+      "tabToCometWithoutSelecting": true
+    }
+  ],
+  "errors": [],
+  "highZoom": [
+    {
+      "locale": "el-GR",
+      "profile": "pristine",
+      "viewport": {
+        "w": 160,
+        "h": 340,
+        "dpr": 2,
+        "scroll": 0
+      },
+      "before": {
+        "gulls": {
+          "x": 72.5,
+          "y": 272.453125,
+          "left": 10.390625,
+          "right": 134.609375,
+          "top": 211.84375,
+          "bottom": 333.0625,
+          "centerHit": true,
+          "fullyVisible": true
+        },
+        "ships": {
+          "x": 72.5,
+          "y": 400.9609375,
+          "left": 10.390625,
+          "right": 134.609375,
+          "top": 342.65625,
+          "bottom": 459.265625,
+          "centerHit": false,
+          "fullyVisible": false
+        }
+      },
+      "gullsFirstTapReturnedFocus": true,
+      "shipCenterVisibleAfterGulls": true,
+      "initialShipPicture": {
+        "x": 72.5,
+        "y": 344.8828125,
+        "top": 349.765625,
+        "bottom": 401.765625,
+        "centerHit": false
+      },
+      "scrollToShip": 105,
+      "shipPictureTap": {
+        "x": 72.5,
+        "y": 270.765625,
+        "top": 244.765625,
+        "bottom": 296.765625,
+        "centerHit": true
+      },
+      "cometRect": {
+        "x": 72.5,
+        "y": 170.46875,
+        "left": 13.578125,
+        "right": 131.421875,
+        "top": 98.296875,
+        "bottom": 242.640625,
+        "centerHit": true,
+        "fullyVisible": true
+      },
+      "shipKind": "empty",
+      "allSlotsUnchanged": true
+    },
+    {
+      "locale": "de-DE",
+      "profile": "old-save",
+      "viewport": {
+        "w": 160,
+        "h": 340,
+        "dpr": 2,
+        "scroll": 0
+      },
+      "before": {
+        "gulls": {
+          "x": 72.5,
+          "y": 263.046875,
+          "left": 10.390625,
+          "right": 134.609375,
+          "top": 211.84375,
+          "bottom": 314.25,
+          "centerHit": true,
+          "fullyVisible": true
+        },
+        "ships": {
+          "x": 72.5,
+          "y": 382.1484375,
+          "left": 10.390625,
+          "right": 134.609375,
+          "top": 323.84375,
+          "bottom": 440.453125,
+          "centerHit": false,
+          "fullyVisible": false
+        }
+      },
+      "gullsFirstTapReturnedFocus": true,
+      "shipCenterVisibleAfterGulls": true,
+      "initialShipPicture": {
+        "x": 71.5,
+        "y": 335.4765625,
+        "top": 330.953125,
+        "bottom": 382.953125,
+        "centerHit": false
+      },
+      "scrollToShip": 105,
+      "shipPictureTap": {
+        "x": 71.5,
+        "y": 251.953125,
+        "top": 225.953125,
+        "bottom": 277.953125,
+        "centerHit": true
+      },
+      "cometRect": {
+        "x": 71.5,
+        "y": 162.0078125,
+        "left": 12.578125,
+        "right": 130.421875,
+        "top": 86.25,
+        "bottom": 237.765625,
+        "centerHit": true,
+        "fullyVisible": true
+      },
+      "shipKind": "ready",
+      "allSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61",
+  "rawSlotsUnchanged": true
+}

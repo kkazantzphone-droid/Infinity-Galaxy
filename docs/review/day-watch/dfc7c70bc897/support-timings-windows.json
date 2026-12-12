@@ -1,0 +1,200 @@
+[
+  {
+    "test": "day-matrix",
+    "exitCode": 0,
+    "seconds": 5348.4,
+    "start": "2026-12-12T06:35:05.1945179Z",
+    "finish": "2026-12-12T08:04:13.6273499Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "threaded-toys",
+    "exitCode": 0,
+    "seconds": 81,
+    "start": "2026-12-12T08:04:13.6783467Z",
+    "finish": "2026-12-12T08:05:34.6612573Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "peg-clamps",
+    "exitCode": 0,
+    "seconds": 36.8,
+    "start": "2026-12-12T08:05:34.6722457Z",
+    "finish": "2026-12-12T08:06:11.4368558Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "elastic-pegs",
+    "exitCode": 0,
+    "seconds": 32.2,
+    "start": "2026-12-12T08:06:11.4413246Z",
+    "finish": "2026-12-12T08:06:43.6052328Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "dumpling-seams",
+    "exitCode": 0,
+    "seconds": 33.2,
+    "start": "2026-12-12T08:06:43.6089809Z",
+    "finish": "2026-12-12T08:07:16.8542932Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "firefly-wheels",
+    "exitCode": 0,
+    "seconds": 38.6,
+    "start": "2026-12-12T08:07:16.8597776Z",
+    "finish": "2026-12-12T08:07:55.4259012Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "gravity-sand",
+    "exitCode": 1,
+    "seconds": 39.2,
+    "start": "2026-12-12T08:07:55.4306053Z",
+    "finish": "2026-12-12T08:08:34.6350465Z",
+    "sourceDirectory": "support-20261212T063505083Z",
+    "attempt": 1
+  },
+  {
+    "test": "gravity-sand",
+    "exitCode": 0,
+    "seconds": 50.2,
+    "start": "2026-12-12T08:09:53.8573252Z",
+    "finish": "2026-12-12T08:10:44.1010657Z",
+    "sourceDirectory": "support-20261212T080953796Z",
+    "attempt": 2
+  },
+  {
+    "test": "acoustic-pipes",
+    "exitCode": 0,
+    "seconds": 34.3,
+    "start": "2026-12-12T08:10:44.1270485Z",
+    "finish": "2026-12-12T08:11:18.3998846Z",
+    "sourceDirectory": "support-20261212T080953796Z",
+    "attempt": 2
+  },
+  {
+    "test": "spool-stitches",
+    "exitCode": 0,
+    "seconds": 49.6,
+    "start": "2026-12-12T08:11:18.4063230Z",
+    "finish": "2026-12-12T08:12:07.9944312Z",
+    "sourceDirectory": "support-20261212T080953796Z",
+    "attempt": 2
+  },
+  {
+    "test": "cable-passengers",
+    "exitCode": 1,
+    "seconds": 26.1,
+    "start": "2026-12-12T08:12:08.0001974Z",
+    "finish": "2026-12-12T08:12:34.1461986Z",
+    "sourceDirectory": "support-20261212T080953796Z",
+    "attempt": 2
+  },
+  {
+    "test": "cable-passengers",
+    "exitCode": 0,
+    "seconds": 69.9,
+    "start": "2026-12-12T08:14:17.5669171Z",
+    "finish": "2026-12-12T08:15:27.4996959Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "disc-light",
+    "exitCode": 0,
+    "seconds": 36,
+    "start": "2026-12-12T08:15:27.8558339Z",
+    "finish": "2026-12-12T08:16:03.8379972Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "spool-torque",
+    "exitCode": 0,
+    "seconds": 42.6,
+    "start": "2026-12-12T08:16:03.8411738Z",
+    "finish": "2026-12-12T08:16:46.3962875Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "garden-neighbours",
+    "exitCode": 0,
+    "seconds": 34.2,
+    "start": "2026-12-12T08:16:46.3995177Z",
+    "finish": "2026-12-12T08:17:20.5772567Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "ladder-hinges",
+    "exitCode": 0,
+    "seconds": 47.4,
+    "start": "2026-12-12T08:17:20.5814622Z",
+    "finish": "2026-12-12T08:18:08.0307703Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "direct-shelf",
+    "exitCode": 0,
+    "seconds": 40.3,
+    "start": "2026-12-12T08:18:08.0355585Z",
+    "finish": "2026-12-12T08:18:48.3006993Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "picture-story-shortcut",
+    "exitCode": 0,
+    "seconds": 62.6,
+    "start": "2026-12-12T08:18:48.3036660Z",
+    "finish": "2026-12-12T08:19:50.8900129Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "window-rapid-return",
+    "exitCode": 0,
+    "seconds": 25.3,
+    "start": "2026-12-12T08:19:50.8935525Z",
+    "finish": "2026-12-12T08:20:16.1699696Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "title-and-gulls",
+    "exitCode": 0,
+    "seconds": 56.2,
+    "start": "2026-12-12T08:20:16.1776696Z",
+    "finish": "2026-12-12T08:21:12.3957564Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "old-flights",
+    "exitCode": 0,
+    "seconds": 91.6,
+    "start": "2026-12-12T08:21:12.3996462Z",
+    "finish": "2026-12-12T08:22:43.9526175Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  },
+  {
+    "test": "owner-map",
+    "exitCode": 0,
+    "seconds": 51.3,
+    "start": "2026-12-12T08:22:43.9594436Z",
+    "finish": "2026-12-12T08:23:35.3048854Z",
+    "sourceDirectory": "support-20261212T081417504Z",
+    "attempt": 3
+  }
+]

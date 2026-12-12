@@ -1,0 +1,9 @@
+{
+  "cases": [
+    "✔ picture book opens from the new Windows title without creating a ship (38235.3388ms)",
+    "✔ picture book keeps every card and returns to a cold map in el-GR (34658.4712ms)",
+    "✔ picture book keeps every card and returns to a cold map in de-DE (36356.0936ms)",
+    "✔ picture book keeps every card and returns to a cold map in en-GB (23206.0657ms)"
+  ],
+  "rawLogSha256": "d58aa42c9469d3e33d5d54a80f791131938df3736b4fbbbb5b3d417414dc1e49"
+}
