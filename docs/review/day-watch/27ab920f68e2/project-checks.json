@@ -1,0 +1,79 @@
+{
+  "revision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "runStartUTC": "20261212T033815942Z",
+  "formatLintTypecheckBuild": "passed",
+  "unit": {
+    "passed": 689,
+    "files": 148
+  },
+  "projectLogSha256": "fabf5292d48e65c5b989d712733f20d0742f3d1e17cacea60d6d177d2ecee77d",
+  "installedChromeFirstRun": {
+    "tests": 763,
+    "pass": 758,
+    "fail": 5,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "logSha256": "362ba24be6f5a8c8651240b03f1e9486abffecbdd3a0695c5eff6b6d7f1c3db7",
+    "failedSuites": [
+      "bubble-patch.mjs",
+      "desktop-flight-import.mjs",
+      "pinecone-alley.mjs"
+    ],
+    "diagnostics": [
+      {
+        "file": "bubble-patch.mjs",
+        "title": "Mira finds the bubbles, seals both tyres and takes the repaired bicycles to the picnic",
+        "case": "el-GR / touch",
+        "reportedAt": "tests/e2e/story-entrances.mjs:99:13",
+        "callsite": "bubble-patch-route.mjs:133:13",
+        "error": "locator.tap: Timeout 7500ms exceeded.",
+        "cause": "The last picnic travel button resolved; the page intercepted the attempted tap, then the button detached during Playwright's retry.",
+        "enclosingEntryAlsoFailed": true
+      },
+      {
+        "file": "desktop-flight-import.mjs",
+        "title": "a saved ship previews imports and preserves its route until confirmation",
+        "case": "a saved ship previews imports and preserves its route until confirmation",
+        "reportedAt": "tests/e2e/desktop-flight-import.mjs:12:1",
+        "callsite": "desktop-flight-import.mjs:36:14",
+        "error": "page.goto: Target page, context or browser has been closed",
+        "cause": "The original single-response navigation did not complete before the owned browser was closed. A second same-source navigation disconnected after route.fulfill, before the import controls appeared.",
+        "enclosingEntryAlsoFailed": false
+      },
+      {
+        "file": "pinecone-alley.mjs",
+        "title": "Pinecone Alley is playable from the harbour and the saved map",
+        "case": "de-DE / keyboard",
+        "reportedAt": "tests/e2e/pinecone-alley.mjs:98:13",
+        "callsite": "pinecone-route.mjs:118:44",
+        "error": "locator.evaluate: Error: The roll did not complete on screen.",
+        "cause": "The observer did not see the completed roll in its 10000 ms window on the German keyboard saved-map journey.",
+        "enclosingEntryAlsoFailed": true
+      }
+    ]
+  },
+  "installedChromeFreshSameSourceRepeats": [
+    {
+      "suites": [
+        "bubble-patch.mjs",
+        "pinecone-alley.mjs"
+      ],
+      "tests": 9,
+      "pass": 9,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "logSha256": "7ab13d5f8112df7cf28862641bb44226b3d2658a4e489f1ea68080c80df486d6"
+    }
+  ],
+  "unresolvedOnThisSource": [
+    {
+      "file": "desktop-flight-import.mjs",
+      "title": "a saved ship previews imports and preserves its route until confirmation",
+      "cause": "The original single-response synthetic navigation did not complete. An independent exact-source diagnostic also disconnected during locally fulfilled navigation before the game controls appeared.",
+      "correctionRevision": "a988f355b48b3e95bdc179c217b79300e9cd6db7"
+    }
+  ]
+}

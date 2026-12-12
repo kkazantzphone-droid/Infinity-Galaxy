@@ -1,0 +1,170 @@
+[
+  {
+    "id": "bobbing-birds",
+    "pictures": [
+      "bobbing-birds-harbour-de-de-pictured-bobbingbirds.png",
+      "bobbing-birds-de-de-first-screen.png",
+      "bobbing-birds-de-de-ending.png",
+      "bobbing-birds-el-gr-ending.png",
+      "bobbing-birds-en-gb-ending.png"
+    ],
+    "measurements": "bobbing-birds-measurements.json",
+    "rawReceiptSha256": "61a941799b8d1db2d2305edf99cf0087fb396e18f1af56503925f5730201ec48"
+  },
+  {
+    "id": "bridge-lantern-walk",
+    "pictures": [
+      "bridge-lantern-walk-harbour-de-de-pictured-walk.png",
+      "bridge-lantern-walk-de-de-first-screen.png",
+      "bridge-lantern-walk-de-de-ending.png",
+      "bridge-lantern-walk-el-gr-ending.png",
+      "bridge-lantern-walk-en-gb-ending.png"
+    ],
+    "measurements": "bridge-lantern-walk-measurements.json",
+    "rawReceiptSha256": "dfb4bf626c8e0113a9bb88a2c12b0540a86792bc1791c706a17901e4ea290e6d"
+  },
+  {
+    "id": "folding-market-stalls",
+    "pictures": [
+      "folding-market-stalls-harbour-illustrated-stall.png",
+      "folding-market-stalls-de-de-first-screen.png",
+      "folding-market-stalls-de-de-ending.png",
+      "folding-market-stalls-el-gr-ending.png",
+      "folding-market-stalls-en-gb-ending.png"
+    ],
+    "measurements": "folding-market-stalls-measurements.json",
+    "rawReceiptSha256": "b4495fb491d50579bb664ba2596ec359c3dbd824ad22b5e6dbc832c57826c39e"
+  },
+  {
+    "id": "hidden-flower-clay",
+    "pictures": [
+      "hidden-flower-clay-harbour-de-de-pictured-clay.png",
+      "hidden-flower-clay-de-de-first-screen.png",
+      "hidden-flower-clay-de-de-ending.png",
+      "hidden-flower-clay-el-gr-ending.png",
+      "hidden-flower-clay-en-gb-ending.png"
+    ],
+    "measurements": "hidden-flower-clay-measurements.json",
+    "rawReceiptSha256": "d4b5263b8653bdd5826fa612ad1dadc750273cc08f3fb04698cf3a20e3320298"
+  },
+  {
+    "id": "ice-skating-friends",
+    "pictures": [
+      "ice-skating-friends-harbour-two-puffins.png",
+      "ice-skating-friends-de-de-first-screen.png",
+      "ice-skating-friends-de-de-ending.png",
+      "ice-skating-friends-el-gr-ending.png",
+      "ice-skating-friends-en-gb-ending.png"
+    ],
+    "measurements": "ice-skating-friends-measurements.json",
+    "rawReceiptSha256": "37b8d735eec950e7b1bd5871e7f17bcc52d07d7af62af200a6357c6184167fa0"
+  },
+  {
+    "id": "mooring-post",
+    "pictures": [
+      "mooring-post-harbour-illustrated-ferry.png",
+      "mooring-post-de-de-first-screen.png",
+      "mooring-post-de-de-ending.png",
+      "mooring-post-el-gr-ending.png",
+      "mooring-post-en-gb-ending.png"
+    ],
+    "measurements": "mooring-post-measurements.json",
+    "rawReceiptSha256": "4d42dccec6c433ffb2fc35673f4c1db5d03ba0106edd686225b5c90b02cdb521"
+  },
+  {
+    "id": "nesting-families",
+    "pictures": [
+      "nesting-families-harbour-de-de-pictured-nesting.png",
+      "nesting-families-de-de-first-screen.png",
+      "nesting-families-de-de-ending.png",
+      "nesting-families-el-gr-ending.png",
+      "nesting-families-en-gb-ending.png"
+    ],
+    "measurements": "nesting-families-measurements.json",
+    "rawReceiptSha256": "c0a4a62b914e937ba4a5237987605cd4030bad25b1b343a46ce25f71aa15231e"
+  },
+  {
+    "id": "paper-loop-garlands",
+    "pictures": [
+      "paper-loop-garlands-harbour-de-de-pictured-loop-garlands.png",
+      "paper-loop-garlands-de-de-first-screen.png",
+      "paper-loop-garlands-de-de-ending.png",
+      "paper-loop-garlands-el-gr-ending.png",
+      "paper-loop-garlands-en-gb-ending.png"
+    ],
+    "measurements": "paper-loop-garlands-measurements.json",
+    "rawReceiptSha256": "1c84bd7bcaa17c67a8cb4c5b71ea3a0b8bbbbb9cb7b755b52b1d0ab6f8916be2"
+  },
+  {
+    "id": "picnic-butter-churn",
+    "pictures": [
+      "picnic-butter-churn-harbour-de-de-pictured-butter-churn.png",
+      "picnic-butter-churn-de-de-first-screen.png",
+      "picnic-butter-churn-de-de-ending.png",
+      "picnic-butter-churn-el-gr-ending.png",
+      "picnic-butter-churn-en-gb-ending.png"
+    ],
+    "measurements": "picnic-butter-churn-measurements.json",
+    "rawReceiptSha256": "377babaa31f22762a96fc8b8ee6138d877e8eda0c679fab8565dc44f49f0448d"
+  },
+  {
+    "id": "rainbow-lanterns",
+    "pictures": [
+      "rainbow-lanterns-harbour-de-de-pictured-lanterns.png",
+      "rainbow-lanterns-de-de-first-screen.png",
+      "rainbow-lanterns-de-de-ending.png",
+      "rainbow-lanterns-el-gr-ending.png",
+      "rainbow-lanterns-en-gb-ending.png"
+    ],
+    "measurements": "rainbow-lanterns-measurements.json",
+    "rawReceiptSha256": "25069084cfd851d9dde822721bafab12f483b8156a43b19bf224d31cc3887f0a"
+  },
+  {
+    "id": "soap-skiffs",
+    "pictures": [
+      "soap-skiffs-harbour-soap-skiffs-invitation.png",
+      "soap-skiffs-de-de-first-screen.png",
+      "soap-skiffs-de-de-ending.png",
+      "soap-skiffs-el-gr-ending.png",
+      "soap-skiffs-en-gb-ending.png"
+    ],
+    "measurements": "soap-skiffs-measurements.json",
+    "rawReceiptSha256": "6436468ae9c7ed4720194fe00f3043794503d7c69125d22d09ef600e7fac6a3e"
+  },
+  {
+    "id": "spinning-basket",
+    "pictures": [
+      "spinning-basket-harbour-de-de-pictured-spin-basket.png",
+      "spinning-basket-de-de-first-screen.png",
+      "spinning-basket-de-de-ending.png",
+      "spinning-basket-el-gr-ending.png",
+      "spinning-basket-en-gb-ending.png"
+    ],
+    "measurements": "spinning-basket-measurements.json",
+    "rawReceiptSha256": "4f978de21d78646728b0f50ea200a78e39b69d4fd4fef23b464f3c4572fe6adb"
+  },
+  {
+    "id": "trampoline-garden",
+    "pictures": [
+      "trampoline-garden-harbour-de-de-pictured-frogs.png",
+      "trampoline-garden-de-de-first-screen.png",
+      "trampoline-garden-de-de-ending.png",
+      "trampoline-garden-el-gr-ending.png",
+      "trampoline-garden-en-gb-ending.png"
+    ],
+    "measurements": "trampoline-garden-measurements.json",
+    "rawReceiptSha256": "4b03ebb271a836dac42ab921ea85f4ac0e382fdd71fe916587e9a155bdd39255"
+  },
+  {
+    "id": "woven-sleeves",
+    "pictures": [
+      "woven-sleeves-harbour-de-de-pictured-wovensleeves.png",
+      "woven-sleeves-de-de-first-screen.png",
+      "woven-sleeves-de-de-ending.png",
+      "woven-sleeves-el-gr-ending.png",
+      "woven-sleeves-en-gb-ending.png"
+    ],
+    "measurements": "woven-sleeves-measurements.json",
+    "rawReceiptSha256": "b23db723018dd4889288654fd118665fda541afd332080f725808a9a20c834b5"
+  }
+]

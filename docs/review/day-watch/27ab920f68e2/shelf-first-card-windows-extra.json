@@ -1,0 +1,260 @@
+{
+  "sourceRevision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "executableSHA256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "surfaces": [
+    {
+      "entry": "title",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 141,
+      "atEntry": {
+        "top": -4727.125,
+        "bottom": -4661.53125,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            5327
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": -4727.125,
+        "bottom": -4661.53125,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            5327
+          ]
+        ]
+      },
+      "first": {
+        "id": "soap-skiffs",
+        "timing": {
+          "ms": 35.5,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 336.875,
+          "bottom": 402.46875,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              263
+            ]
+          ]
+        },
+        "after": {
+          "top": 336.875,
+          "bottom": 402.46875,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              263
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 336.875,
+          "bottom": 402.46875,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              263
+            ]
+          ]
+        },
+        "after": {
+          "top": 34.875,
+          "bottom": 100.46875,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              565
+            ]
+          ]
+        },
+        "returned": {
+          "id": "rainbow-lanterns",
+          "timing": {
+            "ms": 36.30000019073486,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 617.125,
+            "bottom": 702.71875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                565
+              ]
+            ]
+          },
+          "after": {
+            "top": 617.125,
+            "bottom": 702.71875,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                565
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 141
+      },
+      "rawSlotsUnchanged": true
+    },
+    {
+      "entry": "map",
+      "locale": "el-GR",
+      "size": [
+        360,
+        740
+      ],
+      "count": 141,
+      "atEntry": {
+        "top": -10811.75,
+        "bottom": -10740.15625,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            11315
+          ]
+        ]
+      },
+      "atShelf": {
+        "top": 110.25,
+        "bottom": 181.84375,
+        "width": 319.8125,
+        "scroll": [
+          [
+            "window",
+            393
+          ]
+        ]
+      },
+      "first": {
+        "id": "soap-skiffs",
+        "timing": {
+          "ms": 46,
+          "trusted": true,
+          "type": "touch"
+        },
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        }
+      },
+      "swipe": {
+        "before": {
+          "top": 110.25,
+          "bottom": 181.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              393
+            ]
+          ]
+        },
+        "after": {
+          "top": -54.75,
+          "bottom": 16.84375,
+          "width": 319.8125,
+          "scroll": [
+            [
+              "window",
+              558
+            ]
+          ]
+        },
+        "returned": {
+          "id": "rainbow-lanterns",
+          "timing": {
+            "ms": 52.69999980926514,
+            "trusted": true,
+            "type": "touch"
+          },
+          "before": {
+            "top": 575.5,
+            "bottom": 657.484375,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                558
+              ]
+            ]
+          },
+          "after": {
+            "top": 575.5,
+            "bottom": 657.484375,
+            "width": 319.8125,
+            "scroll": [
+              [
+                "window",
+                558
+              ]
+            ]
+          }
+        }
+      },
+      "book": {
+        "topics": [
+          "craft",
+          "garden",
+          "music",
+          "water",
+          "journey",
+          "sky"
+        ],
+        "count": 141
+      },
+      "rawSlotsUnchanged": true
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "checks": [
+    {
+      "name": "tideglass",
+      "passed": true
+    },
+    {
+      "name": "cometKeepEscape",
+      "passed": true
+    },
+    {
+      "name": "wagonEdgePickup",
+      "passed": true
+    },
+    {
+      "name": "sorrelQuickMap",
+      "passed": true
+    },
+    {
+      "name": "pictureStoryShortcut",
+      "passed": true
+    },
+    {
+      "name": "carouselKeyboard",
+      "passed": true
+    },
+    {
+      "name": "telephoneTwigDrop",
+      "passed": true
+    },
+    {
+      "name": "sorrelSwipe",
+      "passed": true
+    },
+    {
+      "name": "railwayConsists",
+      "passed": true
+    },
+    {
+      "name": "cinemaGermanTouch",
+      "passed": true
+    },
+    {
+      "name": "windKeyboardFocus",
+      "passed": true
+    },
+    {
+      "name": "loomKeyboardFocus",
+      "passed": true
+    },
+    {
+      "name": "title",
+      "passed": true
+    },
+    {
+      "name": "bramble",
+      "passed": true
+    },
+    {
+      "name": "orla",
+      "passed": true
+    },
+    {
+      "name": "ferry",
+      "passed": true
+    },
+    {
+      "name": "integrity",
+      "passed": true
+    },
+    {
+      "name": "portableDifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published90DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published80DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "coverFirstPictures",
+      "passed": true
+    },
+    {
+      "name": "visibleFirstActions",
+      "passed": true
+    },
+    {
+      "name": "desktopTitleRoutes",
+      "passed": true
+    },
+    {
+      "name": "published72DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "published60DifficultyFiles",
+      "passed": true
+    },
+    {
+      "name": "pictureBookComparison",
+      "passed": true
+    },
+    {
+      "name": "pictureBookTracked",
+      "passed": true
+    },
+    {
+      "name": "reopenedThreeBeaconComet",
+      "passed": true
+    },
+    {
+      "name": "firstAnimationFrames",
+      "passed": true
+    }
+  ],
+  "repeated": [
+    {
+      "support": "picture book",
+      "firstReceiptSha256": "727affee3842e68a2ef3552e43895fad32e167fe396c4c4a52757c9adf05c354",
+      "finalReceiptSha256": "868a0f30f37b6ddc9389371ec7bfc4b763ae4e3a2074d856e1de49c65e5aedf7",
+      "firstError": "page.goto: Timeout 7500ms exceeded.",
+      "loads": [
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4668
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4088
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4356
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3172
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3875
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4012
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3929
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4069
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4195
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3609
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3180
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 3812
+        },
+        {
+          "width": 320,
+          "height": 640,
+          "visibleMs": 4235
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4549
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3972
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3542
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4061
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4068
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4122
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3946
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4217
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3963
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3461
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 3754
+        },
+        {
+          "width": 360,
+          "height": 740,
+          "visibleMs": 4545
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4004
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4489
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 3708
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 3481
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4088
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4860
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 3906
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4056
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4261
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4058
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4661
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "visibleMs": 4174
+        }
+      ]
+    },
+    {
+      "support": "desktop title",
+      "firstReceiptSha256": "e60493130d7368b6f878bcd3fc2873c42a0cf2dde1bd9631edb2bcc7cd0f3b64",
+      "finalReceiptSha256": "cd0e328000bdcf245ab9a48cbd01da7046e774dd3efb6fd992d7d96bd2e36b28",
+      "firstError": "page.goto: Timeout 5000ms exceeded.",
+      "loads": [
+        5305,
+        3711,
+        4121,
+        4050
+      ]
+    }
+  ]
+}

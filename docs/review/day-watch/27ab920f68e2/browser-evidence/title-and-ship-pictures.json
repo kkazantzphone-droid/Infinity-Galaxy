@@ -1,0 +1,167 @@
+{
+  "rendererSha256": "ef6a0004ccf815c8cfe5933bbf00c51c10f0d815d6ee629da235ec3375ceb40e",
+  "titles": [
+    {
+      "locale": "de-DE",
+      "zoom": 1,
+      "width": 320,
+      "fileAndLanguageReadyMs": 5305,
+      "gullsFirstSwipes": 0,
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ]
+    },
+    {
+      "locale": "de-DE",
+      "zoom": 2,
+      "width": 160,
+      "fileAndLanguageReadyMs": 3711,
+      "gullsFirstSwipes": 0,
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "zoom": 1,
+      "width": 320,
+      "fileAndLanguageReadyMs": 4121,
+      "gullsFirstSwipes": 0,
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ]
+    },
+    {
+      "locale": "el-GR",
+      "zoom": 2,
+      "width": 160,
+      "fileAndLanguageReadyMs": 4050,
+      "gullsFirstSwipes": 0,
+      "normalShipEmblems": [
+        "comet",
+        "moon",
+        "sun"
+      ]
+    }
+  ],
+  "coldShipTrials": [
+    {
+      "locale": "de-DE",
+      "width": 160,
+      "height": 340,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 970,
+        "tap": [
+          79.90625,
+          331.25,
+          253
+        ],
+        "rect": [
+          42.40625,
+          307.75,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-de-de-160-hangar.png",
+      "sha256": "fde79a8ce731bdbb9523542eea36b7d27dc2aa1b175e6db88e1a605a3c70aa8d"
+    },
+    {
+      "locale": "de-DE",
+      "width": 320,
+      "height": 680,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 1444,
+        "tap": [
+          55.484375,
+          495.625,
+          253
+        ],
+        "rect": [
+          17.984375,
+          468.125,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-de-de-320-hangar.png",
+      "sha256": "c7e5dedb46eab76dcee692097e81aa8ae3ddf303b6a0ac9658e2110f19a4fcad"
+    },
+    {
+      "locale": "el-GR",
+      "width": 160,
+      "height": 340,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 970,
+        "tap": [
+          79.90625,
+          331.25,
+          253
+        ],
+        "rect": [
+          42.40625,
+          307.75,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-el-gr-160-hangar.png",
+      "sha256": "3a96ef480f46a915c87e8e12842ced445a3c7ff5be370312485e75397f7d4c68"
+    },
+    {
+      "locale": "el-GR",
+      "width": 320,
+      "height": 680,
+      "swipes": 0,
+      "paintedPixel": {
+        "visible": 1444,
+        "tap": [
+          55.484375,
+          519.625,
+          253
+        ],
+        "rect": [
+          17.984375,
+          492.125,
+          75.1875,
+          52
+        ],
+        "scrollY": 0
+      },
+      "ships": [
+        "comet",
+        "moon",
+        "sun"
+      ],
+      "shot": "ship-el-gr-320-hangar.png",
+      "sha256": "899fbf5c956376a261ad3b6cf2c4e806af9d202e1a75bdcaab4b85c90fc9479f"
+    }
+  ]
+}

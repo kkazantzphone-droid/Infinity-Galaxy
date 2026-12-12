@@ -1,0 +1,194 @@
+[
+  {
+    "locale": "de-DE",
+    "width": 320,
+    "topics": [
+      {
+        "topic": "craft",
+        "first": "pottery-wheel",
+        "paintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "garden",
+        "first": "pollen-garden",
+        "paintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "music",
+        "first": "firefly-choir",
+        "paintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "water",
+        "first": "duckling-canoe",
+        "paintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "journey",
+        "first": "clockwork-carousel",
+        "paintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "sky",
+        "first": "pocket-planetarium",
+        "paintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+        "swipes": 0,
+        "focusReturned": true
+      }
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "width": 160,
+    "topics": [
+      {
+        "topic": "craft",
+        "first": "pottery-wheel",
+        "paintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "garden",
+        "first": "pollen-garden",
+        "paintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "music",
+        "first": "firefly-choir",
+        "paintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "water",
+        "first": "duckling-canoe",
+        "paintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "journey",
+        "first": "clockwork-carousel",
+        "paintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "sky",
+        "first": "pocket-planetarium",
+        "paintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+        "swipes": 0,
+        "focusReturned": true
+      }
+    ]
+  },
+  {
+    "locale": "el-GR",
+    "width": 320,
+    "topics": [
+      {
+        "topic": "craft",
+        "first": "pottery-wheel",
+        "paintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "garden",
+        "first": "pollen-garden",
+        "paintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "music",
+        "first": "firefly-choir",
+        "paintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "water",
+        "first": "duckling-canoe",
+        "paintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "journey",
+        "first": "clockwork-carousel",
+        "paintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "sky",
+        "first": "pocket-planetarium",
+        "paintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+        "swipes": 0,
+        "focusReturned": true
+      }
+    ]
+  },
+  {
+    "locale": "el-GR",
+    "width": 160,
+    "topics": [
+      {
+        "topic": "craft",
+        "first": "pottery-wheel",
+        "paintingSha256": "fb491f837cd97c9ed7d9b6b7d201224668153e701d50aa168610458b285a6145",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "garden",
+        "first": "pollen-garden",
+        "paintingSha256": "08a61eff73166c6d399b8b7b8fcc1c05b0d6d65af39b91d8a8c5257ad56257a3",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "music",
+        "first": "firefly-choir",
+        "paintingSha256": "418381a0b5f7f898d2c9d9a82ae4d8f57269cef280843196851b8dc3d580b59a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "water",
+        "first": "duckling-canoe",
+        "paintingSha256": "2827452d9ca221ed96e099678b48c9944cb30d056484e99207046a1b1bc1fa3f",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "journey",
+        "first": "clockwork-carousel",
+        "paintingSha256": "e2d7edc59a455def22d83feef430e57d3058517e501e21d1f7a7b328da89f40a",
+        "swipes": 0,
+        "focusReturned": true
+      },
+      {
+        "topic": "sky",
+        "first": "pocket-planetarium",
+        "paintingSha256": "299c17ada6c9329ee49f0aa7cd9ffa11633b755b2f6ac039c90ea2e3f91953c4",
+        "swipes": 0,
+        "focusReturned": true
+      }
+    ]
+  }
+]

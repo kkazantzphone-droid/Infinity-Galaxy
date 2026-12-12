@@ -1,0 +1,75 @@
+{
+    "gullsTrial":  {
+                       "opening":  "Παίξε με τους γλάρους",
+                       "returnControl":  "Πίσω στον χάρτη των τεσσάρων κόσμων",
+                       "opened":  true,
+                       "returned":  true,
+                       "screenshot":  "bobbing-birds-cold-3-gulls-on-original-host.png"
+                   },
+    "buttonCount":  149,
+    "visible":  [
+                    {
+                        "focusable":  true,
+                        "name":  " Ήχος",
+                        "offersInvoke":  false,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Παίξε με τους γλάρους",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Διάλεξε το σκάφος σου",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Διάλεξε με εικόνες",
+                        "offersInvoke":  false,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Τα σαπουνοκαραβάκια της Σάνα",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Οι πτυσσόμενοι πάγκοι της Τίριλ",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Η Χίλντε και οι φίλοι της στον πάγο",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Το καραβάκι της Σίγκριντ",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Τα κρυμμένα λουλούδια της Γιούνια",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    },
+                    {
+                        "focusable":  true,
+                        "name":  "Ο κήπος με το τραμπολίνο της Φένια",
+                        "offersInvoke":  true,
+                        "enabled":  true
+                    }
+                ],
+    "providerTree":  [
+
+                     ]
+}

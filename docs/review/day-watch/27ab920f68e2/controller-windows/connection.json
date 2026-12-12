@@ -1,0 +1,31 @@
+{
+  "name": "bobbing-birds",
+  "launch": 3,
+  "observedBeforeCleanup": {
+    "startedAt": "2026-12-12T03:52:33.989Z",
+    "hostPid": 141604,
+    "endpointDiscovery": "verified fresh loopback listener",
+    "inheritedEndpointSeen": false,
+    "inheritedEndpointConnected": false,
+    "connections": 0,
+    "nativePaintClock": {
+      "nativeVisibleByMs": 1594,
+      "previousSimpleSampleMs": 3160,
+      "firstRichPaintByMs": 3423,
+      "firstSampleColours": 1,
+      "lastSampleColours": 62
+    },
+    "verifiedListener": {
+      "pid": 128004,
+      "loopback": true,
+      "profile": true,
+      "host": true
+    },
+    "listenerVerifiedByMs": 7370,
+    "lastEndpointIssue": "unavailable",
+    "firstPaintScreenshot": "bobbing-birds-cold-3-first-painted.png",
+    "hostExitBeforeCleanup": null,
+    "hostSignalBeforeCleanup": null,
+    "windowObserverIssue": "ETIMEDOUT"
+  }
+}

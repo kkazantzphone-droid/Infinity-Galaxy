@@ -1,0 +1,529 @@
+{
+  "sourceRevision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "executableSHA256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "collisions": [
+        {
+          "name": "owl",
+          "level": 1,
+          "raisedLidRoof": 127,
+          "childFoot": 202.0000267028809
+        },
+        {
+          "name": "owl",
+          "level": 1,
+          "offset": 16,
+          "rendered": 255.78694220976632,
+          "expected": 255.7869419362396
+        },
+        {
+          "name": "owl",
+          "level": 2,
+          "offset": -32,
+          "rendered": 247.2628830143211,
+          "expected": 247.2628705902025
+        },
+        {
+          "name": "fox",
+          "level": 1,
+          "raisedLidRoof": 127,
+          "childFoot": 202.0000267028809
+        },
+        {
+          "name": "fox",
+          "level": 1,
+          "offset": 16,
+          "rendered": 255.78694220976632,
+          "expected": 255.7869419362396
+        },
+        {
+          "name": "fox",
+          "level": 2,
+          "offset": -32,
+          "rendered": 247.2628830143211,
+          "expected": 247.2628705902025
+        }
+      ],
+      "families": {
+        "owl": {
+          "charm": "star",
+          "layers": [
+            {
+              "offset": 4.500037825297511,
+              "depth": 42,
+              "angle": 0
+            },
+            {
+              "offset": -7.499974783134974,
+              "depth": 67,
+              "angle": 180
+            }
+          ]
+        },
+        "fox": {
+          "charm": "heart",
+          "layers": [
+            {
+              "offset": 4.500037825297511,
+              "depth": 42,
+              "angle": 0
+            },
+            {
+              "offset": -7.499974783134974,
+              "depth": 67,
+              "angle": 180
+            }
+          ]
+        }
+      },
+      "reveals": [
+        {
+          "family": "owl",
+          "step": 0,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 1,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 2,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 3,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 4,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 0,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 1,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 2,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 3,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 4,
+          "layers": [
+            {
+              "level": 1,
+              "offset": 4.500037825297511,
+              "angle": 0,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": -7.499974783134974,
+              "angle": 180,
+              "depth": 67
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "collisions": [
+        {
+          "name": "fox",
+          "level": 1,
+          "raisedLidRoof": 127,
+          "childFoot": 201.99998282156278
+        },
+        {
+          "name": "fox",
+          "level": 1,
+          "offset": 32,
+          "rendered": 239.99999992165903,
+          "expected": 240
+        },
+        {
+          "name": "fox",
+          "level": 2,
+          "offset": -32,
+          "rendered": 247.26286655347556,
+          "expected": 247.2628705902025
+        },
+        {
+          "name": "owl",
+          "level": 1,
+          "raisedLidRoof": 127,
+          "childFoot": 201.99998282156278
+        },
+        {
+          "name": "owl",
+          "level": 1,
+          "offset": 32,
+          "rendered": 239.99999992165903,
+          "expected": 240
+        },
+        {
+          "name": "owl",
+          "level": 2,
+          "offset": -32,
+          "rendered": 247.26286655347556,
+          "expected": 247.2628705902025
+        }
+      ],
+      "families": {
+        "fox": {
+          "charm": "leaf",
+          "layers": [
+            {
+              "offset": -6.000028266084598,
+              "depth": 42,
+              "angle": 180
+            },
+            {
+              "offset": 9.720706511330548,
+              "depth": 67,
+              "angle": 0
+            }
+          ]
+        },
+        "owl": {
+          "charm": "heart",
+          "layers": [
+            {
+              "offset": -6.000028266084598,
+              "depth": 42,
+              "angle": 180
+            },
+            {
+              "offset": 9.720706511330548,
+              "depth": 67,
+              "angle": 0
+            }
+          ]
+        }
+      },
+      "reveals": [
+        {
+          "family": "fox",
+          "step": 0,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 1,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 2,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 3,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "fox",
+          "step": 4,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 0,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 1,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 2,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 3,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        },
+        {
+          "family": "owl",
+          "step": 4,
+          "layers": [
+            {
+              "level": 1,
+              "offset": -6.000028266084598,
+              "angle": 180,
+              "depth": 42
+            },
+            {
+              "level": 2,
+              "offset": 9.720706511330548,
+              "angle": 0,
+              "depth": 67
+            }
+          ]
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

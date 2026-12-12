@@ -1,0 +1,256 @@
+{
+  "sourceRevision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "executableSHA256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "original": false,
+      "trials": [
+        {
+          "name": "empty corner",
+          "initial": {
+            "stage": 0,
+            "speed": 0,
+            "angle": 0,
+            "hand": 0,
+            "bowl": 0,
+            "poured": 0,
+            "leaves": 8
+          },
+          "blank": {
+            "stage": 0,
+            "speed": 0,
+            "angle": 0,
+            "hand": 0,
+            "bowl": 0,
+            "poured": 0,
+            "leaves": 8
+          }
+        },
+        {
+          "name": "wooden grip",
+          "stage": 0,
+          "turn": 27,
+          "handDisplacement": 26.99998864552515,
+          "basketDisplacement": 30,
+          "actual": {
+            "stage": 0,
+            "speed": 1.25,
+            "angle": 30,
+            "hand": 26.99998864552515,
+            "bowl": 0.12375,
+            "poured": 0,
+            "leaves": 7.87625
+          }
+        },
+        {
+          "name": "hand-metered jar",
+          "stage": 0,
+          "expected": 2.3889503692388536,
+          "actual": 2.388951086403602,
+          "paint": {
+            "hand": -108.00003051757814,
+            "rotor": 133.212890625,
+            "inner": 100.08707347830091,
+            "outer": 106,
+            "level": 10.485629080372085,
+            "fill": 18.514370919627915
+          }
+        },
+        {
+          "name": "served",
+          "stage": 0,
+          "kept": 5.687977069616318,
+          "capacity": 8
+        },
+        {
+          "name": "wooden grip",
+          "stage": 1,
+          "turn": 27,
+          "handDisplacement": 26.999988645525036,
+          "basketDisplacement": 30,
+          "actual": {
+            "stage": 1,
+            "speed": 1.25,
+            "angle": 30,
+            "hand": 26.999988645525036,
+            "bowl": 0.12375,
+            "poured": 0,
+            "leaves": 9.87625
+          }
+        },
+        {
+          "name": "crossed and reversed housing seam",
+          "first": 237.99999756053285,
+          "second": 161.00003035551094,
+          "paint": {
+            "hand": 161.00003051757812,
+            "rotor": 128.9296875,
+            "inner": 91,
+            "outer": 106,
+            "level": 29,
+            "fill": 0
+          }
+        },
+        {
+          "name": "hand-metered jar",
+          "stage": 1,
+          "expected": 6.2,
+          "actual": 6.200001260843249,
+          "paint": {
+            "hand": 161.00003051757812,
+            "rotor": 128.9296875,
+            "inner": 100.56391187985469,
+            "outer": 106,
+            "level": -9.440007817228143,
+            "fill": 38.44000781722814
+          }
+        },
+        {
+          "name": "served",
+          "stage": 1,
+          "kept": 10,
+          "capacity": 10
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "original": false,
+      "trials": [
+        {
+          "name": "empty corner",
+          "initial": {
+            "stage": 0,
+            "speed": 0,
+            "angle": 0,
+            "hand": 0,
+            "bowl": 0,
+            "poured": 0,
+            "leaves": 8
+          },
+          "blank": {
+            "stage": 0,
+            "speed": 0,
+            "angle": 0,
+            "hand": 0,
+            "bowl": 0,
+            "poured": 0,
+            "leaves": 8
+          }
+        },
+        {
+          "name": "cancelled held crank",
+          "before": {
+            "stage": 0,
+            "speed": 0,
+            "angle": 0,
+            "hand": 0,
+            "bowl": 0,
+            "poured": 0,
+            "leaves": 8
+          },
+          "after": {
+            "stage": 0,
+            "speed": 0,
+            "angle": 0,
+            "hand": 0,
+            "bowl": 0,
+            "poured": 0,
+            "leaves": 8
+          }
+        },
+        {
+          "name": "wooden grip",
+          "stage": 0,
+          "turn": 27,
+          "handDisplacement": 26.999995864730522,
+          "basketDisplacement": 30,
+          "actual": {
+            "stage": 0,
+            "speed": 1.25,
+            "angle": 30,
+            "hand": 26.999995864730522,
+            "bowl": 0.12375,
+            "poured": 0,
+            "leaves": 7.87625
+          }
+        },
+        {
+          "name": "hand-metered jar",
+          "stage": 0,
+          "expected": 2.068455267333984,
+          "actual": 2.0684533305345925,
+          "paint": {
+            "hand": 108.00000762939455,
+            "rotor": -126.09375000000001,
+            "inner": 100.90045795113312,
+            "outer": 106,
+            "level": 12.969486688356909,
+            "fill": 16.03051331164309
+          }
+        },
+        {
+          "name": "served",
+          "stage": 0,
+          "kept": 4.924893493652343,
+          "capacity": 8
+        },
+        {
+          "name": "wooden grip",
+          "stage": 1,
+          "turn": 27,
+          "handDisplacement": 26.999995864730636,
+          "basketDisplacement": 30,
+          "actual": {
+            "stage": 1,
+            "speed": 1.25,
+            "angle": 30,
+            "hand": 26.999995864730636,
+            "bowl": 0.12375,
+            "poured": 0,
+            "leaves": 9.87625
+          }
+        },
+        {
+          "name": "crossed and reversed housing seam",
+          "first": -184.00000052796452,
+          "second": -107.00002587663369,
+          "paint": {
+            "hand": -107.0000228881836,
+            "rotor": 97.28466796875,
+            "inner": 91,
+            "outer": 106,
+            "level": 29,
+            "fill": 0
+          }
+        },
+        {
+          "name": "hand-metered jar",
+          "stage": 1,
+          "expected": 6.200000000000001,
+          "actual": 6.199993609406966,
+          "paint": {
+            "hand": -107.0000228881836,
+            "rotor": 97.28466796875,
+            "inner": 100.56390063824972,
+            "outer": 106,
+            "level": -9.439960378323192,
+            "fill": 38.43996037832319
+          }
+        },
+        {
+          "name": "served",
+          "stage": 1,
+          "kept": 10.000000000000002,
+          "capacity": 10
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

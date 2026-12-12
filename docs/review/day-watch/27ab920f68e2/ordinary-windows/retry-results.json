@@ -1,0 +1,175 @@
+{
+  "sourceRevision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "executableSHA256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "boards": [
+    {
+      "name": "bobbing-birds",
+      "passed": [
+        "title entry without selecting a ship, wrong choice, keyboard ending, replay and return",
+        "early map return preserves raw slots",
+        "mid-board cold relaunch restores map, second play reaches ending and returns",
+        "three locales at 360×740, reduced motion, touch recovery and ending, no board overflow",
+        "partial Numeria puzzle and all three original raw ship slots intact; no page errors"
+      ],
+      "screenshots": [
+        "bobbing-birds-desktop-start.png",
+        "bobbing-birds-ending.png",
+        "bobbing-birds-narrow-start.png"
+      ],
+      "startedAt": "2026-12-12T05:45:34.800Z",
+      "hostLaunches": [
+        {
+          "startedAt": "2026-12-12T05:45:35.219Z",
+          "hostPid": 153564,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1456,
+            "previousSimpleSampleMs": 3328,
+            "firstRichPaintByMs": 3614,
+            "firstSampleColours": 1,
+            "lastSampleColours": 62
+          },
+          "verifiedListener": {
+            "pid": 103904,
+            "loopback": true,
+            "profile": true,
+            "host": true
+          },
+          "listenerVerifiedByMs": 14474,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "freshEndpointByMs": 14511,
+          "connectedByMs": 14589,
+          "gameDocumentByMs": 14589,
+          "menuMs": 14634,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3416,
+            "interactiveDocumentFromLaunchMs": 3150,
+            "loadEventFromLaunchMs": 3182
+          },
+          "shipActionableByMs": 14692,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1485
+        },
+        {
+          "startedAt": "2026-12-12T05:45:52.175Z",
+          "hostPid": 111060,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1511,
+            "previousSimpleSampleMs": 3007,
+            "firstRichPaintByMs": 3273,
+            "firstSampleColours": 1,
+            "lastSampleColours": 62
+          },
+          "verifiedListener": {
+            "pid": 85292,
+            "loopback": true,
+            "profile": true,
+            "host": true
+          },
+          "listenerVerifiedByMs": 15070,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": true,
+          "freshEndpointByMs": 15074,
+          "previousPortReused": false,
+          "connectedByMs": 15142,
+          "gameDocumentByMs": 15142,
+          "menuMs": 15199,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3122,
+            "interactiveDocumentFromLaunchMs": 3029,
+            "loadEventFromLaunchMs": 3061
+          },
+          "shipActionableByMs": 15267,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1411
+        },
+        {
+          "startedAt": "2026-12-12T05:46:15.278Z",
+          "hostPid": 120120,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1701,
+            "previousSimpleSampleMs": 3376,
+            "firstRichPaintByMs": 3639,
+            "firstSampleColours": 1,
+            "lastSampleColours": 62
+          },
+          "verifiedListener": {
+            "pid": 151228,
+            "loopback": true,
+            "profile": true,
+            "host": true
+          },
+          "listenerVerifiedByMs": 16842,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": true,
+          "freshEndpointByMs": 16853,
+          "previousPortReused": false,
+          "connectedByMs": 16878,
+          "gameDocumentByMs": 16878,
+          "menuMs": 16924,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3485,
+            "interactiveDocumentFromLaunchMs": 3372,
+            "loadEventFromLaunchMs": 3403
+          },
+          "shipActionableByMs": 16963,
+          "ownedBrowserObserved": true,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1220
+        }
+      ],
+      "webview": "158.0.4370.61",
+      "titleKeyboard": {
+        "presses": 22,
+        "visibleControls": 149,
+        "visited": [
+          "BUTTON",
+          "SUMMARY",
+          "SELECT",
+          "soap-skiffs",
+          "folding-market-stalls",
+          "ice-skating-friends",
+          "mooring-post",
+          "hidden-flower-clay",
+          "trampoline-garden",
+          "bridge-lantern-walk",
+          "picnic-butter-churn",
+          "rainbow-lanterns",
+          "paper-loop-garlands",
+          "woven-sleeves",
+          "spinning-basket",
+          "nesting-families",
+          "bobbing-birds"
+        ]
+      },
+      "status": "pass",
+      "elapsedSeconds": 75.7
+    }
+  ]
+}

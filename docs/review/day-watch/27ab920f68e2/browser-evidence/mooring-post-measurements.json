@@ -1,0 +1,600 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "firstArt": {
+        "scene": [
+          327.22,
+          218.14
+        ],
+        "paintedImages": 5,
+        "header": [
+          38,
+          38
+        ],
+        "thumb": [
+          248.13,
+          44
+        ],
+        "boats": [
+          "translate(134 170)",
+          "translate(209.302670229181 293.7699069268167) rotate(75.25912239068882)"
+        ]
+      },
+      "physical": {
+        "heldHullPosition": 4.730769575135129,
+        "turns": 1.0000001010293726,
+        "tail": 1,
+        "edge": {
+          "width": 45.99999237060547,
+          "height": 46,
+          "sides": [
+            "boat",
+            "boat",
+            "boat",
+            "wrap"
+          ]
+        }
+      },
+      "personalLandings": [
+        {
+          "position": 4.8,
+          "wraps": 1,
+          "tail": 1,
+          "art": 5,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "gold",
+                "baseline": 132,
+                "paintedBottom": 132.24843444824222,
+                "delta": 0.2484344482422216
+              }
+            ],
+            "down": [
+              {
+                "paint": "gold",
+                "baseline": 185,
+                "paintedBottom": 185.24843444824222,
+                "delta": 0.2484344482422216
+              }
+            ]
+          },
+          "partlyLifted": 0.4905657902032536
+        },
+        {
+          "position": 7.199999999999999,
+          "wraps": 2,
+          "tail": 1,
+          "art": 6,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0640625000001,
+                "delta": 0.06406250000009095
+              },
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0703125,
+                "delta": 0.0703125
+              }
+            ],
+            "down": [
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.0640625000001,
+                "delta": 0.06406250000009095
+              },
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.0703125,
+                "delta": 0.0703125
+              }
+            ]
+          },
+          "partlyLifted": 0.49056579020325575
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "firstArt": {
+        "scene": [
+          678.41,
+          416
+        ],
+        "paintedImages": 5,
+        "header": [
+          54,
+          54
+        ],
+        "thumb": [
+          599.31,
+          44
+        ],
+        "boats": [
+          "translate(134 170)",
+          "translate(209.302670229181 293.7699069268167) rotate(75.25912239068882)"
+        ]
+      },
+      "physical": {
+        "heldHullPosition": 4.73076859874838,
+        "turns": 0.9999998881585769,
+        "tail": 1,
+        "edge": {
+          "width": 46,
+          "height": 46,
+          "sides": [
+            "boat",
+            "boat",
+            "boat",
+            "boat"
+          ]
+        }
+      },
+      "personalLandings": [
+        {
+          "position": 4.8,
+          "wraps": 1,
+          "tail": 1,
+          "art": 5,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "gold",
+                "baseline": 132,
+                "paintedBottom": 132.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ],
+            "down": [
+              {
+                "paint": "gold",
+                "baseline": 185,
+                "paintedBottom": 185.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ]
+          }
+        },
+        {
+          "position": 7.199999999999999,
+          "wraps": 2,
+          "tail": 1,
+          "art": 6,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.06406249999998,
+                "delta": 0.06406249999997726
+              },
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0703125,
+                "delta": 0.0703125
+              }
+            ],
+            "down": [
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.06406250000003,
+                "delta": 0.0640625000000341
+              },
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.07031249999994,
+                "delta": 0.07031249999994316
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "firstArt": {
+        "scene": [
+          287.22,
+          191.47
+        ],
+        "paintedImages": 5,
+        "header": [
+          38,
+          38
+        ],
+        "thumb": [
+          208.13,
+          44
+        ],
+        "boats": [
+          "translate(134 170)",
+          "translate(209.302670229181 293.7699069268167) rotate(75.25912239068882)"
+        ]
+      },
+      "personalLandings": [
+        {
+          "position": 4.8,
+          "wraps": 1,
+          "tail": 1,
+          "art": 5,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "gold",
+                "baseline": 132,
+                "paintedBottom": 132.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ],
+            "down": [
+              {
+                "paint": "gold",
+                "baseline": 185,
+                "paintedBottom": 185.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ]
+          }
+        },
+        {
+          "position": 7.199999999999999,
+          "wraps": 2,
+          "tail": 1,
+          "art": 6,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.06406249999986,
+                "delta": 0.06406249999986358
+              },
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0703125,
+                "delta": 0.0703125
+              }
+            ],
+            "down": [
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.06406249999986,
+                "delta": 0.06406249999986358
+              },
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.0703124999999,
+                "delta": 0.07031249999988631
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "firstArt": {
+        "scene": [
+          327.22,
+          218.14
+        ],
+        "paintedImages": 5,
+        "header": [
+          38,
+          38
+        ],
+        "thumb": [
+          248.13,
+          44
+        ],
+        "boats": [
+          "translate(134 170)",
+          "translate(209.302670229181 293.7699069268167) rotate(75.25912239068882)"
+        ]
+      },
+      "physical": {
+        "heldHullPosition": 4.730769575135129,
+        "turns": 1.0000001010293726,
+        "tail": 1,
+        "edge": {
+          "width": 45.99999237060547,
+          "height": 46,
+          "sides": [
+            "boat",
+            "boat",
+            "boat",
+            "wrap"
+          ]
+        }
+      },
+      "personalLandings": [
+        {
+          "position": 4.8,
+          "wraps": 1,
+          "tail": 1,
+          "art": 5,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "gold",
+                "baseline": 132,
+                "paintedBottom": 132.24843444824222,
+                "delta": 0.2484344482422216
+              }
+            ],
+            "down": [
+              {
+                "paint": "gold",
+                "baseline": 185,
+                "paintedBottom": 185.24843444824222,
+                "delta": 0.2484344482422216
+              }
+            ]
+          },
+          "partlyLifted": 0.4905657902032536
+        },
+        {
+          "position": 9.6,
+          "wraps": 2,
+          "tail": 1,
+          "art": 6,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0640625000001,
+                "delta": 0.06406250000009095
+              },
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0703125,
+                "delta": 0.0703125
+              }
+            ],
+            "down": [
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.0640625000001,
+                "delta": 0.06406250000009095
+              },
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.0703125,
+                "delta": 0.0703125
+              }
+            ]
+          },
+          "partlyLifted": 0.49056579020325575
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "firstArt": {
+        "scene": [
+          678.41,
+          416
+        ],
+        "paintedImages": 5,
+        "header": [
+          54,
+          54
+        ],
+        "thumb": [
+          599.31,
+          44
+        ],
+        "boats": [
+          "translate(134 170)",
+          "translate(209.302670229181 293.7699069268167) rotate(75.25912239068882)"
+        ]
+      },
+      "physical": {
+        "heldHullPosition": 4.73076859874838,
+        "turns": 0.9999998881585769,
+        "tail": 1,
+        "edge": {
+          "width": 46,
+          "height": 46,
+          "sides": [
+            "boat",
+            "boat",
+            "boat",
+            "boat"
+          ]
+        }
+      },
+      "personalLandings": [
+        {
+          "position": 4.8,
+          "wraps": 1,
+          "tail": 1,
+          "art": 5,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "gold",
+                "baseline": 132,
+                "paintedBottom": 132.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ],
+            "down": [
+              {
+                "paint": "gold",
+                "baseline": 185,
+                "paintedBottom": 185.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ]
+          }
+        },
+        {
+          "position": 9.6,
+          "wraps": 2,
+          "tail": 1,
+          "art": 6,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.06406249999998,
+                "delta": 0.06406249999997726
+              },
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0703125,
+                "delta": 0.0703125
+              }
+            ],
+            "down": [
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.06406250000003,
+                "delta": 0.0640625000000341
+              },
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.07031249999994,
+                "delta": 0.07031249999994316
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "firstArt": {
+        "scene": [
+          287.22,
+          191.47
+        ],
+        "paintedImages": 5,
+        "header": [
+          38,
+          38
+        ],
+        "thumb": [
+          208.13,
+          44
+        ],
+        "boats": [
+          "translate(134 170)",
+          "translate(209.302670229181 293.7699069268167) rotate(75.25912239068882)"
+        ]
+      },
+      "personalLandings": [
+        {
+          "position": 4.8,
+          "wraps": 1,
+          "tail": 1,
+          "art": 5,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "gold",
+                "baseline": 132,
+                "paintedBottom": 132.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ],
+            "down": [
+              {
+                "paint": "gold",
+                "baseline": 185,
+                "paintedBottom": 185.2484344482422,
+                "delta": 0.24843444824219318
+              }
+            ]
+          }
+        },
+        {
+          "position": 9.6,
+          "wraps": 2,
+          "tail": 1,
+          "art": 6,
+          "actualFlowerPots": {
+            "up": [
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.06406249999986,
+                "delta": 0.06406249999986358
+              },
+              {
+                "paint": "pink",
+                "baseline": 132,
+                "paintedBottom": 132.0703125,
+                "delta": 0.0703125
+              }
+            ],
+            "down": [
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.06406249999986,
+                "delta": 0.06406249999986358
+              },
+              {
+                "paint": "pink",
+                "baseline": 185,
+                "paintedBottom": 185.0703124999999,
+                "delta": 0.07031249999988631
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

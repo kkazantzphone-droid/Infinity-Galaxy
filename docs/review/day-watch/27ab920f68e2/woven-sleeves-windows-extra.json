@@ -1,0 +1,273 @@
+{
+  "sourceRevision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "executableSHA256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "surfaces": [
+    {
+      "surface": "title",
+      "locale": "de-DE",
+      "stages": [
+        {
+          "length": 147.99998653167052,
+          "radius": 34.419787106959284,
+          "grip": 0,
+          "depth": 0,
+          "height": 0,
+          "band": "berry",
+          "colour": [
+            "#678758",
+            "#b14863"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 210.44414297466372,
+          "radius": 19.999999999999993,
+          "grip": 0.7866821233393361,
+          "depth": 121.00003595175036,
+          "height": 58.00001629233401,
+          "band": "berry",
+          "colour": [
+            "#678758",
+            "#b14863"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 147.99998653167052,
+          "radius": 34.419787106959284,
+          "grip": 0,
+          "depth": 22.11939393112225,
+          "height": 0,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 178.06747372610283,
+          "radius": 29,
+          "grip": 4.718656444401752,
+          "depth": 126.00000977540037,
+          "height": 60.00000010861555,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        }
+      ],
+      "contacts": [
+        {
+          "type": "chart",
+          "firstRim": 0,
+          "expected": 0
+        },
+        {
+          "type": "chart",
+          "lowered": 0,
+          "reopened": 141.99998175258588,
+          "measured": [
+            {
+              "depth": 26.000019116338535,
+              "height": 0,
+              "mood": "inside"
+            },
+            {
+              "depth": 121.00003595175036,
+              "height": 0,
+              "mood": "inside"
+            }
+          ]
+        },
+        {
+          "type": "flowers",
+          "firstRim": 22.11939393112225,
+          "expected": 22.11939393112225
+        },
+        {
+          "type": "flowers",
+          "lowered": 0,
+          "reopened": 141.99998175258588,
+          "measured": [
+            {
+              "depth": 25.999990550446284,
+              "height": 0,
+              "mood": "inside"
+            },
+            {
+              "depth": 126.00000977540037,
+              "height": 0,
+              "mood": "inside"
+            }
+          ]
+        }
+      ],
+      "unpacked": [
+        {
+          "length": 210.44414297466372,
+          "radius": 19.999999999999993,
+          "grip": 0.7866821233393361,
+          "depth": 121.00003595175036,
+          "height": 58.00001629233401,
+          "band": "berry",
+          "colour": [
+            "#678758",
+            "#b14863"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 178.06747372610283,
+          "radius": 29,
+          "grip": 4.718656444401752,
+          "depth": 126.00000977540037,
+          "height": 60.00000010861555,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        }
+      ],
+      "rawSlotsUnchanged": true
+    },
+    {
+      "surface": "map",
+      "locale": "el-GR",
+      "stages": [
+        {
+          "length": 147.99999965325037,
+          "radius": 34.41978512888741,
+          "grip": 0,
+          "depth": 0,
+          "height": 0,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 210.44414297466372,
+          "radius": 19.999999999999993,
+          "grip": 0.7151653838636828,
+          "depth": 110.00000456553656,
+          "height": 51.9999602393774,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 147.99999965325037,
+          "radius": 34.41978512888741,
+          "grip": 0,
+          "depth": 22.11939393112225,
+          "height": 0,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 178.06747372610283,
+          "radius": 29,
+          "grip": 4.306710159476501,
+          "depth": 115.00000658824266,
+          "height": 53.99999144684284,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        }
+      ],
+      "contacts": [
+        {
+          "type": "chart",
+          "firstRim": 0,
+          "expected": 0
+        },
+        {
+          "type": "chart",
+          "lowered": 0,
+          "reopened": 141.99999560783817,
+          "measured": [
+            {
+              "depth": 26.000000982457237,
+              "height": 0,
+              "mood": "inside"
+            },
+            {
+              "depth": 110.00000456553656,
+              "height": 0,
+              "mood": "inside"
+            }
+          ]
+        },
+        {
+          "type": "flowers",
+          "firstRim": 22.11939393112225,
+          "expected": 22.11939393112225
+        },
+        {
+          "type": "flowers",
+          "lowered": 0,
+          "reopened": 141.99999560783817,
+          "measured": [
+            {
+              "depth": 26.000000982457266,
+              "height": 0,
+              "mood": "inside"
+            },
+            {
+              "depth": 115.00000658824266,
+              "height": 0,
+              "mood": "inside"
+            }
+          ]
+        }
+      ],
+      "unpacked": [
+        {
+          "length": 210.44414297466372,
+          "radius": 19.999999999999993,
+          "grip": 0.7151653838636828,
+          "depth": 110.00000456553656,
+          "height": 51.9999602393774,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        },
+        {
+          "length": 178.06747372610283,
+          "radius": 29,
+          "grip": 4.306710159476501,
+          "depth": 115.00000658824266,
+          "height": 53.99999144684284,
+          "band": "sea",
+          "colour": [
+            "#db923e",
+            "#267e87"
+          ],
+          "drawnRibbons": 86
+        }
+      ],
+      "rawSlotsUnchanged": true
+    }
+  ],
+  "webview": "158.0.4370.61"
+}

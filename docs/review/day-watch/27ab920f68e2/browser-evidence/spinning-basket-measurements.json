@@ -1,0 +1,486 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "painted": true,
+      "work": [
+        {
+          "spun": {
+            "stage": 0,
+            "speed": 3.8134765625,
+            "bowl": 7.904266262054442,
+            "angle": 325.4296875,
+            "hand": 123.14074068627679,
+            "leaf": 0.09573373794555629,
+            "collected": 0,
+            "inner": 91.19408779879122,
+            "outer": 106,
+            "dewdrop": 0.5250839602227457
+          },
+          "drained": {
+            "stage": 0,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 325.4296875,
+            "hand": 123.14074068627679,
+            "leaf": 0.09573373794555629,
+            "collected": 7.904266262054442,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0.5250839602227457
+          }
+        },
+        {
+          "spun": {
+            "stage": 1,
+            "speed": 3.8134765625,
+            "bowl": 7.904266262054442,
+            "angle": 325.4296875,
+            "hand": 123.14074068627667,
+            "leaf": 2.0957337379455576,
+            "collected": 0,
+            "inner": 94.3413446987211,
+            "outer": 106,
+            "dewdrop": 2.1974008583384514
+          },
+          "drained": {
+            "stage": 1,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 325.4296875,
+            "hand": 123.14074068627667,
+            "leaf": 2.0957337379455576,
+            "collected": 7.904266262054442,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 2.1974008583384514
+          }
+        }
+      ],
+      "partialPours": [
+        {
+          "stage": 0,
+          "speed": 0,
+          "bowl": 4.426392189858298,
+          "angle": 325.4296875,
+          "hand": 123.14074068627679,
+          "leaf": 0.09573373794555629,
+          "collected": 3.4778740721961436,
+          "inner": 97.98469974884391,
+          "outer": 106,
+          "dewdrop": 0.5250839602227457
+        },
+        {
+          "stage": 1,
+          "speed": 0,
+          "bowl": 4.426392189858298,
+          "angle": 325.4296875,
+          "hand": 123.14074068627667,
+          "leaf": 2.0957337379455576,
+          "collected": 3.4778740721961436,
+          "inner": 99.6393552161839,
+          "outer": 106,
+          "dewdrop": 2.1974008583384514
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "painted": true,
+      "work": [
+        {
+          "spun": {
+            "stage": 0,
+            "speed": 3.8134765625,
+            "bowl": 7.904266262054442,
+            "angle": 325.4296875,
+            "hand": 123.14077375158513,
+            "leaf": 0.09573373794555629,
+            "collected": 0,
+            "inner": 91.19408779879122,
+            "outer": 106,
+            "dewdrop": 0.5250839602227457
+          },
+          "drained": {
+            "stage": 0,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 325.4296875,
+            "hand": 123.14077375158513,
+            "leaf": 0.09573373794555629,
+            "collected": 7.904266262054442,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0.5250839602227457
+          }
+        },
+        {
+          "spun": {
+            "stage": 1,
+            "speed": 3.8134765625,
+            "bowl": 7.904266262054442,
+            "angle": 325.4296875,
+            "hand": 123.14077375158513,
+            "leaf": 2.0957337379455576,
+            "collected": 0,
+            "inner": 94.3413446987211,
+            "outer": 106,
+            "dewdrop": 2.1974008583384514
+          },
+          "drained": {
+            "stage": 1,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 325.4296875,
+            "hand": 123.14077375158513,
+            "leaf": 2.0957337379455576,
+            "collected": 7.904266262054442,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 2.1974008583384514
+          }
+        }
+      ],
+      "partialPours": [
+        {
+          "stage": 0,
+          "speed": 0,
+          "bowl": 4.426387490203887,
+          "angle": 325.4296875,
+          "hand": 123.14077375158513,
+          "leaf": 0.09573373794555629,
+          "collected": 3.4778787718505546,
+          "inner": 97.98470860703694,
+          "outer": 106,
+          "dewdrop": 0.5250839602227457
+        },
+        {
+          "stage": 1,
+          "speed": 0,
+          "bowl": 4.426387490203887,
+          "angle": 325.4296875,
+          "hand": 123.14077375158513,
+          "leaf": 2.0957337379455576,
+          "collected": 3.4778787718505546,
+          "inner": 99.63936218505592,
+          "outer": 106,
+          "dewdrop": 2.1974008583384514
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "painted": true,
+      "work": [
+        {
+          "spun": {
+            "stage": 0,
+            "speed": 4,
+            "bowl": 7.29802734375,
+            "angle": 278.25,
+            "hand": 90,
+            "leaf": 0.7019726562499997,
+            "collected": 0,
+            "inner": 92.4136956836071,
+            "outer": 106,
+            "dewdrop": 1.4218583790237336
+          },
+          "drained": {
+            "stage": 0,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 278.25,
+            "hand": 90,
+            "leaf": 0.7019726562499997,
+            "collected": 7.29802734375,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 1.4218583790237336
+          }
+        },
+        {
+          "spun": {
+            "stage": 1,
+            "speed": 4,
+            "bowl": 7.29802734375,
+            "angle": 278.25,
+            "hand": 90,
+            "leaf": 2.7019726562500006,
+            "collected": 0,
+            "inner": 95.28605837121124,
+            "outer": 106,
+            "dewdrop": 2.4950641274323995
+          },
+          "drained": {
+            "stage": 1,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 278.25,
+            "hand": 90,
+            "leaf": 2.7019726562500006,
+            "collected": 7.29802734375,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 2.4950641274323995
+          }
+        }
+      ],
+      "partialPours": []
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "painted": true,
+      "work": [
+        {
+          "spun": {
+            "stage": 0,
+            "speed": 4,
+            "bowl": 7.999999999999998,
+            "angle": 61.4296875,
+            "hand": 151.47290315003897,
+            "leaf": 0,
+            "collected": 0,
+            "inner": 91,
+            "outer": 106,
+            "dewdrop": 0
+          },
+          "drained": {
+            "stage": 0,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 61.4296875,
+            "hand": 151.47290315003897,
+            "leaf": 0,
+            "collected": 7.999999999999998,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0
+          }
+        },
+        {
+          "spun": {
+            "stage": 1,
+            "speed": -4,
+            "bowl": 10,
+            "angle": 298.5703125,
+            "hand": -149.9847515220381,
+            "leaf": 0,
+            "collected": 0,
+            "inner": 91,
+            "outer": 106,
+            "dewdrop": 0
+          },
+          "drained": {
+            "stage": 1,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 298.5703125,
+            "hand": -149.9847515220381,
+            "leaf": 0,
+            "collected": 10,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0
+          }
+        }
+      ],
+      "partialPours": [
+        {
+          "stage": 0,
+          "speed": 0,
+          "bowl": 4.480003120449345,
+          "angle": 61.4296875,
+          "hand": 151.47290315003897,
+          "leaf": 0,
+          "collected": 3.519996879550653,
+          "inner": 97.88359845951733,
+          "outer": 106,
+          "dewdrop": 0
+        },
+        {
+          "stage": 1,
+          "speed": 0,
+          "bowl": 5.600003900561682,
+          "angle": 298.5703125,
+          "hand": -149.9847515220381,
+          "leaf": 0,
+          "collected": 4.399996099438318,
+          "inner": 97.88359845951733,
+          "outer": 106,
+          "dewdrop": 0
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "painted": true,
+      "work": [
+        {
+          "spun": {
+            "stage": 0,
+            "speed": 4,
+            "bowl": 7.999999999999998,
+            "angle": 61.4296875,
+            "hand": 151.47292086733194,
+            "leaf": 0,
+            "collected": 0,
+            "inner": 91,
+            "outer": 106,
+            "dewdrop": 0
+          },
+          "drained": {
+            "stage": 0,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 61.4296875,
+            "hand": 151.47292086733194,
+            "leaf": 0,
+            "collected": 7.999999999999998,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0
+          }
+        },
+        {
+          "spun": {
+            "stage": 1,
+            "speed": -4,
+            "bowl": 10,
+            "angle": 298.5703125,
+            "hand": -149.98473295126928,
+            "leaf": 0,
+            "collected": 0,
+            "inner": 91,
+            "outer": 106,
+            "dewdrop": 0
+          },
+          "drained": {
+            "stage": 1,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 298.5703125,
+            "hand": -149.98473295126928,
+            "leaf": 0,
+            "collected": 10,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0
+          }
+        }
+      ],
+      "partialPours": [
+        {
+          "stage": 0,
+          "speed": 0,
+          "bowl": 4.479998363874346,
+          "angle": 61.4296875,
+          "hand": 151.47292086733194,
+          "leaf": 0,
+          "collected": 3.5200016361256523,
+          "inner": 97.88360743425793,
+          "outer": 106,
+          "dewdrop": 0
+        },
+        {
+          "stage": 1,
+          "speed": 0,
+          "bowl": 5.599997954842934,
+          "angle": 298.5703125,
+          "hand": -149.98473295126928,
+          "leaf": 0,
+          "collected": 4.400002045157066,
+          "inner": 97.88360743425793,
+          "outer": 106,
+          "dewdrop": 0
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "painted": true,
+      "work": [
+        {
+          "spun": {
+            "stage": 0,
+            "speed": 4,
+            "bowl": 8,
+            "angle": 14.25,
+            "hand": 112.5,
+            "leaf": 0,
+            "collected": 0,
+            "inner": 91,
+            "outer": 106,
+            "dewdrop": 0
+          },
+          "drained": {
+            "stage": 0,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 14.25,
+            "hand": 112.5,
+            "leaf": 0,
+            "collected": 8,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0
+          }
+        },
+        {
+          "spun": {
+            "stage": 1,
+            "speed": -4,
+            "bowl": 10,
+            "angle": 345.75,
+            "hand": -112.5,
+            "leaf": 0,
+            "collected": 0,
+            "inner": 91,
+            "outer": 106,
+            "dewdrop": 0
+          },
+          "drained": {
+            "stage": 1,
+            "speed": 0,
+            "bowl": 0,
+            "angle": 345.75,
+            "hand": -112.5,
+            "leaf": 0,
+            "collected": 10,
+            "inner": 106,
+            "outer": 106,
+            "dewdrop": 0
+          }
+        }
+      ],
+      "partialPours": []
+    }
+  }
+]

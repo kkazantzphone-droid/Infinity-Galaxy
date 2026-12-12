@@ -1,0 +1,242 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "family": "owl",
+        "charm": "heart",
+        "layers": [
+          {
+            "offset": 7.999997833021268,
+            "depth": 42,
+            "yaw": 180
+          },
+          {
+            "offset": -7.999997833021325,
+            "depth": 67,
+            "yaw": 0
+          }
+        ]
+      },
+      {
+        "family": "fox",
+        "charm": "leaf",
+        "layers": [
+          {
+            "offset": 7.999997833021268,
+            "depth": 42,
+            "yaw": 180
+          },
+          {
+            "offset": -7.999997833021325,
+            "depth": 67,
+            "yaw": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "family": "owl",
+        "charm": "heart",
+        "layers": [
+          {
+            "offset": 8.00001533867794,
+            "depth": 42,
+            "yaw": 180
+          },
+          {
+            "offset": -8.000015338678054,
+            "depth": 67,
+            "yaw": 0
+          }
+        ]
+      },
+      {
+        "family": "fox",
+        "charm": "leaf",
+        "layers": [
+          {
+            "offset": 8.00001533867794,
+            "depth": 42,
+            "yaw": 180
+          },
+          {
+            "offset": -8.000015338678054,
+            "depth": 67,
+            "yaw": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "family": "owl",
+        "charm": "heart",
+        "layers": [
+          {
+            "offset": 8,
+            "depth": 42,
+            "yaw": 180
+          },
+          {
+            "offset": -8,
+            "depth": 67,
+            "yaw": 0
+          }
+        ]
+      },
+      {
+        "family": "fox",
+        "charm": "leaf",
+        "layers": [
+          {
+            "offset": 8,
+            "depth": 42,
+            "yaw": 180
+          },
+          {
+            "offset": -8,
+            "depth": 67,
+            "yaw": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "family": "fox",
+        "charm": "star",
+        "layers": [
+          {
+            "offset": -7.999997833021325,
+            "depth": 42,
+            "yaw": 0
+          },
+          {
+            "offset": 7.999997833021268,
+            "depth": 67,
+            "yaw": 180
+          }
+        ]
+      },
+      {
+        "family": "owl",
+        "charm": "leaf",
+        "layers": [
+          {
+            "offset": -7.999997833021325,
+            "depth": 42,
+            "yaw": 0
+          },
+          {
+            "offset": 7.999997833021268,
+            "depth": 67,
+            "yaw": 180
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "family": "fox",
+        "charm": "star",
+        "layers": [
+          {
+            "offset": -8.000015338678054,
+            "depth": 42,
+            "yaw": 0
+          },
+          {
+            "offset": 8.00001533867794,
+            "depth": 67,
+            "yaw": 180
+          }
+        ]
+      },
+      {
+        "family": "owl",
+        "charm": "leaf",
+        "layers": [
+          {
+            "offset": -8.000015338678054,
+            "depth": 42,
+            "yaw": 0
+          },
+          {
+            "offset": 8.00001533867794,
+            "depth": 67,
+            "yaw": 180
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "family": "fox",
+        "charm": "star",
+        "layers": [
+          {
+            "offset": -8,
+            "depth": 42,
+            "yaw": 0
+          },
+          {
+            "offset": 8,
+            "depth": 67,
+            "yaw": 180
+          }
+        ]
+      },
+      {
+        "family": "owl",
+        "charm": "leaf",
+        "layers": [
+          {
+            "offset": -8,
+            "depth": 42,
+            "yaw": 0
+          },
+          {
+            "offset": 8,
+            "depth": 67,
+            "yaw": 180
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1772 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "opening": {
+        "grips": [
+          [
+            51.662994384765625,
+            51.662994384765625
+          ],
+          [
+            51.66300964355469,
+            51.662994384765625
+          ]
+        ],
+        "lit": [
+          "false",
+          "false"
+        ],
+        "cueCount": 1
+      },
+      "ponds": [
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 270,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 440,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 85,
+            "raised": [
+              {
+                "art": [
+                  208,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M243 145Q228 139 228 100"
+              },
+              {
+                "art": [
+                  462,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M467 145Q482 139 482 100"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "18",
+                "end": "8",
+                "contact": "snow",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M351.8 321L351.8 151",
+                    "#ff9678"
+                  ],
+                  [
+                    "M355.8 321L355.8 151",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "7",
+                "contact": "friend",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M100 149.4L270 149.4",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M100 153.4L270 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M355 151L440 151",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M355 155L440 155",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        },
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 185,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 100,
+                "y": 321,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 105.06577808748213,
+            "raised": [
+              {
+                "art": [
+                  207,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M212 145Q227 139 227 100"
+              },
+              {
+                "art": [
+                  38,
+                  239,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M73 315Q58 309 58 270"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "15",
+                "end": "19",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M100 317.8L440 317.8",
+                    "#ff9678"
+                  ],
+                  [
+                    "M100 321.8L440 321.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "5",
+                "contact": "edge",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M355 149.4L100 149.4",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M355 153.4L100 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "15",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 151L100 321",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M104 151L104 321",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "19",
+                "end": "16",
+                "contact": "friend",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 322.6L185 322.6",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 326.6L185 326.6",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "16",
+                "end": "6",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M188.2 321L188.2 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M192.2 321L192.2 151",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "opening": {
+        "grips": [
+          [
+            93.16986083984375,
+            93.16987609863281
+          ],
+          [
+            93.16986083984375,
+            93.16986083984375
+          ]
+        ],
+        "lit": [
+          "false",
+          "false"
+        ],
+        "cueCount": 1
+      },
+      "ponds": [
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 270,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 440,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 85,
+            "raised": [
+              {
+                "art": [
+                  208,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M243 145Q228 139 228 100"
+              },
+              {
+                "art": [
+                  462,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M467 145Q482 139 482 100"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "18",
+                "end": "8",
+                "contact": "snow",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M351.8 321L351.8 151",
+                    "#ff9678"
+                  ],
+                  [
+                    "M355.8 321L355.8 151",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "7",
+                "contact": "friend",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M100 149.4L270 149.4",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M100 153.4L270 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M355 151L440 151",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M355 155L440 155",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        },
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 185,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 100,
+                "y": 321,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 105.06577808748213,
+            "raised": [
+              {
+                "art": [
+                  207,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M212 145Q227 139 227 100"
+              },
+              {
+                "art": [
+                  38,
+                  239,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M73 315Q58 309 58 270"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "15",
+                "end": "19",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M100 317.8L440 317.8",
+                    "#ff9678"
+                  ],
+                  [
+                    "M100 321.8L440 321.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "5",
+                "contact": "edge",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M355 149.4L100 149.4",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M355 153.4L100 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "15",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 151L100 321",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M104 151L104 321",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "19",
+                "end": "16",
+                "contact": "friend",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 322.6L185 322.6",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 326.6L185 326.6",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "16",
+                "end": "6",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M188.2 321L188.2 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M192.2 321L192.2 151",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "opening": {
+        "grips": [
+          [
+            45.3969612121582,
+            45.39697265625
+          ],
+          [
+            45.39695739746094,
+            45.396942138671875
+          ]
+        ],
+        "lit": [
+          "false",
+          "false"
+        ],
+        "cueCount": 1
+      },
+      "ponds": [
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 270,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 440,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 85,
+            "raised": [
+              {
+                "art": [
+                  208,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M243 145Q228 139 228 100"
+              },
+              {
+                "art": [
+                  462,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M467 145Q482 139 482 100"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "18",
+                "end": "8",
+                "contact": "snow",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M351.8 321L351.8 151",
+                    "#ff9678"
+                  ],
+                  [
+                    "M355.8 321L355.8 151",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "7",
+                "contact": "friend",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M100 149.4L270 149.4",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M100 153.4L270 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M355 151L440 151",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M355 155L440 155",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        },
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 185,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 100,
+                "y": 321,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 105.06577808748213,
+            "raised": [
+              {
+                "art": [
+                  207,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M212 145Q227 139 227 100"
+              },
+              {
+                "art": [
+                  38,
+                  239,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M73 315Q58 309 58 270"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "15",
+                "end": "19",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M100 317.8L440 317.8",
+                    "#ff9678"
+                  ],
+                  [
+                    "M100 321.8L440 321.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "5",
+                "contact": "edge",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M355 149.4L100 149.4",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M355 153.4L100 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "15",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 151L100 321",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M104 151L104 321",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "19",
+                "end": "16",
+                "contact": "friend",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 322.6L185 322.6",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 326.6L185 326.6",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "16",
+                "end": "6",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M188.2 321L188.2 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M192.2 321L192.2 151",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": {
+      "opening": {
+        "grips": [
+          [
+            51.662994384765625,
+            51.662994384765625
+          ],
+          [
+            51.66300964355469,
+            51.662994384765625
+          ]
+        ],
+        "lit": [
+          "false",
+          "false"
+        ],
+        "cueCount": 1
+      },
+      "ponds": [
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 270,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 440,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 85,
+            "raised": [
+              {
+                "art": [
+                  208,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M243 145Q228 139 228 100"
+              },
+              {
+                "art": [
+                  462,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M467 145Q482 139 482 100"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "5",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 147.8L440 147.8",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M100 151.8L440 151.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "9",
+                "end": "5",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 149.4L100 149.4",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 153.4L100 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "18",
+                "end": "8",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M355 321L355 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M359 321L359 151",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "7",
+                "contact": "friend",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 152.6L270 152.6",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M100 156.6L270 156.6",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M355 154.2L440 154.2",
+                    "#ff9678"
+                  ],
+                  [
+                    "M355 158.2L440 158.2",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        },
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 185,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 100,
+                "y": 321,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 105.06577808748213,
+            "raised": [
+              {
+                "art": [
+                  207,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M212 145Q227 139 227 100"
+              },
+              {
+                "art": [
+                  38,
+                  239,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M73 315Q58 309 58 270"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M355 147.8L440 147.8",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M355 151.8L440 151.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "15",
+                "end": "19",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M100 319.4L440 319.4",
+                    "#ff9678"
+                  ],
+                  [
+                    "M100 323.4L440 323.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "9",
+                "end": "5",
+                "contact": "edge",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M440 151L100 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M440 155L100 155",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "15",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M101.6 151L101.6 321",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M105.6 151L105.6 321",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "19",
+                "end": "16",
+                "contact": "friend",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 324.2L185 324.2",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 328.2L185 328.2",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "16",
+                "end": "6",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M181.8 321L181.8 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M185.8 321L185.8 151",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": {
+      "opening": {
+        "grips": [
+          [
+            93.16986083984375,
+            93.16987609863281
+          ],
+          [
+            93.16986083984375,
+            93.16986083984375
+          ]
+        ],
+        "lit": [
+          "false",
+          "false"
+        ],
+        "cueCount": 1
+      },
+      "ponds": [
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 270,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 440,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 85,
+            "raised": [
+              {
+                "art": [
+                  208,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M243 145Q228 139 228 100"
+              },
+              {
+                "art": [
+                  462,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M467 145Q482 139 482 100"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "5",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 147.8L440 147.8",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M100 151.8L440 151.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "9",
+                "end": "5",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 149.4L100 149.4",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 153.4L100 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "18",
+                "end": "8",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M355 321L355 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M359 321L359 151",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "7",
+                "contact": "friend",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 152.6L270 152.6",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M100 156.6L270 156.6",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M355 154.2L440 154.2",
+                    "#ff9678"
+                  ],
+                  [
+                    "M355 158.2L440 158.2",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        },
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 185,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 100,
+                "y": 321,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 105.06577808748213,
+            "raised": [
+              {
+                "art": [
+                  207,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M212 145Q227 139 227 100"
+              },
+              {
+                "art": [
+                  38,
+                  239,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M73 315Q58 309 58 270"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M355 147.8L440 147.8",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M355 151.8L440 151.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "15",
+                "end": "19",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M100 319.4L440 319.4",
+                    "#ff9678"
+                  ],
+                  [
+                    "M100 323.4L440 323.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "9",
+                "end": "5",
+                "contact": "edge",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M440 151L100 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M440 155L100 155",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "15",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M101.6 151L101.6 321",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M105.6 151L105.6 321",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "19",
+                "end": "16",
+                "contact": "friend",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 324.2L185 324.2",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 328.2L185 328.2",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "16",
+                "end": "6",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M181.8 321L181.8 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M185.8 321L185.8 151",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": {
+      "opening": {
+        "grips": [
+          [
+            45.3969612121582,
+            45.39697265625
+          ],
+          [
+            45.39695739746094,
+            45.396942138671875
+          ]
+        ],
+        "lit": [
+          "false",
+          "false"
+        ],
+        "cueCount": 1
+      },
+      "ponds": [
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 270,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 440,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 85,
+            "raised": [
+              {
+                "art": [
+                  208,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M243 145Q228 139 228 100"
+              },
+              {
+                "art": [
+                  462,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M467 145Q482 139 482 100"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "5",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 147.8L440 147.8",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M100 151.8L440 151.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "9",
+                "end": "5",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 149.4L100 149.4",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 153.4L100 153.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "18",
+                "end": "8",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M355 321L355 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M359 321L359 151",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "7",
+                "contact": "friend",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M100 152.6L270 152.6",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M100 156.6L270 156.6",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M355 154.2L440 154.2",
+                    "#ff9678"
+                  ],
+                  [
+                    "M355 158.2L440 158.2",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        },
+        {
+          "frames": {
+            "skaters": [
+              {
+                "x": 185,
+                "y": 151,
+                "outer": 42.5,
+                "paintBytes": 49699
+              },
+              {
+                "x": 100,
+                "y": 321,
+                "outer": 42.5,
+                "paintBytes": 48915
+              }
+            ],
+            "ringGap": 105.06577808748213,
+            "raised": [
+              {
+                "art": [
+                  207,
+                  69,
+                  40,
+                  51
+                ],
+                "offset": [
+                  42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M212 145Q227 139 227 100"
+              },
+              {
+                "art": [
+                  38,
+                  239,
+                  40,
+                  51
+                ],
+                "offset": [
+                  -42,
+                  -57
+                ],
+                "visible": true,
+                "support": "M73 315Q58 309 58 270"
+              }
+            ],
+            "lights": [
+              "true",
+              "true"
+            ],
+            "tracks": [
+              {
+                "source": "8",
+                "end": "9",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M355 147.8L440 147.8",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M355 151.8L440 151.8",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "15",
+                "end": "19",
+                "contact": "edge",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M100 319.4L440 319.4",
+                    "#ff9678"
+                  ],
+                  [
+                    "M100 323.4L440 323.4",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "9",
+                "end": "5",
+                "contact": "edge",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M440 151L100 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M440 155L100 155",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "5",
+                "end": "15",
+                "contact": "edge",
+                "ink": "violet",
+                "paths": [
+                  [
+                    "M101.6 151L101.6 321",
+                    "#a58fe0"
+                  ],
+                  [
+                    "M105.6 151L105.6 321",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "19",
+                "end": "16",
+                "contact": "friend",
+                "ink": "peach",
+                "paths": [
+                  [
+                    "M440 324.2L185 324.2",
+                    "#ff9678"
+                  ],
+                  [
+                    "M440 328.2L185 328.2",
+                    "#fff8eb"
+                  ]
+                ]
+              },
+              {
+                "source": "16",
+                "end": "6",
+                "contact": "snow",
+                "ink": "mint",
+                "paths": [
+                  [
+                    "M181.8 321L181.8 151",
+                    "#48c9ab"
+                  ],
+                  [
+                    "M185.8 321L185.8 151",
+                    "#fff8eb"
+                  ]
+                ]
+              }
+            ]
+          },
+          "contacts": [
+            0
+          ]
+        }
+      ]
+    }
+  }
+]

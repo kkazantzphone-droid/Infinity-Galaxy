@@ -1,0 +1,244 @@
+{
+  "locale": "el-GR",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0",
+  "savedSha256": "a0320165867a0e02f61091b257dd2b165faebfa16000a3563aad877d51147c81",
+  "cold": {
+    "scrollY": 5279,
+    "documentHeight": 6809,
+    "documentWidth": 1920,
+    "savedBeacons": [
+      [
+        "numeria",
+        "false"
+      ],
+      [
+        "crystals",
+        "true"
+      ],
+      [
+        "robots",
+        "true"
+      ],
+      [
+        "geometry",
+        "true"
+      ]
+    ],
+    "unsolved": [
+      {
+        "text": "➜ Συνέχισε εδώΠλανήτης ΝουμερίαΤαξίδεψε στα αριθμημένα νησιά",
+        "id": "numeria",
+        "x": 471.390625,
+        "y": 767.65625,
+        "width": 480.203125,
+        "height": 240,
+        "fullyInViewport": true,
+        "visibleHeight": 240,
+        "minimumScrollPxForFullVisibility": 0
+      }
+    ],
+    "gulls": {
+      "text": "Παίξε με τους γλάρους▶",
+      "id": "gulls",
+      "x": 471.390625,
+      "y": 629.265625,
+      "width": 977.21875,
+      "height": 124,
+      "fullyInViewport": true,
+      "visibleHeight": 124,
+      "minimumScrollPxForFullVisibility": 0
+    },
+    "firstOptionalStory": {
+      "text": "Τα σαπουνοκαραβάκια της Σάνα▶",
+      "id": "soap-skiffs",
+      "x": 512,
+      "y": -5104.765625,
+      "width": 391.109375,
+      "height": 71.59375,
+      "fullyInViewport": false,
+      "visibleHeight": 0,
+      "minimumScrollPxForFullVisibility": -5104.765625
+    },
+    "storyCount": 141
+  },
+  "gulls": {
+    "wheelStops": [],
+    "reached": true,
+    "positions": {
+      "scrollY": 5279,
+      "documentHeight": 6809,
+      "documentWidth": 1920,
+      "savedBeacons": [
+        [
+          "numeria",
+          "false"
+        ],
+        [
+          "crystals",
+          "true"
+        ],
+        [
+          "robots",
+          "true"
+        ],
+        [
+          "geometry",
+          "true"
+        ]
+      ],
+      "unsolved": [
+        {
+          "text": "➜ Συνέχισε εδώΠλανήτης ΝουμερίαΤαξίδεψε στα αριθμημένα νησιά",
+          "id": "numeria",
+          "x": 471.390625,
+          "y": 767.65625,
+          "width": 480.203125,
+          "height": 240,
+          "fullyInViewport": true,
+          "visibleHeight": 240,
+          "minimumScrollPxForFullVisibility": 0
+        }
+      ],
+      "gulls": {
+        "text": "Παίξε με τους γλάρους▶",
+        "id": "gulls",
+        "x": 471.390625,
+        "y": 629.265625,
+        "width": 977.21875,
+        "height": 124,
+        "fullyInViewport": true,
+        "visibleHeight": 124,
+        "minimumScrollPxForFullVisibility": 0
+      },
+      "firstOptionalStory": {
+        "text": "Τα σαπουνοκαραβάκια της Σάνα▶",
+        "id": "soap-skiffs",
+        "x": 512,
+        "y": -5104.765625,
+        "width": 391.109375,
+        "height": 71.59375,
+        "fullyInViewport": false,
+        "visibleHeight": 0,
+        "minimumScrollPxForFullVisibility": -5104.765625
+      },
+      "storyCount": 141
+    },
+    "gullsReturnedToIdenticalCheckpoint": true,
+    "unfinishedNumeriaSequence": [
+      "4",
+      "5",
+      "?",
+      "7",
+      "8"
+    ]
+  },
+  "firstPicture": {
+    "wheelStops": [
+      {
+        "wheelInput": -620,
+        "scrollY": 4659
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 4039
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 3419
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 2799
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 2179
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 1559
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 939
+      },
+      {
+        "wheelInput": -620,
+        "scrollY": 319
+      },
+      {
+        "wheelInput": -157,
+        "scrollY": 162
+      }
+    ],
+    "reached": true,
+    "positions": {
+      "scrollY": 162,
+      "documentHeight": 6809,
+      "documentWidth": 1920,
+      "savedBeacons": [
+        [
+          "numeria",
+          "false"
+        ],
+        [
+          "crystals",
+          "true"
+        ],
+        [
+          "robots",
+          "true"
+        ],
+        [
+          "geometry",
+          "true"
+        ]
+      ],
+      "unsolved": [
+        {
+          "text": "➜ Συνέχισε εδώΠλανήτης ΝουμερίαΤαξίδεψε στα αριθμημένα νησιά",
+          "id": "numeria",
+          "x": 471.390625,
+          "y": 5884.65625,
+          "width": 480.203125,
+          "height": 240,
+          "fullyInViewport": false,
+          "visibleHeight": 0,
+          "minimumScrollPxForFullVisibility": 5044.65625
+        }
+      ],
+      "gulls": {
+        "text": "Παίξε με τους γλάρους▶",
+        "id": "gulls",
+        "x": 471.390625,
+        "y": 5746.265625,
+        "width": 977.21875,
+        "height": 124,
+        "fullyInViewport": false,
+        "visibleHeight": 0,
+        "minimumScrollPxForFullVisibility": 4790.265625
+      },
+      "firstOptionalStory": {
+        "text": "Τα σαπουνοκαραβάκια της Σάνα▶",
+        "id": "soap-skiffs",
+        "x": 512,
+        "y": 12.234375,
+        "width": 391.109375,
+        "height": 71.59375,
+        "fullyInViewport": true,
+        "visibleHeight": 71.59375,
+        "minimumScrollPxForFullVisibility": 0
+      },
+      "storyCount": 141
+    }
+  },
+  "pictures": {
+    "el-GR-1920x1080-cold-three-beacons": "saved-map-el-gr-1920x1080-cold-three-beacons.png",
+    "el-GR-1920x1080-gullsAndNumeria": "saved-map-el-gr-1920x1080-gullsandnumeria.png",
+    "el-GR-1920x1080-firstOptionalStory": "saved-map-el-gr-1920x1080-firstoptionalstory.png"
+  }
+}

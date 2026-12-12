@@ -1,0 +1,2866 @@
+[
+  {
+    "from": "harbour",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "pose": {
+          "cams": [
+            [
+              "round",
+              2,
+              0
+            ],
+            [
+              "round",
+              1,
+              0
+            ]
+          ],
+          "feet": [
+            236.00000000000003,
+            236
+          ],
+          "contacts": [
+            236.00000000000003,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49.00000000000002",
+              "rotate(3.836930773104541e-15 273 113.00000000000003)"
+            ],
+            [
+              "99",
+              "39.00000000000005",
+              "rotate(-1.5631940186722205e-14 166 104.00000000000004)"
+            ]
+          ],
+          "angle": 1.1368683772161603e-13
+        },
+        "samples": [
+          {
+            "bird": "hen",
+            "angle": 42.00000881254334,
+            "tip": [
+              103.62601956120004,
+              98.84345447114737
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.03696080990588,
+            "partial": true
+          },
+          {
+            "bird": "hen",
+            "angle": 1.1368683772161603e-13,
+            "tip": [
+              106.00450450450451,
+              76.38288288288294
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 236.00000000000003
+          },
+          {
+            "bird": "hen",
+            "angle": 45.000000000000114,
+            "tip": [
+              103.50819735397032,
+              100.1247554843734
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.60660171779824
+          },
+          {
+            "bird": "hen",
+            "angle": 90.00000000000011,
+            "tip": [
+              102.66252213297703,
+              110.02759270139256
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 251
+          },
+          {
+            "bird": "hen",
+            "angle": 135.0000000000001,
+            "tip": [
+              103.50819735397032,
+              100.1247554843734
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.60660171779818
+          },
+          {
+            "bird": "hen",
+            "angle": 180.0000000000001,
+            "tip": [
+              106.00450450450451,
+              76.38288288288294
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 235.99999999999997
+          },
+          {
+            "bird": "hen",
+            "angle": 225.0000000000001,
+            "tip": [
+              109.12221857620317,
+              52.92705621829913
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 53.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 225.39339828220176
+          },
+          {
+            "bird": "hen",
+            "angle": 270.0000000000001,
+            "tip": [
+              110.58822722692226,
+              43.30977078877521
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 64,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 221
+          },
+          {
+            "bird": "hen",
+            "angle": 315.0000000000001,
+            "tip": [
+              109.12221857620317,
+              52.92705621829913
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 53.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "hen",
+            "angle": 1.1368683772161603e-13,
+            "tip": [
+              106.00450450450451,
+              76.38288288288294
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 236.00000000000003
+          }
+        ]
+      },
+      {
+        "pose": {
+          "cams": [
+            [
+              "round",
+              2,
+              0
+            ],
+            [
+              "round",
+              2,
+              180
+            ]
+          ],
+          "feet": [
+            236.00000000000003,
+            235.99999999999997
+          ],
+          "contacts": [
+            236.00000000000003,
+            235.99999999999997
+          ],
+          "images": [
+            [
+              "264",
+              "48.99999999999996",
+              "rotate(-7.673861546209083e-15 273 112.99999999999996)"
+            ],
+            [
+              "70",
+              "39.00000000000005",
+              "rotate(-1.5631940186722205e-14 166 104.00000000000004)"
+            ]
+          ],
+          "angle": 1.1368683772161603e-13
+        },
+        "samples": [
+          {
+            "bird": "woodpecker",
+            "angle": 42.00000881254334,
+            "tip": [
+              73.76337636492815,
+              98.94354570147999
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.03696080990588,
+            "partial": true
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 1.1368683772161603e-13,
+            "tip": [
+              76.27073170731707,
+              73.60975609756099
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24,
+            "sceneScale": 0.6082911849710982,
+            "foot": 236.00000000000003
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 45.000000000000114,
+            "tip": [
+              73.64654792691513,
+              100.38813812975474
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.60660171779824
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 90.00000000000011,
+            "tip": [
+              72.83852941531968,
+              111.54974095283035
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 251
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 135.0000000000001,
+            "tip": [
+              73.64654792691513,
+              100.38813812975474
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.60660171779818
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 180.0000000000001,
+            "tip": [
+              76.2707317073171,
+              73.60975609756099
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24,
+            "sceneScale": 0.6082911849710982,
+            "foot": 235.99999999999997
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 225.0000000000001,
+            "tip": [
+              79.82429173317865,
+              47.14614282827006
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 225.39339828220176
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 270.0000000000001,
+            "tip": [
+              81.56008097634454,
+              36.2987649994962
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 221
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315.0000000000001,
+            "tip": [
+              79.82429173317865,
+              47.14614282827006
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 1.1368683772161603e-13,
+            "tip": [
+              76.27073170731707,
+              73.60975609756099
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24,
+            "sceneScale": 0.6082911849710982,
+            "foot": 236.00000000000003
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "pose": {
+          "cams": [
+            [
+              "round",
+              2,
+              0
+            ],
+            [
+              "round",
+              1,
+              0
+            ]
+          ],
+          "feet": [
+            236,
+            236
+          ],
+          "contacts": [
+            236,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49",
+              "rotate(0 273 113)"
+            ],
+            [
+              "99",
+              "39",
+              "rotate(0 166 104)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "hen",
+            "angle": 42.000014945343764,
+            "tip": [
+              103.62601864651907,
+              98.84345502563141
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 246.0369620030718,
+            "partial": true
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              106.0045045045045,
+              76.38288288288283
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 236
+          },
+          {
+            "bird": "hen",
+            "angle": 45,
+            "tip": [
+              103.50819735397033,
+              100.12475548437325
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "hen",
+            "angle": 90,
+            "tip": [
+              102.66252213297702,
+              110.02759270139242
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 251
+          },
+          {
+            "bird": "hen",
+            "angle": 135,
+            "tip": [
+              103.50819735397033,
+              100.12475548437325
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "hen",
+            "angle": 180,
+            "tip": [
+              106.0045045045045,
+              76.38288288288283
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 236
+          },
+          {
+            "bird": "hen",
+            "angle": 225,
+            "tip": [
+              109.12221857620312,
+              52.92705621829907
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 53.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "hen",
+            "angle": 270,
+            "tip": [
+              110.58822722692224,
+              43.3097707887751
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 64,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 221
+          },
+          {
+            "bird": "hen",
+            "angle": 315,
+            "tip": [
+              109.12221857620312,
+              52.92705621829907
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 53.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              106.0045045045045,
+              76.38288288288283
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 236
+          }
+        ]
+      },
+      {
+        "pose": {
+          "cams": [
+            [
+              "round",
+              2,
+              0
+            ],
+            [
+              "round",
+              2,
+              180
+            ]
+          ],
+          "feet": [
+            236,
+            236
+          ],
+          "contacts": [
+            236,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49.00000000000001",
+              "rotate(9.592326932761353e-16 273 113)"
+            ],
+            [
+              "70",
+              "39",
+              "rotate(0 166 104)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "woodpecker",
+            "angle": 42.000014945343764,
+            "tip": [
+              73.76337545108015,
+              98.94354650449216
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 246.0369620030718,
+            "partial": true
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              76.27073170731705,
+              73.60975609756093
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24.5,
+            "sceneScale": 1.134618858381503,
+            "foot": 236
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 45,
+            "tip": [
+              73.6465479269151,
+              100.38813812975465
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 90,
+            "tip": [
+              72.83852941531973,
+              111.54974095283026
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 251
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 135,
+            "tip": [
+              73.6465479269151,
+              100.38813812975465
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 180,
+            "tip": [
+              76.27073170731705,
+              73.60975609756093
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24.5,
+            "sceneScale": 1.134618858381503,
+            "foot": 236
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 225,
+            "tip": [
+              79.82429173317865,
+              47.146142828269944
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 270,
+            "tip": [
+              81.56008097634452,
+              36.298764999496115
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 221
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315,
+            "tip": [
+              79.82429173317865,
+              47.146142828269944
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              76.27073170731705,
+              73.60975609756093
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24.5,
+            "sceneScale": 1.134618858381503,
+            "foot": 236
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "harbour",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "pose": {
+          "cams": [
+            [
+              "round",
+              2,
+              0
+            ],
+            [
+              "round",
+              1,
+              0
+            ]
+          ],
+          "feet": [
+            236,
+            236
+          ],
+          "contacts": [
+            236,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49",
+              "rotate(0 273 113)"
+            ],
+            [
+              "99",
+              "39",
+              "rotate(0 166 104)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              106.0045045045045,
+              76.38288288288288
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 236
+          },
+          {
+            "bird": "hen",
+            "angle": 45,
+            "tip": [
+              103.50819735397027,
+              100.12475548437322
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "hen",
+            "angle": 90,
+            "tip": [
+              102.66252213297699,
+              110.0275927013924
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 251
+          },
+          {
+            "bird": "hen",
+            "angle": 135,
+            "tip": [
+              103.50819735397027,
+              100.12475548437322
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "hen",
+            "angle": 180,
+            "tip": [
+              106.0045045045045,
+              76.38288288288283
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 236
+          },
+          {
+            "bird": "hen",
+            "angle": 225,
+            "tip": [
+              109.12221857620312,
+              52.92705621829913
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 53.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "hen",
+            "angle": 270,
+            "tip": [
+              110.58822722692224,
+              43.309770788775154
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 64,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 221
+          },
+          {
+            "bird": "hen",
+            "angle": 315,
+            "tip": [
+              109.12221857620312,
+              52.92705621829913
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 53.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              106.0045045045045,
+              76.38288288288283
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 21.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 236
+          }
+        ]
+      },
+      {
+        "pose": {
+          "cams": [
+            [
+              "round",
+              2,
+              0
+            ],
+            [
+              "round",
+              2,
+              180
+            ]
+          ],
+          "feet": [
+            236,
+            236
+          ],
+          "contacts": [
+            236,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49.00000000000001",
+              "rotate(9.592326932761353e-16 273 113)"
+            ],
+            [
+              "70",
+              "39",
+              "rotate(0 166 104)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              76.27073170731705,
+              73.60975609756099
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24,
+            "sceneScale": 0.5331015173410405,
+            "foot": 236
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 45,
+            "tip": [
+              73.6465479269151,
+              100.38813812975468
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 90,
+            "tip": [
+              72.83852941531967,
+              111.54974095283023
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.5331015173410405,
+            "foot": 251
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 135,
+            "tip": [
+              73.6465479269151,
+              100.38813812975468
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246.6066017177982
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 180,
+            "tip": [
+              76.27073170731705,
+              73.60975609756099
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24,
+            "sceneScale": 0.5331015173410405,
+            "foot": 236
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 225,
+            "tip": [
+              79.82429173317863,
+              47.14614282827
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 270,
+            "tip": [
+              81.5600809763445,
+              36.29876499949614
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 221
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315,
+            "tip": [
+              79.82429173317863,
+              47.14614282827
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 225.3933982822018
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              76.27073170731705,
+              73.60975609756099
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 8,
+            "holeDistance": 24,
+            "sceneScale": 0.5331015173410405,
+            "foot": 236
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "saved map",
+    "locale": "el-GR",
+    "width": 360,
+    "input": "touch",
+    "measurements": [
+      {
+        "pose": {
+          "cams": [
+            [
+              "oval",
+              0,
+              0
+            ],
+            [
+              "round",
+              1,
+              0
+            ]
+          ],
+          "feet": [
+            246,
+            236
+          ],
+          "contacts": [
+            246,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49",
+              "rotate(0 273 113)"
+            ],
+            [
+              "99",
+              "55.5",
+              "rotate(-5.5 166 120.5)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "hen",
+            "angle": 42.00000881254334,
+            "tip": [
+              106.14125846492279,
+              75.2410916770969
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 23,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 235.48689526814894,
+            "partial": true
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              103.63372849209934,
+              98.76034002535005
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246
+          },
+          {
+            "bird": "hen",
+            "angle": 315,
+            "tip": [
+              106.41550741083599,
+              72.98888619546341
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 270,
+            "tip": [
+              108.92769523715783,
+              54.259713198171085
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 52,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 226
+          },
+          {
+            "bird": "hen",
+            "angle": 225,
+            "tip": [
+              106.41550741083599,
+              72.98888619546341
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 180,
+            "tip": [
+              103.63372849209934,
+              98.76034002535005
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246
+          },
+          {
+            "bird": "hen",
+            "angle": 135,
+            "tip": [
+              106.41550741083599,
+              72.98888619546341
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 90,
+            "tip": [
+              108.92769523715783,
+              54.259713198171085
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 52,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 226
+          },
+          {
+            "bird": "hen",
+            "angle": 45,
+            "tip": [
+              106.41550741083599,
+              72.98888619546341
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 234.4738907715196
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              103.63372849209934,
+              98.76034002535005
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246
+          }
+        ]
+      },
+      {
+        "pose": {
+          "cams": [
+            [
+              "oval",
+              2,
+              0
+            ],
+            [
+              "round",
+              2,
+              180
+            ]
+          ],
+          "feet": [
+            246.00000000000003,
+            235.99999999999997
+          ],
+          "contacts": [
+            246.00000000000003,
+            235.99999999999997
+          ],
+          "images": [
+            [
+              "264",
+              "48.99999999999996",
+              "rotate(-7.673861546209083e-15 273 112.99999999999996)"
+            ],
+            [
+              "70",
+              "55.50000000000004",
+              "rotate(-5.500000000000016 166 120.50000000000004)"
+            ]
+          ],
+          "angle": 1.1368683772161603e-13
+        },
+        "samples": [
+          {
+            "bird": "woodpecker",
+            "angle": 42.00000881254334,
+            "tip": [
+              73.87097001402485,
+              97.64288044216295
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 245.52385607805485,
+            "partial": true
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 1.1368683772161603e-13,
+            "tip": [
+              73.77105166309235,
+              98.84983599466221
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.00000000000003
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315.0000000000001,
+            "tip": [
+              80.41002268467578,
+              43.369892000437005
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 223.8672890537214
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 270.0000000000001,
+            "tip": [
+              84.55001849803247,
+              14.368091954542024
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 28.5,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 211
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 225.0000000000001,
+            "tip": [
+              80.41002268467578,
+              43.369892000437005
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 0.6082911849710982,
+            "foot": 223.86728905372132
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 180.0000000000001,
+            "tip": [
+              73.77105166309235,
+              98.84983599466221
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 245.99999999999997
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 135.0000000000001,
+            "tip": [
+              73.96574011285422,
+              96.51942922035761
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0.5,
+            "sceneScale": 0.6082911849710982,
+            "foot": 245.0804924893178
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 90.00000000000011,
+            "tip": [
+              74.91599811763221,
+              86.19979627943718
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 1.5,
+            "holeDistance": 11,
+            "sceneScale": 0.6082911849710982,
+            "foot": 241
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 45.000000000000114,
+            "tip": [
+              73.96574011285422,
+              96.51942922035761
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0.5,
+            "sceneScale": 0.6082911849710982,
+            "foot": 245.08049248931778
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 1.1368683772161603e-13,
+            "tip": [
+              73.77105166309235,
+              98.84983599466221
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.6082911849710982,
+            "foot": 246.00000000000003
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "saved map",
+    "locale": "en-GB",
+    "width": 1280,
+    "input": "mouse",
+    "measurements": [
+      {
+        "pose": {
+          "cams": [
+            [
+              "oval",
+              0,
+              0
+            ],
+            [
+              "round",
+              1,
+              0
+            ]
+          ],
+          "feet": [
+            246,
+            236
+          ],
+          "contacts": [
+            246,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49",
+              "rotate(0 273 113)"
+            ],
+            [
+              "99",
+              "55.5",
+              "rotate(-5.5 166 120.5)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "hen",
+            "angle": 42.000014945343764,
+            "tip": [
+              106.14125903541623,
+              75.241086679299
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 23,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 235.4868931727241,
+            "partial": true
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              103.63372849209935,
+              98.7603400253499
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 246
+          },
+          {
+            "bird": "hen",
+            "angle": 315,
+            "tip": [
+              106.41550741083597,
+              72.98888619546338
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 270,
+            "tip": [
+              108.92769523715782,
+              54.25971319817097
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 52,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 226
+          },
+          {
+            "bird": "hen",
+            "angle": 225,
+            "tip": [
+              106.41550741083597,
+              72.98888619546338
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 180,
+            "tip": [
+              103.63372849209935,
+              98.7603400253499
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 246
+          },
+          {
+            "bird": "hen",
+            "angle": 135,
+            "tip": [
+              106.41550741083597,
+              72.98888619546338
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 90,
+            "tip": [
+              108.92769523715782,
+              54.25971319817097
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 52,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 226
+          },
+          {
+            "bird": "hen",
+            "angle": 45,
+            "tip": [
+              106.41550741083597,
+              72.98888619546338
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 234.4738907715196
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              103.63372849209935,
+              98.7603400253499
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 246
+          }
+        ]
+      },
+      {
+        "pose": {
+          "cams": [
+            [
+              "oval",
+              2,
+              0
+            ],
+            [
+              "round",
+              2,
+              180
+            ]
+          ],
+          "feet": [
+            246,
+            236
+          ],
+          "contacts": [
+            246,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49.00000000000001",
+              "rotate(9.592326932761353e-16 273 113)"
+            ],
+            [
+              "70",
+              "55.5",
+              "rotate(-5.5 166 120.5)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "woodpecker",
+            "angle": 42.000014945343764,
+            "tip": [
+              73.87096984944873,
+              97.64287587666362
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 245.52385517579592,
+            "partial": true
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              73.77105166309235,
+              98.84983599466207
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 246
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315,
+            "tip": [
+              80.41002268467577,
+              43.36989200043689
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 223.86728905372138
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 270,
+            "tip": [
+              84.5500184980325,
+              14.368091954541995
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 28.5,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 211
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 225,
+            "tip": [
+              80.41002268467577,
+              43.36989200043689
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 1.134618858381503,
+            "foot": 223.86728905372138
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 180,
+            "tip": [
+              73.77105166309235,
+              98.84983599466207
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 246
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 135,
+            "tip": [
+              73.96574011285423,
+              96.51942922035752
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0.5,
+            "sceneScale": 1.134618858381503,
+            "foot": 245.0804924893178
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 90,
+            "tip": [
+              74.91599811763217,
+              86.19979627943712
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 1.5,
+            "holeDistance": 11,
+            "sceneScale": 1.134618858381503,
+            "foot": 241
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 45,
+            "tip": [
+              73.96574011285423,
+              96.51942922035752
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0.5,
+            "sceneScale": 1.134618858381503,
+            "foot": 245.0804924893178
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              73.77105166309235,
+              98.84983599466207
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 1.134618858381503,
+            "foot": 246
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "from": "saved map",
+    "locale": "de-DE",
+    "width": 320,
+    "input": "keyboard",
+    "measurements": [
+      {
+        "pose": {
+          "cams": [
+            [
+              "oval",
+              0,
+              0
+            ],
+            [
+              "round",
+              1,
+              0
+            ]
+          ],
+          "feet": [
+            246,
+            236
+          ],
+          "contacts": [
+            246,
+            236
+          ],
+          "images": [
+            [
+              "264",
+              "49",
+              "rotate(0 273 113)"
+            ],
+            [
+              "99",
+              "55.5",
+              "rotate(-5.5 166 120.5)"
+            ]
+          ],
+          "angle": 0
+        },
+        "samples": [
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              103.63372849209932,
+              98.76034002534993
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246
+          },
+          {
+            "bird": "hen",
+            "angle": 315,
+            "tip": [
+              106.41550741083591,
+              72.98888619546341
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 270,
+            "tip": [
+              108.92769523715782,
+              54.25971319817103
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 52,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 226
+          },
+          {
+            "bird": "hen",
+            "angle": 225,
+            "tip": [
+              106.41550741083591,
+              72.98888619546341
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 180,
+            "tip": [
+              103.63372849209932,
+              98.76034002534988
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246
+          },
+          {
+            "bird": "hen",
+            "angle": 135,
+            "tip": [
+              106.41550741083591,
+              72.98888619546335
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 234.47389077151956
+          },
+          {
+            "bird": "hen",
+            "angle": 90,
+            "tip": [
+              108.92769523715782,
+              54.25971319817097
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 52,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 226
+          },
+          {
+            "bird": "hen",
+            "angle": 45,
+            "tip": [
+              106.41550741083591,
+              72.98888619546335
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 25,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 234.4738907715196
+          },
+          {
+            "bird": "hen",
+            "angle": 0,
+            "tip": [
+              103.63372849209932,
+              98.76034002534988
+            ],
+            "sourcePixel": [
+              1,
+              96.5
+            ],
+            "sourceSize": [
+              194,
+              222
+            ],
+            "distance": 0,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246
+          }
+        ]
+      },
+      {
+        "pose": {
+          "cams": [
+            [
+              "oval",
+              2,
+              0
+            ],
+            [
+              "round",
+              2,
+              180
+            ]
+          ],
+          "feet": [
+            223.86728905372138,
+            246.6066017177982
+          ],
+          "contacts": [
+            223.86728905372138,
+            246.6066017177982
+          ],
+          "images": [
+            [
+              "264",
+              "64.90990257669732",
+              "rotate(2.8637824638055176 273 128.90990257669733)"
+            ],
+            [
+              "70",
+              "18.98102693864025",
+              "rotate(6.67299102045325 166 83.98102693864026)"
+            ]
+          ],
+          "angle": 315
+        },
+        "samples": [
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              73.77105166309232,
+              98.84983599466216
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315,
+            "tip": [
+              80.41002268467577,
+              43.36989200043695
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 223.86728905372138
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 270,
+            "tip": [
+              84.55001849803244,
+              14.36809195454208
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 28.5,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 211
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 225,
+            "tip": [
+              80.41002268467577,
+              43.36989200043695
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 223.86728905372138
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 180,
+            "tip": [
+              73.77105166309232,
+              98.8498359946621
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 135,
+            "tip": [
+              73.9657401128542,
+              96.5194292203575
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0.5,
+            "sceneScale": 0.5331015173410405,
+            "foot": 245.0804924893178
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 90,
+            "tip": [
+              74.9159981176322,
+              86.19979627943712
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 1.5,
+            "holeDistance": 11,
+            "sceneScale": 0.5331015173410405,
+            "foot": 241
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 45,
+            "tip": [
+              73.9657401128542,
+              96.5194292203575
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0.5,
+            "sceneScale": 0.5331015173410405,
+            "foot": 245.0804924893178
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 0,
+            "tip": [
+              73.77105166309232,
+              98.8498359946621
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 0,
+            "holeDistance": 0,
+            "sceneScale": 0.5331015173410405,
+            "foot": 246
+          },
+          {
+            "bird": "woodpecker",
+            "angle": 315,
+            "tip": [
+              80.41002268467577,
+              43.36989200043689
+            ],
+            "sourcePixel": [
+              1,
+              82.5
+            ],
+            "sourceSize": [
+              252,
+              205
+            ],
+            "distance": 4,
+            "holeDistance": null,
+            "sceneScale": 0.5331015173410405,
+            "foot": 223.86728905372138
+          }
+        ]
+      }
+    ]
+  }
+]

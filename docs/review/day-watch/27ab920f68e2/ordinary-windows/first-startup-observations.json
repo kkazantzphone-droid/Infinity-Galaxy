@@ -1,0 +1,291 @@
+{
+  "sourceRevision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "executableSHA256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "ordinaryResultsSHA256": "3f5e39218af5b1c16168c99dd761772ba676c89a3c2b72e903c7f78f2fba911b",
+  "ordinaryBoards": 125,
+  "launches": 375,
+  "launchTimingCoverage": {
+    "nativeVisible": 372,
+    "document": 374,
+    "actionableCheck": 374,
+    "sameProcessExtendedDeadline": 375
+  },
+  "launchToFreshEndpointReadMs": {
+    "samples": 374,
+    "min": 3463,
+    "median": 7091,
+    "p95": 16037,
+    "max": 54304
+  },
+  "launchToGameDocumentMs": {
+    "samples": 374,
+    "min": 3470,
+    "median": 7137,
+    "p95": 16143,
+    "max": 54367
+  },
+  "launchToVisibleWindowUpperBoundMs": {
+    "samples": 372,
+    "min": 784,
+    "median": 1345,
+    "p95": 1664,
+    "max": 2897
+  },
+  "launchToFirstRichWindowImageUpperBoundMs": {
+    "samples": 372,
+    "min": 2548,
+    "median": 3403,
+    "p95": 7876,
+    "max": 25840
+  },
+  "launchToWebViewFirstContentfulPaintMs": {
+    "samples": 373,
+    "min": 2280,
+    "median": 3270,
+    "p95": 7538,
+    "max": 25659
+  },
+  "launchToControllerConnectionMs": {
+    "samples": 374,
+    "min": 3470,
+    "median": 7137,
+    "p95": 16143,
+    "max": 54367
+  },
+  "endpointDiscoveryMethods": [
+    "verified fresh loopback listener"
+  ],
+  "verifiedSyntheticLoopbackListeners": 375,
+  "launchToVerifiedSyntheticListenerMs": {
+    "samples": 375,
+    "min": 3460,
+    "median": 7089,
+    "p95": 16035,
+    "max": 54300
+  },
+  "launchToVisibleMenuInDocumentMs": {
+    "samples": 374,
+    "min": 3494,
+    "median": 7168,
+    "p95": 16301,
+    "max": 54430
+  },
+  "launchToRealShipButtonActionabilityCheckMs": {
+    "samples": 374,
+    "min": 3512,
+    "median": 7197,
+    "p95": 16454,
+    "max": 54587
+  },
+  "separatelyObservedFreshPortFileCreationMs": {
+    "samples": 0
+  },
+  "stalePortLaterReplacedOnSameHost": [],
+  "emptyOrInheritedPortAtEndOfObservation": [],
+  "attachmentFailures": [
+    {
+      "name": "bobbing-birds",
+      "error": "No game document appeared in the test WebView2 profile (0 connections, 0 current pages)."
+    }
+  ],
+  "lateArrivalSameProcess": [
+    {
+      "board": "mooring-post",
+      "launch": 3,
+      "menuMs": 31595,
+      "shipActionableMs": 31742,
+      "paint": {
+        "nativeVisibleByMs": 1962,
+        "previousSimpleSampleMs": 12127,
+        "firstRichPaintByMs": 12390,
+        "firstSampleColours": 1,
+        "lastSampleColours": 62
+      },
+      "screen": "mooring-post-cold-3-first-painted.png"
+    },
+    {
+      "board": "spinning-basket",
+      "launch": 3,
+      "menuMs": 31324,
+      "shipActionableMs": 31467,
+      "paint": {
+        "nativeVisibleByMs": 1584,
+        "previousSimpleSampleMs": 10491,
+        "firstRichPaintByMs": 10749,
+        "firstSampleColours": 1,
+        "lastSampleColours": 62
+      },
+      "screen": "spinning-basket-cold-3-first-painted.png"
+    },
+    {
+      "board": "meadow-roundup",
+      "launch": 2,
+      "menuMs": 54430,
+      "shipActionableMs": 54587,
+      "paint": {
+        "nativeVisibleByMs": 1590,
+        "previousSimpleSampleMs": 25572,
+        "firstRichPaintByMs": 25840,
+        "firstSampleColours": 1,
+        "lastSampleColours": 62
+      },
+      "screen": "meadow-roundup-cold-2-first-painted.png"
+    },
+    {
+      "board": "flipbook-cinema",
+      "launch": 1,
+      "menuMs": 35523,
+      "shipActionableMs": 35737,
+      "paint": {
+        "nativeVisibleByMs": 1738,
+        "previousSimpleSampleMs": 6239,
+        "firstRichPaintByMs": 6504,
+        "firstSampleColours": 1,
+        "lastSampleColours": 62
+      },
+      "screen": "flipbook-cinema-cold-1-first-painted.png"
+    },
+    {
+      "board": "flipbook-cinema",
+      "launch": 3,
+      "menuMs": 52512,
+      "shipActionableMs": 52663,
+      "paint": {
+        "nativeVisibleByMs": 1492,
+        "previousSimpleSampleMs": 3415,
+        "firstRichPaintByMs": 3678,
+        "firstSampleColours": 1,
+        "lastSampleColours": 62
+      },
+      "screen": "flipbook-cinema-cold-3-first-painted.png"
+    }
+  ],
+  "independentPaintFiles": [],
+  "independentEndpointSamples": 0,
+  "failedWindows": [
+    {
+      "board": "bobbing-birds",
+      "launch": 3,
+      "pid": 141604,
+      "startedAt": "2026-12-12T03:52:33.989Z",
+      "observedBeforeCleanup": "2026-12-12T03:53:34.5955343+00:00",
+      "previousEndpoint": false,
+      "observedFreshEndpoint": false,
+      "connections": 0,
+      "lastRead": "unavailable",
+      "hostAlive": true,
+      "hostResponding": true,
+      "hostExitCode": null,
+      "paint": {
+        "nativeVisibleByMs": 1594,
+        "previousSimpleSampleMs": 3160,
+        "firstRichPaintByMs": 3423,
+        "firstSampleColours": 1,
+        "lastSampleColours": 62
+      },
+      "windowTitle": "Infinity Galaxy",
+      "webViewChildren": [
+        {
+          "pid": 128004,
+          "childCount": 5,
+          "portArgumentPresent": true,
+          "requestedPort": 57265,
+          "privateProfileArgument": true
+        }
+      ],
+      "accessibility": {
+        "gullsTrial": {
+          "opening": "Παίξε με τους γλάρους",
+          "returnControl": "Πίσω στον χάρτη των τεσσάρων κόσμων",
+          "opened": true,
+          "returned": true,
+          "screenshot": "bobbing-birds-cold-3-gulls-on-original-host.png"
+        },
+        "buttonCount": 149,
+        "visible": [
+          {
+            "focusable": true,
+            "name": " Ήχος",
+            "offersInvoke": false,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Παίξε με τους γλάρους",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Διάλεξε το σκάφος σου",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Διάλεξε με εικόνες",
+            "offersInvoke": false,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Τα σαπουνοκαραβάκια της Σάνα",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Οι πτυσσόμενοι πάγκοι της Τίριλ",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Η Χίλντε και οι φίλοι της στον πάγο",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Το καραβάκι της Σίγκριντ",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Τα κρυμμένα λουλούδια της Γιούνια",
+            "offersInvoke": true,
+            "enabled": true
+          },
+          {
+            "focusable": true,
+            "name": "Ο κήπος με το τραμπολίνο της Φένια",
+            "offersInvoke": true,
+            "enabled": true
+          }
+        ],
+        "providerTree": []
+      },
+      "observerIssue": "ETIMEDOUT",
+      "targetedTabObservation": {
+        "eligibleSurfaces": 1,
+        "sent": false
+      },
+      "buttonActionabilityMs": null,
+      "images": [
+        {
+          "image": "bobbing-birds-cold-3-first-painted.png",
+          "sha256": "702871948a9ac922703207fc3b1f742d5bf89b02182f0e6ba9ab6144bd6d97bb"
+        },
+        {
+          "image": "bobbing-birds-cold-3-0.png",
+          "sha256": "702871948a9ac922703207fc3b1f742d5bf89b02182f0e6ba9ab6144bd6d97bb"
+        },
+        {
+          "image": "bobbing-birds-cold-3-gulls-on-original-host.png",
+          "sha256": "d6a4ffc32a3045593dbfaa292d8c0f02e67b4304c668767aa860df116179784e"
+        }
+      ]
+    }
+  ]
+}

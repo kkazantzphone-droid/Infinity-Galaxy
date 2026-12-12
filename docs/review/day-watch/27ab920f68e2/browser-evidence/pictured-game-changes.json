@@ -1,0 +1,326 @@
+{
+  "previews": [
+    {
+      "story": "spinning-basket",
+      "localPreviewSha256": "45261f5c0f109be7eaa229d34aea01f7c2c91a026b4989cd14af6c0f8ed9d371",
+      "label": "original",
+      "locale": "de-DE",
+      "width": 320,
+      "first": "spinning-basket-original-first.png",
+      "ending": "spinning-basket-original-ending.png",
+      "receiptSha256": "92e42995da072fa52c14a2d20b91816c56121f143e2eb0551cd35700db6aa9b7"
+    },
+    {
+      "story": "spinning-basket",
+      "localPreviewSha256": "29c90ee54287ddfaeb37de5c7dcb93f06749aa7efcc54339fe7b9abe2635ef10",
+      "label": "corrected",
+      "locale": "de-DE",
+      "width": 320,
+      "first": "spinning-basket-corrected-first.png",
+      "ending": "spinning-basket-corrected-ending.png",
+      "receiptSha256": "10ece7e2522d79d2136c5c4815c43223ea251e76b5bf68084a9f1c2bf2339795"
+    },
+    {
+      "story": "mooring-post",
+      "localPreviewSha256": "9e67be939e9bbc5ead44e88d50192f8248d7c5a246b11d1e1e9d20277143b20c",
+      "label": "original",
+      "locale": "de-DE",
+      "width": 320,
+      "first": "mooring-post-original-first.png",
+      "ending": "mooring-post-original-ending.png",
+      "receiptSha256": "bb5681702cf90fa6b4c085a5cec53e85b20c81bc712680f000b508acc4db2132"
+    },
+    {
+      "story": "mooring-post",
+      "localPreviewSha256": "17bba3c284b3028d01f96806a69a0b60f5c44367934a518801ad1b0ab6ee37dc",
+      "label": "corrected",
+      "locale": "de-DE",
+      "width": 320,
+      "first": "mooring-post-corrected-first.png",
+      "ending": "mooring-post-corrected-ending.png",
+      "receiptSha256": "634286f47890e6da7c1db85da7d196d248c1cd73e282e39ba7f9a2e7dcbd7d21"
+    },
+    {
+      "story": "trampoline-garden",
+      "localPreviewSha256": "eb2f8586e08d0b50bc562081dda2b20e5df699c7b02684a4fbe6a08ef2eb00f1",
+      "label": "original",
+      "locale": "de-DE",
+      "width": 320,
+      "first": "trampoline-garden-original-first.png",
+      "ending": "trampoline-garden-original-ending.png",
+      "receiptSha256": "afc0f5710ba584ac9bdd1a55c3ad3a473a01c36a1f216555c4ab7cecd3a1bdbc",
+      "savedMotion": {
+        "receiptSha256": "785795a04010071b62890ac26ca23e276b97528c286f19418e5d000b442df1f8",
+        "samples": [
+          {
+            "pref": "no-preference",
+            "savedSetting": "off",
+            "rows": [
+              {
+                "state": "ready",
+                "t": 0,
+                "duration": 0,
+                "ms": 0
+              },
+              {
+                "state": "flying",
+                "t": 0,
+                "duration": 0.727459604628546,
+                "ms": 59
+              },
+              {
+                "state": "flying",
+                "t": 0.07010000019073505,
+                "duration": 0.727459604628546,
+                "ms": 132
+              },
+              {
+                "state": "flying",
+                "t": 0.14080000019073485,
+                "duration": 0.727459604628546,
+                "ms": 202
+              },
+              {
+                "state": "flying",
+                "t": 0.21230000019073486,
+                "duration": 0.727459604628546,
+                "ms": 274
+              },
+              {
+                "state": "flying",
+                "t": 0.28360000019073506,
+                "duration": 0.727459604628546,
+                "ms": 345
+              },
+              {
+                "state": "flying",
+                "t": 0.35460000019073507,
+                "duration": 0.727459604628546,
+                "ms": 416
+              },
+              {
+                "state": "flying",
+                "t": 0.42590000019073476,
+                "duration": 0.727459604628546,
+                "ms": 487
+              },
+              {
+                "state": "flying",
+                "t": 0.49820000019073496,
+                "duration": 0.727459604628546,
+                "ms": 560
+              },
+              {
+                "state": "flying",
+                "t": 0.5694000001907348,
+                "duration": 0.727459604628546,
+                "ms": 632
+              },
+              {
+                "state": "flying",
+                "t": 0.6409000001907348,
+                "duration": 0.727459604628546,
+                "ms": 702
+              },
+              {
+                "state": "flying",
+                "t": 0.711600000190735,
+                "duration": 0.727459604628546,
+                "ms": 774
+              },
+              {
+                "state": "mat",
+                "t": 0.727459604628546,
+                "duration": 0.727459604628546,
+                "ms": 791
+              }
+            ]
+          },
+          {
+            "pref": "reduce",
+            "savedSetting": "off",
+            "rows": [
+              {
+                "state": "ready",
+                "t": 0,
+                "duration": 0,
+                "ms": 0
+              },
+              {
+                "state": "mat",
+                "t": 0.727459604628546,
+                "duration": 0.727459604628546,
+                "ms": 57
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "story": "trampoline-garden",
+      "localPreviewSha256": "613108a49719a188fe0a6fe67b42e895b11fdf81759ae1aec1a3f5e6c4d6d6c6",
+      "label": "corrected",
+      "locale": "de-DE",
+      "width": 320,
+      "first": "trampoline-garden-corrected-first.png",
+      "ending": "trampoline-garden-corrected-ending.png",
+      "receiptSha256": "8acb2ad5f59105449b8cce26dfb84317a81bb0d933b2c2c3d45b0f9fc437087f",
+      "savedMotion": {
+        "receiptSha256": "d381a3fda24ba5fcbd86438188dac4af7c301c1b1d09ff19f095ae4d57d41f33",
+        "samples": [
+          {
+            "pref": "no-preference",
+            "savedSetting": "off",
+            "rows": [
+              {
+                "state": "ready",
+                "t": 0,
+                "duration": 0,
+                "ms": 0
+              },
+              {
+                "state": "mat",
+                "t": 0.727459604628546,
+                "duration": 0.727459604628546,
+                "ms": 46
+              }
+            ]
+          },
+          {
+            "pref": "reduce",
+            "savedSetting": "off",
+            "rows": [
+              {
+                "state": "ready",
+                "t": 0,
+                "duration": 0,
+                "ms": 0
+              },
+              {
+                "state": "mat",
+                "t": 0.727459604628546,
+                "duration": 0.727459604628546,
+                "ms": 45
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "skiffWaterContacts": [
+    {
+      "label": "original",
+      "locale": "el-GR",
+      "width": 320,
+      "localPreviewSha256": "1612029c0b732cd42efa7138366cc67b2d584e8dc753096280cb3443e726059f",
+      "receiptSha256": "242fb2ff9738c42ed69c136df8c2c553f994db4ecff8df0b5a14c73fe6225c9f",
+      "samples": [
+        {
+          "key": "top",
+          "requested": [
+            101.71000000000001,
+            150.03
+          ],
+          "actual": [
+            114.15,
+            159.99
+          ],
+          "distance": 15.935971887525406,
+          "boat": [
+            204.67426211090518,
+            159.04922065441585,
+            0.03779342565015579
+          ]
+        }
+      ]
+    },
+    {
+      "label": "intermediate",
+      "locale": "el-GR",
+      "width": 320,
+      "localPreviewSha256": "a2809949d39b312c456b49345050445c9c462ca451f0a7e38b0187f122ae2bfd",
+      "receiptSha256": "a176a844b1f7c3182eb236b373eda7da05cb40c74857819ee284ea97b4253f4e",
+      "samples": [
+        {
+          "key": "top",
+          "requested": [
+            101.71000000000001,
+            150.03
+          ],
+          "actual": [
+            null,
+            null
+          ],
+          "distance": null,
+          "boat": [
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "label": "corrected",
+      "locale": "el-GR",
+      "width": 320,
+      "localPreviewSha256": "c508a9e8dd622255a09a02ea124d94d6934af314c9f58a5c4c5f662dd333066b",
+      "receiptSha256": "adba98c24488a8413e199610562e376cee1de995a00f9e7dfac4de96bf7b681f",
+      "samples": [
+        {
+          "key": "top",
+          "requested": [
+            101.71000000000001,
+            150.03
+          ],
+          "actual": [
+            101.71000306767144,
+            150.02999204470362
+          ],
+          "distance": 0.000008526274012106312,
+          "boat": [
+            183.7955183541726,
+            162.04789354570505,
+            0.19360327128766416
+          ]
+        },
+        {
+          "key": "bottom",
+          "requested": [
+            104.44,
+            169.94
+          ],
+          "actual": [
+            104.44000427339057,
+            169.93999797355187
+          ],
+          "distance": 0.0000047295199555369755,
+          "boat": [
+            187.55286460213406,
+            157.00648499960553,
+            -0.1845439788847352
+          ]
+        },
+        {
+          "key": "middle",
+          "requested": [
+            114.15,
+            159.99
+          ],
+          "actual": [
+            114.15,
+            159.99
+          ],
+          "distance": 0,
+          "boat": [
+            204.67426211090518,
+            159.04922065441585,
+            0.03779342565015579
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "revision": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "run": "support-20261212T054533951Z",
+  "exe": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f",
+  "extra": [
+    {
+      "name": "bobbing-birds",
+      "file": "bobbing-birds-windows-extra.json"
+    },
+    {
+      "name": "nesting-families",
+      "file": "nesting-families-windows-extra.json"
+    },
+    {
+      "name": "spinning-basket",
+      "file": "spinning-basket-windows-extra.json"
+    },
+    {
+      "name": "woven-sleeves",
+      "file": "woven-sleeves-windows-extra.json"
+    },
+    {
+      "name": "paper-loop-garlands",
+      "file": "paper-loop-garlands-windows-extra.json"
+    },
+    {
+      "name": "rainbow-lanterns",
+      "file": "rainbow-lanterns-windows-extra.json"
+    },
+    {
+      "name": "picnic-butter-churn",
+      "file": "picnic-butter-churn-windows-extra.json"
+    },
+    {
+      "name": "bridge-lantern-walk",
+      "file": "bridge-lantern-walk-windows-extra.json"
+    },
+    {
+      "name": "trampoline-garden",
+      "file": "trampoline-garden-windows-extra.json"
+    },
+    {
+      "name": "hidden-flower-clay",
+      "file": "hidden-flower-clay-windows-extra.json"
+    },
+    {
+      "name": "mooring-post",
+      "file": "mooring-post-windows-extra.json"
+    },
+    {
+      "name": "ice-skating-friends",
+      "file": "ice-skating-friends-windows-extra.json"
+    },
+    {
+      "name": "folding-market-stalls",
+      "file": "folding-market-stalls-windows-extra.json"
+    },
+    {
+      "name": "soap-skiffs",
+      "file": "soap-skiffs-windows-extra.json"
+    },
+    {
+      "name": "shelf-first-card",
+      "file": "shelf-first-card-windows-extra.json"
+    },
+    {
+      "name": "picture-story-shortcut",
+      "file": "picture-story-shortcut-windows-extra.json"
+    },
+    {
+      "name": "starlight-window",
+      "file": "starlight-window-windows-extra.json"
+    }
+  ],
+  "ownerImages": [
+    "1920-viewport-01-cold-title.png",
+    "1920-viewport-02-title-gulls.png",
+    "1920-viewport-03-continue-map.png",
+    "1920-viewport-04-returned-map.png",
+    "1920-viewport-05-cold-continue-map.png",
+    "1920-viewport-06-partial-numeria.png"
+  ]
+}
