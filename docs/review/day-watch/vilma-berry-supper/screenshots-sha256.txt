@@ -1,0 +1,4 @@
+78ebf2d20ac2fa7a283640710e23898455bcd73fec71129709cca090fb804369  desktop-en-GB-title.webp
+a641066a8f27894bf7238ee07e54a6b8fa396b34dcabb7fccab027d807afb100  el-GR-saved-map-ending.webp
+5a3d2e48aca7a33bcf2e5b5412c3dbd8b8e7dbacde6e3e010599c415b8cf39d3  first.webp
+2d91d9715142286346ab4fc44d50a35cbf3f79de79c69527051b2c661224f4e4  middle.webp

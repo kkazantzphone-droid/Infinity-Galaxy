@@ -1,0 +1,25 @@
+▶ the two firefly swarms are counted offline from the title and saved map
+  ✔ harbour · el-GR · touch (10440.818415ms)
+  ✔ saved map · el-GR · touch (10566.285853ms)
+  ✔ harbour · de-DE · keyboard (7545.638734ms)
+  ✔ saved map · de-DE · keyboard (7291.742889ms)
+  ✔ harbour · en-GB · mouse (8732.981976ms)
+  ✔ saved map · en-GB · mouse (9367.231985ms)
+✔ the two firefly swarms are counted offline from the title and saved map (59791.137527ms)
+▶ the two neighbouring gardens are planted offline from the title and saved map
+  ✔ harbour · el-GR · touch (10082.173202ms)
+  ✔ saved map · el-GR · touch (10107.296572ms)
+  ✔ harbour · de-DE · keyboard (9447.518343ms)
+  ✔ saved map · de-DE · keyboard (9609.67769ms)
+  ✔ harbour · en-GB · mouse (8692.270778ms)
+  ✔ saved map · en-GB · mouse (8898.518131ms)
+  ✔ a carried seedling and a bee land on the two saved gardens at 320px (5481.942414ms)
+✔ the two neighbouring gardens are planted offline from the title and saved map (68135.81447ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 68562.805906

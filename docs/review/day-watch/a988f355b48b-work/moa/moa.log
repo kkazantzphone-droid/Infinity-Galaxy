@@ -1,0 +1,14 @@
+▶ Moa sets two wooden cam birds in motion with the parts the child installed
+  ✔ el-GR / touch (9143.794382ms)
+  ✔ de-DE / touch (9222.064141ms)
+  ✔ de-DE / keyboard (7595.871796ms)
+  ✔ en-GB / mouse (8114.286103ms)
+✔ Moa sets two wooden cam birds in motion with the parts the child installed (42471.928667ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42981.290673

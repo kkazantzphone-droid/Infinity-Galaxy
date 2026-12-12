@@ -1,0 +1,23 @@
+$ corepack pnpm format:check && corepack pnpm lint && corepack pnpm typecheck && corepack pnpm test && corepack pnpm build
+$ prettier --check .
+Checking formatting...
+All matched files use Prettier code style!
+$ eslint . --max-warnings 0
+$ tsc -p tsconfig.json && tsc -p tsconfig.domain.json && tsc -p tsconfig.tools.json
+$ vitest run
+
+ RUN  v5.0.3 /workspace/scratch/d79ac3335161/chain
+
+
+ Test Files  25 passed (25)
+      Tests  130 passed (130)
+   Start at  08:08:38
+   Duration  709ms (transform 53%, tests 26%, import 16%, worker 4%)
+
+$ node scripts/build-infinity-galaxy.mjs
+vite v8.3.3 building client environment for production...
+transforming...
+✓ 179 modules transformed.
+rendering chunks...
+✓ built in 267ms
+Portable game size: 13216992 bytes

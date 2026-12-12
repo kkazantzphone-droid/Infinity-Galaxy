@@ -1,0 +1,2 @@
+df6becf66e9a3f3e32f42c4effdf71f4122f7bf04090dc2706440760a3a00158  trails/.cache/galaxy-delivery/Infinity-Galaxy.html
+0b98fbb43b00e47a2bc20abb13d211eda473b06a7efb897d211f88a5caf863b6  trails/.cache/desktop-preview/game.html
