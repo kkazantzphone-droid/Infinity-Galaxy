@@ -447,7 +447,17 @@ import { NestingFamilies } from './nesting-families/NestingFamilies';
 import { nestingCopy } from './nesting-families/copy';
 import nestingCopyInvitation from './nesting-families/invitation.webp';
 
+import { SpinningBasket } from './spinning-basket/SpinningBasket';
+import { basketCopy } from './spinning-basket/copy';
+import basketCopyInvitation from './spinning-basket/kitchen.webp';
+
 export const dayStories = [
+  {
+    id: 'spinning-basket',
+    Board: SpinningBasket,
+    copy: basketCopy,
+    image: basketCopyInvitation,
+  },
   {
     id: 'nesting-families',
     Board: NestingFamilies,
