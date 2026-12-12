@@ -1,3 +1,6 @@
+import { BerrySupper } from './berry-supper/BerrySupper';
+import { supperCopy } from './berry-supper/copy';
+import supperArt from './berry-supper/picnic.webp';
 import { PotteryWheel } from './pottery-wheel/PotteryWheel';
 import { potteryCopy } from './pottery-wheel/copy';
 import potteryArt from './pottery-wheel/invitation.webp';
@@ -70,6 +73,7 @@ export function NightStories({
     | 'sail-loft'
     | 'pinecone-alley'
     | 'paper-fox'
+    | 'berry-supper'
     | 'pottery-wheel'
     | 'woodland-camera'
     | 'rainwheel'
@@ -95,6 +99,12 @@ export function NightStories({
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
   const stories = [
+    {
+      id: 'berry-supper',
+      title: supperCopy(locale).title,
+      invitation: supperCopy(locale).start,
+      image: supperArt,
+    },
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -250,6 +260,9 @@ export function NightStories({
           <PineconeAlley locale={locale} onHome={close} />
         )}
         {active === 'paper-fox' && <PaperFox locale={locale} onHome={close} />}
+        {active === 'berry-supper' && (
+          <BerrySupper locale={locale} onHome={close} />
+        )}
         {active === 'pottery-wheel' && (
           <PotteryWheel locale={locale} onHome={close} />
         )}
