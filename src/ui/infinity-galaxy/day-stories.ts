@@ -479,7 +479,17 @@ import { HiddenFlowerClay } from './hidden-flower-clay/HiddenFlowerClay';
 import { clayCopy } from './hidden-flower-clay/copy';
 import clayCopyInvitation from './hidden-flower-clay/invitation.webp';
 
+import { FlowerFerry } from './mooring-post/FlowerFerry';
+import { ferryCopy } from './mooring-post/copy';
+import ferryCopyInvitation from './mooring-post/landing.webp';
+
 export const dayStories = [
+  {
+    id: 'mooring-post',
+    Board: FlowerFerry,
+    copy: ferryCopy,
+    image: ferryCopyInvitation,
+  },
   {
     id: 'hidden-flower-clay',
     Board: HiddenFlowerClay,

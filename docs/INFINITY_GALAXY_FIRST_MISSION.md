@@ -149,6 +149,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Oskar in his yellow hood with a spool of lanterns                      | Lead Oskar across every wooden bridge once. Wind his lights back if he reaches an island too soon. Choose lantern colours and follow your own two walks again at the festival.                                                  |
 | Fenja the green frog with a gold scarf above a woven trampoline        | Press down on a frog and move it to one side. Let go to bounce towards its flower. Try a deeper press or a different place. Follow each frog from the stretched cloth to the hammock where it landed.                           |
 | Junia the hedgehog with a blue-handled cotton loop                     | Push coloured rods into the clay, then pull the loop down to cut a badge. Try a different depth or tilt to reveal new spots and petals. At the picnic bags, touch each badge and slide its cut face against its matching stump. |
+| Sigrid at the canal with a red towline and a flower ferry              | Let the ferry drift to the jetty. Wrap the line around the post and hold its tail. An extra turn helps you hold the heavier flower cargo. Tow the boat back if it floats past, then visit both landings.                        |
 
 ## Night Watch stories
 

@@ -1,0 +1,85 @@
+.sigrid {
+  width: min(35rem, 100%);
+  box-sizing: border-box;
+  padding: 0.8rem;
+  border-radius: 1rem;
+  background: #3f313f;
+  color: #fff4db;
+  text-align: center;
+  overflow: hidden;
+}
+.sigrid header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: start;
+}
+.sigrid header img {
+  width: 24%;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+.sigrid h2 {
+  flex: 1;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+}
+.sigrid svg {
+  width: 100%;
+  display: block;
+  background: linear-gradient(#674957, #423540);
+  border-radius: 0.7rem;
+  margin: 0.5rem 0;
+}
+.sigrid input {
+  width: 86%;
+  height: 2.5rem;
+  accent-color: #e8bc78;
+  touch-action: pan-y;
+}
+.sigrid button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.55rem;
+  background: #244052;
+  color: #ffe4a8;
+  border: 2px solid #c29861;
+  border-radius: 0.6rem;
+}
+.sigrid button:focus-visible,
+.sigrid input:focus-visible {
+  outline: 3px solid #a2edee;
+  outline-offset: 2px;
+}
+.sigrid-tools,
+.sigrid-tray {
+  display: flex;
+  gap: 0.55rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.6rem;
+}
+
+.sigrid-tail {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.sigrid-tail input {
+  flex: 1;
+  min-width: 0;
+}
+.sigrid .sigrid-card {
+  width: 75%;
+  padding: 0.1rem;
+  opacity: 1;
+}
+.sigrid-card svg {
+  margin: 0;
+}
+.sigrid svg {
+  max-height: 12rem;
+}
+.sigrid {
+  background: #324246;
+}
