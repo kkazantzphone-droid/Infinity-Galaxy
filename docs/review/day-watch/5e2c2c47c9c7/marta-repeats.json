@@ -1,0 +1,575 @@
+{
+  "sha256": "67909ccdd929ab7c8f366ead7ee4c4e978ba8637fe46eb620e691a33b9e6788b",
+  "rows": [
+    {
+      "entry": "harbour",
+      "interval": 0,
+      "sweep": [
+        {
+          "x": 264.54094827586204,
+          "y": 366.2155172413793
+        },
+        {
+          "x": 263.3733122579791,
+          "y": 372.2921149786832
+        },
+        {
+          "x": 259.8964872635093,
+          "y": 378.2329715638112
+        },
+        {
+          "x": 254.18813981754877,
+          "y": 383.90537807762155
+        },
+        {
+          "x": 246.3757849692801,
+          "y": 389.1826223319654
+        },
+        {
+          "x": 236.63393781648574,
+          "y": 393.94681941058417
+        },
+        {
+          "x": 225.18021512664137,
+          "y": 398.09154502334036
+        },
+        {
+          "x": 212.27047413793105,
+          "y": 401.5242128489978
+        }
+      ],
+      "spot": "1,0",
+      "homeCentre": {
+        "x": 160,
+        "y": 613.953125
+      },
+      "firstClosed": false,
+      "secondClosed": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4360
+        },
+        {
+          "type": "touchstart",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4360
+        },
+        {
+          "type": "pointerup",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 4690
+        },
+        {
+          "type": "touchend",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 4690
+        },
+        {
+          "type": "pointerdown",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4848
+        },
+        {
+          "type": "touchstart",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4848
+        },
+        {
+          "type": "pointerup",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4848
+        },
+        {
+          "type": "touchend",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4848
+        },
+        {
+          "type": "pointerdown",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5005
+        },
+        {
+          "type": "touchstart",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5005
+        },
+        {
+          "type": "pointerup",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5005
+        },
+        {
+          "type": "touchend",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5005
+        },
+        {
+          "type": "click",
+          "target": "home",
+          "x": 160,
+          "y": 614,
+          "trusted": true,
+          "t": 5005
+        }
+      ],
+      "returnedToCard": true,
+      "records": [
+        {
+          "record": "ring",
+          "prints": "✿✿"
+        },
+        {
+          "record": "half-twist",
+          "prints": "★★"
+        }
+      ],
+      "ending": {
+        "name": "ribbon-trails-harbour-ending.png",
+        "sha256": "acb84892045e4a18ae3dbb2bedd50511b14e552a73d59c5f271bf2289f6bc343"
+      }
+    },
+    {
+      "entry": "harbour",
+      "interval": 800,
+      "sweep": [
+        {
+          "x": 264.54094827586204,
+          "y": 366.2155172413793
+        },
+        {
+          "x": 263.3733122579791,
+          "y": 372.2921149786832
+        },
+        {
+          "x": 259.8964872635093,
+          "y": 378.2329715638112
+        },
+        {
+          "x": 254.18813981754877,
+          "y": 383.90537807762155
+        },
+        {
+          "x": 246.3757849692801,
+          "y": 389.1826223319654
+        },
+        {
+          "x": 236.63393781648574,
+          "y": 393.94681941058417
+        },
+        {
+          "x": 225.18021512664137,
+          "y": 398.09154502334036
+        },
+        {
+          "x": 212.27047413793105,
+          "y": 401.5242128489978
+        }
+      ],
+      "spot": "1,0",
+      "homeCentre": {
+        "x": 160,
+        "y": 613.953125
+      },
+      "firstClosed": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4425
+        },
+        {
+          "type": "touchstart",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4425
+        },
+        {
+          "type": "pointerup",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 4759
+        },
+        {
+          "type": "touchend",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 4759
+        },
+        {
+          "type": "pointerdown",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5698
+        },
+        {
+          "type": "touchstart",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5698
+        },
+        {
+          "type": "pointerup",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5698
+        },
+        {
+          "type": "touchend",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 5698
+        },
+        {
+          "type": "click",
+          "target": "home",
+          "x": 160,
+          "y": 614,
+          "trusted": true,
+          "t": 5698
+        }
+      ],
+      "returnedToCard": true
+    },
+    {
+      "entry": "saved",
+      "interval": 0,
+      "sweep": [
+        {
+          "x": 264.54094827586204,
+          "y": 366.2155172413793
+        },
+        {
+          "x": 263.3733122579791,
+          "y": 372.2921149786832
+        },
+        {
+          "x": 259.8964872635093,
+          "y": 378.2329715638112
+        },
+        {
+          "x": 254.18813981754877,
+          "y": 383.90537807762155
+        },
+        {
+          "x": 246.3757849692801,
+          "y": 389.1826223319654
+        },
+        {
+          "x": 236.63393781648574,
+          "y": 393.94681941058417
+        },
+        {
+          "x": 225.18021512664137,
+          "y": 398.09154502334036
+        },
+        {
+          "x": 212.27047413793105,
+          "y": 401.5242128489978
+        }
+      ],
+      "spot": "1,0",
+      "homeCentre": {
+        "x": 160,
+        "y": 613.953125
+      },
+      "firstClosed": false,
+      "secondClosed": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4139
+        },
+        {
+          "type": "touchstart",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4139
+        },
+        {
+          "type": "pointerup",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 4474
+        },
+        {
+          "type": "touchend",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 4474
+        },
+        {
+          "type": "pointerdown",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4631
+        },
+        {
+          "type": "touchstart",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4631
+        },
+        {
+          "type": "pointerup",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4631
+        },
+        {
+          "type": "touchend",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4631
+        },
+        {
+          "type": "pointerdown",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4788
+        },
+        {
+          "type": "touchstart",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4788
+        },
+        {
+          "type": "pointerup",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4788
+        },
+        {
+          "type": "touchend",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 4788
+        },
+        {
+          "type": "click",
+          "target": "home",
+          "x": 160,
+          "y": 614,
+          "trusted": true,
+          "t": 4788
+        }
+      ],
+      "returnedToCard": true,
+      "records": [
+        {
+          "record": "ring",
+          "prints": "✿✿"
+        },
+        {
+          "record": "half-twist",
+          "prints": "♥♥"
+        }
+      ],
+      "ending": {
+        "name": "ribbon-trails-saved-ending.png",
+        "sha256": "02884d19d28fd1b719ad90e1dd064bb98c6c16769036ccf9513fd840d623081e"
+      }
+    },
+    {
+      "entry": "saved",
+      "interval": 800,
+      "sweep": [
+        {
+          "x": 264.54094827586204,
+          "y": 366.2155172413793
+        },
+        {
+          "x": 263.3733122579791,
+          "y": 372.2921149786832
+        },
+        {
+          "x": 259.8964872635093,
+          "y": 378.2329715638112
+        },
+        {
+          "x": 254.18813981754877,
+          "y": 383.90537807762155
+        },
+        {
+          "x": 246.3757849692801,
+          "y": 389.1826223319654
+        },
+        {
+          "x": 236.63393781648574,
+          "y": 393.94681941058417
+        },
+        {
+          "x": 225.18021512664137,
+          "y": 398.09154502334036
+        },
+        {
+          "x": 212.27047413793105,
+          "y": 401.5242128489978
+        }
+      ],
+      "spot": "1,0",
+      "homeCentre": {
+        "x": 160,
+        "y": 613.953125
+      },
+      "firstClosed": true,
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4811
+        },
+        {
+          "type": "touchstart",
+          "target": "svg",
+          "x": 264.54095458984375,
+          "y": 366.21551513671875,
+          "trusted": true,
+          "t": 4811
+        },
+        {
+          "type": "pointerup",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 5144
+        },
+        {
+          "type": "touchend",
+          "target": "svg",
+          "x": 212.27047729492188,
+          "y": 401.5242004394531,
+          "trusted": true,
+          "t": 5144
+        },
+        {
+          "type": "pointerdown",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 6084
+        },
+        {
+          "type": "touchstart",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 6084
+        },
+        {
+          "type": "pointerup",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 6084
+        },
+        {
+          "type": "touchend",
+          "target": "home",
+          "x": 160,
+          "y": 613.9500122070312,
+          "trusted": true,
+          "t": 6084
+        },
+        {
+          "type": "click",
+          "target": "home",
+          "x": 160,
+          "y": 614,
+          "trusted": true,
+          "t": 6084
+        }
+      ],
+      "returnedToCard": true
+    }
+  ]
+}

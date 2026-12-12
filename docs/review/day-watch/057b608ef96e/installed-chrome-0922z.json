@@ -1,0 +1,652 @@
+{
+  "title": "Installed Chrome progress on the 140-story candidates",
+  "capturedAtUTC": "2026-12-12T09:22:21.834Z",
+  "status": "Partial. Counts reflect finished files at the recorded time, with active files listed separately.",
+  "correctedCandidate": {
+    "revision": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+    "offlineHtmlSha256": "db5dbdcdc68b38dcdd2ac118f4fde5ec448b2f344baf21b12ff72e8587805fd6",
+    "discoveredShippedFiles": 162,
+    "completedFiles": 54,
+    "unstartedFiles": 105,
+    "passedInCompletedFiles": 261,
+    "failedInCompletedFiles": 0,
+    "priorityFiles": [
+      {
+        "file": "acorn-run.mjs",
+        "pass": 5,
+        "fail": 0
+      },
+      {
+        "file": "desktop-flight-import.mjs",
+        "pass": 1,
+        "fail": 0
+      },
+      {
+        "file": "picture-book.mjs",
+        "pass": 4,
+        "fail": 0
+      },
+      {
+        "file": "portable-flight.mjs",
+        "pass": 2,
+        "fail": 0
+      },
+      {
+        "file": "portable-gulls-trip.mjs",
+        "pass": 4,
+        "fail": 0
+      },
+      {
+        "file": "ribbon-trails.mjs",
+        "pass": 7,
+        "fail": 0
+      },
+      {
+        "file": "secret-beads.mjs",
+        "pass": 7,
+        "fail": 0
+      }
+    ],
+    "activeFiles": [
+      {
+        "file": "parallax-perch.mjs",
+        "pass": 2,
+        "fail": 0
+      },
+      {
+        "file": "snowshoe-trail.mjs",
+        "pass": 2,
+        "fail": 0
+      },
+      {
+        "file": "star-mobile.mjs",
+        "pass": 0,
+        "fail": 0
+      }
+    ],
+    "completed": [
+      {
+        "file": "acorn-run.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "1c4cc033ba2994773f72979d9a5e94d1c80b41fed4266ab1ce8a9876bf8452b1"
+      },
+      {
+        "file": "comet-orchard.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "0abba910b84179bae4b5472dec459ed4ff27a03a14e5cfbcb4adb3be713254ee"
+      },
+      {
+        "file": "desktop-flight-import.mjs",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "09614f5026d8f1044c439ef1f09701bd7726452d9fdfe4c892df00aeacb58930"
+      },
+      {
+        "file": "firefly-choir.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "db3bfebcfd2855dd8925a59e185831f1b8992cdd42ec4ef200c4ae4868761a76"
+      },
+      {
+        "file": "galaxy-atlas.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "6cfbf8c9cac2e6ea4a4fe1d41595ebdafd928028a2262afe59c84c143c07270b"
+      },
+      {
+        "file": "kite-meadow.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "1faefa483ff03556d958d5df4c4ae036a5330abc0cd7ccc0c6421b30da0ca523"
+      },
+      {
+        "file": "lantern-cavern.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "314bdc2ee53a24bce704b128dd11dc4289ea1995c525413d8056828ee86b6287"
+      },
+      {
+        "file": "leaf-rubbings.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "ac44709c9ffe098ccc86e24a60205c3fe30c0b98843bddc8ca40c56005b97826"
+      },
+      {
+        "file": "leapfrog-picnic.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "ce78bb435b0aa29d185bf0c6d03920e4f2a6a3e16459c7949b3faa35cb17ab8a"
+      },
+      {
+        "file": "magic-lantern.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "e60e26d451a72e4970a5dc3197b062bb16eb26bb860bdae7f8d736fbbda4d837"
+      },
+      {
+        "file": "meadow-fences.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "f02266006d738fc073eb3fa45cf0c3b5346162b2824f4563802c98f25d13c777"
+      },
+      {
+        "file": "meadow-roundup.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "735655eeb12f242c1fae6bf31f9eff6f831fc1c2affd0d398d2efb59d6eed1d3"
+      },
+      {
+        "file": "moon-moth.mjs",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "92393f862d7e0aa8f67ddb610631a87d3535bb0d72e580ce6ab2e58671823495"
+      },
+      {
+        "file": "paper-beads.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "39f9a81f49382b5c6ca4d09971e7e0986dff9c0491de57aa7a1b2cbe0133f055"
+      },
+      {
+        "file": "parcel-parachutes.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "cfa95330cb37e7b843eb3204ba3a2c0838b45509d53de63c590605e86f5b44e6"
+      },
+      {
+        "file": "pebble-spring.mjs",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "cf85265cb62be872c822e208ecfefcd363c2001cee811c03a156f329597de3f9"
+      },
+      {
+        "file": "peekaboo-picnic.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "facad07996b5e9a8da05b4d90dd4a49bb8b1b70b87fac2d0665f521a9045d650"
+      },
+      {
+        "file": "peg-knit-caterpillars.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "02e6f02c8dee02c0238308a0e989d6ca7611419458f8874125c4f253e5208fcc"
+      },
+      {
+        "file": "picnic-baskets.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "eb2a1ebeded120a26d0cee96b650d9be7afc04ec380cdac671ffec55f971c3cc"
+      },
+      {
+        "file": "picnic-butter-churn.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "515e1441413510d28f19d8eb9e26da0f2ed5d00bd09de1da7e0a847aabce1580"
+      },
+      {
+        "file": "picnic-flatbreads.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "33ef3f183ca4a6755026d7a77f81308715e7623cbc8b1b36c72a4b2ee987164e"
+      },
+      {
+        "file": "picture-book.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "e965e7f72e1bcc4a7116ce7d7d27368ede1abd06167be29cfb1ffa1192dbdb5b"
+      },
+      {
+        "file": "picture-story-shortcut.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "6e9537b7b0ff393b77c2c31af4723e97a065eec86485ed3eb0fdc00aa4f86cbe"
+      },
+      {
+        "file": "pin-pictures.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "65e97780b9b90b78c26de29647d41fac75542e4abb0ca0e17a35fd981803cb38"
+      },
+      {
+        "file": "pocket-planetarium.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "314f8f87479fa8c004c9335b2547d225802cf6fa352ef1bcc38ca6b1d1252ece"
+      },
+      {
+        "file": "pollen-garden.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "57d8f80b8bf9941f2877849c7c54021a1adf4a1749669e49c7eaf21c72d2201a"
+      },
+      {
+        "file": "portable-flight.mjs",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "46bd863cffac6adf8f35552ca5c9174aa49d59738707f9d5e4606284d267099b"
+      },
+      {
+        "file": "portable-gulls-trip.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "5d5404c0c24977bc95f41517ab8f95b86b3e1465fd52d91678409607f69960c9"
+      },
+      {
+        "file": "pulley-loft.mjs",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "08c967eed3df75f40d4a090554da7dce63c8b15f7718259fd88b718e216766c1"
+      },
+      {
+        "file": "rain-garden.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "254f987df66a1f7b5f26554c4b9f8cbab5b9716f072c2c8a6ce93283a2c2a78f"
+      },
+      {
+        "file": "rainbow-lanterns.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "8b9d6f64cc8e029bac467de4abcc2baedb71dda989018623d5a1249da611dcda"
+      },
+      {
+        "file": "ribbon-swings.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "d7701c4b7ab6e739d4fe7509d03d3373e167b07070a78e6422e20aefa6b18f8e"
+      },
+      {
+        "file": "ribbon-trails.mjs",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "8f6dda1d47855063ad0ce7f1078469b56f7a5188c421dd292c48ea9fc9d0034b"
+      },
+      {
+        "file": "ripple-pond.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "f6bf98f33d306b199c581864752256097876814df395d2d66621b868818bdc17"
+      },
+      {
+        "file": "rockpool-printshop.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "c8242a8df18855a8374889c9c2093fd340b2123f2ab78cd9b60c9222ecf888a8"
+      },
+      {
+        "file": "secret-beads.mjs",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "404e4283bd3f7b1b03d8db960622fd10fa708f52b2c9bdb11708ff1b81e1d457"
+      },
+      {
+        "file": "secret-light-pictures.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "e561798c032420be7733a97ffd7378e9ad175ca2015121023810d373e33e108d"
+      },
+      {
+        "file": "shadow-theatre.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "4b1652e2bb9f33bd1cfa1f9c497d7929f8f2f6537789042352f4f55a2b51e954"
+      },
+      {
+        "file": "snow-globes.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "6923db07066acfd198eb75abbf4fe447440bae4a1648355f1febdfb8d1de949f"
+      },
+      {
+        "file": "snow-hares.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "f2cc745d484d2df3e0f926eba938694339a1104db11a2ee0f25bc1efce6e06e7"
+      },
+      {
+        "file": "spiral-brook.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "a9e94a0968e2d3587a17d73288e0c5461b76924c23bde4765edbf9a14b426ca2"
+      },
+      {
+        "file": "star-pockets.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "3537f875332e0a7e10880221144a6e4cb59933b6c3acfdc05f3d6f9a6162869b"
+      },
+      {
+        "file": "story-motion.mjs",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "133a72c7aaa9a4ee3011ec1498a9930be901d47498285409680d1dd00a098682"
+      },
+      {
+        "file": "stretchy-shape-board.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "cd39929a5e6cf8af774678fd91c5bbcda74d70e3400c5c65f4c88310d3c08527"
+      },
+      {
+        "file": "string-puppets.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "8418eb98df0290e614bad5b3d85436a9d14ac5245bb1b5b32cd0938eef35bf4d"
+      },
+      {
+        "file": "striped-parade.mjs",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "d0050580064cf9aa3d28906fa1e81d0fcf93950370e6a34819119f145654c9a6"
+      },
+      {
+        "file": "suction-signs.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "4500e9faaa8471f27dcd173880fe5771a6d98ed784a08478fe92bae3128e9904"
+      },
+      {
+        "file": "tin-can-walk.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "357003db70fba0517559434a57316dae964b4dc717257505e33b1a62558b6942"
+      },
+      {
+        "file": "two-voice-bottles.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "c049a56548adbd39dda38625fb6dce82c50db2ce6fdad4328f6f068e46d5f6c8"
+      },
+      {
+        "file": "waggle-dance.mjs",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "20a4af4a168b422dffa4bd53e53017a7277cbd258f77690c1f2c6080c3e19cbd"
+      },
+      {
+        "file": "wax-fish.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "ccaf43695dae9474aa168ac08cde916bb37600496c703fcae502b5a0d95a0685"
+      },
+      {
+        "file": "window-sprouts.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "e329343d6c3167771c717c008caa950dee12127d4cf51c9e7e13f4a075fe4b58"
+      },
+      {
+        "file": "wobbly-tables.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "9789888c3bd592e7ee7a6380706fca72464fe965d96134303af421f77567e986"
+      },
+      {
+        "file": "woven-sleeves.mjs",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "exitCode": 0,
+        "firstLogSha256": "f3b3a96ee875e98146551700ee2f9b0a3e1670b7b9fc8481f32fe5c7e7df8192"
+      }
+    ]
+  },
+  "earlierCandidate": {
+    "revision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+    "offlineHtmlSha256": "95d61b1d30c1710ccca073f397c6b4fd25383f6db8a6b5aff87da0d1933e1414",
+    "discoveredShippedFiles": 162,
+    "completedFiles": 144,
+    "remainingFiles": 18,
+    "firstRunPassedEntriesSoFar": 752,
+    "firstRunFailedEntriesSoFar": 2,
+    "firstRunFooterAvailable": false,
+    "firstRunFailedEntries": [
+      "Otis delivers the two acorns from the harbour and the saved map",
+      "picture book opens from the new Windows title without creating a ship"
+    ],
+    "firstRunPartialLogSha256": "6095cc59ff2879e4d1c10733f877bcb4c5fa7d3fb5d05d6e10e7f0f3ccfedbd8",
+    "freshCompleteFileRepeats": [
+      {
+        "file": "acorn-run.mjs",
+        "pass": 3,
+        "fail": 2,
+        "observed": "The German saved-map touch run saw rest while expecting moss. Its enclosing test also counted as failed.",
+        "logSha256": "d583b13785d4fd1df2ab3bf03f6b1dd67239e49c842ba4035bc4d0f50ed9eea3"
+      },
+      {
+        "file": "acorn-run.mjs",
+        "pass": 0,
+        "fail": 1,
+        "observed": "The first harbour saw rest while expecting moss, before the four locale/input subtests registered.",
+        "logSha256": "a9775e491e10e1b5253c74308320e4d944d8ca28cd007469d0a7a800ff8dd709"
+      },
+      {
+        "file": "picture-book.mjs",
+        "pass": 3,
+        "fail": 1,
+        "observed": "After returning from Gulls on the Greek 160px desktop HTML title, BODY held focus. All three cold saved-map picture-book cases passed.",
+        "logSha256": "0b70fcb3847a4eaf05113e23dddef7fa2ffc2bd2a51f684a371225173b436ce9"
+      }
+    ],
+    "originalFirstRunStackStatus": "Pending the full runner footer. The diagnoses below draw on separately recorded runs.",
+    "otisTimingObservation": "On the original game a short incline reached the moss. After holding level before making the same sweep, releasing the incline left the acorn resting short. The failing original fixtures recorded no hand timing. One separately instrumented full file passed all five checks.",
+    "pictureBookObservation": "The exact-source repeat reproduced BODY focus after returning from Gulls. The three saved-map cases passed on that repeat."
+  },
+  "privateSnapshotSha256": "665e786c07e86d33ea585f6e7fc21586ec607ad7caf23394e87f2eac3276e500"
+}

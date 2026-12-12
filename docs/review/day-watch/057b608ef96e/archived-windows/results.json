@@ -1,0 +1,604 @@
+{
+  "source": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+  "exeSHA256": "c5ea1fee2c214bdfae692b59f05eb35306a829f247dcfa6890dbdab5a57d7a7f",
+  "priorNativeSource": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "priorOpeningEvidenceSHA256": "4d9c56fd9f371333e3b8fc791eee46cdefaa9bf23bbbaa2679caed9eb6a0bdc4",
+  "rawArchivedSlots": [
+    "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+    null,
+    "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+  ],
+  "started": "2026-12-12T09:16:00.505Z",
+  "entries": [
+    {
+      "edition": 60,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "b117f8a4e7d8c69119cd25377cef6313bffb17c5bbb4c6f6ffa3cd1373358537",
+      "bytes": 42209539,
+      "sourceHTML": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "archiveFile": "verified-downloads/b117f8a4e7d8c69119cd25377cef6313bffb17c5bbb4c6f6ffa3cd1373358537-42209539/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 60,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "e564cf58680487914847d508a376a862b2273dca2e9856e8b7a8f44675c032dc",
+      "bytes": 42209540,
+      "sourceHTML": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "archiveFile": "verified-downloads/e564cf58680487914847d508a376a862b2273dca2e9856e8b7a8f44675c032dc-42209540/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 60,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "944672e73db8fbbaee3b44f256b6dfc8f5cf79527bfc1b6e6f4a35a7ad15f3f5",
+      "bytes": 42209541,
+      "sourceHTML": "c6918077379e374d6d6ad94df085fd05946ac73c358e2d595318a8fc3ebf6627",
+      "archiveFile": "verified-downloads/944672e73db8fbbaee3b44f256b6dfc8f5cf79527bfc1b6e6f4a35a7ad15f3f5-42209541/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 72,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "0690885b794d9aedaed5502575765a49ad6b4437b1fd954ee259e79346058ca4",
+      "bytes": 49539621,
+      "sourceHTML": "9706138eeea2e8647b0d6731e22841e0766f6b9f6c83a0aa5d4f520090558ff5",
+      "archiveFile": "verified-downloads/0690885b794d9aedaed5502575765a49ad6b4437b1fd954ee259e79346058ca4-49539621/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 72,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "067a261a18543d5d1e305ddb544f3ea8fc72991a68fd80aaeaffe26943085843",
+      "bytes": 49539622,
+      "sourceHTML": "9706138eeea2e8647b0d6731e22841e0766f6b9f6c83a0aa5d4f520090558ff5",
+      "archiveFile": "verified-downloads/067a261a18543d5d1e305ddb544f3ea8fc72991a68fd80aaeaffe26943085843-49539622/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 72,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "414f0d730c28f6a7e02056e28a43e3810042be23e45f64db5762c8fc5e8fc43e",
+      "bytes": 49539623,
+      "sourceHTML": "9706138eeea2e8647b0d6731e22841e0766f6b9f6c83a0aa5d4f520090558ff5",
+      "archiveFile": "verified-downloads/414f0d730c28f6a7e02056e28a43e3810042be23e45f64db5762c8fc5e8fc43e-49539623/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 80,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "8ddfe43fe7b9c3c5d62b07dddf1b523ec6fcf632e96c00c5d5677e7eb6295b3b",
+      "bytes": 54330551,
+      "sourceHTML": "18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f",
+      "archiveFile": "verified-downloads/8ddfe43fe7b9c3c5d62b07dddf1b523ec6fcf632e96c00c5d5677e7eb6295b3b-54330551/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 80,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "942d92bbc64a80af73f21cf4372c23476b6c0b978576c5e4b351c985451e988b",
+      "bytes": 54330552,
+      "sourceHTML": "18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f",
+      "archiveFile": "verified-downloads/942d92bbc64a80af73f21cf4372c23476b6c0b978576c5e4b351c985451e988b-54330552/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 80,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "e3d52f76f19e09a461f2768f4a636acab4acbd8ee1d7018669d486c0adcfeacb",
+      "bytes": 54330553,
+      "sourceHTML": "18388e1d11b011c8cdd9a6a5e33e1579edac97caf8ee43093f37d67b8865800f",
+      "archiveFile": "verified-downloads/e3d52f76f19e09a461f2768f4a636acab4acbd8ee1d7018669d486c0adcfeacb-54330553/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 90,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "ea37c1ed244d60fb8a659f0177bf1a0360b2546fca01c268b5ac2124f7ea90c9",
+      "bytes": 61171315,
+      "sourceHTML": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+      "archiveFile": "verified-downloads/ea37c1ed244d60fb8a659f0177bf1a0360b2546fca01c268b5ac2124f7ea90c9-61171315/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 90,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "5cb375598af34fd27831c3af5d9a7ae3dbc3e42b0ff7034e7fd51da809e1d6df",
+      "bytes": 61171316,
+      "sourceHTML": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+      "archiveFile": "verified-downloads/5cb375598af34fd27831c3af5d9a7ae3dbc3e42b0ff7034e7fd51da809e1d6df-61171316/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 90,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "3de61217d2eb18a76ce0af2783a3e7dbd45244a37f2502194770c05ca966e5e4",
+      "bytes": 61171317,
+      "sourceHTML": "817570dfbbfe85e66da6db19ae8836215cd1e380da185027f42ad99665a24cba",
+      "archiveFile": "verified-downloads/3de61217d2eb18a76ce0af2783a3e7dbd45244a37f2502194770c05ca966e5e4-61171317/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 111,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "fa4e201c9cdbe6cd0312e254789e3aef883f5936f1bb93a4be3c17633e0a0c8b",
+      "bytes": 74550702,
+      "sourceHTML": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+      "archiveFile": "verified-downloads/fa4e201c9cdbe6cd0312e254789e3aef883f5936f1bb93a4be3c17633e0a0c8b-74550702/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 111,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "2e58560c9eb4fdd79db9b667241d8346bb08600a2904572ef487e75a569e703d",
+      "bytes": 74550703,
+      "sourceHTML": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+      "archiveFile": "verified-downloads/2e58560c9eb4fdd79db9b667241d8346bb08600a2904572ef487e75a569e703d-74550703/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 111,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "e60700960c8a84bda68a330695d4632c8aaf922ec2960ddfefdc40cc43a7b9d9",
+      "bytes": 74550704,
+      "sourceHTML": "b01bc9b08ae79953e52c34b736afce96838aa5bdb91721536c4ec5295de0bd8f",
+      "archiveFile": "verified-downloads/e60700960c8a84bda68a330695d4632c8aaf922ec2960ddfefdc40cc43a7b9d9-74550704/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 125,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "61fc3bd3b13931e2022132f7280066d8f681aeadae2f175a7bc5a3ade52ce6e7",
+      "bytes": 82284448,
+      "sourceHTML": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+      "archiveFile": "verified-downloads/61fc3bd3b13931e2022132f7280066d8f681aeadae2f175a7bc5a3ade52ce6e7-82284448/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 125,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "ca626f7166a6a242b57c0a68f841e70d887e0719483d8e665eb0bfb5959da0e2",
+      "bytes": 82284449,
+      "sourceHTML": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+      "archiveFile": "verified-downloads/ca626f7166a6a242b57c0a68f841e70d887e0719483d8e665eb0bfb5959da0e2-82284449/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 125,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "5138140a139d8c4e599d17658e871da96e5db860b0ec373215b6f8e060f21b90",
+      "bytes": 82284450,
+      "sourceHTML": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+      "archiveFile": "verified-downloads/5138140a139d8c4e599d17658e871da96e5db860b0ec373215b6f8e060f21b90-82284450/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 138,
+      "level": "explorer",
+      "checkpoint": "IG2-E-0-0-0-0-0-5-1-1-9",
+      "crystals": 1,
+      "sha256": "f55aed1ef3f1a352584dcdd20d71bdd49d3af025ca9e05c032ab65478495082e",
+      "bytes": 90188214,
+      "sourceHTML": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+      "archiveFile": "verified-downloads/f55aed1ef3f1a352584dcdd20d71bdd49d3af025ca9e05c032ab65478495082e-90188214/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 138,
+      "level": "navigator",
+      "checkpoint": "IG2-E-1-1-0-0-0-A-1-1-4E",
+      "crystals": 2,
+      "sha256": "e09887c6bca6362b46f50bc14e8f3d24f3dbb688d78bb496573ecb37d31de3fe",
+      "bytes": 90188215,
+      "sourceHTML": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+      "archiveFile": "verified-downloads/e09887c6bca6362b46f50bc14e8f3d24f3dbb688d78bb496573ecb37d31de3fe-90188215/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-0-0-5-1-1-9\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    },
+    {
+      "edition": 138,
+      "level": "captain",
+      "checkpoint": "IG2-E-2-2-0-0-0-F-1-1-1YF",
+      "crystals": 3,
+      "sha256": "c12e6419bc473d2839def1b4cd157de27db50fcd217a7c5aeff8d7561173082d",
+      "bytes": 90188216,
+      "sourceHTML": "33120c2b512e135be2beb606061a53952c1d3f4b5c710c05aa06085b7058e249",
+      "archiveFile": "verified-downloads/c12e6419bc473d2839def1b4cd157de27db50fcd217a7c5aeff8d7561173082d-90188216/payload.html",
+      "rawBefore": [
+        "{\"version\":1,\"difficulty\":\"navigator\",\"code\":\"IG2-E-1-1-0-0-0-A-1-1-4E\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ],
+      "rawAfter": [
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+        null,
+        "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+      ]
+    }
+  ],
+  "pictures": [
+    {
+      "file": "138-explorer-preview.png",
+      "sha256": "abbf205185d09803fdf1b4161cd0740de6d9616706839c73bc53e8d369772b8c"
+    },
+    {
+      "file": "138-explorer-map.png",
+      "sha256": "ef495e0da9263caa70854d85a77282c513de78a430c706f4442470bfad13e586"
+    },
+    {
+      "file": "138-navigator-preview.png",
+      "sha256": "c292046c251948d562c85c9fafc07921398d02f0a6c321134e3f997271dc71ca"
+    },
+    {
+      "file": "138-navigator-map.png",
+      "sha256": "d63814749d35763bf6ed4c58c741c3aee0a7f54207e66431ebba675180a2b4ab"
+    },
+    {
+      "file": "138-captain-preview.png",
+      "sha256": "4994efd9651f48487b74b77d78a6459ea49e01ec974ac51db2e5b51deefe28de"
+    },
+    {
+      "file": "138-captain-map.png",
+      "sha256": "0b8be534afd585e8425ba557b012dcfacfdb4242633345ca01ccb97038340bb0"
+    }
+  ],
+  "hostLaunches": [
+    {
+      "startedAt": "2026-12-12T09:16:00.788Z",
+      "hostPid": 39220,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1954,
+        "previousSimpleSampleMs": 4625,
+        "firstRichPaintByMs": 4841,
+        "firstSampleColours": 1,
+        "lastSampleColours": 60
+      },
+      "verifiedListener": {
+        "pid": 131548,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5485,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": false,
+      "freshEndpointByMs": 5509,
+      "connectedByMs": 5554,
+      "gameDocumentByMs": 5554,
+      "menuMs": 5593,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 4710,
+        "interactiveDocumentFromLaunchMs": 4296,
+        "loadEventFromLaunchMs": 4342
+      },
+      "shipActionableByMs": 5658,
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2388,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 776
+    },
+    {
+      "startedAt": "2026-12-12T09:16:09.753Z",
+      "hostPid": 106288,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1890,
+        "previousSimpleSampleMs": 3940,
+        "firstRichPaintByMs": 4158,
+        "firstSampleColours": 1,
+        "lastSampleColours": 60
+      },
+      "verifiedListener": {
+        "pid": 9240,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5395,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": true,
+      "freshEndpointByMs": 5398,
+      "previousPortReused": false,
+      "connectedByMs": 5412,
+      "gameDocumentByMs": 5412,
+      "menuMs": 5441,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 4152,
+        "interactiveDocumentFromLaunchMs": 3818,
+        "loadEventFromLaunchMs": 3859
+      },
+      "shipActionableByMs": 5470,
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2545,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 879
+    },
+    {
+      "startedAt": "2026-12-12T09:16:30.108Z",
+      "hostPid": 59012,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1871,
+        "previousSimpleSampleMs": 4678,
+        "firstRichPaintByMs": 4900,
+        "firstSampleColours": 1,
+        "lastSampleColours": 58
+      },
+      "verifiedListener": {
+        "pid": 16092,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5504,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": true,
+      "freshEndpointByMs": 5523,
+      "previousPortReused": false,
+      "connectedByMs": 5553,
+      "gameDocumentByMs": 5553,
+      "menuMs": 5590,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 4796,
+        "interactiveDocumentFromLaunchMs": 4297,
+        "loadEventFromLaunchMs": 4337
+      },
+      "shipActionableByMs": 5677,
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2820,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 2378
+    }
+  ],
+  "archivedCometColdAndCancelled": true,
+  "coldRestoredSlots": [
+    "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG2-E-2-2-0-0-0-F-1-1-1YF\"}",
+    null,
+    "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+  ],
+  "passed": true,
+  "finished": "2026-12-12T09:16:41.623Z"
+}

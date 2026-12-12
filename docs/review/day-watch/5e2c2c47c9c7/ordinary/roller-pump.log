@@ -1,0 +1,16 @@
+▶ the two flower vases receive their water offline from the title and saved map
+  ✔ harbour · el-GR · touch (16495.493ms)
+  ✔ saved map · el-GR · touch (16305.4766ms)
+  ✔ harbour · de-DE · keyboard (15719.1985ms)
+  ✔ saved map · de-DE · keyboard (14900.3149ms)
+  ✔ harbour · en-GB · mouse (15034.8781ms)
+  ✔ saved map · en-GB · mouse (13775.4804ms)
+✔ the two flower vases receive their water offline from the title and saved map (100705.3067ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101259.8338

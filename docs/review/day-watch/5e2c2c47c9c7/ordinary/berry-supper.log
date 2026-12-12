@@ -1,0 +1,16 @@
+▶ the two golden berries reach their guests offline from the title and saved map
+  ✔ harbour · el-GR · touch (15056.148ms)
+  ✔ saved map · el-GR · touch (15314.9573ms)
+  ✔ harbour · de-DE · keyboard (16210.373ms)
+  ✔ saved map · de-DE · keyboard (14804.1147ms)
+  ✔ harbour · en-GB · mouse (14431.7938ms)
+  ✔ saved map · en-GB · mouse (14596.5617ms)
+✔ the two golden berries reach their guests offline from the title and saved map (99661.541ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 100176.9453

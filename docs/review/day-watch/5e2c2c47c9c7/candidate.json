@@ -1,0 +1,81 @@
+{
+  "classification": "Local candidate, focused checks",
+  "revision": "5e2c2c47c9c760354061f961d0a48dcbe3ec28f6",
+  "parent": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+  "portable": {
+    "bytes": 92223430,
+    "sha256": "67909ccdd929ab7c8f366ead7ee4c4e978ba8637fe46eb620e691a33b9e6788b"
+  },
+  "catalogue": {
+    "before": 140,
+    "after": 143,
+    "preservedPrefix": true,
+    "appended": [
+      "berry-supper",
+      "lantern-chain",
+      "roller-pump"
+    ],
+    "ownerTrees": {
+      "berry-supper": {
+        "source": "caabbf60a2585805d10edbfd3c56e75ddafc2c19",
+        "tree": "0886920e36cd78168f6d7ea97ad22a1cad04717e"
+      },
+      "lantern-chain": {
+        "source": "79b5d59dd7a051f9518fce3e8ea9ed14e2af9596",
+        "tree": "9c1cd0b1ed8d9ca6d991c0ffe1c633bb90996aa0"
+      },
+      "roller-pump": {
+        "source": "b025865edf0d4b7e04d53ed5f899304de5e95b05",
+        "tree": "34e07851304e8261915f0b21361f461bd9dc7501"
+      },
+      "ribbon-trails": {
+        "source": "e8461c320a526b70a8e0b3899fa7feeaa089d363",
+        "tree": "77fd0d9bbcc018721f23adf2a84f6d7293b28e11"
+      }
+    }
+  },
+  "project": {
+    "prettier": true,
+    "eslint": true,
+    "typecheckConfigurations": 3,
+    "unitTests": 767,
+    "unitFiles": 167,
+    "build": true
+  },
+  "ordinary": [
+    {
+      "story": "berry-supper",
+      "ordinaryFirst": 6,
+      "total": 6,
+      "log": "ordinary/berry-supper.log"
+    },
+    {
+      "story": "lantern-chain",
+      "ordinaryFirst": 6,
+      "total": 6,
+      "log": "ordinary/lantern-chain.log"
+    },
+    {
+      "story": "roller-pump",
+      "ordinaryFirst": 6,
+      "total": 6,
+      "log": "ordinary/roller-pump.log"
+    },
+    {
+      "story": "ribbon-trails",
+      "ordinaryFirst": 6,
+      "total": 6,
+      "log": "ordinary/ribbon-trails.log"
+    }
+  ],
+  "direct": {
+    "passed": 6,
+    "total": 8,
+    "greekCssWidth": 320,
+    "savedThreeBeaconExportSha256": "18c2d1793ddb3945a952805d4dbd0634203d46a6bf9f3afe78489ea600000339",
+    "receipt": "first-direct.json",
+    "repeat": "marta-repeats.json",
+    "pictureDirectory": "pictures"
+  },
+  "coverage": "All four changed stories tested. No complete 143-story ordinary or native gate is represented in this folder."
+}

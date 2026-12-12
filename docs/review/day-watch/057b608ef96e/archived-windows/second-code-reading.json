@@ -1,0 +1,109 @@
+{
+  "source": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+  "exeSHA256": "c5ea1fee2c214bdfae692b59f05eb35306a829f247dcfa6890dbdab5a57d7a7f",
+  "priorNativeSource": "dfc7c70bc897ffbfa1dc1c321cd08240e3820146",
+  "priorOpeningEvidenceSHA256": "4d9c56fd9f371333e3b8fc791eee46cdefaa9bf23bbbaa2679caed9eb6a0bdc4",
+  "rawArchivedSlots": [
+    "{\"version\":1,\"difficulty\":\"explorer\",\"code\":\"IG2-E-0-0-0-E-1-3-2-3-0\"}",
+    null,
+    "{\"version\":1,\"difficulty\":\"captain\",\"code\":\"IG1-H-2-D\"}"
+  ],
+  "started": "2026-12-12T09:15:05.039Z",
+  "entries": [],
+  "pictures": [],
+  "hostLaunches": [
+    {
+      "startedAt": "2026-12-12T09:15:05.167Z",
+      "hostPid": 142688,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "verifiedListener": {
+        "pid": 121492,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5167,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": false,
+      "freshEndpointByMs": 5195,
+      "connectedByMs": 5263,
+      "gameDocumentByMs": 5263,
+      "menuMs": 5321,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": null,
+        "interactiveDocumentFromLaunchMs": 5141,
+        "loadEventFromLaunchMs": 5183
+      },
+      "shipActionableByMs": 5575,
+      "ownedBrowserObserved": true,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1424,
+        "previousSimpleSampleMs": 5307,
+        "firstRichPaintByMs": 5528,
+        "firstSampleColours": 1,
+        "lastSampleColours": 60
+      },
+      "closeMethod": "verified native child",
+      "requestCloseMs": 3149,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 1023
+    },
+    {
+      "startedAt": "2026-12-12T09:15:15.233Z",
+      "hostPid": 26796,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 2024,
+        "previousSimpleSampleMs": 4303,
+        "firstRichPaintByMs": 4521,
+        "firstSampleColours": 1,
+        "lastSampleColours": 60
+      },
+      "verifiedListener": {
+        "pid": 131612,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5589,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": true,
+      "freshEndpointByMs": 5594,
+      "previousPortReused": false,
+      "connectedByMs": 5609,
+      "gameDocumentByMs": 5609,
+      "menuMs": 5645,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 4422,
+        "interactiveDocumentFromLaunchMs": 4311,
+        "loadEventFromLaunchMs": 4351
+      },
+      "shipActionableByMs": 5681,
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2634,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 920
+    }
+  ],
+  "archivedCometColdAndCancelled": true,
+  "passed": false,
+  "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'IG2-E-0-0-0-0-0-5-1-1-9'\n",
+  "finished": "2026-12-12T09:15:25.444Z"
+}

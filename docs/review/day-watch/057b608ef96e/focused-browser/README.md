@@ -6,6 +6,6 @@ On the earlier build, the browser selected the moon glyph and canceled the secon
 
 All 36 German and Greek Gulls Home checks moved focus to Choose Ships on the next Tab, including immediate keypresses at 160, 360 and 1280 CSS pixels. All 420 first controls and 24 subject-cover checks passed. The three original difficulty files retained on the 138-story build reopened with their crystal counts, and all four maintained Picture Book tests passed.
 
-The complete 840-entry run used the earlier f41daeb build. [Exact files, individual checks and hashes](focused-browser-results.json)
+The first complete 840-entry run used the earlier f41daeb build. The corrected build subsequently completed its own [840 ordinary playthroughs](../continuous-offline/README.md). [Exact files, individual focused checks and hashes](focused-browser-results.json)
 
 [Ragna’s opening](secret-beads-320-first-frame.png) · [Ragna’s ending](secret-beads-320-ending.png) · [Marta’s opening](ribbon-trails-320-first-frame.png) · [Marta’s ending](ribbon-trails-320-ending.png)

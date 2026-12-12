@@ -1,0 +1,397 @@
+{
+  "revision": "5e2c2c47c9c760354061f961d0a48dcbe3ec28f6",
+  "bytes": 92223430,
+  "sha256": "67909ccdd929ab7c8f366ead7ee4c4e978ba8637fe46eb620e691a33b9e6788b",
+  "rows": [
+    {
+      "id": "berry-supper",
+      "entry": "harbour",
+      "pictures": [
+        {
+          "file": "berry-supper-harbour-first.png",
+          "sha256": "d48826921b8b9120381afbbea612f3ebb7c2a0385cb15704a39973337d5bad1d"
+        },
+        {
+          "file": "berry-supper-harbour-ending.png",
+          "sha256": "f334405d4f30e398ac1c23534de05fcbe40f24854b8255e6cc5a3447e79fb828"
+        }
+      ],
+      "title": "Το δείπνο της Βίλμα με μούρα",
+      "initial": "5",
+      "after": "3",
+      "kept": [
+        {
+          "supper": "0",
+          "portions": "212"
+        },
+        {
+          "supper": "1",
+          "portions": "2212"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "berry-supper",
+      "entry": "saved",
+      "pictures": [
+        {
+          "file": "berry-supper-saved-first.png",
+          "sha256": "be40a6717404733a2673bf7b5637f113c52909c3a04a1b5c49836038b64d9fbd"
+        },
+        {
+          "file": "berry-supper-saved-ending.png",
+          "sha256": "cac2b1ed6b64ad1ef41bb46a6f7fb6d55476e802a031947ca37b7268683152f0"
+        }
+      ],
+      "title": "Το δείπνο της Βίλμα με μούρα",
+      "initial": "5",
+      "after": "3",
+      "kept": [
+        {
+          "supper": "0",
+          "portions": "212"
+        },
+        {
+          "supper": "1",
+          "portions": "1222"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "lantern-chain",
+      "entry": "harbour",
+      "pictures": [
+        {
+          "file": "lantern-chain-harbour-first.png",
+          "sha256": "ee8c9cd2c5f00051c3fe214decfcf8e6a48e3f5fd01193977467448d6682a844"
+        },
+        {
+          "file": "lantern-chain-harbour-ending.png",
+          "sha256": "7b0a38be764c88647ee0caa29a6f4ac641f80b5d20d167a04d2ffb2db41407ee"
+        }
+      ],
+      "title": "Τα φαναράκια της Ένιντ",
+      "initial": "8,8",
+      "gesture": [
+        {
+          "x": 160,
+          "y": 298.125
+        },
+        {
+          "x": 160,
+          "y": 310.3125
+        },
+        {
+          "x": 160,
+          "y": 325.3125
+        }
+      ],
+      "after": "8,11",
+      "kept": [
+        {
+          "window": "0",
+          "layout": "8,12,★"
+        },
+        {
+          "window": "1",
+          "layout": "10,12,✿"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "lantern-chain",
+      "entry": "saved",
+      "pictures": [
+        {
+          "file": "lantern-chain-saved-first.png",
+          "sha256": "f740ba698fd5a239bcf0e9ef2a204e5b74d4d93e1005dcbc3d21aea5efa21672"
+        },
+        {
+          "file": "lantern-chain-saved-ending.png",
+          "sha256": "2f395ebd4a178d107ee5346b0a6e3bc3e992faddc26e1f5b15b9ebb70563ca42"
+        }
+      ],
+      "title": "Τα φαναράκια της Ένιντ",
+      "initial": "8,8",
+      "gesture": [
+        {
+          "x": 160,
+          "y": 298.125
+        },
+        {
+          "x": 160,
+          "y": 310.3125
+        },
+        {
+          "x": 160,
+          "y": 325.3125
+        }
+      ],
+      "after": "8,11",
+      "kept": [
+        {
+          "window": "0",
+          "layout": "8,12,★"
+        },
+        {
+          "window": "1",
+          "layout": "10,12,♥"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "roller-pump",
+      "entry": "harbour",
+      "pictures": [
+        {
+          "file": "roller-pump-harbour-first.png",
+          "sha256": "ba3b5011b2ca6f3d709000404e5f43eff4f9677009c5c86264cc5376dc9792b8"
+        },
+        {
+          "file": "roller-pump-harbour-ending.png",
+          "sha256": "70a419cd4c46f95a66a4fec9d6c7b45dad297a0a4b85c079dbe8bf1f0b481829"
+        }
+      ],
+      "title": "Η αντλία λουλουδιών της Άινο",
+      "initial": "12,000,0",
+      "gesture": [
+        {
+          "x": 156.25,
+          "y": 331.03125
+        },
+        {
+          "x": 162.15496517652645,
+          "y": 331.70403579938755
+        },
+        {
+          "x": 167.75724260321329,
+          "y": 333.6879062846469
+        },
+        {
+          "x": 172.76966026505823,
+          "y": 336.88116851175454
+        },
+        {
+          "x": 176.93528228217644,
+          "y": 341.1201362727015
+        },
+        {
+          "x": 180.04057940971205,
+          "y": 346.1875206293066
+        },
+        {
+          "x": 181.9263745192624,
+          "y": 351.8235681160338
+        },
+        {
+          "x": 182.49600199785527,
+          "y": 357.7393756689787
+        },
+        {
+          "x": 181.7202628147449,
+          "y": 363.6316997594913
+        },
+        {
+          "x": 179.63892125994465,
+          "y": 369.1985006181631
+        },
+        {
+          "x": 176.35866663187318,
+          "y": 374.15442475427164
+        }
+      ],
+      "after": "11,100,0",
+      "kept": [
+        {
+          "vase": "0",
+          "kept": "3,✿"
+        },
+        {
+          "vase": "1",
+          "kept": "5,❀"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "roller-pump",
+      "entry": "saved",
+      "pictures": [
+        {
+          "file": "roller-pump-saved-first.png",
+          "sha256": "504bc88949a46e2a7e726cab9f50c5418f80bfe7700d47573fca68a1f021c571"
+        },
+        {
+          "file": "roller-pump-saved-ending.png",
+          "sha256": "6ef3c65f8377f14adddba500c5feb0d5dd20d45d73923af178da24cc59c6ad8f"
+        }
+      ],
+      "title": "Η αντλία λουλουδιών της Άινο",
+      "initial": "12,000,0",
+      "gesture": [
+        {
+          "x": 156.25,
+          "y": 331.03125
+        },
+        {
+          "x": 162.15496517652645,
+          "y": 331.70403579938755
+        },
+        {
+          "x": 167.75724260321329,
+          "y": 333.6879062846469
+        },
+        {
+          "x": 172.76966026505823,
+          "y": 336.88116851175454
+        },
+        {
+          "x": 176.93528228217644,
+          "y": 341.1201362727015
+        },
+        {
+          "x": 180.04057940971205,
+          "y": 346.1875206293066
+        },
+        {
+          "x": 181.9263745192624,
+          "y": 351.8235681160338
+        },
+        {
+          "x": 182.49600199785527,
+          "y": 357.7393756689787
+        },
+        {
+          "x": 181.7202628147449,
+          "y": 363.6316997594913
+        },
+        {
+          "x": 179.63892125994465,
+          "y": 369.1985006181631
+        },
+        {
+          "x": 176.35866663187318,
+          "y": 374.15442475427164
+        }
+      ],
+      "after": "11,100,0",
+      "kept": [
+        {
+          "vase": "0",
+          "kept": "3,✿"
+        },
+        {
+          "vase": "1",
+          "kept": "5,✾"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "ribbon-trails",
+      "entry": "harbour",
+      "pictures": [
+        {
+          "file": "ribbon-trails-harbour-first.png",
+          "sha256": "aeafe946f34b5e6acf149b11a46879ff6bed79dd459c27e56bd15926cc563034"
+        }
+      ],
+      "title": "Οι χάρτινες διαδρομές της Μάρτας",
+      "initial": "0,0",
+      "gesture": [
+        {
+          "x": 264.54094827586204,
+          "y": 366.2155172413793
+        },
+        {
+          "x": 263.3733122579791,
+          "y": 372.2921149786832
+        },
+        {
+          "x": 259.8964872635093,
+          "y": 378.2329715638112
+        },
+        {
+          "x": 254.18813981754877,
+          "y": 383.90537807762155
+        },
+        {
+          "x": 246.3757849692801,
+          "y": 389.1826223319654
+        },
+        {
+          "x": 236.63393781648574,
+          "y": 393.94681941058417
+        },
+        {
+          "x": 225.18021512664137,
+          "y": 398.09154502334036
+        },
+        {
+          "x": 212.27047413793105,
+          "y": 401.5242128489978
+        }
+      ],
+      "after": "1,0",
+      "failure": "locator.waitFor: Timeout 7500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('dialog[open]') to be hidden\u001b[22m\n\u001b[2m    19 × locator resolved to visible <dialog open=\"\" class=\"night-story-dialog\" aria-label=\"Οι χάρτινες διαδρομές της Μάρτας\">…</dialog>\u001b[22m\n",
+      "passed": false
+    },
+    {
+      "id": "ribbon-trails",
+      "entry": "saved",
+      "pictures": [
+        {
+          "file": "ribbon-trails-saved-first.png",
+          "sha256": "e599276b16de1aa199a7669171c1255b5e10bfef4c611ad4d79feff6a313f832"
+        }
+      ],
+      "title": "Οι χάρτινες διαδρομές της Μάρτας",
+      "initial": "0,0",
+      "gesture": [
+        {
+          "x": 264.54094827586204,
+          "y": 366.2155172413793
+        },
+        {
+          "x": 263.3733122579791,
+          "y": 372.2921149786832
+        },
+        {
+          "x": 259.8964872635093,
+          "y": 378.2329715638112
+        },
+        {
+          "x": 254.18813981754877,
+          "y": 383.90537807762155
+        },
+        {
+          "x": 246.3757849692801,
+          "y": 389.1826223319654
+        },
+        {
+          "x": 236.63393781648574,
+          "y": 393.94681941058417
+        },
+        {
+          "x": 225.18021512664137,
+          "y": 398.09154502334036
+        },
+        {
+          "x": 212.27047413793105,
+          "y": 401.5242128489978
+        }
+      ],
+      "after": "1,0",
+      "failure": "locator.waitFor: Timeout 7500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('dialog[open]') to be hidden\u001b[22m\n\u001b[2m    18 × locator resolved to visible <dialog open=\"\" class=\"night-story-dialog\" aria-label=\"Οι χάρτινες διαδρομές της Μάρτας\">…</dialog>\u001b[22m\n",
+      "passed": false
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "saved": "18c2d1793ddb3945a952805d4dbd0634203d46a6bf9f3afe78489ea600000339",
+  "passed": false
+}
