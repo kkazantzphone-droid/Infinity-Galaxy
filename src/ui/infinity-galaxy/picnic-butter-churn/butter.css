@@ -1,0 +1,105 @@
+.greta {
+  width: min(100%, 760px);
+  box-sizing: border-box;
+  margin: auto;
+  color: #fff4db;
+  text-align: center;
+  line-height: 1.13;
+}
+.greta header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 6px;
+}
+.greta h2 {
+  color: #ffe0a2;
+  text-align: left;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+  line-height: 1.1;
+  margin: 0;
+}
+.greta header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.5rem;
+  padding: 0;
+}
+.greta > p {
+  margin: 2px 0 5px;
+  height: 3.5em;
+  display: grid;
+  align-content: center;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+}
+.greta > svg {
+  display: block;
+  width: 100%;
+  margin: auto;
+  box-sizing: border-box;
+  max-height: min(48vh, 425px);
+  border: 1px solid #bcab84;
+  border-radius: 12px;
+  background: #a57749;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.butter-controls {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  margin: 6px auto 0;
+  min-height: 150px;
+}
+.butter-controls > div {
+  display: grid;
+  gap: 5px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.greta .butter-controls button {
+  min-height: 44px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 2px 4px;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  white-space: normal;
+  font-size: 0.86rem;
+  background: #3c554e;
+  color: #fff5da;
+  border: 1px solid #c1a17f;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.greta .butter-controls button[aria-pressed='true'] {
+  background: #66563c;
+  border: 2px solid #ffdc92;
+}
+.greta .butter-controls button:disabled {
+  opacity: 0.55;
+}
+.butter-controls button > span {
+  font-size: 1.28rem;
+}
+.greta button:focus-visible {
+  outline: 3px solid #ffdc7f;
+  outline-offset: 1px;
+}
+@media (max-width: 480px) {
+  .greta .butter-controls button {
+    font-size: 0.77rem;
+    gap: 3px;
+    padding: 2px;
+  }
+  .butter-controls button > span {
+    font-size: 1.1rem;
+  }
+  .butter-controls > div {
+    gap: 3px;
+  }
+}
