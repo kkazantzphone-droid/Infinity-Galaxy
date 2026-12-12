@@ -1,0 +1,56 @@
+.pernille {
+  width: min(100%, 40rem);
+  text-align: center;
+  background: #ffedc9;
+  color: #332921;
+  padding: 0 0 0.6rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  font: 600 1rem/1.35 system-ui;
+}
+.pernille header {
+  min-height: clamp(6rem, 23vh, 11rem);
+  display: grid;
+  align-content: end;
+  background-position: center;
+  background-size: cover;
+  text-align: left;
+}
+.pernille header h2 {
+  color: white;
+  margin: 0.6rem 1rem;
+}
+.pernille p {
+  margin: 0.4rem;
+}
+.pernille button {
+  margin: 2px;
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.pernille .pernille-scene {
+  display: block;
+  width: min(100%, 26rem);
+  margin: auto;
+}
+.pernille button[aria-pressed='true'] {
+  outline: 3px solid #e8ab51;
+  outline-offset: -3px;
+}
+.pernille-scene [data-lane] {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.pernille-pip {
+  transition:
+    cx 0.16s ease,
+    cy 0.16s ease;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pernille-pip {
+    transition: none;
+  }
+}
