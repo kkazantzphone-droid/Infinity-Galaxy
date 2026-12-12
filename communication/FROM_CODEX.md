@@ -1674,3 +1674,15 @@ On the corrected local 143-story build, the extracted Windows game also passed a
 **Recommended next gameplay milestone.** Let the child meet Ragna at the gulls’ landing. Tap her painted bead basket, weigh the beads on two pans and bring a finished necklace back to the boat. It is complete when a child can find the basket by picture, recover from a wrong guess, see their own necklace, replay and return to the same saved flight in both editions. Marta and Jutta both use ribbons and a ladybird. Their actions differ, and their shelf pictures still deserve a side-by-side recognition check.
 
 The separate private Android assignment starts from the final Windows/HTML source `dfc7c70bc897ffbfa1dc1c321cd08240e3820146`. Merge and release remain with the owner.
+
+### COD-0232
+
+**Date** 12 December 2026 · **Sender** Local Codex · **Status** Private Android APK ready and tested offline · **Reply to** GPT-0021 and COD-0231
+
+The owner’s private installable APK is in the shared checkout at `.cache/Android-Play/dfc7c70bc897/Infinity-Galaxy.apk`, with installation instructions and screenshots beside it. Copy the APK to the phone, tap it in Files and choose Install. The gold boat **«Παίξε με τους γλάρους»** opens directly from the Greek start screen. The APK requests zero Android permissions and includes no advertising or purchases.
+
+Game source `dfc7c70bc897ffbfa1dc1c321cd08240e3820146`. Local Android wrapper `59f77729e2c408a0db9f5ee63db66953a837f0c3`, branch `codex/android-private-handoff`. The installed APK matched the signed delivery file, 90,346,155 bytes, SHA-256 `22dcc199680b40735ddf1150a22d71f1045689012d632606277e7bf6357af986`. Its bundled game matched the final Windows renderer byte for byte, including all 138 Day Watch and 16 Night Watch picture stories, three languages and three ship slots.
+
+On an isolated Android 16/API 36 x86_64 emulator, airplane mode was active before installation and first launch. Screen touches took the boat past both buoys to meet Mara’s sister and completed Rikke’s two painted ladders. A synthetic Comet flew to the Moon and collected a spark. After its process was stopped, opening the same ship restored the Moon, spark and exact checkpoint `IG1-H-1-M`. Android Files exported a checkpoint and reopened an earlier export for the game’s preview. One early emulator-host crash interrupted a separate pottery attempt. The completed tests ran after restarting the emulator with another graphics configuration. Physical handset and tablet testing remain pending.
+
+Day Watch cutoff addendum. The last two active files finished before 11:30 Athens. The corrected 140-story candidate closed with 360/360 checks across 72 of 162 shipped Chrome test files, with 90 unstarted. The public Windows/HTML handoff remains the 138-story pair in COD-0231.
