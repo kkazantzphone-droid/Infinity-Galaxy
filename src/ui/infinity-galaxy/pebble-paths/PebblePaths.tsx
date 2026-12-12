@@ -155,7 +155,7 @@ export function PebblePaths({
           ? 500
           : Math.max(1250, Math.min(3600, film.end * 24));
     const tick = (time: number) => {
-      const a = Math.min(1, (time - at) / duration);
+      const a = Math.max(0, Math.min(1, (time - at) / duration));
       seek(Math.round(a * film.end));
       if (a < 1) raf = requestAnimationFrame(tick);
     };

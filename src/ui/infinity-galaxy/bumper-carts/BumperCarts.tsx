@@ -98,7 +98,9 @@ export function BumperCarts({
     let frame = 0;
     const start = performance.now();
     const tick = (now: number) => {
-      const time = motion() ? Math.min(1, (now - start) / 1350) : 1;
+      const time = motion()
+        ? Math.max(0, Math.min(1, (now - start) / 1350))
+        : 1;
       seek(time);
       if (time === 1) animate(false);
       else frame = requestAnimationFrame(tick);
