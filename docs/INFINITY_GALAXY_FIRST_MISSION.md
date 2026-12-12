@@ -160,6 +160,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Dagny with a rabbit and carrots in a yellow cable car                  | Help friends climb into the basket and pull the red handle across the valley. Look at who needs company when you leave. Bring someone back if needed, then spread the blankets and revisit your own crossings.                  |
 | Siv with a wooden knitting spool and two caterpillars on leaves        | Wind a new strand around the four pegs. Lift each lower loop over its wooden head. Choose your stripes, thread the tail and slip the finished coats onto the caterpillars. Look closely at your stitches at the leaf parade.    |
 | Hedda with a sliding brass handle, red bellows and a feather           | Slide the handle to change one glass path. Squeeze the bellows and watch the feather where both notes meet. Keep a strong call for the puppet bird and a whisper for the mouse, then play both again.                           |
+| Yrsa with two sandglasses and two woodland guests                      | Turn the sandglasses and watch one run empty. Turn a partly filled glass to steep each guest’s tea for just long enough. Bring the two cups to the table and revisit your flips.                                                |
 
 ## Night Watch stories
 

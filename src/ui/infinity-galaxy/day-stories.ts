@@ -523,7 +523,17 @@ import { ListeningLoops } from './listening-loops/ListeningLoops';
 import { loopSoundCopy } from './listening-loops/copy';
 import loopSoundCopyInvitation from './listening-loops/invitation.webp';
 
+import { SandglassTeaRoom } from './sandglass-tea-room/SandglassTeaRoom';
+import { teaCopy } from './sandglass-tea-room/copy';
+import teaCopyInvitation from './sandglass-tea-room/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'sandglass-tea-room',
+    Board: SandglassTeaRoom,
+    copy: teaCopy,
+    image: teaCopyInvitation,
+  },
   {
     id: 'listening-loops',
     Board: ListeningLoops,
