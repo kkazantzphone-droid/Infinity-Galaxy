@@ -202,6 +202,95 @@ test('the two flower ferries are moored offline from the title and saved map', a
       });
     }
   }
+  await t.test(
+    'Greek saved map · wind and tighten the pictured ferry line',
+    async () => {
+      const page = await open(pathToFileURL(saved), 'touch');
+      await page.setViewportSize({ width: 320, height: 740 });
+      const session = await page.context().newCDPSession(page);
+      try {
+        await assertThreeBeacons(page);
+        await page.locator('.portable-language select').selectOption('el-GR');
+        await enterFerry(page, (button) => button.tap());
+        const field = page.locator('[data-sigrid-stage="working"]');
+        const root = page.locator('[data-mooring-post]');
+        const value = async (name) =>
+          Number(await root.getAttribute('data-' + name));
+        const grip = (name) =>
+          field.locator('[data-sigrid-grip="' + name + '"]');
+        const point = (name) =>
+          grip(name).evaluate((circle) => [
+            circle.cx.baseVal.value,
+            circle.cy.baseVal.value,
+          ]);
+        async function touch(points, cancel = false) {
+          await field.scrollIntoViewIfNeeded();
+          const screen = await field.evaluate(
+            (svg, world) =>
+              world.map(([x, y]) => {
+                const p = new window.DOMPoint(x, y).matrixTransform(
+                  svg.getScreenCTM(),
+                );
+                return { x: p.x, y: p.y };
+              }),
+            points,
+          );
+          for (const [i, p] of screen.entries()) {
+            await session.send('Input.dispatchTouchEvent', {
+              type: i === 0 ? 'touchStart' : 'touchMove',
+              touchPoints: [p],
+            });
+          }
+          await session.send('Input.dispatchTouchEvent', {
+            type: cancel ? 'touchCancel' : 'touchEnd',
+            touchPoints: [],
+          });
+        }
+        for (let i = 0; i < 4; i++) await touch([await point('boat')]);
+        assert.ok(Math.abs((await value('position')) - 4.8) < 0.001);
+        await touch([await point('dock')]);
+        assert.equal(await value('stage'), 0);
+        const [x, y] = await point('wrap');
+        const start = Math.atan2((y - 245) / 0.7, x - 168);
+        const arc = Array.from({ length: 31 }, (_, i) => {
+          const turns = (i * 1.25) / 30;
+          const t = start + 2 * Math.PI * turns;
+          return [
+            168 + 28 * Math.cos(t) + 2,
+            245 + 8 * turns + 19.6 * Math.sin(t) - 2,
+          ];
+        });
+        await touch(arc.slice(0, 9), true);
+        assert.equal(await value('wraps'), 0);
+        await touch(arc);
+        const turns = await value('wraps');
+        assert.ok(turns > 1 && turns < 1.6);
+        const knot = await point('wrap'),
+          end = await point('tail');
+        const dx = (end[0] - knot[0]) / 76,
+          dy = (end[1] - knot[1]) / 76;
+        await touch(
+          [0, 15, 32, 53].map((n) => [end[0] + n * dx, end[1] + n * dy]),
+        );
+        assert.ok((await value('tail')) > 0.75);
+        await touch([await point('dock')]);
+        assert.equal(await value('stage'), 1);
+        const card = root.locator('[data-kept]');
+        assert.ok(
+          Math.abs(Number(await card.getAttribute('data-kept')) - 4.8) < 0.001,
+        );
+        assert.ok(
+          Math.abs(Number(await card.getAttribute('data-wraps')) - turns) <
+            0.15,
+        );
+        await leaveFerry(page, (button) => button.tap());
+        await assertThreeBeacons(page);
+      } finally {
+        await session.detach();
+        await page.context().close();
+      }
+    },
+  );
   assert.equal(headings.size, 3);
   assert.deepEqual(errors, []);
   assert.deepEqual(external, []);
