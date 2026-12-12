@@ -415,7 +415,17 @@ import { PebblePaths } from './pebble-paths/PebblePaths';
 import { pebblePathCopy } from './pebble-paths/copy';
 import pebblePathCopyInvitation from './pebble-paths/invitation.webp';
 
+import { SecretLightPictures } from './secret-light-pictures/SecretLightPictures';
+import { lightPictureCopy } from './secret-light-pictures/copy';
+import lightPictureCopyInvitation from './secret-light-pictures/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'secret-light-pictures',
+    Board: SecretLightPictures,
+    copy: lightPictureCopy,
+    image: lightPictureCopyInvitation,
+  },
   {
     id: 'pebble-paths',
     Board: PebblePaths,
