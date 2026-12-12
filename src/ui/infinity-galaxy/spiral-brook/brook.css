@@ -1,0 +1,75 @@
+.frits {
+  box-sizing: border-box;
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  padding: 0.45rem;
+  background: #253e3c;
+  color: #fff4d2;
+  border: 1px solid #d5bc8a;
+  border-radius: 1rem;
+}
+.frits header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.frits h2 {
+  margin: 0.12rem 0.45rem;
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+}
+.frits-brook {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+  touch-action: pinch-zoom;
+  margin: 0.25rem 0;
+}
+.frits [data-brook-crank],
+.frits [data-brook-stand] {
+  cursor: grab;
+}
+.frits [data-brook-crank]:active,
+.frits [data-brook-stand]:active {
+  cursor: grabbing;
+}
+.frits-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+}
+.frits button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0.3rem;
+  border: 2px solid #dfc798;
+  border-radius: 0.65rem;
+  background: #405651;
+  color: #fff0c1;
+}
+.frits button svg {
+  width: 26px;
+  height: 26px;
+}
+.frits button:disabled {
+  opacity: 0.52;
+}
+.frits [aria-pressed='true'],
+.frits [data-brook-action='keep']:enabled {
+  background: #527944;
+  border-color: #ffe490;
+}
+.frits :focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.frits p {
+  min-height: 2.55em;
+  line-height: 1.26;
+  margin: 0.32rem 0.3rem 0.1rem;
+  text-align: center;
+}
