@@ -1,3 +1,6 @@
+import { LanternChain } from './lantern-chain/LanternChain';
+import { chainCopy } from './lantern-chain/copy';
+import chainArt from './lantern-chain/willows.webp';
 import { PotteryWheel } from './pottery-wheel/PotteryWheel';
 import { potteryCopy } from './pottery-wheel/copy';
 import potteryArt from './pottery-wheel/invitation.webp';
@@ -70,6 +73,7 @@ export function NightStories({
     | 'sail-loft'
     | 'pinecone-alley'
     | 'paper-fox'
+    | 'lantern-chain'
     | 'pottery-wheel'
     | 'woodland-camera'
     | 'rainwheel'
@@ -95,6 +99,12 @@ export function NightStories({
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
   const stories = [
+    {
+      id: 'lantern-chain',
+      title: chainCopy(locale).title,
+      invitation: chainCopy(locale).start,
+      image: chainArt,
+    },
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -250,6 +260,9 @@ export function NightStories({
           <PineconeAlley locale={locale} onHome={close} />
         )}
         {active === 'paper-fox' && <PaperFox locale={locale} onHome={close} />}
+        {active === 'lantern-chain' && (
+          <LanternChain locale={locale} onHome={close} />
+        )}
         {active === 'pottery-wheel' && (
           <PotteryWheel locale={locale} onHome={close} />
         )}
