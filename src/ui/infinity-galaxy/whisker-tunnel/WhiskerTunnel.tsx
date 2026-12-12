@@ -116,7 +116,7 @@ export function WhiskerTunnel({
     const start = performance.now(),
       duration = Math.max(1800, Math.min(5200, end * 15));
     const tick = (time: number) => {
-      const a = Math.min(1, (time - start) / duration);
+      const a = Math.max(0, Math.min(1, (time - start) / duration));
       seek(Math.round(a * end));
       if (a < 1) raf = requestAnimationFrame(tick);
     };

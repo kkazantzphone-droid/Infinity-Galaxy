@@ -494,7 +494,7 @@ export function PaperFox({
       const start = performance.now(),
         duration = 150 + Math.abs(end - begin) * 330;
       function turn(now: number) {
-        const t = Math.min(1, (now - start) / duration),
+        const t = Math.max(0, Math.min(1, (now - start) / duration)),
           ease = t * t * (3 - 2 * t);
         if (t === 1) {
           settle();

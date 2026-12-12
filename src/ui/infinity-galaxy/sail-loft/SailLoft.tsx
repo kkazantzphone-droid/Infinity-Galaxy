@@ -257,7 +257,7 @@ function WorkingCloth({ state, id }: { state: LoftState; id: string }) {
     const start = performance.now();
     let frame = 0;
     function advance(now: number) {
-      const raw = Math.min(1, (now - start) / (dipTime - 90)),
+      const raw = Math.max(0, Math.min(1, (now - start) / (dipTime - 90))),
         eased = raw * raw * (3 - 2 * raw);
       pose(down ? eased : 1 - eased);
       if (raw < 1) frame = requestAnimationFrame(advance);

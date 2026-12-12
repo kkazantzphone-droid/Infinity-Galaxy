@@ -286,7 +286,7 @@ export function BubbleGarden({
     const at = performance.now(),
       duration = phase === 'rising' ? 680 : phase === 'bounce' ? 610 : 410;
     function tick(now: number) {
-      const value = Math.min(1, (now - at) / duration);
+      const value = Math.max(0, Math.min(1, (now - at) / duration));
       setProgress({ key, phase, value });
       if (value === 1) done();
       else raf = requestAnimationFrame(tick);

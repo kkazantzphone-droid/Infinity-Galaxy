@@ -274,7 +274,8 @@ export function MoonBakery({
     function frame(now: number) {
       const t = Math.min(
         1,
-        (now - at) / Math.max(150, (610 * Math.abs(spin.to - spin.from)) / 180),
+        Math.max(0, now - at) /
+          Math.max(150, (610 * Math.abs(spin.to - spin.from)) / 180),
       );
       setTurn({
         from: s.angle,
