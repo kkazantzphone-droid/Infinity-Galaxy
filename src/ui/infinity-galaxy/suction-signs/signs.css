@@ -1,0 +1,131 @@
+.suction-signs {
+  box-sizing: border-box;
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4db;
+  line-height: 1.13;
+}
+.suction-signs header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 8px;
+}
+.suction-signs h2 {
+  color: #ffe0a2;
+  margin: 0;
+  text-align: left;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+  line-height: 1.12;
+}
+.suction-signs header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.5rem;
+  padding: 0;
+}
+.suction-signs > p {
+  display: grid;
+  align-content: center;
+  height: 3.5em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.13;
+}
+.suction-signs .suction-field {
+  display: block;
+  width: 100%;
+  margin: auto;
+  box-sizing: border-box;
+  max-height: min(48vh, 425px);
+  background: #29483d;
+  border: 1px solid #bcab84;
+  border-radius: 12px;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.suction-field [data-suction-grip] {
+  cursor: grab;
+}
+.suction-field [data-suction-tile] {
+  cursor: pointer;
+}
+.suction-signs button:focus-visible,
+.suction-field:focus-visible {
+  outline: 3px solid #ffda84;
+  outline-offset: 1px;
+}
+.suction-tools {
+  display: grid;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.suction-tools > div {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 5px;
+}
+.suction-signs .suction-tools button {
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 3px 4px;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  white-space: normal;
+  font-size: 0.86rem;
+  border: 1px solid #c1b789;
+  border-radius: 7px;
+  background: #30554b;
+  color: #fff6dd;
+  cursor: pointer;
+}
+.suction-signs .suction-tools button[aria-pressed='true'] {
+  background: #55623f;
+  border: 2px solid #f4cd74;
+}
+.suction-signs .suction-tools button:disabled {
+  opacity: 0.52;
+}
+.suction-tools button > span {
+  font-size: 1.3rem;
+}
+.suction-tools .suction-palette svg {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+}
+.suction-tools .suction-nav b {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (max-width: 480px) {
+  .suction-signs .suction-tools button {
+    padding: 2px;
+    gap: 2px;
+    font-size: 0.79rem;
+  }
+  .suction-tools .suction-palette button {
+    flex-direction: column;
+  }
+  .suction-tools .suction-palette svg {
+    width: 22px;
+    height: 22px;
+  }
+  .suction-tools .suction-nav button > span {
+    font-size: 1.5rem;
+  }
+  .suction-tools {
+    gap: 4px;
+  }
+}
