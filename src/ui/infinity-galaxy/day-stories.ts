@@ -519,7 +519,17 @@ import { PegKnitCaterpillars } from './peg-knit-caterpillars/PegKnitCaterpillars
 import { knitCopy } from './peg-knit-caterpillars/copy';
 import knitCopyInvitation from './peg-knit-caterpillars/invitation.webp';
 
+import { ListeningLoops } from './listening-loops/ListeningLoops';
+import { loopSoundCopy } from './listening-loops/copy';
+import loopSoundCopyInvitation from './listening-loops/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'listening-loops',
+    Board: ListeningLoops,
+    copy: loopSoundCopy,
+    image: loopSoundCopyInvitation,
+  },
   {
     id: 'peg-knit-caterpillars',
     Board: PegKnitCaterpillars,

@@ -159,6 +159,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Kaisa with two coloured paper circles and a wooden thumbwheel          | Slide the paper ear to show more of one colour. Spin the wheel and compare the mixed circle with the fox’s sun or the moth’s moon. Pin both badges and visit the two dancers with the papers you chose.                         |
 | Dagny with a rabbit and carrots in a yellow cable car                  | Help friends climb into the basket and pull the red handle across the valley. Look at who needs company when you leave. Bring someone back if needed, then spread the blankets and revisit your own crossings.                  |
 | Siv with a wooden knitting spool and two caterpillars on leaves        | Wind a new strand around the four pegs. Lift each lower loop over its wooden head. Choose your stripes, thread the tail and slip the finished coats onto the caterpillars. Look closely at your stitches at the leaf parade.    |
+| Hedda with a sliding brass handle, red bellows and a feather           | Slide the handle to change one glass path. Squeeze the bellows and watch the feather where both notes meet. Keep a strong call for the puppet bird and a whisper for the mouse, then play both again.                           |
 
 ## Night Watch stories
 

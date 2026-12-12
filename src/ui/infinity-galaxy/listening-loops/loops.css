@@ -1,0 +1,101 @@
+.hedda-loops {
+  color: #fff3dc;
+  background: #26434b;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.hedda-loops header,
+.hedda-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+.hedda-loops header {
+  justify-content: space-between;
+}
+.hedda-loops h2 {
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+  margin: 0.2rem 0;
+}
+.hedda-loops button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.24rem;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #d5bd85;
+  border-radius: 0.65rem;
+  color: #fff4d8;
+  background: #385d62;
+  font: inherit;
+}
+.hedda-loops button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.hedda-loops button[aria-pressed='true'],
+.hedda-loops [data-loop-key='keep'] {
+  border: 2px solid #ffd178;
+  background: #695632;
+}
+.hedda-loops button:disabled {
+  opacity: 0.55;
+}
+.hedda-loops button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hedda-loops button img {
+  width: 36px;
+  height: 32px;
+  object-fit: contain;
+}
+.hedda-loops [data-loop-instrument] {
+  width: 100%;
+  height: auto;
+  max-height: 49vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.65rem;
+}
+.hedda-loops [data-loop-grip] {
+  cursor: grab;
+}
+.hedda-hint {
+  display: grid;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+.hedda-hint > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.hedda-hint > span {
+  visibility: hidden;
+}
+@media (max-width: 440px) {
+  .hedda-loops {
+    padding: 0.32rem;
+  }
+  .hedda-loops button {
+    font-size: 0.83rem;
+  }
+  .hedda-loops header button {
+    font-size: 0.78rem;
+  }
+  .hedda-tools {
+    gap: 0.22rem;
+  }
+}
