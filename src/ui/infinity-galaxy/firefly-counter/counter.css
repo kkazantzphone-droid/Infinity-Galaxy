@@ -1,0 +1,101 @@
+.asta {
+  box-sizing: border-box;
+  width: min(34rem, 100%);
+  padding: 0.75rem;
+  border-radius: 1rem;
+  background: #253c49;
+  color: #fff4db;
+  text-align: center;
+}
+.asta header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: start;
+}
+.asta header img {
+  width: 26%;
+  height: 4.8rem;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+.asta h2 {
+  flex: 1;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+}
+.asta button {
+  min-width: 44px;
+  min-height: 44px;
+  background: #30434d;
+  border: 2px solid #c8ac75;
+  border-radius: 0.6rem;
+  color: #ffe9b8;
+  font-size: 1.35rem;
+}
+.asta button:focus-visible {
+  outline: 3px solid #b7eee0;
+  outline-offset: 2px;
+}
+.asta-swarms,
+.asta-tools,
+.asta-records {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 0.5rem 0;
+  flex-wrap: wrap;
+}
+.asta-swarms button {
+  padding: 0.4rem 0.8rem;
+}
+.asta-swarms button[aria-pressed='true'] {
+  border: 4px double #ffdc72;
+  background: #4b5051;
+}
+.asta-wheel {
+  width: 100%;
+  height: clamp(8rem, 24vh, 14rem);
+  display: block;
+  touch-action: none;
+  border-radius: 0.7rem;
+  background: linear-gradient(145deg, #465764, #253341);
+}
+.asta-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  min-height: 2.4rem;
+  margin: 0.35rem 0;
+}
+.asta-lantern {
+  display: grid;
+  place-items: center;
+  min-width: 1.8rem;
+  min-height: 1.8rem;
+  border: 2px solid #dea865;
+  border-radius: 40%;
+  padding: 0.17rem;
+  background: #624c41;
+}
+.asta-lights {
+  display: inline-grid;
+  grid-template-columns: repeat(4, 0.55rem);
+  gap: 0.22rem;
+}
+.asta-lights:empty {
+  display: none;
+}
+.asta-lights i {
+  display: block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #ffe771;
+  box-shadow: 0 0 4px #f7b348;
+}
+.asta-records button {
+  width: 96%;
+  padding: 0.25rem;
+}
