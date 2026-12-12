@@ -515,7 +515,17 @@ import { PicnicCableCar } from './picnic-cable-car/PicnicCableCar';
 import { cableCopy } from './picnic-cable-car/copy';
 import cableCopyInvitation from './picnic-cable-car/invitation.webp';
 
+import { PegKnitCaterpillars } from './peg-knit-caterpillars/PegKnitCaterpillars';
+import { knitCopy } from './peg-knit-caterpillars/copy';
+import knitCopyInvitation from './peg-knit-caterpillars/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'peg-knit-caterpillars',
+    Board: PegKnitCaterpillars,
+    copy: knitCopy,
+    image: knitCopyInvitation,
+  },
   {
     id: 'picnic-cable-car',
     Board: PicnicCableCar,

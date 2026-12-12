@@ -1,0 +1,10 @@
+import cap from './cap.webp';
+import daisy from './daisy.webp';
+export const toys = [cap, daisy] as const;
+export { default as table } from './table.webp';
+export { default as spool } from './spool.webp';
+export { default as peg } from './peg.webp';
+export { default as hook } from './hook.webp';
+export { default as ball } from './ball.webp';
+export { default as siv } from './siv.webp';
+export { default as leaf } from './leaf.webp';

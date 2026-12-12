@@ -1,0 +1,90 @@
+.siv-knit {
+  background: #394638;
+  color: #fff4d9;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.siv-knit header,
+.knit-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+.siv-knit header {
+  justify-content: space-between;
+}
+.siv-knit h2 {
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+  margin: 0.2rem 0;
+}
+.siv-knit button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #d5bd85;
+  border-radius: 0.65rem;
+  color: #fff4d8;
+  background: #4b5141;
+  font: inherit;
+}
+.siv-knit button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.siv-knit button[aria-pressed='true'] {
+  border: 2px solid #ffd178;
+  background: #774b42;
+}
+.siv-knit button:disabled {
+  opacity: 0.55;
+}
+.siv-knit button img {
+  width: 32px;
+  height: 29px;
+  object-fit: contain;
+}
+.siv-knit button i {
+  border: 2px solid #f4e3b2;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+}
+.siv-knit [data-knit-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 49vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.65rem;
+}
+.siv-knit [data-knit-grip] {
+  cursor: grab;
+}
+.siv-knit .knit-tools + .knit-tools {
+  margin-top: 0.3rem;
+}
+.siv-knit p {
+  font-size: 0.95rem;
+  margin: 0.5rem 0.15rem 0;
+  min-height: 2.8em;
+}
+@media (max-width: 440px) {
+  .siv-knit {
+    padding: 0.32rem;
+  }
+  .siv-knit button {
+    font-size: 0.82rem;
+  }
+  .knit-tools {
+    gap: 0.22rem;
+  }
+}
