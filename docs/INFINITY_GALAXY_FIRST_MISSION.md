@@ -165,6 +165,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Mei with her bamboo basket and a folded dumpling                       | Place the vegetables inside a round wrapper. Lift one edge over the filling and pinch the open parts of the rim. Give each guest a dumpling and open it to find the filling you chose.                                          |
 | Oda stretching an elastic loop around wooden pegs                      | Pull the loop over high and low pegs to make a kite. Turn the hook and bring the far edge into its mouth to make a swallowtail flag. Fly both outlines in your own colours.                                                     |
 | Brina hanging a fox scarf beside a swallow pennant                     | Squeeze the wooden peg open and slip its jaws over the cloth and line. Let go to see how the scarf hangs. Give the pennant two pegs and watch both pieces sway in the wind.                                                     |
+| Rakel fitting a red wooden wheel to a flower cart                      | Slide a wheel over its axle and turn the butterfly nut. Spin the wheel and adjust the gap until it turns freely and stays on. Try both finished toys in the workshop.                                                           |
 
 ## Night Watch stories
 

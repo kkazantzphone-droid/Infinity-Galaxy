@@ -543,7 +543,17 @@ import { ClotheslineParade } from './clothesline-parade/ClotheslineParade';
 import { pegCopy } from './clothesline-parade/copy';
 import pegCopyInvitation from './clothesline-parade/invitation.webp';
 
+import { ToyWheelWorkshop } from './toy-wheel-workshop/ToyWheelWorkshop';
+import { wheelBenchCopy } from './toy-wheel-workshop/copy';
+import wheelBenchCopyInvitation from './toy-wheel-workshop/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'toy-wheel-workshop',
+    Board: ToyWheelWorkshop,
+    copy: wheelBenchCopy,
+    image: wheelBenchCopyInvitation,
+  },
   {
     id: 'clothesline-parade',
     Board: ClotheslineParade,
