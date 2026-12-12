@@ -1,0 +1,69 @@
+.gwen {
+  width: min(35rem, 100%);
+  box-sizing: border-box;
+  padding: 0.8rem;
+  border-radius: 1rem;
+  background: #3f313f;
+  color: #fff4db;
+  text-align: center;
+  overflow: hidden;
+}
+.gwen header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: start;
+}
+.gwen header img {
+  width: 24%;
+  height: 5rem;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+.gwen h2 {
+  flex: 1;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+}
+.gwen svg {
+  width: 100%;
+  display: block;
+  background: linear-gradient(#674957, #423540);
+  border-radius: 0.7rem;
+  margin: 0.5rem 0;
+}
+.gwen input {
+  width: 86%;
+  height: 2.5rem;
+  accent-color: #e8bc78;
+  touch-action: pan-y;
+}
+.gwen button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.55rem;
+  background: #244052;
+  color: #ffe4a8;
+  border: 2px solid #c29861;
+  border-radius: 0.6rem;
+}
+.gwen button:focus-visible,
+.gwen input:focus-visible {
+  outline: 3px solid #a2edee;
+  outline-offset: 2px;
+}
+.gwen-tools,
+.gwen-tray {
+  display: flex;
+  gap: 0.55rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.6rem;
+}
+.gwen .gwen-ticket {
+  padding: 0.32em 0.8em;
+  border: 3px dashed #956435;
+  color: #573960;
+  background: #f6d69d;
+  font-size: 2.4rem;
+  opacity: 1;
+}
