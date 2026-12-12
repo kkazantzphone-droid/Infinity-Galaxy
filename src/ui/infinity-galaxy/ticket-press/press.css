@@ -1,7 +1,7 @@
 .gwen {
-  width: min(35rem, 100%);
+  width: min(44rem, 100%);
   box-sizing: border-box;
-  padding: 0.8rem;
+  padding: 0.45rem;
   border-radius: 1rem;
   background: #3f313f;
   color: #fff4db;
@@ -14,17 +14,12 @@
   gap: 0.55rem;
   text-align: start;
 }
-.gwen header img {
-  width: 24%;
-  height: 5rem;
-  object-fit: cover;
-  border-radius: 0.6rem;
-}
 .gwen h2 {
   flex: 1;
   font-size: clamp(1rem, 4vw, 1.5rem);
 }
-.gwen svg {
+.gwen-booth {
+  touch-action: pinch-zoom;
   width: 100%;
   display: block;
   background: linear-gradient(#674957, #423540);
@@ -66,4 +61,61 @@
   background: #f6d69d;
   font-size: 2.4rem;
   opacity: 1;
+}
+
+.gwen h2 {
+  margin: 0.16rem 0.25rem;
+}
+.gwen-booth [data-gwen-lever] {
+  cursor: grab;
+}
+.gwen-booth [data-gwen-lever]:active {
+  cursor: grabbing;
+}
+.gwen [data-gwen-stamper] {
+  cursor: pointer;
+}
+.gwen [data-gwen-lever]:focus-visible,
+.gwen [data-gwen-stamper]:focus-visible {
+  outline: none;
+}
+.gwen [data-gwen-lever]:focus-visible [data-gwen-handle] ellipse,
+.gwen [data-gwen-stamper]:focus-visible > path {
+  stroke: #8df3ef;
+  stroke-width: 5px;
+}
+.gwen .gwen-tray {
+  margin: 0.3rem;
+  gap: 0.45rem;
+}
+.gwen .gwen-ticket {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: min(34%, 8.6rem);
+  box-shadow: none;
+}
+.gwen .gwen-paper {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.gwen .gwen-status {
+  display: grid;
+  align-items: center;
+  min-height: 2.55em;
+  line-height: 1.26;
+  margin: 0.3rem;
+}
+.gwen .gwen-status > * {
+  grid-area: 1/1;
+  margin: 0;
+  font: inherit;
+}
+.gwen .gwen-status > span {
+  visibility: hidden;
+  pointer-events: none;
+}
+.gwen .gwen-tools {
+  margin: 0.25rem;
 }

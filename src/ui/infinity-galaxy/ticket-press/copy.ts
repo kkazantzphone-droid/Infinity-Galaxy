@@ -14,6 +14,7 @@ const words = {
     miss: 'Bring the lever home with a new picture inside the window.',
     end: 'Your parade tickets! Turn each over to see its seal.',
     flip: 'Turn the ticket over',
+    pictures: ['star', 'crescent moon', 'flower', 'sun'],
   },
   'el-GR': {
     title: 'Τα εισιτήρια της Γκουέν',
@@ -29,6 +30,7 @@ const words = {
     miss: 'Φέρε τον μοχλό πίσω με μια καινούρια εικόνα στο παράθυρο.',
     end: 'Τα εισιτήριά σου! Γύρισε το καθένα για να δεις τη σφραγίδα.',
     flip: 'Γύρισε το εισιτήριο',
+    pictures: ['αστέρι', 'μισοφέγγαρο', 'λουλούδι', 'ήλιος'],
   },
   'de-DE': {
     title: 'Gwens Fahrkartendruckerei',
@@ -44,6 +46,7 @@ const words = {
     miss: 'Hole den Hebel zurück, wenn ein neues Bild im Fenster ist.',
     end: 'Deine Fahrkarten! Drehe jede um und entdecke ihren Stempel.',
     flip: 'Fahrkarte umdrehen',
+    pictures: ['Stern', 'Mondsichel', 'Blume', 'Sonne'],
   },
 };
 export const ticketCopy = (locale: PrototypeLocale) => words[locale];
