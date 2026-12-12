@@ -49,10 +49,10 @@ it('keeps unplanted beds pending and marks each actual clashing border', () => {
 it('accepts multiple arrangements on both illustrated maps', () => {
   for (const a of ['bell', 'pearl'] as const) {
     expect(
-      inspectGarden(gardens[0]!, [a, 'star', 'daisy', 'star', a]).complete,
+      inspectGarden(gardens[0], [a, 'star', 'daisy', 'star', a]).complete,
     ).toBe(true);
     expect(
-      inspectGarden(gardens[1]!, [
+      inspectGarden(gardens[1], [
         a,
         'star',
         a,

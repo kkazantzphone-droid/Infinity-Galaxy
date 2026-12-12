@@ -1,6 +1,6 @@
 export type GardenMap = readonly (readonly number[])[];
 export type Flower = 'star' | 'bell' | 'daisy' | 'pearl';
-export const gardens: readonly GardenMap[] = [
+export const gardens: readonly [GardenMap, GardenMap] = [
   [
     [0, 0, 1, 1],
     [0, 2, 2, 1],
