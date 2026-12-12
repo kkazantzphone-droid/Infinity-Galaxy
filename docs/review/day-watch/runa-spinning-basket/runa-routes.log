@@ -1,0 +1,16 @@
+▶ the two picnic plates are spun and served offline from the title and saved map
+  ✔ harbour · el-GR · touch (4332.012071ms)
+  ✔ saved map · el-GR · touch (4060.020773ms)
+  ✔ harbour · de-DE · keyboard (1967.623753ms)
+  ✔ saved map · de-DE · keyboard (2105.585602ms)
+  ✔ harbour · en-GB · mouse (3146.036498ms)
+  ✔ saved map · en-GB · mouse (3255.064403ms)
+✔ the two picnic plates are spun and served offline from the title and saved map (19754.668981ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19994.335709

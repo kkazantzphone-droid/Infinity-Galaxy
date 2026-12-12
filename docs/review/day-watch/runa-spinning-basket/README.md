@@ -1,0 +1,7 @@
+# Runa’s Spinning Picnic Basket
+
+Feature revision d4f85823c413edfac88d6b5ac6545b3f348e6d3c, tested tree 47efd4afe41024578d6eff42326a2b98605c22dd. The child turns a perforated basket in either direction, brakes, tips the bowl and serves two different plates. The amount of water collected depends on how far each batch was spun. Lift each finished plate’s leaves to reveal its own water jar.
+
+The pinned gate passed formatting, lint, type checks, 131 unit tests and the release build. Both ordinary entrances completed on offline HTML and again on the desktop HTML payload for Greek touch, German keyboard and British English mouse. The offline test turns the actual crank with a mouse or finger and presses the brake immediately afterwards. The first run exposed a missed brake tap on Greek touch. The correction passed both Greek entrances and the complete final suite. Checks also cover an early serve, an attempt to pour a moving basket, alternative fill levels, replay, focus on return and cold reopening. The saved offline export remained byte-identical. Desktop Chromium checks preserved all three synthetic slots and the unfinished Numeria sequence. The desktop checker runs beside game.html in .cache/desktop-preview. Build hashes, screenshots and final logs accompany this note.
+
+Local can take the spinning-basket directory, unit and route tests and merge the small NightStories registration into its current catalogue. Integrated offline and actual extracted Windows x64 acceptance remain pending.
