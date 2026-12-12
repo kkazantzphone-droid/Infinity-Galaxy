@@ -154,6 +154,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Tiril the squirrel with a wooden brace at the summer market            | Push the top corner and watch the stall lean. Hook a brace to one bottom corner and lift it to the opposite pin. Hang the awning and pull the basket to try the sturdy frame. Visit your berry and flower stalls again.         |
 | Sanna at a duckpond with a cork boat and cotton wand                   | Dab the water in the notch at the back of the cork. Touch a rear corner to turn. Blot a soapy spot to make it fresh again. Tie up at the duck and kingfisher landings, then follow both of your winding boat trails.            |
 | Rikke with a wooden ribbon ladder and little painted garden pictures   | Tip the top board to tumble the pictures. Catch a block and let the next ribbon hinge turn. Try the other side, then revisit the two painted ladders and the catches you chose.                                                 |
+| Tuva with four flower shapes beside two walled gardens                 | Choose a flower and touch a garden bed. Beds that share a stone wall need different blooms. A corner is fine! Replant a striped border, open each gate and visit the two gardens you planted with the bee.                      |
 
 ## Night Watch stories
 

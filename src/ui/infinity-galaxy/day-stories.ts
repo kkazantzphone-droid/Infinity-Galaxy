@@ -499,7 +499,17 @@ import { TumblingPictureLadder } from './tumbling-picture-ladder/TumblingPicture
 import { ladderCopy } from './tumbling-picture-ladder/copy';
 import ladderCopyInvitation from './tumbling-picture-ladder/invitation.webp';
 
+import { NeighbourGardens } from './neighbour-gardens/NeighbourGardens';
+import { gardenCopy } from './neighbour-gardens/copy';
+import gardenCopyInvitation from './neighbour-gardens/beds.webp';
+
 export const dayStories = [
+  {
+    id: 'neighbour-gardens',
+    Board: NeighbourGardens,
+    copy: gardenCopy,
+    image: gardenCopyInvitation,
+  },
   {
     id: 'tumbling-picture-ladder',
     Board: TumblingPictureLadder,
