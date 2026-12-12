@@ -214,3 +214,131 @@ test('the two picnic plates are spun and served offline from the title and saved
   assert.deepEqual(errors, []);
   assert.deepEqual(external, []);
 });
+test('a finger on the painted crank controls its angle, water and both picnic receipts at 320px', async (t) => {
+  const browser = await chromium.launch({
+    channel: 'chrome',
+    args: ['--mute-audio'],
+  });
+  t.after(() => browser.close());
+  const context = await browser.newContext({
+    hasTouch: true,
+    offline: true,
+    reducedMotion: 'reduce',
+    viewport: { width: 320, height: 740 },
+  });
+  const p = await context.newPage();
+  await p.goto(game.href);
+  await enterBasket(p, (el) => el.tap());
+  const scene = p.locator('[data-runa-field]'),
+    root = p.locator('[data-spinning-basket]'),
+    cdp = await context.newCDPSession(p);
+  const send = async (type, point) => {
+    let touchPoints = [];
+    if (point) {
+      const end = await scene.evaluate((s, [x, y]) => {
+        const v = new window.DOMPoint(x, y).matrixTransform(s.getScreenCTM());
+        return { x: v.x, y: v.y };
+      }, point);
+      touchPoints = [end];
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type, touchPoints });
+    await p.evaluate(
+      () =>
+        new Promise((resolve) =>
+          window.requestAnimationFrame(() =>
+            window.requestAnimationFrame(resolve),
+          ),
+        ),
+    );
+  };
+  const model = () =>
+    root.evaluate((s) =>
+      ['hand', 'angle', 'speed', 'bowl', 'poured', 'leaves'].map((k) =>
+        Number(s.dataset[k]),
+      ),
+    );
+  const arc = (a) => [
+    331 + 72 * Math.cos((a * Math.PI) / 180),
+    199 + 72 * Math.sin((a * Math.PI) / 180),
+  ];
+  const tap = async (pos) => {
+    await send('touchStart', pos);
+    await send('touchEnd');
+  };
+  const zero = await model();
+  await send('touchStart', [205, 78]);
+  await send('touchMove', arc(45));
+  await send('touchEnd');
+  assert.deepEqual(await model(), zero);
+  await send('touchStart', arc(0));
+  await send('touchMove', arc(27));
+  let [hand, angle] = await model();
+  assert.ok(Math.abs(hand - 27) < 0.03);
+  assert.equal(angle, 30);
+  await send('touchMove', arc(-5));
+  [hand, angle] = await model();
+  assert.ok(Math.abs(hand + 5) < 0.03);
+  assert.ok(angle < 30);
+  await send('touchCancel');
+  assert.deepEqual(await model(), zero);
+  await tap(arc(0));
+  assert.equal((await model())[0], 22.5);
+  assert.equal((await model())[2], 1.5);
+  const before = await model();
+  await send('touchStart', [454.2, 106.6]);
+  assert.equal((await model())[2], 0);
+  await send('touchCancel');
+  assert.deepEqual(await model(), before);
+  await send('touchStart', arc(22.5));
+  for (let a = 45; a <= 202.5; a += 22.5) await send('touchMove', arc(a));
+  await send('touchEnd');
+  assert.ok(Math.abs((await model())[0] - 202.5) < 0.06);
+  await tap([454.2, 106.6]);
+  assert.equal((await model())[2], 0);
+  const stopped = await model();
+  assert.ok(stopped[3] >= 4);
+  await send('touchStart', [501, 234]);
+  await send('touchMove', [501, 214]);
+  assert.ok(Math.abs((await model())[4] - 0.4 * stopped[3]) < 0.01);
+  await send('touchCancel');
+  assert.deepEqual(await model(), stopped);
+  await send('touchStart', [501, 234]);
+  await send('touchMove', [501, 214]);
+  await send('touchEnd');
+  assert.ok(Math.abs((await model())[4] - 0.4 * stopped[3]) < 0.01);
+  await tap([501, 234]);
+  let m = await model();
+  assert.equal(m[3], 0);
+  assert.ok(Math.abs(m[4] + m[5] - 8) < 0.001);
+  const first = m;
+  await tap([498, 331]);
+  assert.equal(await root.getAttribute('data-stage'), '1');
+  const secondRoot = p.locator('[data-action="left"]');
+  for (let i = 0; i < 4; i++) await secondRoot.tap();
+  await tap([454.2, 106.6]);
+  await tap([501, 234]);
+  m = await model();
+  assert.ok(m[4] >= 5 && m[4] < 10);
+  const second = m;
+  await tap([498, 331]);
+  assert.equal(await root.getAttribute('data-stage'), '2');
+  for (const [i, d] of [first, second].entries()) {
+    const x = i ? 453 : 234,
+      plate = p.locator('[data-runa-dish="' + i + '"]');
+    await tap([x, 249]);
+    assert.equal(await plate.getAttribute('data-raised'), 'true');
+    const jar = plate.locator('[data-runa-jar]'),
+      water = Number(
+        await jar.locator('[data-runa-level]').getAttribute('height'),
+      );
+    assert.ok(Math.abs(water - (62 * d[4]) / (i ? 10 : 8)) < 0.001);
+    const leaves = plate.locator('[data-runa-leaves]');
+    assert.equal(Number(await leaves.getAttribute('data-angle')), d[1]);
+    assert.equal(
+      Number(await leaves.getAttribute('data-wet')),
+      d[5] / (i ? 10 : 8),
+    );
+    await tap([x, 185]);
+    assert.equal(await plate.getAttribute('data-raised'), 'false');
+  }
+});

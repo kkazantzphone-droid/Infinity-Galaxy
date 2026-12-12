@@ -1,6 +1,16 @@
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 const words = {
   'en-GB': {
+    first: 'Spinach',
+    second: 'Lettuce',
+    short: {
+      left: 'Left',
+      right: 'Right',
+      coast: 'Coast',
+      brake: 'Stop',
+      pour: 'Pour',
+      serve: 'Serve',
+    },
     title: 'Runa’s Spinning Picnic Basket',
     start: 'Turn the basket to shake water from the leaves.',
     brake: 'Stop the basket',
@@ -15,8 +25,19 @@ const words = {
     wet: 'Spin the leaves, stop, then pour the water into the jug.',
     end: 'Your two picnic plates. Lift each leaf to see its water jar.',
     lift: 'Lift the leaves',
+    lower: 'Put the leaves back',
   },
   'de-DE': {
+    first: 'Spinat',
+    second: 'Salat',
+    short: {
+      left: 'Links',
+      right: 'Rechts',
+      coast: 'Ausrollen',
+      brake: 'Anhalten',
+      pour: 'Gießen',
+      serve: 'Servieren',
+    },
     title: 'Runas Salatschleuder',
     start: 'Drehe den Korb, damit das Wasser von den Blättern fliegt.',
     brake: 'Korb anhalten',
@@ -31,8 +52,19 @@ const words = {
     wet: 'Schleudere die Blätter, halte den Korb an und gieße das Wasser in den Krug.',
     end: 'Deine beiden Picknickteller! Hebe die Blätter an und entdecke das Wasserglas.',
     lift: 'Blätter anheben',
+    lower: 'Blätter zurücklegen',
   },
   'el-GR': {
+    first: 'Σπανάκι',
+    second: 'Μαρούλι',
+    short: {
+      left: 'Αριστερά',
+      right: 'Δεξιά',
+      coast: 'Ελεύθερα',
+      brake: 'Στάση',
+      pour: 'Άδειασε',
+      serve: 'Σέρβιρε',
+    },
     title: 'Το στριφογυριστό καλάθι της Ρούνα',
     start: 'Γύρισε το καλάθι για να φύγει το νερό από τα φύλλα.',
     brake: 'Σταμάτα το καλάθι',
@@ -47,6 +79,7 @@ const words = {
     wet: 'Γύρισε τα φύλλα, σταμάτα και άδειασε το νερό στην κανάτα.',
     end: 'Τα πιάτα σου είναι έτοιμα! Σήκωσε τα φύλλα για να δεις το νερό που μάζεψες.',
     lift: 'Σήκωσε τα φύλλα',
+    lower: 'Βάλε τα φύλλα πίσω',
   },
 };
 export const basketCopy = (locale: PrototypeLocale) => words[locale];
