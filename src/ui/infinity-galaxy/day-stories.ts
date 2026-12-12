@@ -475,7 +475,17 @@ import { TrampolineGarden } from './trampoline-garden/TrampolineGarden';
 import { trampolineCopy } from './trampoline-garden/copy';
 import trampolineCopyInvitation from './trampoline-garden/invitation.webp';
 
+import { HiddenFlowerClay } from './hidden-flower-clay/HiddenFlowerClay';
+import { clayCopy } from './hidden-flower-clay/copy';
+import clayCopyInvitation from './hidden-flower-clay/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'hidden-flower-clay',
+    Board: HiddenFlowerClay,
+    copy: clayCopy,
+    image: clayCopyInvitation,
+  },
   {
     id: 'trampoline-garden',
     Board: TrampolineGarden,
