@@ -5,6 +5,8 @@ import { clickWheel, counted, emptyCounter } from './wheels';
 import type { WheelSize, Wheels } from './wheels';
 import { counterCopy } from './copy';
 import art from './observatory.webp';
+import { CounterArt } from './CounterArt';
+import { driveAngle, driveCount } from './movement';
 import './counter.css';
 function Lights({ amount }: { amount: number }) {
   return (
@@ -28,59 +30,15 @@ function Display({
     <div className="asta-display">
       {Array.from({ length: w.lanterns }, (_, i) => (
         <span className="asta-lantern" key={i}>
-          {open ? <Lights amount={size} /> : <span aria-hidden="true">🏮</span>}
+          {open ? (
+            <Lights amount={size} />
+          ) : (
+            <span className="asta-shut" aria-hidden="true" />
+          )}
         </span>
       ))}
       <Lights amount={w.flashes} />
     </div>
-  );
-}
-function Wheel({ w, size }: { w: Wheels; size: WheelSize }) {
-  return (
-    <>
-      <circle
-        cx="61"
-        cy="63"
-        r="44"
-        fill="#ad7845"
-        stroke="#f1c97e"
-        strokeWidth="4"
-      />
-      <g transform={`rotate(${(w.flashes * 360) / size} 61 63)`}>
-        {Array.from({ length: size }, (_, i) => (
-          <g key={i} transform={`rotate(${(i * 360) / size} 61 63)`}>
-            <circle cx="61" cy="29" r="6" fill={i ? '#e1b172' : '#ffe66e'} />
-          </g>
-        ))}
-        <path
-          d="M61 65L64 32"
-          stroke="#603b2c"
-          strokeWidth="7"
-          strokeLinecap="round"
-        />
-        <circle cx="99" cy="63" r="6" fill="#ffe895" />
-      </g>
-      <circle
-        cx="144"
-        cy="63"
-        r="32"
-        fill="#886345"
-        stroke="#cda276"
-        strokeWidth="3"
-      />
-      <g transform={`rotate(${w.lanterns * 72} 144 63)`}>
-        {[0, 72, 144, 216, 288].map((a) => (
-          <path
-            key={a}
-            transform={`rotate(${a} 144 63)`}
-            d="M140 32v10h8V32"
-            fill="#edc683"
-          />
-        ))}
-        <path d="M144 63l-1-20" stroke="#ffe199" strokeWidth="5" />
-      </g>
-      <path d="M55 8h12l-6 10zM139 19h10l-5 9z" fill="#d0eddf" />
-    </>
   );
 }
 export function FireflyCounter({
@@ -96,10 +54,18 @@ export function FireflyCounter({
     [choice, setChoice] = useState(0),
     [miss, setMiss] = useState(false),
     [opened, setOpened] = useState([false, false]);
-  const track = useRef<{ id: number; angle: number; carry: number } | null>(
-      null,
-    ),
-    afterDrag = useRef(false);
+  const [heldAngle, setHeldAngle] = useState<number | null>(null);
+  const track = useRef<{
+    id: number;
+    lastBearing: number;
+    angle: number;
+    start: Wheels;
+    x: number;
+    y: number;
+    moved: boolean;
+    knob: boolean;
+  } | null>(null);
+  const afterDrag = useRef(false);
   const done = kept.length === 2,
     size: WheelSize = kept.length ? 5 : 3,
     targets = kept.length ? [7, 11] : [4, 7],
@@ -118,17 +84,71 @@ export function FireflyCounter({
     const p = point.matrixTransform(matrix.inverse());
     return Math.atan2(p.y - 63, p.x - 61);
   }
+  function begin(e: PointerEvent<SVGSVGElement>) {
+    if (
+      track.current ||
+      !e.isPrimary ||
+      e.button !== 0 ||
+      !(e.target instanceof Element)
+    )
+      return;
+    const knob = Boolean(e.target.closest('[data-asta-grip]'));
+    if (!knob && !e.target.closest('[data-asta-rim]')) return;
+    e.preventDefault();
+    track.current = {
+      id: e.pointerId,
+      lastBearing: bearing(e),
+      angle: driveAngle(counted(w, size), size),
+      start: w,
+      x: e.clientX,
+      y: e.clientY,
+      moved: false,
+      knob,
+    };
+    e.currentTarget.setPointerCapture(e.pointerId);
+    if (e.pointerType === 'touch') afterDrag.current = true;
+  }
   function move(e: PointerEvent<SVGSVGElement>) {
     const d = track.current;
     if (!d || d.id !== e.pointerId) return;
-    const next = bearing(e),
-      delta = next - d.angle;
-    d.angle = next;
-    d.carry += Math.atan2(Math.sin(delta), Math.cos(delta));
-    const step = (2 * Math.PI) / size,
-      n = Math.trunc(d.carry / step);
-    d.carry -= step * n;
-    for (let i = 0; i < Math.abs(n); i++) turn(n > 0 ? 1 : -1);
+    const current = bearing(e),
+      delta = current - d.lastBearing;
+    d.lastBearing = current;
+    const max = 5 * size - 1;
+    d.angle = Math.max(
+      0,
+      Math.min(
+        driveAngle(max, size),
+        d.angle +
+          (Math.atan2(Math.sin(delta), Math.cos(delta)) * 180) / Math.PI,
+      ),
+    );
+    d.moved ||= Math.hypot(e.clientX - d.x, e.clientY - d.y) > 3;
+    if (!d.moved) return;
+    setHeldAngle(d.angle);
+    const start = counted(d.start, size),
+      change = driveCount(d.angle, size) - start;
+    const count = start + Math.trunc(change + Math.sign(change) * 1e-8);
+    setW({ lanterns: Math.floor(count / size), flashes: count % size });
+    setMiss(false);
+  }
+  function release(e: PointerEvent<SVGSVGElement>, cancelled: boolean) {
+    const d = track.current;
+    if (!d || d.id !== e.pointerId) return;
+    if (cancelled) setW(d.start);
+    else {
+      move(e);
+      if (
+        !d.moved &&
+        d.knob &&
+        document
+          .elementFromPoint(e.clientX, e.clientY)
+          ?.closest('[data-asta-grip]')
+      )
+        turn(1);
+    }
+    track.current = null;
+    setHeldAngle(null);
   }
   function keep() {
     if (counted(w, size) !== target) {
@@ -191,20 +211,27 @@ export function FireflyCounter({
           </div>
           <svg
             className="asta-wheel"
-            viewBox="0 0 196 119"
-            aria-hidden="true"
-            onPointerDown={(e) => {
-              if (track.current) return;
-              track.current = { id: e.pointerId, angle: bearing(e), carry: 0 };
-              e.currentTarget.setPointerCapture(e.pointerId);
-              if (e.pointerType === 'touch') afterDrag.current = true;
-            }}
+            data-asta-field=""
+            viewBox="-50 -8 229 128"
+            aria-label={t.title}
+            onPointerDown={begin}
             onPointerMove={move}
-            onLostPointerCapture={() => {
-              track.current = null;
-            }}
+            onPointerUp={(e) => release(e, false)}
+            onPointerCancel={(e) => release(e, true)}
+            onLostPointerCapture={(e) => release(e, true)}
           >
-            <Wheel w={w} size={size} />
+            <CounterArt
+              angle={heldAngle ?? driveAngle(counted(w, size), size)}
+              size={size}
+              cue={heldAngle === null && counted(w, size) === 0}
+              label={t.right}
+              onKey={(e) => {
+                if (!['Enter', ' ', 'ArrowLeft', 'ArrowRight'].includes(e.key))
+                  return;
+                e.preventDefault();
+                turn(e.key === 'ArrowLeft' ? -1 : 1);
+              }}
+            />
           </svg>
           <Display w={w} size={size} open={true} />
           <div className="asta-tools">
