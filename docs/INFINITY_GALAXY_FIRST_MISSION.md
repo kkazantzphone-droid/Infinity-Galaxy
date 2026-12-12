@@ -145,6 +145,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Solveig the fox holding two wooden rings                               | Push the rings together to open the woven sleeve. Slide in the rolled chart or flower bundle and pull the rings apart. Lift each parcel by the handle, choose the ribbon colours and open your own deliveries again.          |
 | Jutta with painted paper and a little ladybird wheel                   | Join the paper ends flat or give one a half-turn first. Guide the ladybird around the middle and pull the paper apart. Hang two rings on the lantern hooks and a long loop over the garden arch.                              |
 | Marit with a glass prism and a butterfly lantern                       | Lower the gold glass into the light to make a rainbow. Slide the butterfly window to catch it. Turn the second glass over to bring the colours together for the moth. Open and close the shutters on your two lanterns.       |
+| Greta with a wooden paddle and a bowl of cream                         | Pull the wooden paddle through the cream. Gather the golden grains with both wooden pats and stamp a flower or fern into your butter. At the picnic, touch either dish to see its grains and the marks you made.              |
 
 ## Night Watch stories
 

@@ -463,7 +463,17 @@ import { RainbowLanterns } from './rainbow-lanterns/RainbowLanterns';
 import { lanternCopy } from './rainbow-lanterns/copy';
 import lanternCopyInvitation from './rainbow-lanterns/invitation.webp';
 
+import { PicnicButterChurn } from './picnic-butter-churn/PicnicButterChurn';
+import { butterCopy } from './picnic-butter-churn/copy';
+import butterCopyInvitation from './picnic-butter-churn/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'picnic-butter-churn',
+    Board: PicnicButterChurn,
+    copy: butterCopy,
+    image: butterCopyInvitation,
+  },
   {
     id: 'rainbow-lanterns',
     Board: RainbowLanterns,
