@@ -1,0 +1,104 @@
+.tiril-stall {
+  color: #fff3dc;
+  background: #3e4938;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.tiril-stall header,
+.tiril-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+.tiril-stall header {
+  justify-content: space-between;
+}
+.tiril-stall h2 {
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+  margin: 0.2rem 0;
+}
+.tiril-stall button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.24rem;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #c5c6a9;
+  border-radius: 0.65rem;
+  color: #fff4d8;
+  background: #495d47;
+  font: inherit;
+}
+.tiril-stall button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.tiril-stall button[aria-pressed='true'],
+.tiril-stall [data-stall-action='keep'] {
+  border: 2px solid #ffd178;
+  background: #5c5039;
+}
+.tiril-stall button:disabled {
+  opacity: 0.55;
+}
+.tiril-stall button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.tiril-stall button img {
+  width: 38px;
+  height: 33px;
+  object-fit: contain;
+}
+.tiril-stall [data-stall-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 49vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.65rem;
+}
+.tiril-stall [data-stall-grip] {
+  cursor: grab;
+}
+.tiril-tools + .tiril-tools {
+  margin-top: 0.3rem;
+}
+.tiril-hint {
+  display: grid;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+.tiril-hint > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.tiril-hint > span {
+  visibility: hidden;
+}
+@media (max-width: 440px) {
+  .tiril-stall {
+    padding: 0.32rem;
+  }
+  .tiril-stall button {
+    font-size: 0.83rem;
+  }
+  .tiril-stall header button {
+    font-size: 0.78rem;
+  }
+  .tiril-tools {
+    gap: 0.22rem;
+  }
+}
