@@ -137,6 +137,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Lotta's butterfly and turtle with a wooden lace tip                    | Push the lace through a hole. Turn the card and pull the loop snug. Choose the next hole or undo a stitch. Turn your butterfly and turtle signs at the garden gate to see the patterns on both sides.                         |
 | Magda rolling berry dough with a little picnic basket                  | Push the wooden pin over the dough. Turn it to spread the sheet another way. Set down the leaf or bird cutter and lift your bread onto the picnic cloth. Put either bread into its own hole to see where you cut it.          |
 | Gwen at a wooden ticket booth with a lever                             | Push the handle until a tooth catches. Let it return and bring the ribbon to the stamp. Print two different pictures on each ticket, then turn your tickets over to see the marks you made.                                   |
+| Frits with a red crank beside the brook                                | Dip the open end into the brook and turn the red handle. Watch little pockets of water climb the spiral. Move the wooden stand to pour a bath for the wren and the hedgehog.                                                  |
 
 ## Night Watch stories
 

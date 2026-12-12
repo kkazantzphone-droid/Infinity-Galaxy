@@ -431,7 +431,17 @@ import { TicketPress } from './ticket-press/TicketPress';
 import { ticketCopy } from './ticket-press/copy';
 import ticketCopyInvitation from './ticket-press/booth.webp';
 
+import { SpiralBrook } from './spiral-brook/SpiralBrook';
+import { brookCopy } from './spiral-brook/copy';
+import brookCopyInvitation from './spiral-brook/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'spiral-brook',
+    Board: SpiralBrook,
+    copy: brookCopy,
+    image: brookCopyInvitation,
+  },
   {
     id: 'ticket-press',
     Board: TicketPress,
