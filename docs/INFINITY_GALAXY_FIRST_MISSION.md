@@ -140,6 +140,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Frits with a red crank beside the brook                                | Dip the open end into the brook and turn the red handle. Watch little pockets of water climb the spiral. Move the wooden stand to pour a bath for the wren and the hedgehog.                                                  |
 | Bodil with a rubber cup and painted tiles                              | Press the cup onto a smooth part of a tile. Lift it by the handle and carry it to your sign. Peel the little tab to let go. Make a sign for the duck ferry and one for the orchard cart.                                      |
 | Moa the dormouse with a wooden hen and a red crank                     | Turn the crank and watch the wooden wheels lift the birds. Move the gold axle so the hen can reach her grain. Turn the blue wheel so the woodpecker can bow with her tail up. Play with both birds again at the end.          |
+| Lisbeth with painted wooden owls and foxes                             | Lift a painted top and slide the smaller closed toy into the larger one. Turn the lid to join the golden feather along its seam. Open your finished owl and fox families to find the keepsakes you hid.                       |
 
 ## Night Watch stories
 

@@ -443,7 +443,17 @@ import { BobbingBirds } from './bobbing-birds/BobbingBirds';
 import { birdsCopy } from './bobbing-birds/copy';
 import birdsCopyInvitation from './bobbing-birds/invitation.webp';
 
+import { NestingFamilies } from './nesting-families/NestingFamilies';
+import { nestingCopy } from './nesting-families/copy';
+import nestingCopyInvitation from './nesting-families/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'nesting-families',
+    Board: NestingFamilies,
+    copy: nestingCopy,
+    image: nestingCopyInvitation,
+  },
   {
     id: 'bobbing-birds',
     Board: BobbingBirds,
