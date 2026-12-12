@@ -1,0 +1,102 @@
+.fenja-garden {
+  background: #203f3c;
+  color: #fff4d8;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.fenja-garden header,
+.fenja-tools,
+.fenja-album {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+.fenja-garden header {
+  justify-content: space-between;
+}
+.fenja-garden h2 {
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+  margin: 0.2rem 0;
+}
+.fenja-garden button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.24rem;
+  padding: 0.26rem 0.55rem;
+  border: 1px solid #becfa9;
+  border-radius: 0.65rem;
+  color: #fff5da;
+  background: #355748;
+  font: inherit;
+}
+.fenja-garden button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.fenja-garden button[aria-pressed='true'],
+.fenja-garden [data-fenja-action='keep'] {
+  border: 2px solid #ffda84;
+  background: #54532b;
+}
+.fenja-garden button:disabled {
+  opacity: 0.55;
+}
+.fenja-garden button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.fenja-garden button img {
+  width: 40px;
+  height: 34px;
+  object-fit: contain;
+}
+.fenja-garden [data-fenja-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 52vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.65rem;
+}
+.fenja-garden [data-fenja-grip] {
+  cursor: grab;
+}
+.fenja-hint {
+  display: grid;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+.fenja-hint > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.fenja-hint > span {
+  visibility: hidden;
+}
+@media (max-width: 440px) {
+  .fenja-garden {
+    padding: 0.32rem;
+  }
+  .fenja-garden button {
+    font-size: 0.83rem;
+  }
+  .fenja-garden header button {
+    font-size: 0.78rem;
+  }
+  .fenja-tools {
+    gap: 0.23rem;
+  }
+}

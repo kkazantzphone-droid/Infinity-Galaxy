@@ -471,7 +471,17 @@ import { BridgeLanternWalk } from './bridge-lantern-walk/BridgeLanternWalk';
 import { walkCopy } from './bridge-lantern-walk/copy';
 import walkCopyInvitation from './bridge-lantern-walk/invitation.webp';
 
+import { TrampolineGarden } from './trampoline-garden/TrampolineGarden';
+import { trampolineCopy } from './trampoline-garden/copy';
+import trampolineCopyInvitation from './trampoline-garden/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'trampoline-garden',
+    Board: TrampolineGarden,
+    copy: trampolineCopy,
+    image: trampolineCopyInvitation,
+  },
   {
     id: 'bridge-lantern-walk',
     Board: BridgeLanternWalk,

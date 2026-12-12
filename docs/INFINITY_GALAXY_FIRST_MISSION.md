@@ -147,6 +147,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Marit with a glass prism and a butterfly lantern                       | Lower the gold glass into the light to make a rainbow. Slide the butterfly window to catch it. Turn the second glass over to bring the colours together for the moth. Open and close the shutters on your two lanterns.       |
 | Greta with a wooden paddle and a bowl of cream                         | Pull the wooden paddle through the cream. Gather the golden grains with both wooden pats and stamp a flower or fern into your butter. At the picnic, touch either dish to see its grains and the marks you made.              |
 | Oskar in his yellow hood with a spool of lanterns                      | Lead Oskar across every wooden bridge once. Wind his lights back if he reaches an island too soon. Choose lantern colours and follow your own two walks again at the festival.                                                |
+| Fenja the green frog with a gold scarf above a woven trampoline        | Press down on a frog and move it to one side. Let go to bounce towards its flower. Try a deeper press or a different place. Follow each frog from the stretched cloth to the hammock where it landed.                         |
 
 ## Night Watch stories
 
