@@ -152,6 +152,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Sigrid at the canal with a red towline and a flower ferry              | Let the ferry drift to the jetty. Wrap the line around the post and hold its tail. An extra turn helps you hold the heavier flower cargo. Tow the boat back if it floats past, then visit both landings.                        |
 | Hilde and Poppy in yellow and pink winter hats                         | Give a penguin a push. Its soft ring glides until it meets a friend or a snowbank. Put a friend in the way to stop beside a lantern. Follow your coloured skate tracks on both finished postcards.                              |
 | Tiril the squirrel with a wooden brace at the summer market            | Push the top corner and watch the stall lean. Hook a brace to one bottom corner and lift it to the opposite pin. Hang the awning and pull the basket to try the sturdy frame. Visit your berry and flower stalls again.         |
+| Sanna at a duckpond with a cork boat and cotton wand                   | Dab the water in the notch at the back of the cork. Touch a rear corner to turn. Blot a soapy spot to make it fresh again. Tie up at the duck and kingfisher landings, then follow both of your winding boat trails.            |
 
 ## Night Watch stories
 

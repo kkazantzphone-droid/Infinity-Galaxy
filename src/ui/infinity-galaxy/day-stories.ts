@@ -491,7 +491,17 @@ import { FoldingMarketStalls } from './folding-market-stalls/FoldingMarketStalls
 import { stallCopy } from './folding-market-stalls/copy';
 import stallCopyInvitation from './folding-market-stalls/invitation.webp';
 
+import { SoapSkiffs } from './soap-skiffs/SoapSkiffs';
+import { skiffCopy } from './soap-skiffs/copy';
+import skiffCopyInvitation from './soap-skiffs/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'soap-skiffs',
+    Board: SoapSkiffs,
+    copy: skiffCopy,
+    image: skiffCopyInvitation,
+  },
   {
     id: 'folding-market-stalls',
     Board: FoldingMarketStalls,
