@@ -34,6 +34,74 @@ async function play(page, press) {
   await railway.first(page, press);
   await railway.finish(page, press);
 }
+
+test('a late first railway frame holds the departure pose', async (t) => {
+  const browser = await chromium.launch({
+    channel: 'chrome',
+    args: ['--mute-audio'],
+  });
+  t.after(() => browser.close());
+  const page = await browser.newPage({
+    offline: true,
+    reducedMotion: 'no-preference',
+  });
+  await page.goto(game.href);
+  const click = (control) => control.click();
+  await enter(page, click);
+  await railway.first(page, click);
+  let recorded;
+  await railway.finish(page, async (control) => {
+    if ((await control.getAttribute('data-rail-action')) !== 'depart') {
+      await click(control);
+      return;
+    }
+    // Reproduce a callback carrying a real frame timestamp sampled before the effect registered.
+    const early = await page.evaluate(
+      () => new Promise((resolve) => window.requestAnimationFrame(resolve)),
+    );
+    const samples = await page
+      .locator('[data-rail-scene]')
+      .evaluateHandle((svg, stamp) => {
+        const request = window.requestAnimationFrame.bind(window);
+        const state = { early: stamp, registered: null, x: [] };
+        const observer = new window.MutationObserver(() => {
+          const matrix = svg
+            .querySelector('[data-rail-engine]')
+            .transform.baseVal.getItem(0).matrix;
+          if (matrix.f === 275 && matrix.e !== state.x.at(-1))
+            state.x.push(matrix.e);
+        });
+        observer.observe(svg, {
+          attributes: true,
+          childList: true,
+          subtree: true,
+        });
+        window.requestAnimationFrame = (callback) => {
+          if (!svg.closest('[data-rail-phase="meadow"]'))
+            return request(callback);
+          window.requestAnimationFrame = request;
+          state.registered = window.performance.now();
+          return request(() => callback(stamp));
+        };
+        return { observer, state };
+      }, early);
+    await click(control);
+    await page.locator('[data-rail-phase="picnic"]').waitFor();
+    recorded = await samples.evaluate(({ observer, state }) => {
+      observer.disconnect();
+      return state;
+    });
+    await samples.dispose();
+  });
+  assert.ok(recorded.registered > recorded.early);
+  assert.equal(recorded.x[0], 410);
+  assert.equal(recorded.x.at(-1), 133);
+  assert.ok(recorded.x.length > 3);
+  assert.ok(
+    recorded.x.every((x, i, all) => !i || x < all[i - 1]),
+    'Engine x at departure: ' + recorded.x.slice(0, 5).join(', '),
+  );
+});
 test('Picnic Railway is playable from the harbour and the saved map', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'infinity-railway-'));
   const saved = join(dir, 'three-beacon-flight.html');
