@@ -1,0 +1,1192 @@
+{
+  "revision": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+  "htmlSha256": "db5dbdcdc68b38dcdd2ac118f4fde5ec448b2f344baf21b12ff72e8587805fd6",
+  "desktopRendererSha256": "13051c59ddaf64f985b7bc803a0651a4c57720ae1f12ef637e5eb7223ce094f8",
+  "scope": "Focused checks on this exact revision. The separate 840 ordinary entries refer to the earlier f41daeb build.",
+  "started": "2026-12-12T08:49:28.457Z",
+  "ended": "2026-12-12T08:58:11.841Z",
+  "tests": [
+    {
+      "name": "board-secret-beads-regular",
+      "logSha256": "605971af028fe065b586f46ad1b4cf16640981a6ad19086e88f4b144c1aa4520"
+    },
+    {
+      "name": "six-cover-taps",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "first-move",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "board-secret-beads-greek320",
+      "logSha256": "b0da95647200a5b99c95868d200b60876b19282fa3394d71a8e9805f8e905015"
+    },
+    {
+      "name": "board-ribbon-trails-regular",
+      "logSha256": "9602dd65078426c77f073f263de4a145c8af6032f9e8b6cfa10366c623d3f734"
+    },
+    {
+      "name": "original-138-saves",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "board-ribbon-trails-greek320",
+      "logSha256": "ccbd31f1ec3860f7b51f96f781cc7316e8aa8b2a488f2fed4f458a2372c4c2a0"
+    },
+    {
+      "name": "title-focus-cadence",
+      "logSha256": "e046e53242fb1031d043de4f554aee7f1c84e115e7daa8e50989f2d47583f46e"
+    },
+    {
+      "name": "bowl-first-touch",
+      "logSha256": "1a11db78fdf241bbce3d898d1be0b30aec6a2d9fb8edaa27d3bb1d591bf8b21c"
+    },
+    {
+      "name": "compiled-bead-two-sweeps",
+      "logSha256": "fd16d4a122768fbc1706cee703e457bf27f310d179862b03cbb01656039bca26"
+    },
+    {
+      "name": "tracked-picture-book",
+      "logSha256": "fb7ea8f27558d2492d86b93fa9669a0ddfb46376b83d3fc6f89e52b6e019e5a8"
+    }
+  ],
+  "boards": [
+    {
+      "name": "board-secret-beads-regular",
+      "profiles": [
+        [
+          320,
+          "de-DE"
+        ],
+        [
+          360,
+          "el-GR"
+        ],
+        [
+          1280,
+          "en-GB"
+        ]
+      ],
+      "entries": 6,
+      "rawSha256": "15237dc97507b882cdab011d7a28ba9dadd1f3685f82316eadfee13924470d1c"
+    },
+    {
+      "name": "board-secret-beads-greek320",
+      "profiles": [
+        [
+          320,
+          "el-GR"
+        ]
+      ],
+      "entries": 2,
+      "rawSha256": "69dfd0c537d77339b2408d615b0774e34210613a0de1799244cdcdcc6c30eac1"
+    },
+    {
+      "name": "board-ribbon-trails-regular",
+      "profiles": [
+        [
+          320,
+          "de-DE"
+        ],
+        [
+          360,
+          "el-GR"
+        ],
+        [
+          1280,
+          "en-GB"
+        ]
+      ],
+      "entries": 6,
+      "rawSha256": "570edf2a443091ca2fef0c089ec017d60ba81f47580a2bea3046e9d4349206c3"
+    },
+    {
+      "name": "board-ribbon-trails-greek320",
+      "profiles": [
+        [
+          320,
+          "el-GR"
+        ]
+      ],
+      "entries": 2,
+      "rawSha256": "7f7f71637bafcd5cb4b18fd1785da64ad468517c47b6d809b599a0c04808a6bc"
+    }
+  ],
+  "touch": {
+    "rawSha256": "654894727859e3ee4ed2456f0539237e43a671317482fdf3ebe9f4a551cfe602",
+    "rows": [
+      {
+        "width": 320,
+        "input": "next-bead",
+        "acted": true
+      },
+      {
+        "width": 320,
+        "input": "next-bowl",
+        "acted": true
+      },
+      {
+        "width": 360,
+        "input": "next-bead",
+        "acted": true
+      },
+      {
+        "width": 360,
+        "input": "next-bowl",
+        "acted": true
+      }
+    ]
+  },
+  "repeatedMouse": {
+    "previous": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+    "previousRawSha256": "0124bb53c1ac5635b36e2a465ac724ed8413da59b8730b35f0711f44e2540fb1",
+    "originalFailures": 4,
+    "selectedText": "☾",
+    "compiledRawSha256": "4f949fcf7a388d7411b4e986eabd54c82b0c25f88128d3f4346b6c2532be1cab",
+    "trials": [
+      {
+        "surface": "desktop",
+        "passed": true,
+        "selectionStyle": "none",
+        "drags": 0,
+        "cancels": 0,
+        "readings": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "desktop",
+        "passed": true,
+        "selectionStyle": "none",
+        "drags": 0,
+        "cancels": 0,
+        "readings": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "desktop",
+        "passed": true,
+        "selectionStyle": "none",
+        "drags": 0,
+        "cancels": 0,
+        "readings": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "portable",
+        "passed": true,
+        "selectionStyle": "none",
+        "drags": 0,
+        "cancels": 0,
+        "readings": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "portable",
+        "passed": true,
+        "selectionStyle": "none",
+        "drags": 0,
+        "cancels": 0,
+        "readings": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ]
+      },
+      {
+        "surface": "portable",
+        "passed": true,
+        "selectionStyle": "none",
+        "drags": 0,
+        "cancels": 0,
+        "readings": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "title": {
+    "rawSha256": "d53375d4974e5e3e94796b2ff625027d711cf616175131e6d0cf9188ef125a97",
+    "trials": [
+      {
+        "locale": "el-GR",
+        "width": 160,
+        "requestedWaitMs": 0,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 160,
+        "requestedWaitMs": 0,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 160,
+        "requestedWaitMs": 50,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 160,
+        "requestedWaitMs": 50,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 160,
+        "requestedWaitMs": 150,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 160,
+        "requestedWaitMs": 150,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 160,
+        "requestedWaitMs": 0,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 160,
+        "requestedWaitMs": 0,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 160,
+        "requestedWaitMs": 50,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 160,
+        "requestedWaitMs": 50,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 160,
+        "requestedWaitMs": 150,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 160,
+        "requestedWaitMs": 150,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "requestedWaitMs": 0,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "requestedWaitMs": 0,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "requestedWaitMs": 50,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "requestedWaitMs": 50,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "requestedWaitMs": 150,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 360,
+        "requestedWaitMs": 150,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 360,
+        "requestedWaitMs": 0,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 360,
+        "requestedWaitMs": 0,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 360,
+        "requestedWaitMs": 50,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 360,
+        "requestedWaitMs": 50,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 360,
+        "requestedWaitMs": 150,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 360,
+        "requestedWaitMs": 150,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 1280,
+        "requestedWaitMs": 0,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 1280,
+        "requestedWaitMs": 0,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 1280,
+        "requestedWaitMs": 50,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 1280,
+        "requestedWaitMs": 50,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 1280,
+        "requestedWaitMs": 150,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "el-GR",
+        "width": 1280,
+        "requestedWaitMs": 150,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 1280,
+        "requestedWaitMs": 0,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 1280,
+        "requestedWaitMs": 0,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 1280,
+        "requestedWaitMs": 50,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 1280,
+        "requestedWaitMs": 50,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 1280,
+        "requestedWaitMs": 150,
+        "entry": "cold",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      },
+      {
+        "locale": "de-DE",
+        "width": 1280,
+        "requestedWaitMs": 150,
+        "entry": "reopen",
+        "firstTab": "ships",
+        "slotsPreserved": true
+      }
+    ]
+  },
+  "opening": {
+    "rawSha256": "6100e112793d4f7b46fe15ef9b675d808615575bb3b4435df6a7e50082fe7165",
+    "profiles": [
+      {
+        "width": 320,
+        "stories": 140
+      },
+      {
+        "width": 360,
+        "stories": 140
+      },
+      {
+        "width": 1280,
+        "stories": 140
+      }
+    ]
+  },
+  "covers": {
+    "rawSha256": "bc766e3160fce054f2fab9ff32d1f4f38d45c5251a14c53f038268bba9f86490",
+    "profiles": [
+      {
+        "width": 320,
+        "locale": "de-DE",
+        "covers": 6
+      },
+      {
+        "width": 160,
+        "locale": "de-DE",
+        "covers": 6
+      },
+      {
+        "width": 320,
+        "locale": "el-GR",
+        "covers": 6
+      },
+      {
+        "width": 160,
+        "locale": "el-GR",
+        "covers": 6
+      }
+    ]
+  },
+  "retainedFlights": {
+    "rawSha256": "e3bc4031f074f7f90216dab86b54b14e66d47742479cbb7bdf1bd5a8f88cfb93",
+    "profiles": [
+      {
+        "difficulty": "explorer",
+        "original": "f55aed1ef3f1a352584dcdd20d71bdd49d3af025ca9e05c032ab65478495082e",
+        "reexported": "4c3e1443d8f76ad6f6061bd252d5975d9f86b71952ab5cfb83aee7cfa34c16d9",
+        "crystals": 1
+      },
+      {
+        "difficulty": "navigator",
+        "original": "e09887c6bca6362b46f50bc14e8f3d24f3dbb688d78bb496573ecb37d31de3fe",
+        "reexported": "91912163a9b580b6ec37bd159664101e20133bb3890456eeea71ccbe393426a4",
+        "crystals": 2
+      },
+      {
+        "difficulty": "captain",
+        "original": "c12e6419bc473d2839def1b4cd157de27db50fcd217a7c5aeff8d7561173082d",
+        "reexported": "d7230604230ff00a41c9c2eb6e68aefe479e2af8105c765c1fbc8d2b56f3c4f1",
+        "crystals": 3
+      }
+    ]
+  }
+}

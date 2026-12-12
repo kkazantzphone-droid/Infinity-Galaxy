@@ -1,0 +1,120 @@
+{
+  "revision": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+  "executableSHA256": "c5ea1fee2c214bdfae692b59f05eb35306a829f247dcfa6890dbdab5a57d7a7f",
+  "zipSHA256": "5c1cda4f9422ebb2273a3c0a78034323160f83462c29b347161eb13c9d172a9e",
+  "rows": [
+    {
+      "entry": "fresh title",
+      "committedFocus": true,
+      "width": 1124,
+      "lang": "de-DE",
+      "nextFocus": "<button type=\"button\" class=\"night-story-card desktop-ship-shortcut\" data-desktop-choose-ships=\"true\""
+    },
+    {
+      "entry": "saved title",
+      "committedFocus": true,
+      "width": 360,
+      "lang": "el-GR",
+      "nextFocus": "<button type=\"button\" class=\"night-story-card desktop-ship-shortcut\" data-desktop-choose-ships=\"true\""
+    },
+    {
+      "entry": "saved map",
+      "committedFocus": true,
+      "width": 360,
+      "lang": "el-GR",
+      "nextFocus": "<button type=\"button\" class=\"exp-planet\" data-world-art=\"numeria\" data-expedition-visit=\"numeria\" data-expedition-next=\"true\" data-lit=\"false\""
+    }
+  ],
+  "start": "2026-12-12T08:52:21.924Z",
+  "hostLaunches": [
+    {
+      "startedAt": "2026-12-12T08:52:22.049Z",
+      "hostPid": 120280,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "verifiedListener": {
+        "pid": 146988,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5566,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": false,
+      "freshEndpointByMs": 5603,
+      "connectedByMs": 5965,
+      "gameDocumentByMs": 5965,
+      "menuMs": 10092,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": null,
+        "interactiveDocumentFromLaunchMs": 9773,
+        "loadEventFromLaunchMs": 9868
+      },
+      "ownedBrowserObserved": true,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1720,
+        "previousSimpleSampleMs": 10206,
+        "firstRichPaintByMs": 10425,
+        "firstSampleColours": 1,
+        "lastSampleColours": 60
+      },
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2820,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 1763
+    },
+    {
+      "startedAt": "2026-12-12T08:52:37.507Z",
+      "hostPid": 121144,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1597,
+        "previousSimpleSampleMs": 5187,
+        "firstRichPaintByMs": 5405,
+        "firstSampleColours": 1,
+        "lastSampleColours": 64
+      },
+      "verifiedListener": {
+        "pid": 128680,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 5791,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": true,
+      "freshEndpointByMs": 5796,
+      "previousPortReused": false,
+      "connectedByMs": 5811,
+      "gameDocumentByMs": 5811,
+      "menuMs": 5850,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 5334,
+        "interactiveDocumentFromLaunchMs": 5180,
+        "loadEventFromLaunchMs": 5227
+      },
+      "ownedBrowserObserved": true,
+      "closeMethod": "verified native child",
+      "requestCloseMs": 2816,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 820
+    }
+  ],
+  "passed": true,
+  "finished": "2026-12-12T08:52:48.678Z"
+}

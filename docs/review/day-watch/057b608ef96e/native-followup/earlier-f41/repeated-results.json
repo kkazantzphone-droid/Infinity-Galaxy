@@ -1,0 +1,1183 @@
+{
+  "sourceRevision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+  "executableSHA256": "04611fa91cf336056a9f07870ceddf875375b7954f03bb8a98d318ea08164a96",
+  "methods": [
+    {
+      "id": "secret-beads",
+      "routeSHA256": "2d667a7ea57dda9dc54f806dbf5b028508586ffb2965fbfa744b06aa4257739f",
+      "hooks": [
+        "enterBeads",
+        "firstNecklace",
+        "finishBeads",
+        "replayBeads",
+        "leaveBeads"
+      ]
+    },
+    {
+      "id": "ribbon-trails",
+      "routeSHA256": "ffd15627c448fcc5d5d44a93e08b8ce04843dfc59e1815acd13f179539305ede",
+      "hooks": [
+        "enterTrails",
+        "firstRibbon",
+        "finishTrails",
+        "replayTrails",
+        "leaveTrails"
+      ]
+    }
+  ],
+  "started": "2026-12-12T08:42:14.529Z",
+  "boards": [
+    {
+      "id": "secret-beads",
+      "photos": [
+        "secret-beads-pristine-greek-picture.png",
+        "secret-beads-title-start.png",
+        "secret-beads-title-ending.png",
+        "secret-beads-german-painted-bowl-failure.png"
+      ],
+      "passed": [
+        "Greek 320px physical picture on pristine title, focused return, three untouched slots",
+        "German title keyboard, recovery, both keepsakes, replay, focus and original slots"
+      ],
+      "pageErrors": [
+        "event.target.closest is not a function",
+        "event.target.closest is not a function"
+      ],
+      "launches": [
+        {
+          "startedAt": "2026-12-12T08:42:14.628Z",
+          "hostPid": 103796,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1433,
+            "previousSimpleSampleMs": 3450,
+            "firstRichPaintByMs": 3668,
+            "firstSampleColours": 1,
+            "lastSampleColours": 60
+          },
+          "verifiedListener": {
+            "pid": 17232,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4344,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "freshEndpointByMs": 4367,
+          "connectedByMs": 4415,
+          "gameDocumentByMs": 4415,
+          "menuMs": 4453,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3631,
+            "interactiveDocumentFromLaunchMs": 3346,
+            "loadEventFromLaunchMs": 3381
+          },
+          "shipActionableByMs": 4516,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 2508,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1431
+        },
+        {
+          "startedAt": "2026-12-12T08:42:25.304Z",
+          "hostPid": 80628,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1484,
+            "previousSimpleSampleMs": 3274,
+            "firstRichPaintByMs": 3492,
+            "firstSampleColours": 1,
+            "lastSampleColours": 64
+          },
+          "verifiedListener": {
+            "pid": 81364,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4383,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": true,
+          "freshEndpointByMs": 4386,
+          "previousPortReused": false,
+          "connectedByMs": 4396,
+          "gameDocumentByMs": 4396,
+          "menuMs": 4424,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3454,
+            "interactiveDocumentFromLaunchMs": 3340,
+            "loadEventFromLaunchMs": 3378
+          },
+          "shipActionableByMs": 4460,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 1636,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 540
+        }
+      ],
+      "pristineTrace": {
+        "anchors": {
+          "chip": {
+            "x": 152.5,
+            "y": 500.640625
+          },
+          "peer": {
+            "x": 98.75,
+            "y": 500.640625
+          },
+          "left": {
+            "x": 61,
+            "y": 324.9375
+          },
+          "right": {
+            "x": 244,
+            "y": 324.9375
+          }
+        },
+        "steps": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "reselect and restore right",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "canceled or released outside",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first tap after cancel or outside",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "pointerdown",
+            "at": 4369,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4371.60000038147,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 4375.900000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 153,
+            "y": 501,
+            "scroll": 369,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 4404.900000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4434.60000038147,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 4467.400000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 154.5,
+            "y": 499.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4778.5,
+            "control": "2",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 4811.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4840.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 4872.900000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 154.5,
+            "y": 499.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5184.900000095367,
+            "control": "2",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5217.400000095367,
+            "control": "1",
+            "hit": "1",
+            "x": 98.75,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5246.300000190735,
+            "control": "1",
+            "hit": "1",
+            "x": 98.75,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5279.10000038147,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5309,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 5312.10000038147,
+            "control": "2",
+            "hit": "2",
+            "x": 153,
+            "y": 501,
+            "scroll": 369,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 5341.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5372.200000286102,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5404.400000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 154.5,
+            "y": 499.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointercancel",
+            "at": 5715.400000095367,
+            "control": "2",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5746.60000038147,
+            "control": "left",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5777.900000095367,
+            "control": "left",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          }
+        ]
+      },
+      "pristineGreekPicture": {
+        "input": "touch",
+        "anchors": {
+          "chip": {
+            "x": 152.5,
+            "y": 500.640625
+          },
+          "peer": {
+            "x": 98.75,
+            "y": 500.640625
+          },
+          "left": {
+            "x": 61,
+            "y": 324.9375
+          },
+          "right": {
+            "x": 244,
+            "y": 324.9375
+          }
+        },
+        "afterDrag": [
+          [
+            "☾"
+          ],
+          []
+        ],
+        "firstTap": [
+          [],
+          [
+            "☾"
+          ]
+        ],
+        "firstNewBead": [
+          [
+            "☾"
+          ],
+          []
+        ],
+        "afterCancelOrOutside": [
+          [],
+          [
+            "☾"
+          ]
+        ],
+        "nextTap": [
+          [
+            "☾"
+          ],
+          []
+        ],
+        "immediateContacts": [
+          {
+            "from": "2",
+            "to": "right",
+            "gapMs": 33.299999713897705,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "right",
+            "gapMs": 32.90000009536743,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "1",
+            "gapMs": 32.5,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "right",
+            "gapMs": 32.40000009536743,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "left",
+            "gapMs": 31.200000286102295,
+            "previousEvent": "pointercancel"
+          }
+        ],
+        "events": [
+          {
+            "type": "pointerdown",
+            "at": 4369,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4371.60000038147,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 4375.900000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 153,
+            "y": 501,
+            "scroll": 369,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 4404.900000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4434.60000038147,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 4467.400000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 154.5,
+            "y": 499.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4778.5,
+            "control": "2",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 4811.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 4840.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 4872.900000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 154.5,
+            "y": 499.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5184.900000095367,
+            "control": "2",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5217.400000095367,
+            "control": "1",
+            "hit": "1",
+            "x": 98.75,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5246.300000190735,
+            "control": "1",
+            "hit": "1",
+            "x": 98.75,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5279.10000038147,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5309,
+            "control": "2",
+            "hit": "2",
+            "x": 152.5,
+            "y": 500.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 5312.10000038147,
+            "control": "2",
+            "hit": "2",
+            "x": 153,
+            "y": 501,
+            "scroll": 369,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 5341.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5372.200000286102,
+            "control": "right",
+            "hit": "right",
+            "x": 244,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5404.400000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 154.5,
+            "y": 499.640625,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointercancel",
+            "at": 5715.400000095367,
+            "control": "2",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 5746.60000038147,
+            "control": "left",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerup",
+            "at": 5777.900000095367,
+            "control": "left",
+            "hit": "left",
+            "x": 61,
+            "y": 324.9375,
+            "scroll": 369,
+            "hasCapture": true
+          }
+        ]
+      },
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 164,
+        "visited": [
+          "BUTTON",
+          "BUTTON",
+          "SUMMARY",
+          "BUTTON",
+          "SELECT",
+          "BUTTON",
+          "BUTTON",
+          "BUTTON",
+          "ribbon-trails",
+          "secret-beads"
+        ],
+        "keyboardMs": 335,
+        "requestedKeyHoldMs": 0
+      },
+      "keptNecklaces": {
+        "title": [
+          {
+            "secret": "♥",
+            "readings": [
+              [
+                {
+                  "y": 42,
+                  "beads": [
+                    "★",
+                    "♥",
+                    "☾"
+                  ]
+                },
+                {
+                  "y": 10,
+                  "beads": [
+                    "♣",
+                    "✿",
+                    "▲"
+                  ]
+                }
+              ],
+              [
+                {
+                  "y": 10,
+                  "beads": [
+                    "★"
+                  ]
+                },
+                {
+                  "y": 42,
+                  "beads": [
+                    "♥"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "secret": "✿",
+            "readings": [
+              [
+                {
+                  "y": 42,
+                  "beads": [
+                    "★",
+                    "♥",
+                    "☾"
+                  ]
+                },
+                {
+                  "y": 10,
+                  "beads": [
+                    "♣",
+                    "✿",
+                    "▲"
+                  ]
+                }
+              ],
+              [
+                {
+                  "y": 42,
+                  "beads": [
+                    "♣"
+                  ]
+                },
+                {
+                  "y": 10,
+                  "beads": [
+                    "✿"
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "germanTrace": {
+        "anchors": {
+          "chip": {
+            "x": 462.484375,
+            "y": 530.296875
+          },
+          "peer": {
+            "x": 401.140625,
+            "y": 530.296875
+          },
+          "left": {
+            "x": 447.1328125,
+            "y": 354.4375
+          },
+          "right": {
+            "x": 661.8671875,
+            "y": 354.4375
+          }
+        },
+        "steps": [
+          {
+            "step": "initial pictured right pan",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "first direct drag left",
+            "actual": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ]
+          },
+          {
+            "step": "immediate pan tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [],
+              [
+                "☾"
+              ]
+            ]
+          },
+          {
+            "step": "immediate new bead tap",
+            "actual": [
+              [],
+              [
+                "☾"
+              ]
+            ],
+            "expected": [
+              [
+                "☾"
+              ],
+              []
+            ],
+            "later": [
+              [
+                [],
+                [
+                  "☾"
+                ]
+              ],
+              [
+                [],
+                [
+                  "☾"
+                ]
+              ],
+              [
+                [],
+                [
+                  "☾"
+                ]
+              ]
+            ],
+            "locations": [
+              {
+                "id": "left",
+                "x": 447.1328125,
+                "y": 352.4375
+              },
+              {
+                "id": "right",
+                "x": 661.8671875,
+                "y": 352.4375
+              },
+              {
+                "id": "2",
+                "x": 464.484375,
+                "y": 530.296875
+              }
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "pointerdown",
+            "at": 10136.5,
+            "control": "2",
+            "hit": "2",
+            "x": 462.484375,
+            "y": 530.296875,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerup",
+            "at": 10138.300000190735,
+            "control": "2",
+            "hit": "2",
+            "x": 462.484375,
+            "y": 530.296875,
+            "scroll": 0,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 10139.300000190735,
+            "control": "2",
+            "hit": "2",
+            "x": 462,
+            "y": 530,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 10141.599999904633,
+            "control": "right",
+            "hit": "right",
+            "x": 661.8671875,
+            "y": 354.4375,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerup",
+            "at": 10142.400000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 661.8671875,
+            "y": 354.4375,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "click",
+            "at": 10142.5,
+            "control": "right",
+            "hit": "right",
+            "x": 661,
+            "y": 354,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 10166.900000095367,
+            "control": "2",
+            "hit": "2",
+            "x": 464.484375,
+            "y": 529.296875,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerup",
+            "at": 10418.5,
+            "control": "2",
+            "hit": "left",
+            "x": 447.1328125,
+            "y": 354.4375,
+            "scroll": 0,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 10420.699999809265,
+            "control": "2",
+            "hit": "left",
+            "x": 447,
+            "y": 354,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 10427.099999904633,
+            "control": "right",
+            "hit": "right",
+            "x": 661.8671875,
+            "y": 354.4375,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerup",
+            "at": 10427.800000190735,
+            "control": "right",
+            "hit": "right",
+            "x": 661.8671875,
+            "y": 354.4375,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "click",
+            "at": 10427.900000095367,
+            "control": "right",
+            "hit": "right",
+            "x": 661,
+            "y": 354,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerdown",
+            "at": 10447.800000190735,
+            "control": "2",
+            "hit": "2",
+            "x": 464.484375,
+            "y": 529.296875,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointercancel",
+            "at": 10478.400000095367,
+            "control": "2",
+            "x": 0,
+            "y": 0,
+            "scroll": 0,
+            "hasCapture": true
+          },
+          {
+            "type": "pointerdown",
+            "at": 10488.099999904633,
+            "control": "1",
+            "hit": "1",
+            "x": 401.140625,
+            "y": 530.296875,
+            "scroll": 0,
+            "hasCapture": false
+          },
+          {
+            "type": "pointerup",
+            "at": 10489.199999809265,
+            "control": "1",
+            "hit": "1",
+            "x": 401.140625,
+            "y": 530.296875,
+            "scroll": 0,
+            "hasCapture": true
+          },
+          {
+            "type": "click",
+            "at": 10489.900000095367,
+            "control": "1",
+            "hit": "1",
+            "x": 401,
+            "y": 530,
+            "scroll": 0,
+            "hasCapture": false
+          }
+        ]
+      },
+      "status": "fail",
+      "error": "immediate new bead tap\n+ actual - expected\n\n  [\n+   [],\n    [\n      '☾'\n    ],\n-   []\n  ]\n",
+      "elapsedSeconds": 24.395
+    }
+  ],
+  "finished": "2026-12-12T08:42:38.924Z"
+}

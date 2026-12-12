@@ -1,0 +1,2656 @@
+{
+  "revision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+  "sourceSha256": "95d61b1d30c1710ccca073f397c6b4fd25383f6db8a6b5aff87da0d1933e1414",
+  "rawReceiptSha256": "e5cc425a5e18323a8fc6ebb4e068548579328f3a339797199f245ea59333d5a5",
+  "ordinary": {
+    "completed": 840,
+    "firstAttemptsPassed": 840,
+    "wholeStoryRetries": 0,
+    "locations": [
+      {
+        "story": "acorn-run",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "acorn-run",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "acorn-run",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "balancing-stones",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "balancing-stones",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "balancing-stones",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "balloon-animals",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "balloon-animals",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "balloon-animals",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bell-tower",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bell-tower",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bell-tower",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "blanket-fort",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "blanket-fort",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "blanket-fort",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bobbing-birds",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bobbing-birds",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bobbing-birds",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bottle-divers",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bottle-divers",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bottle-divers",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bridge-lantern-walk",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bridge-lantern-walk",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bridge-lantern-walk",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bubble-garden",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bubble-garden",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bubble-garden",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bubble-patch",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bubble-patch",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bubble-patch",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bumper-carts",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bumper-carts",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "bumper-carts",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "button-market",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "button-market",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "button-market",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "canal-bookshop",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "canal-bookshop",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "canal-bookshop",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "candle-cottage",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "candle-cottage",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "candle-cottage",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "canopy-climb",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "canopy-climb",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "canopy-climb",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "clockwork-carousel",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "clockwork-carousel",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "clockwork-carousel",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "clothesline-parade",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "clothesline-parade",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "clothesline-parade",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "comet-ribbons",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "comet-ribbons",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "comet-ribbons",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "compass-meadow",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "compass-meadow",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "compass-meadow",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "confetti-parade",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "confetti-parade",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "confetti-parade",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "crumb-trail",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "crumb-trail",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "crumb-trail",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "cuckoo-house",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "cuckoo-house",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "cuckoo-house",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "curling-pond",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "curling-pond",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "curling-pond",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "daisy-wheels",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "daisy-wheels",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "daisy-wheels",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dancing-seeds",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dancing-seeds",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dancing-seeds",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dew-garden",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dew-garden",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dew-garden",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "drawing-arm",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "drawing-arm",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "drawing-arm",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "duckling-canoe",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "duckling-canoe",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "duckling-canoe",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dumpling-basket",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dumpling-basket",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "dumpling-basket",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "echo-canyon",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "echo-canyon",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "echo-canyon",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "firefly-counter",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "firefly-counter",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "firefly-counter",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "flipbook-cinema",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "flipbook-cinema",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "flipbook-cinema",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "flower-trailer",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "flower-trailer",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "flower-trailer",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "foil-boat-pond",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "foil-boat-pond",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "foil-boat-pond",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "folding-market-stalls",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "folding-market-stalls",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "folding-market-stalls",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glass-kaleidoscope",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glass-kaleidoscope",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glass-kaleidoscope",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glider-fair",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glider-fair",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glider-fair",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glowing-postcards",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glowing-postcards",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "glowing-postcards",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "grain-mill",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "grain-mill",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "grain-mill",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "hidden-flower-clay",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "hidden-flower-clay",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "hidden-flower-clay",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ice-skating-friends",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ice-skating-friends",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ice-skating-friends",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "keystone-crossing",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "keystone-crossing",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "keystone-crossing",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lace-up-cards",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lace-up-cards",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lace-up-cards",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lantern-cavern",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lantern-cavern",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lantern-cavern",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "leaf-rubbings",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "leaf-rubbings",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "leaf-rubbings",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "leapfrog-picnic",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "leapfrog-picnic",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "leapfrog-picnic",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lily-fountain",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lily-fountain",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "lily-fountain",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "listening-loops",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "listening-loops",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "listening-loops",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "magic-lantern",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "magic-lantern",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "magic-lantern",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "marble-hills",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "marble-hills",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "marble-hills",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "marbling-pond",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "marbling-pond",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "marbling-pond",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "meadow-fences",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "meadow-fences",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "meadow-fences",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "meadow-roundup",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "meadow-roundup",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "meadow-roundup",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "moon-bakery",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "moon-bakery",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "moon-bakery",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "moonlight-mail",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "moonlight-mail",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "moonlight-mail",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "mooring-post",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "mooring-post",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "mooring-post",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "music-box",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "music-box",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "music-box",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "neighbour-gardens",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "neighbour-gardens",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "neighbour-gardens",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "nesting-families",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "nesting-families",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "nesting-families",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "painted-rollers",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "painted-rollers",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "painted-rollers",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-beads",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-beads",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-beads",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-bridges",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-bridges",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-bridges",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-loop-garlands",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-loop-garlands",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "paper-loop-garlands",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "parallax-perch",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "parallax-perch",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "parallax-perch",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "parcel-parachutes",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "parcel-parachutes",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "parcel-parachutes",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "patchwork-quilt",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "patchwork-quilt",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "patchwork-quilt",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pebble-paths",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pebble-paths",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pebble-paths",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pebble-spring",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pebble-spring",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pebble-spring",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "peekaboo-picnic",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "peekaboo-picnic",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "peekaboo-picnic",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "peg-knit-caterpillars",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "peg-knit-caterpillars",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "peg-knit-caterpillars",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-butter-churn",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-butter-churn",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-butter-churn",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-cable-car",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-cable-car",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-cable-car",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-flatbreads",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-flatbreads",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-flatbreads",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-railway",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-railway",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picnic-railway",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picture-cubes",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picture-cubes",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "picture-cubes",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pin-pictures",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pin-pictures",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pin-pictures",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pocket-planetarium",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pocket-planetarium",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pocket-planetarium",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pollen-garden",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pollen-garden",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pollen-garden",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pony-brushes",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pony-brushes",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pony-brushes",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "popup-book",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "popup-book",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "popup-book",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "puddle-band",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "puddle-band",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "puddle-band",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pulley-loft",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pulley-loft",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pulley-loft",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pumpkin-wagon",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pumpkin-wagon",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "pumpkin-wagon",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rain-garden",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rain-garden",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rain-garden",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rainbow-lanterns",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rainbow-lanterns",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rainbow-lanterns",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rainbow-wings",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rainbow-wings",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rainbow-wings",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "reef-sketcher",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "reef-sketcher",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "reef-sketcher",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-loom",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-loom",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-loom",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-reels",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-reels",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-reels",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-swings",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-swings",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-swings",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-trails",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-trails",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ribbon-trails",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ripple-pond",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ripple-pond",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ripple-pond",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rising-stage",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rising-stage",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rising-stage",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rockpool-printshop",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rockpool-printshop",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "rockpool-printshop",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sand-pendulum",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sand-pendulum",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sand-pendulum",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sandcastle-beach",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sandcastle-beach",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sandcastle-beach",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sandglass-tea-room",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sandglass-tea-room",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sandglass-tea-room",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "secret-beads",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "secret-beads",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "secret-beads",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "secret-light-pictures",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "secret-light-pictures",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "secret-light-pictures",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "shore-sieves",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "shore-sieves",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "shore-sieves",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "siphon-pools",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "siphon-pools",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "siphon-pools",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "skate-bows",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "skate-bows",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "skate-bows",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "skipping-pond",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "skipping-pond",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "skipping-pond",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snow-globes",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snow-globes",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snow-globes",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snow-hares",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snow-hares",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snow-hares",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowflake-studio",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowflake-studio",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowflake-studio",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowplough",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowplough",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowplough",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowshoe-trail",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowshoe-trail",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "snowshoe-trail",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "soap-skiffs",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "soap-skiffs",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "soap-skiffs",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-basket",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-basket",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-basket",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-colour-discs",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-colour-discs",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-colour-discs",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-tops",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-tops",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spinning-tops",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spiral-brook",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spiral-brook",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "spiral-brook",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-harp",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-harp",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-harp",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-mobile",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-mobile",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-mobile",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-pockets",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-pockets",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "star-pockets",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "starlight-window",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "starlight-window",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "starlight-window",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "stretchy-shape-board",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "stretchy-shape-board",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "stretchy-shape-board",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "string-puppets",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "string-puppets",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "string-puppets",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "striped-parade",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "striped-parade",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "striped-parade",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "suction-signs",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "suction-signs",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "suction-signs",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sundial-picnic",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sundial-picnic",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "sundial-picnic",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tangram-parade",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tangram-parade",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tangram-parade",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ticket-press",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ticket-press",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "ticket-press",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tin-can-walk",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tin-can-walk",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tin-can-walk",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "toy-wheel-workshop",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "toy-wheel-workshop",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "toy-wheel-workshop",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "trampoline-garden",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "trampoline-garden",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "trampoline-garden",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "treetop-telephone",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "treetop-telephone",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "treetop-telephone",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tumbling-picture-ladder",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tumbling-picture-ladder",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tumbling-picture-ladder",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tumbling-tiles",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tumbling-tiles",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "tumbling-tiles",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "two-voice-bottles",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "two-voice-bottles",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "two-voice-bottles",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "waggle-dance",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "waggle-dance",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "waggle-dance",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "walking-colours",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "walking-colours",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "walking-colours",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wax-fish",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wax-fish",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wax-fish",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "whisker-tunnel",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "whisker-tunnel",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "whisker-tunnel",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wind-post",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wind-post",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wind-post",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "window-sprouts",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "window-sprouts",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "window-sprouts",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wobbly-tables",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wobbly-tables",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wobbly-tables",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wool-spindle",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wool-spindle",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "wool-spindle",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "woven-sleeves",
+        "locale": "de-DE",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "woven-sleeves",
+        "locale": "el-GR",
+        "harbour": true,
+        "savedMap": true
+      },
+      {
+        "story": "woven-sleeves",
+        "locale": "en-GB",
+        "harbour": true,
+        "savedMap": true
+      }
+    ]
+  },
+  "checks": {
+    "tideglass": {
+      "passed": true
+    },
+    "cometKeepEscape": {
+      "passed": true
+    },
+    "wagonEdgePickup": {
+      "passed": true
+    },
+    "sorrelQuickMap": {
+      "passed": true
+    },
+    "pictureStoryShortcut": {
+      "passed": true
+    },
+    "carouselKeyboard": {
+      "passed": true
+    },
+    "telephoneTwigDrop": {
+      "passed": true
+    },
+    "sorrelSwipe": {
+      "passed": true
+    },
+    "railwayConsists": {
+      "passed": true
+    },
+    "cinemaGermanTouch": {
+      "passed": true
+    },
+    "windKeyboardFocus": {
+      "passed": true
+    },
+    "loomKeyboardFocus": {
+      "passed": true
+    },
+    "title": {
+      "passed": true
+    },
+    "bramble": {
+      "passed": true
+    },
+    "orla": {
+      "passed": true
+    },
+    "ferry": {
+      "passed": true
+    },
+    "integrity": {
+      "passed": true
+    },
+    "portableDifficultyFiles": {
+      "passed": true,
+      "rawSha256": "8af38fe2eef339f24e1c9f19c4810fa2c0560c3c5cc0d25e4dea2861ab322ac0"
+    },
+    "archived138DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "6e94fd5059d708665706d7e7fe1975910853a39edfcf4f34fdc05ecd5036b483"
+    },
+    "published111DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "7af94cda33659f2e5ca4cf7cb17bc09841c7e136bb63f84e003c38a08e9fa0db"
+    },
+    "published125DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "12a0bb22f6a920e16bbff057dc019dd5f8cbd729199610b27d25b46b6b60f4de"
+    },
+    "published90DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "ca1de6c74ae2261a47599773a03d7b2a5780511e4f2878666ebec1a706971aaa"
+    },
+    "published80DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "22555aaa34feeffd55fa2de6cca30e5bc40cc9512e6aac7a7103bd7f1b425b7d"
+    },
+    "coverFirstPictures": {
+      "passed": true,
+      "rawSha256": "d1a04c6fab70da63a350c8d515b7b90d73dfbc1919681c9e8e0be8974882cc86"
+    },
+    "visibleFirstActions": {
+      "passed": true,
+      "rawSha256": "96f21ee39345153ad816aa2ea07650a779f258bef05c1f78cc4287a352239e9e"
+    },
+    "desktopTitleRoutes": {
+      "passed": true,
+      "rawSha256": "8b98103009d5684a2201a0a47567e1be7a763a6144a385dd65cdb23eb8e4e6b8"
+    },
+    "published72DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "8f31ca7430cbec508a328b89cd3ab93cc3539ac52b0753aa14a2d31a4c0fad1d"
+    },
+    "published60DifficultyFiles": {
+      "passed": true,
+      "rawSha256": "7c402aa9ce7e347bb07b2d360506994eabd70f3ac50c0eeebfc1760a8278cbec"
+    },
+    "pictureBookComparison": {
+      "passed": true,
+      "rawSha256": "131b46c3eddd09d3d1840b5d9a5679707a3ceb71b00e21cb1e5030a49d14b1ff"
+    },
+    "pictureBookTracked": {
+      "passed": true,
+      "rawSha256": "0580610eaef379eb8080a4df497039cad812050f48328f9c212a97ffd78fe493",
+      "firstAttempt": {
+        "sha256": "43906cd814ab97981a731f43336dedd64e2384ef0908cbd97651150e1b10d071",
+        "outcome": "The immediate desktop Gulls Home focus check saw BODY after the Greek title tap at 160 CSS pixels."
+      }
+    },
+    "reopenedThreeBeaconComet": {
+      "passed": true,
+      "rawSha256": "20e853413350338b9af5c3f2622a0cc4c4849bfca59e40b2eab63542eaacef0e"
+    },
+    "firstAnimationFrames": {
+      "passed": true,
+      "rawSha256": "1ee17134e5da2eb7ce02f357a1feff4420a6c57d7d213eb12a07843695cc200f"
+    }
+  },
+  "timing": {
+    "ordinaryAndSupportsStarted": "2026-12-12T07:39:02.3458259Z",
+    "ordinaryAndSupportsFinished": "2026-12-12T09:08:29.8561843Z",
+    "elapsedSeconds": 5368
+  },
+  "additionalMouseAndKeyboardFindings": "0124bb53c1ac5635b36e2a465ac724ed8413da59b8730b35f0711f44e2540fb1",
+  "keyboardReadout": "gulls-focus-measurements.json"
+}

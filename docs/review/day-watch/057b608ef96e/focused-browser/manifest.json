@@ -1,0 +1,29 @@
+{
+  "revision": "057b608ef96ee86947ed0433ade09d83e9b1f167",
+  "files": {
+    "secret-beads-320-first-frame.png": {
+      "bytes": 152073,
+      "sha256": "4f6167b23ea3b36470a8e26bbb161f752a44162aa13da6e33e4d1ee82a451d93"
+    },
+    "secret-beads-320-ending.png": {
+      "bytes": 147357,
+      "sha256": "3283d4dccb33adebc120e8cf838584a39a66743768066ecdf1eb10dbc281af1d"
+    },
+    "ribbon-trails-320-first-frame.png": {
+      "bytes": 151283,
+      "sha256": "90404277fbdbeb56d7184b86edfd72c9ec4b393a5ed47b2da29b90f2f5c08cf5"
+    },
+    "ribbon-trails-320-ending.png": {
+      "bytes": 146112,
+      "sha256": "e0b7053655a5994136ed02d83f18cf21aa281fbe680c1403ffdccec83f9fa47a"
+    },
+    "focused-browser-results.json": {
+      "bytes": 25967,
+      "sha256": "946749d0647c11b488d16b4055809e440826888915be4e8b8e18f9c02545c5e8"
+    },
+    "README.md": {
+      "bytes": 1314,
+      "sha256": "87c1f3ed9a2ccb9ffbd0231e6b6d8057bbb4ed7985d1f35fcd893d852a4d50d4"
+    }
+  }
+}

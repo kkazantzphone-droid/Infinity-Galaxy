@@ -1,0 +1,1202 @@
+{
+  "sourceRevision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+  "executableSHA256": "04611fa91cf336056a9f07870ceddf875375b7954f03bb8a98d318ea08164a96",
+  "methods": [
+    {
+      "id": "secret-beads",
+      "routeSHA256": "2d667a7ea57dda9dc54f806dbf5b028508586ffb2965fbfa744b06aa4257739f",
+      "hooks": [
+        "enterBeads",
+        "firstNecklace",
+        "finishBeads",
+        "replayBeads",
+        "leaveBeads"
+      ]
+    },
+    {
+      "id": "ribbon-trails",
+      "routeSHA256": "ffd15627c448fcc5d5d44a93e08b8ce04843dfc59e1815acd13f179539305ede",
+      "hooks": [
+        "enterTrails",
+        "firstRibbon",
+        "finishTrails",
+        "replayTrails",
+        "leaveTrails"
+      ]
+    }
+  ],
+  "started": "2026-12-12T08:40:12.957Z",
+  "boards": [
+    {
+      "id": "secret-beads",
+      "photos": [
+        "secret-beads-pristine-greek-picture.png",
+        "secret-beads-title-start.png",
+        "secret-beads-title-ending.png"
+      ],
+      "passed": [
+        "Greek 320px physical picture on pristine title, focused return, three untouched slots",
+        "German title keyboard, recovery, both keepsakes, replay, focus and original slots"
+      ],
+      "pageErrors": [],
+      "launches": [
+        {
+          "startedAt": "2026-12-12T08:40:13.157Z",
+          "hostPid": 121892,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1611,
+            "previousSimpleSampleMs": 3958,
+            "firstRichPaintByMs": 4174,
+            "firstSampleColours": 1,
+            "lastSampleColours": 60
+          },
+          "verifiedListener": {
+            "pid": 126728,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4793,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "freshEndpointByMs": 4816,
+          "connectedByMs": 4861,
+          "gameDocumentByMs": 4861,
+          "menuMs": 4899,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 4168,
+            "interactiveDocumentFromLaunchMs": 3846,
+            "loadEventFromLaunchMs": 3893
+          },
+          "shipActionableByMs": 4929,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 2631,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 483
+        },
+        {
+          "startedAt": "2026-12-12T08:40:23.679Z",
+          "hostPid": 145712,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1594,
+            "previousSimpleSampleMs": 3874,
+            "firstRichPaintByMs": 4091,
+            "firstSampleColours": 1,
+            "lastSampleColours": 64
+          },
+          "verifiedListener": {
+            "pid": 114500,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4890,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": true,
+          "freshEndpointByMs": 4895,
+          "previousPortReused": false,
+          "connectedByMs": 4911,
+          "gameDocumentByMs": 4911,
+          "menuMs": 4946,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3925,
+            "interactiveDocumentFromLaunchMs": 3779,
+            "loadEventFromLaunchMs": 3833
+          },
+          "shipActionableByMs": 5030,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 2431,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 877
+        }
+      ],
+      "pristineGreekPicture": {
+        "input": "touch",
+        "anchors": {
+          "chip": {
+            "x": 152.5,
+            "y": 500.640625
+          },
+          "peer": {
+            "x": 98.75,
+            "y": 500.640625
+          },
+          "left": {
+            "x": 61,
+            "y": 324.9375
+          },
+          "right": {
+            "x": 244,
+            "y": 324.9375
+          }
+        },
+        "afterDrag": [
+          [
+            "☾"
+          ],
+          []
+        ],
+        "firstTap": [
+          [],
+          [
+            "☾"
+          ]
+        ],
+        "firstNewBead": [
+          [
+            "☾"
+          ],
+          []
+        ],
+        "afterCancelOrOutside": [
+          [],
+          [
+            "☾"
+          ]
+        ],
+        "nextTap": [
+          [
+            "☾"
+          ],
+          []
+        ],
+        "immediateContacts": [
+          {
+            "from": "2",
+            "to": "right",
+            "gapMs": 32,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "right",
+            "gapMs": 34.19999980926514,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "1",
+            "gapMs": 35.59999990463257,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "right",
+            "gapMs": 32.80000019073486,
+            "previousEvent": "pointerup"
+          },
+          {
+            "from": "2",
+            "to": "left",
+            "gapMs": 30.40000009536743,
+            "previousEvent": "pointercancel"
+          }
+        ],
+        "events": [
+          {
+            "type": "pointerdown",
+            "at": 4616.200000286102,
+            "control": "2"
+          },
+          {
+            "type": "pointerup",
+            "at": 4644.300000190735,
+            "control": "2"
+          },
+          {
+            "type": "click",
+            "at": 4650.200000286102,
+            "control": "2"
+          },
+          {
+            "type": "pointerdown",
+            "at": 4676.300000190735,
+            "control": "right"
+          },
+          {
+            "type": "pointerup",
+            "at": 4705.800000190735,
+            "control": "right"
+          },
+          {
+            "type": "pointerdown",
+            "at": 4739,
+            "control": "2"
+          },
+          {
+            "type": "pointerup",
+            "at": 5049.300000190735,
+            "control": "2"
+          },
+          {
+            "type": "pointerdown",
+            "at": 5083.5,
+            "control": "right"
+          },
+          {
+            "type": "pointerup",
+            "at": 5111.400000095367,
+            "control": "right"
+          },
+          {
+            "type": "pointerdown",
+            "at": 5146.10000038147,
+            "control": "2"
+          },
+          {
+            "type": "pointerup",
+            "at": 5455.200000286102,
+            "control": "2"
+          },
+          {
+            "type": "pointerdown",
+            "at": 5490.800000190735,
+            "control": "1"
+          },
+          {
+            "type": "pointerup",
+            "at": 5518.400000095367,
+            "control": "1"
+          },
+          {
+            "type": "pointerdown",
+            "at": 5552.400000095367,
+            "control": "2"
+          },
+          {
+            "type": "pointerup",
+            "at": 5580.300000190735,
+            "control": "2"
+          },
+          {
+            "type": "click",
+            "at": 5584.5,
+            "control": "2"
+          },
+          {
+            "type": "pointerdown",
+            "at": 5613.10000038147,
+            "control": "right"
+          },
+          {
+            "type": "pointerup",
+            "at": 5643.300000190735,
+            "control": "right"
+          },
+          {
+            "type": "pointerdown",
+            "at": 5675.900000095367,
+            "control": "2"
+          },
+          {
+            "type": "pointercancel",
+            "at": 5987.5,
+            "control": "2"
+          },
+          {
+            "type": "pointerdown",
+            "at": 6017.900000095367,
+            "control": "left"
+          },
+          {
+            "type": "pointerup",
+            "at": 6049.60000038147,
+            "control": "left"
+          }
+        ]
+      },
+      "titleKeyboard": {
+        "presses": 10,
+        "visibleControls": 164,
+        "visited": [
+          "BUTTON",
+          "BUTTON",
+          "SUMMARY",
+          "BUTTON",
+          "SELECT",
+          "BUTTON",
+          "BUTTON",
+          "BUTTON",
+          "ribbon-trails",
+          "secret-beads"
+        ],
+        "keyboardMs": 376,
+        "requestedKeyHoldMs": 0
+      },
+      "keptNecklaces": {
+        "title": [
+          {
+            "secret": "♣",
+            "readings": [
+              [
+                {
+                  "y": 10,
+                  "beads": [
+                    "★",
+                    "♥",
+                    "☾"
+                  ]
+                },
+                {
+                  "y": 42,
+                  "beads": [
+                    "♣",
+                    "✿",
+                    "▲"
+                  ]
+                }
+              ],
+              [
+                {
+                  "y": 42,
+                  "beads": [
+                    "♣"
+                  ]
+                },
+                {
+                  "y": 10,
+                  "beads": [
+                    "✿"
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "secret": "♥",
+            "readings": [
+              [
+                {
+                  "y": 10,
+                  "beads": [
+                    "★",
+                    "♥",
+                    "☾"
+                  ]
+                },
+                {
+                  "y": 42,
+                  "beads": [
+                    "♣",
+                    "✿",
+                    "▲"
+                  ]
+                }
+              ],
+              [
+                {
+                  "y": 42,
+                  "beads": [
+                    "★"
+                  ]
+                },
+                {
+                  "y": 10,
+                  "beads": [
+                    "♥"
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "status": "fail",
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   [],\n    [\n      '☾'\n    ],\n-   []\n  ]\n",
+      "elapsedSeconds": 27.905
+    },
+    {
+      "id": "ribbon-trails",
+      "photos": [
+        "ribbon-trails-pristine-greek-picture.png",
+        "ribbon-trails-title-start.png",
+        "ribbon-trails-title-ending.png",
+        "ribbon-trails-german-ribbon-travel.png",
+        "ribbon-trails-map-start.png",
+        "ribbon-trails-map-ending.png",
+        "ribbon-trails-greek-320-start.png",
+        "ribbon-trails-greek-320-ribbon-travel.png",
+        "ribbon-trails-greek-320-ending.png"
+      ],
+      "passed": [
+        "Greek 320px physical picture on pristine title, focused return, three untouched slots",
+        "German title keyboard, recovery, both keepsakes, replay, focus and original slots",
+        "English saved Comet, early exit, mid-story cold relaunch, alternate ending, replay and focus",
+        "Greek 320px trusted touch, both personal keepsakes, replay, map return and all original slots"
+      ],
+      "pageErrors": [],
+      "launches": [
+        {
+          "startedAt": "2026-12-12T08:40:41.186Z",
+          "hostPid": 19300,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1480,
+            "previousSimpleSampleMs": 4113,
+            "firstRichPaintByMs": 4332,
+            "firstSampleColours": 1,
+            "lastSampleColours": 60
+          },
+          "verifiedListener": {
+            "pid": 121556,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4906,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": false,
+          "freshEndpointByMs": 4910,
+          "connectedByMs": 4922,
+          "gameDocumentByMs": 4922,
+          "menuMs": 4952,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 4138,
+            "interactiveDocumentFromLaunchMs": 3816,
+            "loadEventFromLaunchMs": 3853
+          },
+          "shipActionableByMs": 5019,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 2116,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 619
+        },
+        {
+          "startedAt": "2026-12-12T08:40:52.937Z",
+          "hostPid": 72844,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1385,
+            "previousSimpleSampleMs": 3205,
+            "firstRichPaintByMs": 3423,
+            "firstSampleColours": 1,
+            "lastSampleColours": 64
+          },
+          "verifiedListener": {
+            "pid": 33048,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4497,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": true,
+          "freshEndpointByMs": 4500,
+          "previousPortReused": false,
+          "connectedByMs": 4513,
+          "gameDocumentByMs": 4513,
+          "menuMs": 4546,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3386,
+            "interactiveDocumentFromLaunchMs": 3269,
+            "loadEventFromLaunchMs": 3302
+          },
+          "shipActionableByMs": 4582,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 2528,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 857
+        },
+        {
+          "startedAt": "2026-12-12T08:41:07.909Z",
+          "hostPid": 164256,
+          "endpointDiscovery": "verified fresh loopback listener",
+          "inheritedEndpointSeen": false,
+          "inheritedEndpointConnected": false,
+          "connections": 1,
+          "nativePaintClock": {
+            "nativeVisibleByMs": 1418,
+            "previousSimpleSampleMs": 3391,
+            "firstRichPaintByMs": 3608,
+            "firstSampleColours": 1,
+            "lastSampleColours": 64
+          },
+          "verifiedListener": {
+            "pid": 90272,
+            "loopback": true,
+            "profile": true,
+            "host": true,
+            "engine": "scoped-wmi"
+          },
+          "listenerVerifiedByMs": 4327,
+          "privateEndpointCount": 1,
+          "privatePortCount": 1,
+          "newPrivateEndpointSeen": true,
+          "freshEndpointByMs": 4331,
+          "previousPortReused": false,
+          "connectedByMs": 4339,
+          "gameDocumentByMs": 4339,
+          "menuMs": 4367,
+          "pastOriginal30s": false,
+          "menuOnInheritedEndpoint": false,
+          "documentPaint": {
+            "firstContentfulPaintFromLaunchMs": 3445,
+            "interactiveDocumentFromLaunchMs": 3295,
+            "loadEventFromLaunchMs": 3333
+          },
+          "shipActionableByMs": 4390,
+          "ownedBrowserObserved": true,
+          "closeMethod": "verified native child",
+          "requestCloseMs": 2304,
+          "hostExit": 0,
+          "ownedBrowserExited": true,
+          "ownedBrowserExitWaitMs": 1020
+        }
+      ],
+      "pristineGreekPicture": [
+        {
+          "twist": false,
+          "frames": [
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": false,
+              "walker": [
+                178,
+                97.07299041748047
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": false,
+              "walker": [
+                86,
+                97.07299041748047
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": false,
+              "walker": [
+                40,
+                66
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": false,
+              "walker": [
+                86,
+                34.92700958251953
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": false,
+              "walker": [
+                178,
+                34.92700958251953
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            }
+          ]
+        },
+        {
+          "twist": true,
+          "frames": [
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": false,
+              "walker": [
+                176.25,
+                96.82868957519531
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": false,
+              "walker": [
+                89.03108978271484,
+                98.5254898071289
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": false,
+              "walker": [
+                47,
+                73
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": false,
+              "walker": [
+                89.03108978271484,
+                47.474510192871094
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": false,
+              "walker": [
+                176.25,
+                49.17131042480469
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": true,
+              "walker": [
+                224,
+                80
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": true,
+              "walker": [
+                179.75,
+                111.31729125976562
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": true,
+              "walker": [
+                82.96891021728516,
+                109.62049102783203
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": true,
+              "walker": [
+                33,
+                73
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": true,
+              "walker": [
+                82.96891021728516,
+                36.37950897216797
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": true,
+              "walker": [
+                179.75,
+                34.68270492553711
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            }
+          ]
+        }
+      ],
+      "titleKeyboard": {
+        "presses": 9,
+        "visibleControls": 164,
+        "visited": [
+          "BUTTON",
+          "BUTTON",
+          "SUMMARY",
+          "BUTTON",
+          "SELECT",
+          "BUTTON",
+          "BUTTON",
+          "BUTTON",
+          "ribbon-trails"
+        ],
+        "keyboardMs": 355,
+        "requestedKeyHoldMs": 0
+      },
+      "keptRibbonPaint": {
+        "title": [
+          [
+            {
+              "x": 86.00000000000003,
+              "y": 97.07299148778566,
+              "ink": "✿"
+            },
+            {
+              "x": 85.99999999999996,
+              "y": 34.92700851221435,
+              "ink": "✿"
+            }
+          ],
+          [
+            {
+              "x": 89.03108891324555,
+              "y": 98.52549148778566,
+              "ink": "★"
+            },
+            {
+              "x": 82.96891108675442,
+              "y": 36.37950851221435,
+              "ink": "★"
+            }
+          ]
+        ],
+        "map": [
+          [
+            {
+              "x": 86.00000000000003,
+              "y": 97.07299148778566,
+              "ink": "✿"
+            },
+            {
+              "x": 85.99999999999996,
+              "y": 34.92700851221435,
+              "ink": "✿"
+            }
+          ],
+          [
+            {
+              "x": 89.03108891324555,
+              "y": 98.52549148778566,
+              "ink": "♥"
+            },
+            {
+              "x": 82.96891108675442,
+              "y": 36.37950851221435,
+              "ink": "♥"
+            }
+          ]
+        ],
+        "greek-320": [
+          [
+            {
+              "x": 86.00000000000003,
+              "y": 97.07299148778566,
+              "ink": "✿"
+            },
+            {
+              "x": 85.99999999999996,
+              "y": 34.92700851221435,
+              "ink": "✿"
+            }
+          ],
+          [
+            {
+              "x": 89.03108891324555,
+              "y": 98.52549148778566,
+              "ink": "♥"
+            },
+            {
+              "x": 82.96891108675442,
+              "y": 36.37950851221435,
+              "ink": "♥"
+            }
+          ]
+        ]
+      },
+      "germanRibbon": [
+        {
+          "twist": false,
+          "frames": [
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": false,
+              "walker": [
+                178,
+                97.07299041748047
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": false,
+              "walker": [
+                86,
+                97.07299041748047
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": false,
+              "walker": [
+                40,
+                66
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": false,
+              "walker": [
+                86,
+                34.92700958251953
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": false,
+              "walker": [
+                178,
+                34.92700958251953
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            }
+          ]
+        },
+        {
+          "twist": true,
+          "frames": [
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": false,
+              "walker": [
+                176.25,
+                96.82868957519531
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": false,
+              "walker": [
+                89.03108978271484,
+                98.5254898071289
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": false,
+              "walker": [
+                47,
+                73
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": false,
+              "walker": [
+                89.03108978271484,
+                47.474510192871094
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": false,
+              "walker": [
+                176.25,
+                49.17131042480469
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": true,
+              "walker": [
+                224,
+                80
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": true,
+              "walker": [
+                179.75,
+                111.31729125976562
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": true,
+              "walker": [
+                82.96891021728516,
+                109.62049102783203
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": true,
+              "walker": [
+                33,
+                73
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": true,
+              "walker": [
+                82.96891021728516,
+                36.37950897216797
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": true,
+              "walker": [
+                179.75,
+                34.68270492553711
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            }
+          ]
+        }
+      ],
+      "greekRibbon": [
+        {
+          "twist": false,
+          "frames": [
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": false,
+              "walker": [
+                178,
+                97.07299041748047
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": false,
+              "walker": [
+                86,
+                97.07299041748047
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": false,
+              "walker": [
+                40,
+                66
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": false,
+              "walker": [
+                86,
+                34.92700958251953
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": false,
+              "walker": [
+                178,
+                34.92700958251953
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            }
+          ]
+        },
+        {
+          "twist": true,
+          "frames": [
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": false,
+              "walker": [
+                176.25,
+                96.82868957519531
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": false,
+              "walker": [
+                89.03108978271484,
+                98.5254898071289
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": false,
+              "walker": [
+                47,
+                73
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": false,
+              "walker": [
+                89.03108978271484,
+                47.474510192871094
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": false,
+              "walker": [
+                176.25,
+                49.17131042480469
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": true,
+              "walker": [
+                224,
+                80
+              ]
+            },
+            {
+              "station": 1,
+              "reverse": true,
+              "walker": [
+                179.75,
+                111.31729125976562
+              ]
+            },
+            {
+              "station": 2,
+              "reverse": true,
+              "walker": [
+                82.96891021728516,
+                109.62049102783203
+              ]
+            },
+            {
+              "station": 3,
+              "reverse": true,
+              "walker": [
+                33,
+                73
+              ]
+            },
+            {
+              "station": 4,
+              "reverse": true,
+              "walker": [
+                82.96891021728516,
+                36.37950897216797
+              ]
+            },
+            {
+              "station": 5,
+              "reverse": true,
+              "walker": [
+                179.75,
+                34.68270492553711
+              ]
+            },
+            {
+              "station": 0,
+              "reverse": false,
+              "walker": [
+                224,
+                66
+              ]
+            }
+          ]
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 46.667
+    }
+  ],
+  "finished": "2026-12-12T08:41:27.531Z"
+}

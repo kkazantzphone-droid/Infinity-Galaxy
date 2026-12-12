@@ -1,0 +1,120 @@
+{
+  "revision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+  "portable": "95d61b1d30c1710ccca073f397c6b4fd25383f6db8a6b5aff87da0d1933e1414",
+  "desktop": "48e74900dfd882c1235b45a308fd72099de3a7e4f302709e1086b1173b44698a",
+  "rawSha256": "0124bb53c1ac5635b36e2a465ac724ed8413da59b8730b35f0711f44e2540fb1",
+  "trials": [
+    {
+      "surface": "desktop",
+      "variant": "original",
+      "passed": false,
+      "outcome": "immediate new bead tap",
+      "nativeTextDrag": [
+        {
+          "text": "☾",
+          "dataTypes": [
+            "text/html",
+            "text/plain"
+          ]
+        }
+      ],
+      "pointerCancellations": 1
+    },
+    {
+      "surface": "desktop",
+      "variant": "css",
+      "passed": true,
+      "outcome": "Both sweeps and the following taps were delivered.",
+      "nativeTextDrag": [],
+      "pointerCancellations": 0
+    },
+    {
+      "surface": "desktop",
+      "variant": "prevent-default",
+      "passed": true,
+      "outcome": "Both sweeps and the following taps were delivered.",
+      "nativeTextDrag": [],
+      "pointerCancellations": 0
+    },
+    {
+      "surface": "desktop",
+      "variant": "original",
+      "passed": false,
+      "outcome": "immediate new bead tap",
+      "nativeTextDrag": [
+        {
+          "text": "☾",
+          "dataTypes": [
+            "text/html",
+            "text/plain"
+          ]
+        }
+      ],
+      "pointerCancellations": 1
+    },
+    {
+      "surface": "desktop",
+      "variant": "css",
+      "passed": true,
+      "outcome": "Both sweeps and the following taps were delivered.",
+      "nativeTextDrag": [],
+      "pointerCancellations": 0
+    },
+    {
+      "surface": "portable",
+      "variant": "original",
+      "passed": false,
+      "outcome": "immediate new bead tap",
+      "nativeTextDrag": [
+        {
+          "text": "☾",
+          "dataTypes": [
+            "text/html",
+            "text/plain"
+          ]
+        }
+      ],
+      "pointerCancellations": 1
+    },
+    {
+      "surface": "portable",
+      "variant": "css",
+      "passed": true,
+      "outcome": "Both sweeps and the following taps were delivered.",
+      "nativeTextDrag": [],
+      "pointerCancellations": 0
+    },
+    {
+      "surface": "portable",
+      "variant": "prevent-default",
+      "passed": true,
+      "outcome": "Both sweeps and the following taps were delivered.",
+      "nativeTextDrag": [],
+      "pointerCancellations": 0
+    },
+    {
+      "surface": "portable",
+      "variant": "original",
+      "passed": false,
+      "outcome": "immediate new bead tap",
+      "nativeTextDrag": [
+        {
+          "text": "☾",
+          "dataTypes": [
+            "text/html",
+            "text/plain"
+          ]
+        }
+      ],
+      "pointerCancellations": 1
+    },
+    {
+      "surface": "portable",
+      "variant": "css",
+      "passed": true,
+      "outcome": "Both sweeps and the following taps were delivered.",
+      "nativeTextDrag": [],
+      "pointerCancellations": 0
+    }
+  ]
+}

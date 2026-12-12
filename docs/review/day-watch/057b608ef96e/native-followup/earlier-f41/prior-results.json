@@ -1,0 +1,1972 @@
+{
+  "revision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+  "executableSHA256": "04611fa91cf336056a9f07870ceddf875375b7954f03bb8a98d318ea08164a96",
+  "started": "2026-12-12T08:42:56.458Z",
+  "method": "Two continuous native sessions. English fresh-title mouse and Greek saved-map 360px touch. Earlier cold-start tests retain their original revision.",
+  "ids": [
+    "toy-wheel-workshop",
+    "clothesline-parade",
+    "stretchy-shape-board",
+    "dumpling-basket",
+    "firefly-counter",
+    "sandglass-tea-room",
+    "listening-loops",
+    "peg-knit-caterpillars",
+    "picnic-cable-car",
+    "spinning-colour-discs",
+    "ribbon-reels",
+    "neighbour-gardens",
+    "tumbling-picture-ladder",
+    "soap-skiffs",
+    "folding-market-stalls",
+    "ice-skating-friends",
+    "mooring-post",
+    "hidden-flower-clay",
+    "trampoline-garden",
+    "bridge-lantern-walk",
+    "picnic-butter-churn",
+    "rainbow-lanterns",
+    "paper-loop-garlands",
+    "woven-sleeves",
+    "spinning-basket",
+    "nesting-families",
+    "bobbing-birds",
+    "suction-signs",
+    "spiral-brook",
+    "ticket-press",
+    "picnic-flatbreads",
+    "lace-up-cards",
+    "secret-light-pictures",
+    "pebble-paths",
+    "striped-parade",
+    "bumper-carts",
+    "painted-rollers",
+    "two-voice-bottles",
+    "dancing-seeds",
+    "wax-fish",
+    "rising-stage",
+    "whisker-tunnel",
+    "glass-kaleidoscope",
+    "wobbly-tables",
+    "tin-can-walk",
+    "flower-trailer",
+    "ribbon-swings",
+    "paper-bridges",
+    "marble-hills",
+    "string-puppets",
+    "tangram-parade",
+    "curling-pond",
+    "pin-pictures",
+    "drawing-arm",
+    "picture-cubes",
+    "snow-globes",
+    "bottle-divers",
+    "leapfrog-picnic",
+    "window-sprouts",
+    "paper-beads",
+    "star-pockets",
+    "parallax-perch",
+    "comet-ribbons",
+    "blanket-fort",
+    "pony-brushes",
+    "snow-hares",
+    "skipping-pond",
+    "peekaboo-picnic",
+    "siphon-pools",
+    "meadow-roundup",
+    "balancing-stones",
+    "sandcastle-beach",
+    "walking-colours",
+    "leaf-rubbings",
+    "sundial-picnic",
+    "balloon-animals",
+    "daisy-wheels",
+    "puddle-band",
+    "crumb-trail",
+    "foil-boat-pond",
+    "pulley-loft",
+    "grain-mill",
+    "snowshoe-trail",
+    "confetti-parade",
+    "pollen-garden",
+    "parcel-parachutes",
+    "lily-fountain",
+    "glowing-postcards",
+    "patchwork-quilt",
+    "pumpkin-wagon",
+    "bubble-patch",
+    "treetop-telephone",
+    "wool-spindle",
+    "rainbow-wings",
+    "keystone-crossing",
+    "pebble-spring",
+    "magic-lantern",
+    "music-box",
+    "tumbling-tiles",
+    "duckling-canoe",
+    "moonlight-mail",
+    "candle-cottage",
+    "shore-sieves",
+    "snowflake-studio",
+    "cuckoo-house",
+    "canopy-climb",
+    "spinning-tops",
+    "meadow-fences",
+    "star-mobile",
+    "marbling-pond",
+    "compass-meadow",
+    "rain-garden",
+    "sand-pendulum",
+    "acorn-run",
+    "rockpool-printshop",
+    "clockwork-carousel",
+    "bell-tower",
+    "reef-sketcher",
+    "popup-book",
+    "button-market",
+    "glider-fair",
+    "echo-canyon",
+    "pocket-planetarium",
+    "ripple-pond",
+    "skate-bows",
+    "starlight-window",
+    "star-harp",
+    "moon-bakery",
+    "waggle-dance",
+    "bubble-garden",
+    "dew-garden",
+    "canal-bookshop",
+    "picnic-railway",
+    "snowplough",
+    "flipbook-cinema",
+    "lantern-cavern",
+    "wind-post",
+    "ribbon-loom"
+  ],
+  "entries": [
+    {
+      "id": "toy-wheel-workshop",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:01.185Z",
+      "pictures": [
+        {
+          "file": "toy-wheel-workshop-ending.png",
+          "sha256": "87d63ac7fe98795e3ce188679e1d64f44940818e0b07b8ee6c05a33067af47b6"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.404
+    },
+    {
+      "id": "clothesline-parade",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:04.590Z",
+      "pictures": [
+        {
+          "file": "clothesline-parade-ending.png",
+          "sha256": "ffcb7994c6c42329c3260958a3bd07921b1ac812774f2a7db538e7b927162a9a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.996
+    },
+    {
+      "id": "stretchy-shape-board",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:06.587Z",
+      "pictures": [
+        {
+          "file": "stretchy-shape-board-ending.png",
+          "sha256": "1ee2320f9686fccd078558aebb26c076f17ede1c5ee365c4b90c094995955ecd"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.557
+    },
+    {
+      "id": "dumpling-basket",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:08.154Z",
+      "pictures": [
+        {
+          "file": "dumpling-basket-ending.png",
+          "sha256": "f3b65612aff74bfdaa817b93a3ef2ad35882252823464206b01ac2657beb71fa"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.561
+    },
+    {
+      "id": "firefly-counter",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:10.716Z",
+      "pictures": [
+        {
+          "file": "firefly-counter-ending.png",
+          "sha256": "4775fe49ab8f163a025a7e9e91e0eec7a8158b177459461a53972feb036d69f5"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.967
+    },
+    {
+      "id": "sandglass-tea-room",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:12.684Z",
+      "pictures": [
+        {
+          "file": "sandglass-tea-room-ending.png",
+          "sha256": "9375d1942505a51ccb0485df1360ef0dbb189d50293f8168526f0789038ae902"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.689
+    },
+    {
+      "id": "listening-loops",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:15.374Z",
+      "pictures": [
+        {
+          "file": "listening-loops-ending.png",
+          "sha256": "8ebb0cc8ced9ee11de28fb960f195b7b83093207a21f623709dae78f3ae53657"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.313
+    },
+    {
+      "id": "peg-knit-caterpillars",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:16.688Z",
+      "pictures": [
+        {
+          "file": "peg-knit-caterpillars-ending.png",
+          "sha256": "45da2fc11fbd5d11c1e901b067c0fdfdde2822be2b2614c2a9d50901cf5a1367"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.249
+    },
+    {
+      "id": "picnic-cable-car",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:19.938Z",
+      "pictures": [
+        {
+          "file": "picnic-cable-car-ending.png",
+          "sha256": "492943e1a6bd0347d3c2e7ac2acd22b65ac1af4dfd7d545070be9b4a068fce99"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.964
+    },
+    {
+      "id": "spinning-colour-discs",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:22.902Z",
+      "pictures": [
+        {
+          "file": "spinning-colour-discs-ending.png",
+          "sha256": "94ab1fdc17ebd9e462f1e7b4780b3a8ef003e855c6adc101b0e16944d1de8048"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.249
+    },
+    {
+      "id": "ribbon-reels",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:26.152Z",
+      "pictures": [
+        {
+          "file": "ribbon-reels-ending.png",
+          "sha256": "f51d2e10f1dc8e05e68f69558211761d5cd83ceb629647d5815547669890401a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.722
+    },
+    {
+      "id": "neighbour-gardens",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:27.875Z",
+      "pictures": [
+        {
+          "file": "neighbour-gardens-ending.png",
+          "sha256": "1b6a2ae3e457f777d094379b79ab0432ea505faacf8d5e131ae9dd7e30bbde77"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.401
+    },
+    {
+      "id": "tumbling-picture-ladder",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:30.277Z",
+      "pictures": [
+        {
+          "file": "tumbling-picture-ladder-ending.png",
+          "sha256": "36e77226166bff0d5d052ee7b0ef2e3d6ef3af337774768ec6370e2e6e2f82ea"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.557
+    },
+    {
+      "id": "soap-skiffs",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:32.835Z",
+      "pictures": [
+        {
+          "file": "soap-skiffs-ending.png",
+          "sha256": "ce548e1ec28dcb3526ae16f18976bfdf4988cf06e1023efda18efe875afb54f9"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.036
+    },
+    {
+      "id": "folding-market-stalls",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:34.872Z",
+      "pictures": [
+        {
+          "file": "folding-market-stalls-ending.png",
+          "sha256": "575c004d4eef4ac65293afb118e5ae9a292f4eca98c2ed1855cfd8cca0de4467"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.558
+    },
+    {
+      "id": "ice-skating-friends",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:37.430Z",
+      "pictures": [
+        {
+          "file": "ice-skating-friends-ending.png",
+          "sha256": "f83f51905e2099e1168f3f52b8ec642f0fc73c066030f5f7ad73402a6f934079"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.034
+    },
+    {
+      "id": "mooring-post",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:40.464Z",
+      "pictures": [
+        {
+          "file": "mooring-post-ending.png",
+          "sha256": "0b89805a38080426c0fe3b8f99ee40a8330d9c1c959c69a1c2ffa8270b22adb2"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.502
+    },
+    {
+      "id": "hidden-flower-clay",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:42.967Z",
+      "pictures": [
+        {
+          "file": "hidden-flower-clay-ending.png",
+          "sha256": "f4301f79c2f278199c7625a8bb2e63fe619ffdad678dddc8c263b0788248e11a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.346
+    },
+    {
+      "id": "trampoline-garden",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:46.314Z",
+      "pictures": [
+        {
+          "file": "trampoline-garden-ending.png",
+          "sha256": "bbbfd05d7d353c8aba954cf6a784a7623c7f2d0779016fd63b482b9ba481f925"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.743
+    },
+    {
+      "id": "bridge-lantern-walk",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:49.058Z",
+      "pictures": [
+        {
+          "file": "bridge-lantern-walk-ending.png",
+          "sha256": "81ae8ef08b464f6a15e1eeef5cc325973e074c36a304ddf0e2fae8da46440d84"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.938
+    },
+    {
+      "id": "picnic-butter-churn",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:51.997Z",
+      "pictures": [
+        {
+          "file": "picnic-butter-churn-ending.png",
+          "sha256": "5c61e8b92797b451aaaceddee5abae9cfe36961588647e8a1a1e1b7b6fc91135"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.556
+    },
+    {
+      "id": "rainbow-lanterns",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:54.554Z",
+      "pictures": [
+        {
+          "file": "rainbow-lanterns-ending.png",
+          "sha256": "609feec61cc1a47f5b1115141fe1957f3f520df9204fee73ae83efab430df4b9"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.876
+    },
+    {
+      "id": "paper-loop-garlands",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:56.431Z",
+      "pictures": [
+        {
+          "file": "paper-loop-garlands-ending.png",
+          "sha256": "925448a616a401f8291d4e7de564f00615f8ee38314041358bedd3082be02a96"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.348
+    },
+    {
+      "id": "woven-sleeves",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:43:59.780Z",
+      "pictures": [
+        {
+          "file": "woven-sleeves-ending.png",
+          "sha256": "71826fc45ebbf31cf94b5f409a7cb6ccceb4162c7b774600bf30338dcfcd544a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.902
+    },
+    {
+      "id": "spinning-basket",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:02.682Z",
+      "pictures": [
+        {
+          "file": "spinning-basket-ending.png",
+          "sha256": "fa31659764f7881861df7a6cc5b973a02faa1e6dead5b7501c77e88ac34fe4b8"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.722
+    },
+    {
+      "id": "nesting-families",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:04.405Z",
+      "pictures": [
+        {
+          "file": "nesting-families-ending.png",
+          "sha256": "281fb787bcd806493325f8b4b8139e1aa8d22f9ef9b4695f39e91dd56e04e42e"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.966
+    },
+    {
+      "id": "bobbing-birds",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:10.372Z",
+      "pictures": [
+        {
+          "file": "bobbing-birds-ending.png",
+          "sha256": "6164826ddabcb664c64cd6c8a9b88c12fd8d9f9aa3c42b89d3856684d6b91272"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.592
+    },
+    {
+      "id": "suction-signs",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:12.965Z",
+      "pictures": [
+        {
+          "file": "suction-signs-ending.png",
+          "sha256": "e74ca1e27ac2466450ebecd39eb4f7e2e0d65f3f0cd355c30592ce90f0b8dda2"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.652
+    },
+    {
+      "id": "spiral-brook",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:16.618Z",
+      "pictures": [
+        {
+          "file": "spiral-brook-ending.png",
+          "sha256": "4bb8edc10c2d2e1d00e1c7bd91014e622ef2cedc27654c045d44a6b1e16bf9d1"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.62
+    },
+    {
+      "id": "ticket-press",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:19.238Z",
+      "pictures": [
+        {
+          "file": "ticket-press-ending.png",
+          "sha256": "4ddd5a0bdf6ba797b45bad2fc7ed7dabd796ea0c64b7fac7f429e805b55a6275"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.093
+    },
+    {
+      "id": "picnic-flatbreads",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:20.331Z",
+      "pictures": [
+        {
+          "file": "picnic-flatbreads-ending.png",
+          "sha256": "7f9e9b00da4970885f6e77bce23d2989cef75b7c72e5d08a4b7072bb3cbb0656"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.971
+    },
+    {
+      "id": "lace-up-cards",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:22.303Z",
+      "pictures": [
+        {
+          "file": "lace-up-cards-ending.png",
+          "sha256": "c6cbb14e86428896b077ab7e84e79f6c514f6d8517d41977d73f6be4c1e773f2"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.288
+    },
+    {
+      "id": "secret-light-pictures",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:26.592Z",
+      "pictures": [
+        {
+          "file": "secret-light-pictures-ending.png",
+          "sha256": "5a45f24f0c5f4bce8378c621889af31b233b5fe68a7d1a203af868377b24f138"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.283
+    },
+    {
+      "id": "pebble-paths",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:28.883Z",
+      "pictures": [
+        {
+          "file": "pebble-paths-ending.png",
+          "sha256": "904ec3b9fb5234fecf83c2fbd5ee2d3003c7ffb10664a7e053966418240aaed1"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.485
+    },
+    {
+      "id": "striped-parade",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:33.368Z",
+      "pictures": [
+        {
+          "file": "striped-parade-ending.png",
+          "sha256": "4f1b06558d5ca4f81fb6522aa52f99215a6c2fdff177312270754d96e2acf5a8"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.627
+    },
+    {
+      "id": "bumper-carts",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:34.995Z",
+      "pictures": [
+        {
+          "file": "bumper-carts-ending.png",
+          "sha256": "2914c65560d00130be9f251090b8d34d0c96082749602b42b1987c28fb47e2cc"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.031
+    },
+    {
+      "id": "painted-rollers",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:38.027Z",
+      "pictures": [
+        {
+          "file": "painted-rollers-ending.png",
+          "sha256": "e4b823fed0a71508d14a9e9e4345c55658f2fa455148faf062f4bfe76bb754e1"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.503
+    },
+    {
+      "id": "two-voice-bottles",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:42.531Z",
+      "pictures": [
+        {
+          "file": "two-voice-bottles-ending.png",
+          "sha256": "9ce89c50f3ff395de6e2f871ddd2e3526af910e5e875668dc05b39c6e2e4e291"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.74
+    },
+    {
+      "id": "dancing-seeds",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:44.272Z",
+      "pictures": [
+        {
+          "file": "dancing-seeds-ending.png",
+          "sha256": "3beb26557591d8df32a4dac47feebe8336144a4279b0006bc3bbb476c7b12df6"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.003
+    },
+    {
+      "id": "wax-fish",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:47.276Z",
+      "pictures": [
+        {
+          "file": "wax-fish-ending.png",
+          "sha256": "037e46b3c56a35be73a4630dc687e9021570e7789e3c7bcba0f642d938f28010"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.373
+    },
+    {
+      "id": "rising-stage",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:49.650Z",
+      "pictures": [
+        {
+          "file": "rising-stage-ending.png",
+          "sha256": "119789dad77a2ba5645fe230e5f4dca4fa9bcf8a848304071b40af82e3928f72"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.905
+    },
+    {
+      "id": "whisker-tunnel",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:51.556Z",
+      "pictures": [
+        {
+          "file": "whisker-tunnel-ending.png",
+          "sha256": "2c2f70542043fc36bb2b3efee44028eda4a5441917768f6ac64d985c1bffac2d"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.406
+    },
+    {
+      "id": "glass-kaleidoscope",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:56.963Z",
+      "pictures": [
+        {
+          "file": "glass-kaleidoscope-ending.png",
+          "sha256": "b7649cf5cab356b2a8aed7bba7ba2cf1e4a4d409a4ea0f071c1f99fa8082933c"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.124
+    },
+    {
+      "id": "wobbly-tables",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:44:59.088Z",
+      "pictures": [
+        {
+          "file": "wobbly-tables-ending.png",
+          "sha256": "883ce532c7e6914b70a8564e0e0ea37c200d665ee55eef7e0adbae1134bb2380"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.682
+    },
+    {
+      "id": "tin-can-walk",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:01.770Z",
+      "pictures": [
+        {
+          "file": "tin-can-walk-ending.png",
+          "sha256": "f1b4f16beb11b246c61a05ca3ddbce2f191bcfc9d924243989992bbb4497acd8"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.355
+    },
+    {
+      "id": "flower-trailer",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:05.126Z",
+      "pictures": [
+        {
+          "file": "flower-trailer-ending.png",
+          "sha256": "a54396f1f28ab2ee436a01466c6cb672422acde61420c912f78e29c656194689"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.524
+    },
+    {
+      "id": "ribbon-swings",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:07.650Z",
+      "pictures": [
+        {
+          "file": "ribbon-swings-ending.png",
+          "sha256": "097caa24336112d53cbb033e855ac962f5a2097d11b995e9eea2c8c15904eabe"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.159
+    },
+    {
+      "id": "paper-bridges",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:11.810Z",
+      "pictures": [
+        {
+          "file": "paper-bridges-ending.png",
+          "sha256": "e208169fa21af92d8c0b55e881e8a0b6b6617b5336969ec430ed1b1d1bdf7f0b"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.997
+    },
+    {
+      "id": "marble-hills",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:13.808Z",
+      "pictures": [
+        {
+          "file": "marble-hills-ending.png",
+          "sha256": "cc547b4770894873196a7baf297b2415c574db87bc704d08adcc9ecadfd2f70e"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.028
+    },
+    {
+      "id": "string-puppets",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:18.837Z",
+      "pictures": [
+        {
+          "file": "string-puppets-ending.png",
+          "sha256": "94102ebfce269ddac0732465402e1ae589b084095e24da88790e9f994c16c234"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.149
+    },
+    {
+      "id": "tangram-parade",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:20.986Z",
+      "pictures": [
+        {
+          "file": "tangram-parade-ending.png",
+          "sha256": "f9d62dd5708d4d702796c781c940c341bebbfe0d4756c47a8535a2d504cf2d67"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.035
+    },
+    {
+      "id": "curling-pond",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:26.021Z",
+      "pictures": [
+        {
+          "file": "curling-pond-ending.png",
+          "sha256": "34c3e18e87ca1e3b17e7ac922dd2cb5de0be944673844336863918ece7c1de9a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.816
+    },
+    {
+      "id": "pin-pictures",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:27.838Z",
+      "pictures": [
+        {
+          "file": "pin-pictures-ending.png",
+          "sha256": "d27fe8f1a7f71f010e677ee73d9b94407e22aab157a543357ba8f04a47f38773"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.14
+    },
+    {
+      "id": "drawing-arm",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:31.980Z",
+      "pictures": [
+        {
+          "file": "drawing-arm-ending.png",
+          "sha256": "1c4995e2a67c8deeb63233a92673b78a9b7b5fd9a65fdc663e530a323a6ebc28"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.725
+    },
+    {
+      "id": "picture-cubes",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:34.705Z",
+      "pictures": [
+        {
+          "file": "picture-cubes-ending.png",
+          "sha256": "ed808d34e64b4e24e68c15c1af62e986798016004842512c332dfba726e09fcb"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.1
+    },
+    {
+      "id": "snow-globes",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:38.806Z",
+      "pictures": [
+        {
+          "file": "snow-globes-ending.png",
+          "sha256": "34988038efcc5b88f906475ff3a25ba2b788173ae15a275b148b35cd3d789aa3"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.29
+    },
+    {
+      "id": "bottle-divers",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:41.099Z",
+      "pictures": [
+        {
+          "file": "bottle-divers-ending.png",
+          "sha256": "d63c6a21fc9d2ef241c796f995b573802662b55b87bf3e03c1e2b199eaf762b3"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.866
+    },
+    {
+      "id": "leapfrog-picnic",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:45.966Z",
+      "pictures": [
+        {
+          "file": "leapfrog-picnic-ending.png",
+          "sha256": "10d0083f1838ecb2738badcd697e7da529f6ef837830b7a8ff48f4496c3ab901"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.032
+    },
+    {
+      "id": "window-sprouts",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:48.998Z",
+      "pictures": [
+        {
+          "file": "window-sprouts-ending.png",
+          "sha256": "2ee08b6488162878a77e05e24086342558835c05cec5eac98ed9a6faa1a888f5"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.492
+    },
+    {
+      "id": "paper-beads",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:51.490Z",
+      "pictures": [
+        {
+          "file": "paper-beads-ending.png",
+          "sha256": "7ed1a5f8ff5135253e90e88a5f73acd63bf7499bbd9be1c3f2289c26bcda2b21"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.846
+    },
+    {
+      "id": "star-pockets",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:55.337Z",
+      "pictures": [
+        {
+          "file": "star-pockets-ending.png",
+          "sha256": "8c923b482351e5e4fce58bba015cea5db7cb2329379b855fccba3199b3e17ad5"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.307
+    },
+    {
+      "id": "parallax-perch",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:45:59.645Z",
+      "pictures": [
+        {
+          "file": "parallax-perch-ending.png",
+          "sha256": "f30f00552ddb2bb27b1a8787ec61aa72e944671dd3304f40e3fab2aa8681558a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.783
+    },
+    {
+      "id": "comet-ribbons",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:01.429Z",
+      "pictures": [
+        {
+          "file": "comet-ribbons-ending.png",
+          "sha256": "80109147bfc733d57510fd1bcd3d8c8849ec1feac6fbce2445b9382747e94b9b"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.377
+    },
+    {
+      "id": "blanket-fort",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:06.807Z",
+      "pictures": [
+        {
+          "file": "blanket-fort-ending.png",
+          "sha256": "504fb9ae447d7a0a9510ec3fbe8265d5654f6d71e31841b47fcc483aec057760"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.091
+    },
+    {
+      "id": "pony-brushes",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:08.899Z",
+      "pictures": [
+        {
+          "file": "pony-brushes-ending.png",
+          "sha256": "42aea4c39c6805f82296374f73619f375719d215637774460f0281dbb8a497a2"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 6.374
+    },
+    {
+      "id": "snow-hares",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:15.273Z",
+      "pictures": [
+        {
+          "file": "snow-hares-ending.png",
+          "sha256": "417e801d66e69ba39282087eed9043e140542466c2c65a632cf59372f4371fbd"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.848
+    },
+    {
+      "id": "skipping-pond",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:17.122Z",
+      "pictures": [
+        {
+          "file": "skipping-pond-ending.png",
+          "sha256": "1d7031ade1442133b0d2123c113a3639fc38919bbcb276d632822e51b71e2dbe"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.448
+    },
+    {
+      "id": "peekaboo-picnic",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:22.571Z",
+      "pictures": [
+        {
+          "file": "peekaboo-picnic-ending.png",
+          "sha256": "6e2bbf296543004c800c515d8052e111a6a5680662723de1d2d13ce87ec54711"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.494
+    },
+    {
+      "id": "siphon-pools",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:27.066Z",
+      "pictures": [
+        {
+          "file": "siphon-pools-ending.png",
+          "sha256": "bc642ebaeeec865dcbb8a187207ca33b8c953597070340f16f6c3ca769b7e8e1"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.551
+    },
+    {
+      "id": "meadow-roundup",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:31.618Z",
+      "pictures": [
+        {
+          "file": "meadow-roundup-ending.png",
+          "sha256": "d5dbd96c90848cd9e82eb995a8e7e967f9639be04cfcec28e8bda1434526203c"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.53
+    },
+    {
+      "id": "balancing-stones",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:34.149Z",
+      "pictures": [
+        {
+          "file": "balancing-stones-ending.png",
+          "sha256": "a1d66d9da571e8dbaf80d30773e039c1d36ecd6a1957047c4208e0cd6a1c0a61"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 7.188
+    },
+    {
+      "id": "sandcastle-beach",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:41.337Z",
+      "pictures": [
+        {
+          "file": "sandcastle-beach-ending.png",
+          "sha256": "889290278e9124c1429f51b2cb3d10f4b5447983bb51e2ab1a9e3416d2970fbf"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.911
+    },
+    {
+      "id": "walking-colours",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:47.249Z",
+      "pictures": [
+        {
+          "file": "walking-colours-ending.png",
+          "sha256": "5cd30e001385e89dd923fd03e3b0622746811a5d991d88fef9207852bc672b92"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 6.804
+    },
+    {
+      "id": "leaf-rubbings",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:54.054Z",
+      "pictures": [
+        {
+          "file": "leaf-rubbings-ending.png",
+          "sha256": "e9f887774c802ff23748263932ca6d6a1bd3f17044dbd5eaa52718ff919a21a6"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.996
+    },
+    {
+      "id": "sundial-picnic",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:46:58.051Z",
+      "pictures": [
+        {
+          "file": "sundial-picnic-ending.png",
+          "sha256": "c5d40ad181c14205d9ebd0fa3004616472b6fe90837cbb3347dcb91eb1bac9a7"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 10.664
+    },
+    {
+      "id": "balloon-animals",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:08.716Z",
+      "pictures": [
+        {
+          "file": "balloon-animals-ending.png",
+          "sha256": "51ce1444aff365521ae3564fb9933d3a7286fe37332681b6e65e3265ec04fe17"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 8.5
+    },
+    {
+      "id": "daisy-wheels",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:17.216Z",
+      "pictures": [
+        {
+          "file": "daisy-wheels-ending.png",
+          "sha256": "bd94f6a0dae2119c3d227d12d774e11844446cd2d86fda8b0b991cabfb30493a"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.438
+    },
+    {
+      "id": "puddle-band",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:19.655Z",
+      "pictures": [
+        {
+          "file": "puddle-band-ending.png",
+          "sha256": "6b0dd3564550f8f840fa379ce7340bd96c91304cccd54ec0eca67fd6f0ce3664"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.626
+    },
+    {
+      "id": "crumb-trail",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:23.283Z",
+      "pictures": [
+        {
+          "file": "crumb-trail-ending.png",
+          "sha256": "888e004903f1346f663e1bb8856501764d563e0f3c32c85ce99de29922af7a47"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 9.079
+    },
+    {
+      "id": "foil-boat-pond",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:32.363Z",
+      "pictures": [
+        {
+          "file": "foil-boat-pond-ending.png",
+          "sha256": "b55f7c1a1ad8a4d5a641923a719646afe3cdbc0d03ecc2cdd3a83bc3243a5843"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.251
+    },
+    {
+      "id": "pulley-loft",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:34.614Z",
+      "pictures": [
+        {
+          "file": "pulley-loft-ending.png",
+          "sha256": "7e327ba67b1dda7630d3c4f940851ae6bb056b410947512a960daa31a28c4526"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.597
+    },
+    {
+      "id": "grain-mill",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:36.212Z",
+      "pictures": [
+        {
+          "file": "grain-mill-ending.png",
+          "sha256": "eff37bc1373a4529c5922fc49e0248b5844d89c161717fa3de207efc79e4d4fb"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.748
+    },
+    {
+      "id": "snowshoe-trail",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:38.960Z",
+      "pictures": [
+        {
+          "file": "snowshoe-trail-ending.png",
+          "sha256": "07dd23e85190df14128b070f703f334d851a0f078b4bb6c2aa5c3a512f025d23"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.065
+    },
+    {
+      "id": "confetti-parade",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:41.026Z",
+      "pictures": [
+        {
+          "file": "confetti-parade-ending.png",
+          "sha256": "29592f43bd57d736a11d51edc145df59553b194b8b37d8067b7746825e4aef65"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 6.151
+    },
+    {
+      "id": "pollen-garden",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:47.178Z",
+      "pictures": [
+        {
+          "file": "pollen-garden-ending.png",
+          "sha256": "799512d9d5f910699b2c58878b40ee4338af7db0bdcdf6a834043006bc3e0ae6"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.25
+    },
+    {
+      "id": "parcel-parachutes",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:48.429Z",
+      "pictures": [
+        {
+          "file": "parcel-parachutes-ending.png",
+          "sha256": "fb99c4b99070ff7ee0ef48d6f2bbe288af93843bd05f2be471be7b2a95728ec2"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.999
+    },
+    {
+      "id": "lily-fountain",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:51.430Z",
+      "pictures": [
+        {
+          "file": "lily-fountain-ending.png",
+          "sha256": "f3c45d1a90aff21b691d3a3b6c6d98318f0012a1f77cf8e3df8a6277b63ad5cb"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.498
+    },
+    {
+      "id": "glowing-postcards",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:56.928Z",
+      "pictures": [
+        {
+          "file": "glowing-postcards-ending.png",
+          "sha256": "9cbe05eb581ed9f709f42ddf1b22461c3a7d94293a84bcd53f12a440c2eea1a3"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.813
+    },
+    {
+      "id": "patchwork-quilt",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:47:58.741Z",
+      "pictures": [
+        {
+          "file": "patchwork-quilt-ending.png",
+          "sha256": "9236046cf7755750def4c25d573c31f6bb9b0c6c28ce32afea636e4a32f3fcf1"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.811
+    },
+    {
+      "id": "pumpkin-wagon",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:00.553Z",
+      "pictures": [
+        {
+          "file": "pumpkin-wagon-ending.png",
+          "sha256": "f6dd958580b1f70187ffc4894f6eaa510b8a676afbe4fb12c06fefecd9e2bcde"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.478
+    },
+    {
+      "id": "bubble-patch",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:05.033Z",
+      "pictures": [
+        {
+          "file": "bubble-patch-ending.png",
+          "sha256": "625411fe910e30ab30e51566ac7f03979901378d881c987c7538f05bbd11a126"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.175
+    },
+    {
+      "id": "treetop-telephone",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:10.209Z",
+      "pictures": [
+        {
+          "file": "treetop-telephone-ending.png",
+          "sha256": "e13a3e46ae62a0cb934d6dabfb1eaaa09c40315fc5027e724d62cf09cd4048f2"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.218
+    },
+    {
+      "id": "wool-spindle",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:14.428Z",
+      "pictures": [
+        {
+          "file": "wool-spindle-ending.png",
+          "sha256": "7c64448fe4ced81d10e332668451f85ff454a756a121670cf14a305cf27a5a11"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.495
+    },
+    {
+      "id": "rainbow-wings",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:19.924Z",
+      "pictures": [
+        {
+          "file": "rainbow-wings-ending.png",
+          "sha256": "d192fe227daa6eea151ae116675f9cd1722292708ced009e20dba76449143f05"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.559
+    },
+    {
+      "id": "keystone-crossing",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:25.484Z",
+      "pictures": [
+        {
+          "file": "keystone-crossing-ending.png",
+          "sha256": "0cb59b43fc57a283d8c79d38e671f1a04bca825dcf91165b5002698a8a6466c0"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.536
+    },
+    {
+      "id": "pebble-spring",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:29.021Z",
+      "pictures": [
+        {
+          "file": "pebble-spring-ending.png",
+          "sha256": "f5c0b537f5018c173acb2087303a85a879afca4a868d6d5b06289e097d2ad807"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.153
+    },
+    {
+      "id": "magic-lantern",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:30.177Z",
+      "pictures": [
+        {
+          "file": "magic-lantern-ending.png",
+          "sha256": "ed0bc8c15083984fd1af2ecbc67d3c6eb7b3b457cc40c7e9ad5b29c5f612fa17"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.903
+    },
+    {
+      "id": "music-box",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:32.081Z",
+      "pictures": [
+        {
+          "file": "music-box-ending.png",
+          "sha256": "c6b8ade8bb52e87eee25b0d5ec5f889fc533f104df5ea7c52b613ee0bba78859"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.411
+    },
+    {
+      "id": "tumbling-tiles",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:37.493Z",
+      "pictures": [
+        {
+          "file": "tumbling-tiles-ending.png",
+          "sha256": "23202bb5f15706ee6a71ad9547892f8e9d82ee1b46b2f8dbb2e9c99a302126a3"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.309
+    },
+    {
+      "id": "duckling-canoe",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:40.803Z",
+      "pictures": [
+        {
+          "file": "duckling-canoe-ending.png",
+          "sha256": "5e923217d4b55396998a81f67a05ac9fd07133cd94545b1a44658edb17d07f64"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.558
+    },
+    {
+      "id": "moonlight-mail",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:43.362Z",
+      "pictures": [
+        {
+          "file": "moonlight-mail-ending.png",
+          "sha256": "7a2fa19b11c0c56bc31342733061e7b9a286ea3dd7be3699ac84bce4c6e9ee96"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.377
+    },
+    {
+      "id": "candle-cottage",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:45.739Z",
+      "pictures": [
+        {
+          "file": "candle-cottage-ending.png",
+          "sha256": "a26aa9c480bc98af38d521980281e64f452526c8823be732b78d2ffc06e24bb3"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 6.376
+    },
+    {
+      "id": "shore-sieves",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:52.116Z",
+      "pictures": [
+        {
+          "file": "shore-sieves-ending.png",
+          "sha256": "cf4c7daeca3d2a816d613ef62bddcb24f8ec93bfd326bfcc99f2b1f8a9009869"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 6.651
+    },
+    {
+      "id": "snowflake-studio",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:58.768Z",
+      "pictures": [
+        {
+          "file": "snowflake-studio-ending.png",
+          "sha256": "1290ca79510676fd94623a958c8ce5454cab2ecea189d1e12a7423484163917d"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.122
+    },
+    {
+      "id": "cuckoo-house",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:48:59.891Z",
+      "pictures": [
+        {
+          "file": "cuckoo-house-ending.png",
+          "sha256": "dba1733496e3979b3bd767eed96799e214749bd8eed2ed0a7e94e552956051ec"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.625
+    },
+    {
+      "id": "canopy-climb",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:03.517Z",
+      "pictures": [
+        {
+          "file": "canopy-climb-ending.png",
+          "sha256": "dfcea4fe88b4d33685e23ae71d63f4bb79d9a297cccf855a064c93b2253c6e15"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.039
+    },
+    {
+      "id": "spinning-tops",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:06.557Z",
+      "pictures": [
+        {
+          "file": "spinning-tops-ending.png",
+          "sha256": "6d0264d1912b55a13244afa85dd1311a265efe72d24cb03c481358fe46a4b2c0"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.834
+    },
+    {
+      "id": "meadow-fences",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:11.392Z",
+      "pictures": [
+        {
+          "file": "meadow-fences-ending.png",
+          "sha256": "f04d8302265d1e656860f2ad3e82b9e1460a9f3d4fbdaeb41db2e4aebf8e2360"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.281
+    },
+    {
+      "id": "star-mobile",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:13.674Z",
+      "pictures": [
+        {
+          "file": "star-mobile-ending.png",
+          "sha256": "894938002910e0dbb0ce37386c2532fd0dd5a1c612d66f49cbcf61c3be81449e"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 0.969
+    },
+    {
+      "id": "marbling-pond",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:14.644Z",
+      "pictures": [
+        {
+          "file": "marbling-pond-ending.png",
+          "sha256": "31fc3c5285f85b197bf1c41963b2bedb70ad6b68acebbeb5371bfc2cfe90ea21"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.533
+    },
+    {
+      "id": "compass-meadow",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:16.177Z",
+      "pictures": [
+        {
+          "file": "compass-meadow-ending.png",
+          "sha256": "92762a4e63d32ba70a8c09db1c6795402f1c53d16b9a772ebf65298a80191488"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.382
+    },
+    {
+      "id": "rain-garden",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:18.561Z",
+      "pictures": [
+        {
+          "file": "rain-garden-ending.png",
+          "sha256": "f9329356df574b56324d8115b64f4db7d7c29e693218a70080d61cee93374019"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.429
+    },
+    {
+      "id": "sand-pendulum",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:19.990Z",
+      "pictures": [
+        {
+          "file": "sand-pendulum-ending.png",
+          "sha256": "5026d4b9d8d3cfe227075bd4adfedba5c1618da65ec63a735334713a0602b624"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.869
+    },
+    {
+      "id": "acorn-run",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:23.860Z",
+      "pictures": [
+        {
+          "file": "acorn-run-ending.png",
+          "sha256": "8f4d402f1d7b23d0a1b0f58bd373ba8e6b443217bcc782e7a7cd3c97c089fe45"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.694
+    },
+    {
+      "id": "rockpool-printshop",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:25.557Z",
+      "pictures": [
+        {
+          "file": "rockpool-printshop-ending.png",
+          "sha256": "c581f840b7718a23064438e453462f2689999ac8f479bfc52e361a28c4f351f6"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.626
+    },
+    {
+      "id": "clockwork-carousel",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:29.184Z",
+      "pictures": [
+        {
+          "file": "clockwork-carousel-ending.png",
+          "sha256": "aed0535ee41198ebdfdc41052b52c9bc500dbe4c850ffad50ff0f4b8ebb7777f"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4.657
+    },
+    {
+      "id": "bell-tower",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:33.843Z",
+      "pictures": [
+        {
+          "file": "bell-tower-ending.png",
+          "sha256": "8e1a27ec38ddab4442d01aeca473cdb519f8c63b2c0ee5d5664a8575bd8feecd"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.712
+    },
+    {
+      "id": "reef-sketcher",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:35.556Z",
+      "pictures": [
+        {
+          "file": "reef-sketcher-ending.png",
+          "sha256": "ebfdab31e3ae5ddb4fa6e3817b97ac1ba4a2228edc2f2a560bdfbc9bb0d7fd90"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 4
+    },
+    {
+      "id": "popup-book",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:39.556Z",
+      "pictures": [
+        {
+          "file": "popup-book-ending.png",
+          "sha256": "86c38f55313c3a2cbe971cb855122cb32d001d7bb9003d40b99269074156ef20"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.126
+    },
+    {
+      "id": "button-market",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:42.683Z",
+      "pictures": [
+        {
+          "file": "button-market-ending.png",
+          "sha256": "8cdf256c9ed142f1583eae40073ce0051e4548721892bf8a621934c4d894dd9d"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 3.057
+    },
+    {
+      "id": "glider-fair",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:45.741Z",
+      "pictures": [
+        {
+          "file": "glider-fair-ending.png",
+          "sha256": "73636de188f389f23dbb1b1a2ac8e4551105c2f67de4a05f26f6dcec542a0a16"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.434
+    },
+    {
+      "id": "echo-canyon",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:48.175Z",
+      "pictures": [
+        {
+          "file": "echo-canyon-ending.png",
+          "sha256": "e16b13dacbbd1b6cd939000ba232076f43c30741ffb267416520eb60db146faf"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.126
+    },
+    {
+      "id": "pocket-planetarium",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:50.302Z",
+      "pictures": [
+        {
+          "file": "pocket-planetarium-ending.png",
+          "sha256": "f10dc7f54b107361de3670868f95d621d4dd6c8d4dc70520f7f8e39497f9db26"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.969
+    },
+    {
+      "id": "ripple-pond",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:52.272Z",
+      "pictures": [
+        {
+          "file": "ripple-pond-ending.png",
+          "sha256": "081f600ca6346a12bbdc0ea9e7651c220cf9ee75e1fb71d02e9e751814b29501"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 2.943
+    },
+    {
+      "id": "skate-bows",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:49:55.215Z",
+      "pictures": [
+        {
+          "file": "skate-bows-ending.png",
+          "sha256": "ea000581727a741f927e9e26e81ab8a05cdd7280031ba082c9e15f4d76db5591"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 5.55
+    },
+    {
+      "id": "starlight-window",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:50:00.766Z",
+      "pictures": [
+        {
+          "file": "starlight-window-ending.png",
+          "sha256": "1f675d9caf5bc90ed7823a3becc8242829515860c127e34bfccfea6986478ecd"
+        }
+      ],
+      "status": "pass",
+      "elapsedSeconds": 1.106
+    },
+    {
+      "id": "star-harp",
+      "surface": "title",
+      "locale": "en-GB",
+      "started": "2026-12-12T08:50:01.874Z",
+      "pictures": [],
+      "status": "fail",
+      "error": "mouse.move: Target page, context or browser has been closed",
+      "elapsedSeconds": 2.232
+    }
+  ],
+  "hostLaunches": [
+    {
+      "startedAt": "2026-12-12T08:42:56.543Z",
+      "hostPid": 158744,
+      "endpointDiscovery": "verified fresh loopback listener",
+      "inheritedEndpointSeen": false,
+      "inheritedEndpointConnected": false,
+      "connections": 1,
+      "nativePaintClock": {
+        "nativeVisibleByMs": 1421,
+        "previousSimpleSampleMs": 3440,
+        "firstRichPaintByMs": 3659,
+        "firstSampleColours": 1,
+        "lastSampleColours": 60
+      },
+      "verifiedListener": {
+        "pid": 47240,
+        "loopback": true,
+        "profile": true,
+        "host": true,
+        "engine": "scoped-wmi"
+      },
+      "listenerVerifiedByMs": 4418,
+      "privateEndpointCount": 1,
+      "privatePortCount": 1,
+      "newPrivateEndpointSeen": false,
+      "freshEndpointByMs": 4443,
+      "connectedByMs": 4487,
+      "gameDocumentByMs": 4487,
+      "menuMs": 4520,
+      "pastOriginal30s": false,
+      "menuOnInheritedEndpoint": false,
+      "documentPaint": {
+        "firstContentfulPaintFromLaunchMs": 3622,
+        "interactiveDocumentFromLaunchMs": 3325,
+        "loadEventFromLaunchMs": 3362
+      },
+      "shipActionableByMs": 4600,
+      "ownedBrowserObserved": true,
+      "closeMethod": "existing verified child after helper exit 4",
+      "requestCloseMs": 3993,
+      "hostExit": 0,
+      "ownedBrowserExited": true,
+      "ownedBrowserExitWaitMs": 581
+    }
+  ],
+  "interruption": "locator.count: Target page, context or browser has been closed",
+  "finished": "2026-12-12T08:50:09.317Z",
+  "passed": 126,
+  "totalExpected": 276
+}

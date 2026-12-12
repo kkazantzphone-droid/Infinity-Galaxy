@@ -1,0 +1,11 @@
+{
+  "sourceRevision": "f41daebad79973322675cc192ab3c3c57bb9e53a",
+  "reason": "Corrected source prioritized after a reproducible desktop HTML text drag",
+  "requestedAt": "2026-12-12T08:50:03.9951651Z",
+  "lastCompleted": "skate-bows",
+  "surface": "title",
+  "completedRows": 125,
+  "hostPid": 158744,
+  "verifiedParentPid": 90856,
+  "normalWindowClose": true
+}
