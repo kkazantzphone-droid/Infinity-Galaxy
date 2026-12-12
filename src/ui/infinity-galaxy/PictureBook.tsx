@@ -190,6 +190,7 @@ for (const id of [
   'curling-pond',
   'spiral-brook',
   'mooring-post',
+  'soap-skiffs',
 ])
   topicsByStory.set(id, 'water');
 for (const id of [
