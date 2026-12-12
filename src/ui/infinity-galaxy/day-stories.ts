@@ -451,7 +451,17 @@ import { SpinningBasket } from './spinning-basket/SpinningBasket';
 import { basketCopy } from './spinning-basket/copy';
 import basketCopyInvitation from './spinning-basket/kitchen.webp';
 
+import { WovenSleeves } from './woven-sleeves/WovenSleeves';
+import { sleeveCopy } from './woven-sleeves/copy';
+import sleeveCopyInvitation from './woven-sleeves/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'woven-sleeves',
+    Board: WovenSleeves,
+    copy: sleeveCopy,
+    image: sleeveCopyInvitation,
+  },
   {
     id: 'spinning-basket',
     Board: SpinningBasket,

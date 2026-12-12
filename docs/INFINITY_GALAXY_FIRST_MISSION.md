@@ -142,6 +142,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Moa the dormouse with a wooden hen and a red crank                     | Turn the crank and watch the wooden wheels lift the birds. Move the gold axle so the hen can reach her grain. Turn the blue wheel so the woodpecker can bow with her tail up. Play with both birds again at the end.          |
 | Lisbeth with painted wooden owls and foxes                             | Lift a painted top and slide the smaller closed toy into the larger one. Turn the lid to join the golden feather along its seam. Open your finished owl and fox families to find the keepsakes you hid.                       |
 | Runa with wet picnic leaves in a clear spinner                         | Turn the basket and watch drops fly off the leaves into the bowl. Brake before you pour, then lift each of your picnic plates to see the water you collected.                                                                 |
+| Solveig the fox holding two wooden rings                               | Push the rings together to open the woven sleeve. Slide in the rolled chart or flower bundle and pull the rings apart. Lift each parcel by the handle, choose the ribbon colours and open your own deliveries again.          |
 
 ## Night Watch stories
 

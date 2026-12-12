@@ -1,0 +1,90 @@
+.solveig-sleeves {
+  box-sizing: border-box;
+  width: min(100%, 46rem);
+  margin-inline: auto;
+  padding: 0.45rem;
+  background: #334844;
+  color: #fff4d4;
+  border: 1px solid #d4ae75;
+  border-radius: 0.9rem;
+}
+.solveig-sleeves header,
+.solveig-gallery,
+.solveig-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.solveig-sleeves header {
+  justify-content: space-between;
+}
+.solveig-sleeves h2 {
+  margin: 0.25rem;
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+}
+.solveig-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.64rem;
+  touch-action: pinch-zoom;
+  margin: 0.25rem 0;
+}
+.solveig-scene [role='button'] {
+  cursor: grab;
+}
+.solveig-scene [role='button']:active {
+  cursor: grabbing;
+}
+.solveig-tools,
+.solveig-gallery {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.solveig-sleeves button {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-grid;
+  place-items: center;
+  background: #405b52;
+  border: 2px solid #cfbc8d;
+  border-radius: 0.65rem;
+  color: #fff2c4;
+  padding: 0.28rem;
+}
+.solveig-sleeves button svg {
+  width: 26px;
+  height: 26px;
+}
+.solveig-sleeves button:disabled {
+  opacity: 0.44;
+}
+.solveig-sleeves button[aria-pressed='true'],
+.solveig-sleeves button[data-sleeve-action='keep']:enabled {
+  background: #52763f;
+  border-color: #ffe682;
+}
+.solveig-sleeves :focus-visible {
+  outline: 3px solid #ffe79e;
+  outline-offset: 1px;
+}
+.solveig-gallery button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 49%;
+  font-size: 0.84rem;
+  text-align: start;
+}
+.solveig-gallery img {
+  width: 44px;
+  height: 27px;
+  object-fit: contain;
+}
+.solveig-sleeves p {
+  margin: 0.38rem 0.25rem 0.1rem;
+  min-height: 2.5em;
+  line-height: 1.2;
+  text-align: center;
+}
