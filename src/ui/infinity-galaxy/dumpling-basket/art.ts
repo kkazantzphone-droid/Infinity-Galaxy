@@ -1,0 +1,13 @@
+import pea from './pea.webp';
+import carrot from './carrot.webp';
+import mushroom from './mushroom.webp';
+import mouse from './mouse.webp';
+import fawn from './fawn.webp';
+export const ingredients = { pea, carrot, mushroom };
+export const guests = [mouse, fawn] as const;
+export { default as basket } from './basket.webp';
+export { default as cook } from './mei.webp';
+export { default as table } from './table.webp';
+export { default as plate } from './plate.webp';
+export { default as skin } from './skin.webp';
+export { default as belly } from './belly.webp';
