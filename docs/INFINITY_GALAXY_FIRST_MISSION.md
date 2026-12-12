@@ -132,6 +132,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Neri with two colourful rims on a wooden roller                        | Push the roller across each garden. Equal rims print straight tracks. Fit a larger rim on one side and the paths curve. Flip it, roll back or change the ink. Open both postcards to see the marks you really made.           |
 | Beni the badger with two little flower wagons                          | Pull back the gold wagon and let go. Try spring bumpers to send the blue wagon ahead, or cloth loops to carry both to the picnic. Load a basket or change the pull. Replay both stops to see where your wagons rolled.        |
 | Nyla's striped rabbit and bird pictures                                | Slide the striped screen across the picture. Narrow its gaps to see a single pose. Pin two different poses for the rabbit and two for the bird, then move each finished picture again.                                        |
+| Etta's ibex on two pebble slopes                                       | Tip pebbles onto the hillside and watch them tumble into place. Scoop some back up and fill a steep step until Etta can walk across. Visit both trails to see the slopes and hoofprints you made.                             |
 
 ## Night Watch stories
 

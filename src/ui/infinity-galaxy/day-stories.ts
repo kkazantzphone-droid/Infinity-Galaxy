@@ -411,7 +411,17 @@ import { StripedParade } from './striped-parade/StripedParade';
 import { paradeCopy } from './striped-parade/copy';
 import paradeCopyInvitation from './striped-parade/studio.webp';
 
+import { PebblePaths } from './pebble-paths/PebblePaths';
+import { pebblePathCopy } from './pebble-paths/copy';
+import pebblePathCopyInvitation from './pebble-paths/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'pebble-paths',
+    Board: PebblePaths,
+    copy: pebblePathCopy,
+    image: pebblePathCopyInvitation,
+  },
   {
     id: 'striped-parade',
     Board: StripedParade,
