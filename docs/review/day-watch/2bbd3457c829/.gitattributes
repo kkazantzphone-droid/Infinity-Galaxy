@@ -1,0 +1,2 @@
+# The SHA-256 ledgers identify the original serialized Windows measurements.
+*.json -text whitespace=cr-at-eol
