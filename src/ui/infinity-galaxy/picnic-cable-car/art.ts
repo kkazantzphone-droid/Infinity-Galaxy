@@ -1,0 +1,13 @@
+import puppy from './puppy.webp';
+import rabbit from './rabbit.webp';
+import carrots from './carrots.webp';
+import kitten from './kitten.webp';
+import yarn from './yarn.webp';
+import bone from './bone.webp';
+export const portraits = { puppy, rabbit, carrots, kitten, yarn, bone };
+export { default as valley } from './valley.webp';
+export { default as basket } from './basket.webp';
+export { default as front } from './basket-front.webp';
+export { default as handle } from './handle.webp';
+export { default as dagny } from './dagny.webp';
+export { default as blanket } from './blanket.webp';

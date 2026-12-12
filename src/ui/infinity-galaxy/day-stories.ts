@@ -511,7 +511,17 @@ import { SpinningColourDiscs } from './spinning-colour-discs/SpinningColourDiscs
 import { discCopy } from './spinning-colour-discs/copy';
 import discCopyInvitation from './spinning-colour-discs/invitation.webp';
 
+import { PicnicCableCar } from './picnic-cable-car/PicnicCableCar';
+import { cableCopy } from './picnic-cable-car/copy';
+import cableCopyInvitation from './picnic-cable-car/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'picnic-cable-car',
+    Board: PicnicCableCar,
+    copy: cableCopy,
+    image: cableCopyInvitation,
+  },
   {
     id: 'spinning-colour-discs',
     Board: SpinningColourDiscs,
