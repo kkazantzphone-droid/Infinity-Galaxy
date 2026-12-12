@@ -467,7 +467,17 @@ import { PicnicButterChurn } from './picnic-butter-churn/PicnicButterChurn';
 import { butterCopy } from './picnic-butter-churn/copy';
 import butterCopyInvitation from './picnic-butter-churn/invitation.webp';
 
+import { BridgeLanternWalk } from './bridge-lantern-walk/BridgeLanternWalk';
+import { walkCopy } from './bridge-lantern-walk/copy';
+import walkCopyInvitation from './bridge-lantern-walk/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'bridge-lantern-walk',
+    Board: BridgeLanternWalk,
+    copy: walkCopy,
+    image: walkCopyInvitation,
+  },
   {
     id: 'picnic-butter-churn',
     Board: PicnicButterChurn,
