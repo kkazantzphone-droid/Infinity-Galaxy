@@ -507,7 +507,17 @@ import { RibbonReels } from './ribbon-reels/RibbonReels';
 import { reelCopy } from './ribbon-reels/copy';
 import reelCopyInvitation from './ribbon-reels/invitation.webp';
 
+import { SpinningColourDiscs } from './spinning-colour-discs/SpinningColourDiscs';
+import { discCopy } from './spinning-colour-discs/copy';
+import discCopyInvitation from './spinning-colour-discs/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'spinning-colour-discs',
+    Board: SpinningColourDiscs,
+    copy: discCopy,
+    image: discCopyInvitation,
+  },
   {
     id: 'ribbon-reels',
     Board: RibbonReels,

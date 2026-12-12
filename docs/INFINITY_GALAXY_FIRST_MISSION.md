@@ -156,6 +156,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Rikke with a wooden ribbon ladder and little painted garden pictures   | Tip the top board to tumble the pictures. Catch a block and let the next ribbon hinge turn. Try the other side, then revisit the two painted ladders and the catches you chose.                                                 |
 | Tuva with four flower shapes beside two walled gardens                 | Choose a flower and touch a garden bed. Beds that share a stone wall need different blooms. A corner is fine! Replant a striped border, open each gate and visit the two gardens you planted with the bee.                      |
 | Vigga with a wooden cherry reel and a pink picnic ribbon               | Hold the wooden handle low and pull to bring the reel towards you. Hold it high to roll it back. Tie both ribbons beside their matching baskets, then watch how your two reels turned.                                          |
+| Kaisa with two coloured paper circles and a wooden thumbwheel          | Slide the paper ear to show more of one colour. Spin the wheel and compare the mixed circle with the fox’s sun or the moth’s moon. Pin both badges and visit the two dancers with the papers you chose.                         |
 
 ## Night Watch stories
 
