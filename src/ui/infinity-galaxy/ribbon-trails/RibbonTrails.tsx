@@ -46,6 +46,20 @@ export function RibbonTrails({
     setPrints([...prints.filter((p) => !same(p, spot)), { ...spot, mark }]);
     setHint(false);
   }
+  function touchFlower(target: Spot) {
+    if (same(target, spot)) {
+      stamp();
+      return;
+    }
+    const size = ribbon === 'ring' ? 6 : 12,
+      index = (s: Spot) => s.station + (s.reverse ? 6 : 0);
+    const distance = (index(target) - index(spot) + size) % size;
+    const next = travel(spot, ribbon, distance <= size / 2 ? 1 : -1);
+    setSpot(next);
+    setHint(false);
+    if (same(target, next))
+      setPrints([...prints.filter((p) => !same(p, next)), { ...next, mark }]);
+  }
   function keep() {
     if (
       ribbon !== (stage ? 'half-twist' : 'ring') ||
@@ -105,6 +119,8 @@ export function RibbonTrails({
         ribbon={view.ribbon}
         prints={[...guides, ...view.prints]}
         spot={spot}
+        onWalk={stage < 2 ? setSpot : undefined}
+        onFlower={stage < 2 ? touchFlower : undefined}
       />
       {stage < 2 ? (
         <>

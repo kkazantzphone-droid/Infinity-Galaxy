@@ -1,4 +1,6 @@
-import { stations } from './trail';
+import { useRef } from 'react';
+import type { PointerEvent } from 'react';
+import { stations, travel } from './trail';
 import type { Ribbon, Spot } from './trail';
 
 const samples = 72;
@@ -18,9 +20,13 @@ export function RibbonPicture({
   ribbon,
   spot,
   prints,
+  onWalk,
+  onFlower,
 }: {
   ribbon: Ribbon;
   spot: Spot;
+  onWalk: ((spot: Spot) => void) | undefined;
+  onFlower: ((spot: Spot) => void) | undefined;
   prints: readonly (Spot & { mark: string })[];
 }) {
   const panels = Array.from({ length: samples }, (_, i) => i).sort(
@@ -35,9 +41,77 @@ export function RibbonPicture({
       ribbon,
     );
   }
+  const gesture = useRef<{
+    id: number;
+    startX: number;
+    startY: number;
+    spot: Spot;
+    moved: boolean;
+    flower: Spot | null;
+  } | null>(null);
+  function coords(e: PointerEvent<SVGSVGElement>) {
+    const matrix = e.currentTarget.getScreenCTM();
+    return matrix
+      ? new DOMPoint(e.clientX, e.clientY).matrixTransform(matrix.inverse())
+      : null;
+  }
+  function down(e: PointerEvent<SVGSVGElement>) {
+    const at = coords(e);
+    if (!at || !onWalk || gesture.current) return;
+    const distance = (s: Spot) => {
+      const [cx = 0, cy = 0] = location(s);
+      return Math.hypot(at.x - cx, at.y - cy);
+    };
+    const flower = prints
+      .filter((p) => ribbon === 'half-twist' || !p.reverse)
+      .sort((a, b) => distance(a) - distance(b))[0];
+    const hit = flower && distance(flower) < 15 ? flower : null;
+    if (!hit && distance(spot) > 20) return;
+    gesture.current = {
+      id: e.pointerId,
+      startX: at.x,
+      startY: at.y,
+      spot,
+      moved: false,
+      flower: hit,
+    };
+    e.currentTarget.setPointerCapture(e.pointerId);
+  }
+  function move(e: PointerEvent<SVGSVGElement>) {
+    const g = gesture.current,
+      at = coords(e);
+    if (!g || g.id !== e.pointerId || !at) return;
+    if (Math.hypot(at.x - g.startX, at.y - g.startY) > 6) g.moved = true;
+    for (const direction of [1, -1] as const) {
+      const next = travel(g.spot, ribbon, direction),
+        [cx = 0, cy = 0] = location(next);
+      if (Math.hypot(at.x - cx, at.y - cy) < 17) {
+        g.spot = next;
+        onWalk?.(next);
+        break;
+      }
+    }
+  }
+  function up(e: PointerEvent<SVGSVGElement>) {
+    const g = gesture.current;
+    if (!g || g.id !== e.pointerId) return;
+    move(e);
+    gesture.current = null;
+    if (!g.moved && g.flower) onFlower?.(g.flower);
+  }
   const [x, y] = location(spot);
   return (
-    <svg viewBox="0 0 264 145" aria-hidden="true">
+    <svg
+      viewBox="0 0 264 145"
+      aria-hidden="true"
+      style={{ touchAction: onWalk ? 'none' : 'auto' }}
+      onPointerDown={down}
+      onPointerMove={move}
+      onPointerUp={up}
+      onPointerCancel={() => {
+        gesture.current = null;
+      }}
+    >
       {panels.map((i) => {
         const a = (i * 2 * Math.PI) / samples,
           b = ((i + 1) * 2 * Math.PI) / samples;
@@ -88,7 +162,7 @@ export function RibbonPicture({
           </text>
         );
       })}
-      <g transform={'translate(' + x + ' ' + y + ')'}>
+      <g data-ladybird="" transform={'translate(' + x + ' ' + y + ')'}>
         <circle r="8" fill="#c94d3b" stroke="#382d29" strokeWidth="2" />
         <path d="M0 -7V7" stroke="#352e26" strokeWidth="2" />
         <circle cx="-4" cy="-2" r="1.6" />

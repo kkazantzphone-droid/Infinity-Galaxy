@@ -36,6 +36,55 @@ async function keyboardPress(control) {
   assert.fail('Tab could not reach ' + control);
 }
 
+async function tracePaint(p, input, press) {
+  const svg = p.locator('.marta>svg');
+  await svg.scrollIntoViewIfNeeded();
+  const points = await svg.evaluate((el) =>
+    [0, 1].map((n) => {
+      const t = (n * Math.PI) / 3;
+      const pt = new window.DOMPoint(
+        132 + 92 * Math.cos(t),
+        73 + 92 * 0.39 * Math.sin(t) - 7,
+      ).matrixTransform(el.getScreenCTM());
+      return { x: pt.x, y: pt.y };
+    }),
+  );
+  const [a, b] = points;
+  if (input === 'mouse') {
+    await p.mouse.move(a.x, a.y);
+    await p.mouse.down();
+    await p.mouse.move(b.x, b.y, { steps: 10 });
+    await p.mouse.up();
+  } else {
+    const session = await p.context().newCDPSession(p);
+    try {
+      await session.send('Input.dispatchTouchEvent', {
+        type: 'touchStart',
+        touchPoints: [a],
+      });
+      await session.send('Input.dispatchTouchEvent', {
+        type: 'touchMove',
+        touchPoints: [b],
+      });
+      await session.send('Input.dispatchTouchEvent', {
+        type: 'touchEnd',
+        touchPoints: [],
+      });
+    } finally {
+      await session.detach();
+    }
+  }
+  await p.locator('[data-spot="1,0"]').waitFor();
+  await press(svg.locator('text').first());
+  await p.locator('[data-spot="2,0"]').waitFor();
+  assert.equal(
+    await svg
+      .locator('text')
+      .allTextContents()
+      .then((a) => a.includes('✿')),
+    true,
+  );
+}
 test('the two ribbon trails are stamped offline from the title and saved map', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'infinity-parade-'));
   const saved = join(dir, 'three-beacon-flight.html');
@@ -124,6 +173,7 @@ test('the two ribbon trails are stamped offline from the title and saved map', a
               .screenshot({ path: join(screenshots, 'first.png') });
           }
 
+          if (input !== 'keyboard') await tracePaint(page, input, press);
           await leaveTrails(page, press);
           await enter();
           await firstRibbon(page, press);
