@@ -527,7 +527,17 @@ import { SandglassTeaRoom } from './sandglass-tea-room/SandglassTeaRoom';
 import { teaCopy } from './sandglass-tea-room/copy';
 import teaCopyInvitation from './sandglass-tea-room/invitation.webp';
 
+import { FireflyCounter } from './firefly-counter/FireflyCounter';
+import { counterCopy } from './firefly-counter/copy';
+import counterCopyInvitation from './firefly-counter/observatory.webp';
+
 export const dayStories = [
+  {
+    id: 'firefly-counter',
+    Board: FireflyCounter,
+    copy: counterCopy,
+    image: counterCopyInvitation,
+  },
   {
     id: 'sandglass-tea-room',
     Board: SandglassTeaRoom,
