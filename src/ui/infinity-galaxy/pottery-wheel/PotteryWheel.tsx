@@ -1,6 +1,7 @@
 import { useId, useLayoutEffect, useReducer, useRef, useState } from 'react';
 import type { ButtonHTMLAttributes, KeyboardEvent, PointerEvent } from 'react';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+import { StoryButton } from '../StoryButton';
 import {
   bands,
   freshClay,
@@ -514,16 +515,15 @@ export function PotteryWheel({
         <h2 ref={heading} id={id} tabIndex={-1}>
           {marketOpen ? copy.ending : copy.title}
         </h2>
-        <button
+        <StoryButton
           className="pottery-home"
           data-pottery-action="home"
-          type="button"
           aria-label={copy.home}
-          onClick={onHome}
+          press={onHome}
         >
           <Icon kind="home" />
           <span>{copy.home}</span>
-        </button>
+        </StoryButton>
       </header>
       <div className="pottery-picture">
         <img

@@ -7,7 +7,7 @@ import test from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
 import { assertThreeBeacons, threeBeaconMap } from './gulls-side-trip.mjs';
-import { pottery } from './pottery-wheel-route.mjs';
+import { pottery, shapeBand } from './pottery-wheel-route.mjs';
 
 const game = process.env.INFINITY_GALAXY_POTTERY_HTML
   ? pathToFileURL(resolve(process.env.INFINITY_GALAXY_POTTERY_HTML))
@@ -119,6 +119,19 @@ test('Pottery Wheel is playable from the harbour and the saved map', async (t) =
       }
       try {
         await fromMap();
+        if (input === 'touch') {
+          await press(page.locator('[data-pottery-order="bowl"]'));
+          await shapeBand(page, press, 'bowl', 'rim', 100);
+          // Android can deliver the first tap after a drag without a click.
+          await page.locator(pottery.home).evaluate((el) =>
+            el.addEventListener('touchend', (event) => event.preventDefault(), {
+              once: true,
+              passive: false,
+            }),
+          );
+          await returnHome(page, press);
+          await fromMap();
+        }
         await pottery.first(page, press);
         await returnHome(page, press);
         await fromMap();
