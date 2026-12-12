@@ -1,0 +1,16 @@
+▶ the two ribbon trails are stamped offline from the title and saved map
+  ✔ harbour · el-GR · touch (5390.960971ms)
+  ✔ saved map · el-GR · touch (5610.342644ms)
+  ✔ harbour · de-DE · keyboard (3659.134944ms)
+  ✔ saved map · de-DE · keyboard (4115.11491ms)
+  ✔ harbour · en-GB · mouse (3959.656392ms)
+  ✔ saved map · en-GB · mouse (4304.738099ms)
+✔ the two ribbon trails are stamped offline from the title and saved map (28162.516046ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28441.148731

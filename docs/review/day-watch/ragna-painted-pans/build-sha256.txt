@@ -1,0 +1,2 @@
+e8ea7a7e235088605b32cd86b1469990021968b34fe8853a1f9315766dad0454  beads/.cache/galaxy-delivery/Infinity-Galaxy.html
+51bf267833862b48164cc7c68a4a81d02e054c1ac93177f4540417d84e1d93b6  beads/.cache/desktop-preview/game.html

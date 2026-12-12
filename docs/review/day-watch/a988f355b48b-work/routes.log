@@ -1,0 +1,26 @@
+▶ the two flower ferries are moored offline from the title and saved map
+  ✔ harbour · el-GR · touch (11113.344277ms)
+  ✔ saved map · el-GR · touch (11010.695314ms)
+  ✔ harbour · de-DE · keyboard (9840.339766ms)
+  ✔ saved map · de-DE · keyboard (9375.327843ms)
+  ✔ harbour · en-GB · mouse (9792.011597ms)
+  ✔ saved map · en-GB · mouse (9418.773997ms)
+  ✔ Greek saved map · wind and tighten the pictured ferry line (4864.541568ms)
+✔ the two flower ferries are moored offline from the title and saved map (71010.825472ms)
+▶ the two picnic plates are spun and served offline from the title and saved map
+  ✔ harbour · el-GR · touch (9256.77394ms)
+  ✔ saved map · el-GR · touch (9304.247657ms)
+  ✔ harbour · de-DE · keyboard (8266.858767ms)
+  ✔ saved map · de-DE · keyboard (9228.024515ms)
+  ✔ harbour · en-GB · mouse (8634.59852ms)
+  ✔ saved map · en-GB · mouse (8625.359009ms)
+✔ the two picnic plates are spun and served offline from the title and saved map (58953.227798ms)
+✔ a finger on the painted crank controls its angle, water and both picnic receipts at 320px (5694.030495ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 71493.471173

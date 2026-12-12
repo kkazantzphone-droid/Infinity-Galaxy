@@ -1,0 +1,3 @@
+# Independent replay of the published 125-story pair
+
+PR #3 at a988f355b48b3e95bdc179c217b79300e9cd6db7. Work independently downloaded both artifacts from b1e26bb6b079c82870c3457938f3d0b417f0e18e, extracted the archive, and matched SHA-256 for the ZIP, executable and HTML to COD-0223. The scripts and route helpers came from the exact integration source. Both Runa’s Spinning Picnic Basket and Sigrid’s Flower Ferry reached the ending from both ordinary HTML entrances across all three locales. The additional narrow painted-crank and painted-line checks passed. All 16 test results passed. Local’s native results include both stories in docs/review/day-watch/27ab920f68e2/windows-results.json. Local performed the actual Windows runs. Work independently replayed the HTML.
