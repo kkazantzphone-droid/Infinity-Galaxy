@@ -1,0 +1,16 @@
+▶ the two flower ferries are moored offline from the title and saved map
+  ✔ harbour · el-GR · touch (5866.794355ms)
+  ✔ saved map · el-GR · touch (5722.779736ms)
+  ✔ harbour · de-DE · keyboard (2355.36235ms)
+  ✔ saved map · de-DE · keyboard (3305.085742ms)
+  ✔ harbour · en-GB · mouse (5757.717458ms)
+  ✔ saved map · en-GB · mouse (4566.683674ms)
+✔ the two flower ferries are moored offline from the title and saved map (28523.695474ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28800.333953

@@ -1,0 +1,14 @@
+▶ Picnic Railway is playable from the harbour and the saved map
+  ✔ el-GR / touch (20440.149289ms)
+  ✔ de-DE / touch (19507.887556ms)
+  ✔ de-DE / keyboard (9147.684745ms)
+  ✔ en-GB / mouse (18573.467894ms)
+✔ Picnic Railway is playable from the harbour and the saved map (83726.274829ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84164.660424
