@@ -455,7 +455,17 @@ import { WovenSleeves } from './woven-sleeves/WovenSleeves';
 import { sleeveCopy } from './woven-sleeves/copy';
 import sleeveCopyInvitation from './woven-sleeves/invitation.webp';
 
+import { PaperLoopGarlands } from './paper-loop-garlands/PaperLoopGarlands';
+import { garlandCopy } from './paper-loop-garlands/copy';
+import garlandCopyInvitation from './paper-loop-garlands/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'paper-loop-garlands',
+    Board: PaperLoopGarlands,
+    copy: garlandCopy,
+    image: garlandCopyInvitation,
+  },
   {
     id: 'woven-sleeves',
     Board: WovenSleeves,
