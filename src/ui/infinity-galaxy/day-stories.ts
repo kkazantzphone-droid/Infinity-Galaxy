@@ -407,7 +407,17 @@ import { BumperCarts } from './bumper-carts/BumperCarts';
 import { bumperCopy } from './bumper-carts/copy';
 import bumperCopyInvitation from './bumper-carts/invitation.webp';
 
+import { StripedParade } from './striped-parade/StripedParade';
+import { paradeCopy } from './striped-parade/copy';
+import paradeCopyInvitation from './striped-parade/studio.webp';
+
 export const dayStories = [
+  {
+    id: 'striped-parade',
+    Board: StripedParade,
+    copy: paradeCopy,
+    image: paradeCopyInvitation,
+  },
   {
     id: 'bumper-carts',
     Board: BumperCarts,
