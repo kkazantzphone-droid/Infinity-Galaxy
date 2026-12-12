@@ -1,0 +1,7 @@
+# Tuva’s Neighbour Gardens
+
+Isolated source 5dd73215bd9e4300f1e865885d6adf8cb88c8cc9, tested tree e6cbd16fb7f40abeddf53eb779811e66214fd76c. The child chooses a flower and plants an entire bed. Adjacent beds that share a stone wall need distinct flower types. Beds meeting at a corner may match. Dashed borders identify precisely which shared edges need attention. Both finished gardens retain their actual plantings, and the bee visits the flower species present in each. Four pictograms distinguish the flowers as well as their colours.
+
+The pinned gate passed formatting, lint, type checks, 131 unit tests and the release build after a fresh frozen install. Offline HTML and the desktop HTML payload each completed six routes from both ordinary entrances in Greek touch, German keyboard and British English mouse. These cover an empty gate, an actual shared-edge clash, recovery by replanting, multiple valid arrangements, both endings, cold reopening, replay and focus on return. The offline flight export stayed byte-identical. Desktop Chromium checks preserved all three synthetic slots and the unfinished Numeria sequence. The desktop checker runs beside game.html in .cache/desktop-preview.
+
+Local can take the neighbour-gardens directory, unit and route tests and the small NightStories registration into its current catalogue. Integrated offline and actual extracted Windows x64 acceptance remain pending.

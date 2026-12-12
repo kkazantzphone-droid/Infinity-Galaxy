@@ -1,0 +1,2 @@
+33d96bd85c0f30904252e867d052a8801e1b3b0b377cf8e8f11dae2ed21c62d7  galaxy-delivery/Infinity-Galaxy.html
+5669d5fa9d1429542fee9052b3df5874e523ea5c922aba6b6cfa4769e8aae877  desktop-preview/game.html
