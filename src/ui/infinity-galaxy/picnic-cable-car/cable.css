@@ -1,0 +1,112 @@
+.dagny-cable {
+  color: #fff3dc;
+  background: #2c4234;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.dagny-cable header,
+.cable-tools,
+.cable-guests,
+.cable-clue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+.dagny-cable header {
+  justify-content: space-between;
+}
+.dagny-cable h2 {
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+  margin: 0.2rem 0;
+}
+.dagny-cable button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.24rem;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid #d5bd85;
+  border-radius: 0.65rem;
+  color: #fff4d8;
+  background: #3c5a40;
+  font: inherit;
+}
+.dagny-cable button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.dagny-cable button[aria-pressed='true'],
+.dagny-cable [data-cable-action='keep'] {
+  border: 2px solid #ffd178;
+  background: #774b2b;
+}
+.dagny-cable button:disabled {
+  opacity: 0.55;
+}
+.dagny-cable button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dagny-cable button img,
+.cable-clue img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+.dagny-cable [data-cable-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 49vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.65rem;
+}
+.dagny-cable [data-cable-grip] {
+  cursor: grab;
+}
+.cable-guests + .cable-tools {
+  margin-top: 0.3rem;
+}
+.cable-clue {
+  margin-top: 0.25rem;
+  color: #ffdd7d;
+}
+.cable-hint {
+  display: grid;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+.cable-hint > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.cable-hint > span {
+  visibility: hidden;
+}
+@media (max-width: 440px) {
+  .dagny-cable {
+    padding: 0.32rem;
+  }
+  .dagny-cable button {
+    font-size: 0.83rem;
+  }
+  .dagny-cable header button {
+    font-size: 0.78rem;
+  }
+  .cable-tools,
+  .cable-guests {
+    gap: 0.22rem;
+  }
+}
