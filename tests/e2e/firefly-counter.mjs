@@ -39,6 +39,28 @@ async function keyboardPress(control) {
 async function crank(page, input, press) {
   const svg = page.locator('.asta-wheel');
   await svg.scrollIntoViewIfNeeded();
+  const initialTop = (await svg.boundingBox()).y;
+  const handle = svg.locator('[data-asta-grip]');
+  const rect = await handle.boundingBox();
+  assert.ok(rect && rect.width >= 44 && rect.height >= 44);
+  await press(handle);
+  assert.equal(
+    await page.locator('[data-firefly-counter]').getAttribute('data-wheels'),
+    '0,1',
+  );
+  await press(page.locator('[data-back]'));
+  const empty = await svg.evaluate((element) => {
+    const p = new window.DOMPoint(-42, 2).matrixTransform(
+      element.getScreenCTM(),
+    );
+    return { x: p.x, y: p.y };
+  });
+  if (input === 'touch') await page.touchscreen.tap(empty.x, empty.y);
+  else await page.mouse.click(empty.x, empty.y);
+  assert.equal(
+    await page.locator('[data-firefly-counter]').getAttribute('data-wheels'),
+    '0,0',
+  );
   const points = await svg.evaluate((el) =>
     Array.from({ length: 29 }, (_, i) => {
       const a = (i * Math.PI) / 12;
@@ -74,6 +96,7 @@ async function crank(page, input, press) {
     await page.locator('[data-firefly-counter]').getAttribute('data-wheels'),
     '1,0',
   );
+  assert.ok(Math.abs((await svg.boundingBox()).y - initialTop) < 0.1);
   await press(page.locator('[data-back]'));
   assert.equal(
     await page.locator('[data-firefly-counter]').getAttribute('data-wheels'),
