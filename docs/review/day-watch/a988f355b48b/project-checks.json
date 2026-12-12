@@ -1,0 +1,72 @@
+{
+  "revision": "a988f355b48b3e95bdc179c217b79300e9cd6db7",
+  "runStartUTC": "20261212T043035157Z",
+  "formatLintTypecheckBuild": "passed",
+  "unit": {
+    "passed": 689,
+    "files": 148
+  },
+  "projectLogSha256": "9c617d8132e625c9c16122207c642a2e09b34707f783c16545c99ff74397e815",
+  "installedChromeFirstRun": {
+    "tests": 759,
+    "pass": 756,
+    "fail": 3,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "logSha256": "d9ffc1711b8852e1e5cc24c0224cde8a1b0226e1de291f123c93f3962bcc8c34",
+    "failedSuites": [
+      "acorn-run.mjs",
+      "ripple-pond.mjs"
+    ],
+    "diagnostics": [
+      {
+        "file": "acorn-run.mjs",
+        "title": "Otis delivers the two acorns from the harbour and the saved map",
+        "case": "Otis delivers the two acorns from the harbour and the saved map",
+        "reportedAt": "tests/e2e/acorn-run.mjs:5:1",
+        "callsite": "acorn-run-route.mjs:71:57",
+        "error": "locator.waitFor: Timeout 7500ms exceeded.",
+        "cause": "During the harbour game, the acorn-run animation did not expose its settled state within the 7500 ms observer deadline. This happened before registration of its four locale/input subcases.",
+        "enclosingEntryAlsoFailed": false
+      },
+      {
+        "file": "ripple-pond.mjs",
+        "title": "Ripple Pond is playable from the harbour and the saved map",
+        "case": "el-GR / touch",
+        "reportedAt": "tests/e2e/ripple-pond.mjs:99:13",
+        "callsite": "ripple-pond-route.mjs:174:12",
+        "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:",
+        "cause": "The sampled teal frog did not satisfy after.teal[0] > before.teal[0] + 10 following the Greek touch counter-wave. The assertion logged a false boolean without the original coordinates. The complete same-source rerun passed.",
+        "enclosingEntryAlsoFailed": true
+      }
+    ]
+  },
+  "installedChromeFreshSameSourceRepeats": [
+    {
+      "suites": [
+        "acorn-run.mjs"
+      ],
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "logSha256": "c1d4bb8a30e8bddd3ea9e8681450290e1a139e29634183c3dba5eb49501df0f0"
+    },
+    {
+      "suites": [
+        "ripple-pond.mjs"
+      ],
+      "tests": 5,
+      "pass": 5,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "logSha256": "8264775d4dded5a60a05895e3cff4d7d6ba3aa401e4522692942c6563ca2f99a"
+    }
+  ],
+  "unresolvedOnThisSource": []
+}

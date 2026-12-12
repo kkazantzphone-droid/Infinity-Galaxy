@@ -1,0 +1,50 @@
+{
+  "revision": "a988f355b48b3e95bdc179c217b79300e9cd6db7",
+  "htmlSha256": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+  "story": "bobbing-birds",
+  "profiles": [
+    {
+      "locale": "de-DE",
+      "input": "keyboard",
+      "width": 320,
+      "height": 680,
+      "harbour": true,
+      "savedMap": true,
+      "ending": "320-ending.png",
+      "endingSha256": "a11602117ddda2d4762c7d2c379b286a73ce9c1ab82024a416fe5f5289a5bb8c"
+    },
+    {
+      "locale": "el-GR",
+      "input": "touch",
+      "width": 360,
+      "height": 740,
+      "harbour": true,
+      "savedMap": true,
+      "ending": "360-ending.png",
+      "endingSha256": "45923b0702b9f8a527017d7d1c2bb507f605e0c276e4c65a90fff04bec2058b5"
+    },
+    {
+      "locale": "en-GB",
+      "input": "mouse",
+      "width": 1280,
+      "height": 800,
+      "harbour": true,
+      "savedMap": true,
+      "ending": "1280-ending.png",
+      "endingSha256": "7f2cb6c64bed2b9b27d7f8355e6d18fb5f22efe13713569f89d5a0f3ed073f3a"
+    }
+  ],
+  "completedOrdinaryRoutes": 6,
+  "errors": [],
+  "externalRequests": [],
+  "savedMap": {
+    "legacyHash": "a3bb062f5106d8ec32105f11e3ff23d38cfe97b40ff8d01dcbf57152ef1f789a",
+    "savedHash": "a0320165867a0e02f61091b257dd2b165faebfa16000a3563aad877d51147c81",
+    "checkpoint": "IG2-E-0-0-0-E-1-3-2-3-0",
+    "earlyExit": true,
+    "coldReopen": true,
+    "completed": true,
+    "numeriaFinished": true
+  },
+  "sourceRecordSha256": "558247af4b86165126a311450731c439653f88d545d77fec54c9707fa0564362"
+}

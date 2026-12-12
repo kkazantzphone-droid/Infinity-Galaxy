@@ -1,0 +1,120 @@
+{
+  "original": "27ab920f68e2b981c5c75d1ff9cbd5ae3dd5d2de",
+  "rebuilt": "a988f355b48b3e95bdc179c217b79300e9cd6db7",
+  "onlyChangedFiles": [
+    "tests/e2e/desktop-flight-import.mjs"
+  ],
+  "memberHashes": [
+    {
+      "name": "InfinityGalaxy.exe",
+      "bytes": 82478080,
+      "sha256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f"
+    },
+    {
+      "name": "Microsoft.Web.WebView2.Core.dll",
+      "bytes": 650080,
+      "sha256": "fcc07f6b8ddb7c90915dbeaa2d959880bc52266dd49d7fab082f9da698f2bf0c"
+    },
+    {
+      "name": "WebView2Loader.dll",
+      "bytes": 159112,
+      "sha256": "bb5fda5f2d3aae5e0977ab28d8a8a00acfd63d73748aaac32daf4fc6645b6677"
+    },
+    {
+      "name": "PLAY.txt",
+      "bytes": 2715,
+      "sha256": "c09a4906563d245c850e29ed0f215945e68ce6451f1e5bbe0abc7e9261e19a9e"
+    },
+    {
+      "name": "LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "name": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 1376,
+      "sha256": "0e3118b8cd07e4bb2adce72bec335e3ba5d28c4dae44d02dbc0ff1d0e739e12e"
+    },
+    {
+      "name": "WEBVIEW2-LICENSE.txt",
+      "bytes": 1597,
+      "sha256": "894484cdc0c262e385b19fb26cc60daf34a56ade5e38fae2d05a02f3aa0a3432"
+    },
+    {
+      "name": "WEBVIEW2-NOTICE.txt",
+      "bytes": 3894,
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
+    }
+  ],
+  "windowsZIP": {
+    "path": "Infinity-Galaxy-Windows-x64.zip",
+    "bytes": 61421621,
+    "sha256": "c6e2b5737a2aefcf2993c3d7a7238a4fd4778e7c57e673398d22c9b4f8f720ab"
+  },
+  "exe": {
+    "path": "extracted/InfinityGalaxy.exe",
+    "bytes": 82478080,
+    "sha256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f"
+  },
+  "portable": {
+    "path": "portable/Infinity-Galaxy.html",
+    "bytes": 82284390,
+    "sha256": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184"
+  },
+  "embedded": {
+    "resource": "InfinityGalaxy.Game",
+    "bytes": 82374635,
+    "sha256": "ef6a0004ccf815c8cfe5933bbf00c51c10f0d815d6ee629da235ec3375ceb40e"
+  },
+  "allBytesMatched": true,
+  "standaloneComparisons": [
+    {
+      "kind": "portable",
+      "bytes": 82284390,
+      "sha256": "b719ffe999da147c7e930b12bf6df5ca6406068b7164855521dffb0b07484184",
+      "byteIdentical": true
+    },
+    {
+      "kind": "desktop-renderer",
+      "bytes": 82374635,
+      "sha256": "ef6a0004ccf815c8cfe5933bbf00c51c10f0d815d6ee629da235ec3375ceb40e",
+      "byteIdentical": true
+    },
+    {
+      "kind": "Infinity-Galaxy-Windows-x64.zip",
+      "original": {
+        "bytes": 61421621,
+        "sha256": "c6e2b5737a2aefcf2993c3d7a7238a4fd4778e7c57e673398d22c9b4f8f720ab"
+      },
+      "fixed": {
+        "bytes": 61421621,
+        "sha256": "c6e2b5737a2aefcf2993c3d7a7238a4fd4778e7c57e673398d22c9b4f8f720ab"
+      },
+      "byteIdentical": true
+    },
+    {
+      "kind": "extracted/InfinityGalaxy.exe",
+      "original": {
+        "bytes": 82478080,
+        "sha256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f"
+      },
+      "fixed": {
+        "bytes": 82478080,
+        "sha256": "40266d5e5340978250fa0bb995f028b6519242046966786b1b549ecf91589f3f"
+      },
+      "byteIdentical": true
+    },
+    {
+      "kind": "game.html",
+      "original": {
+        "bytes": 82374635,
+        "sha256": "ef6a0004ccf815c8cfe5933bbf00c51c10f0d815d6ee629da235ec3375ceb40e"
+      },
+      "fixed": {
+        "bytes": 82374635,
+        "sha256": "ef6a0004ccf815c8cfe5933bbf00c51c10f0d815d6ee629da235ec3375ceb40e"
+      },
+      "byteIdentical": true
+    }
+  ]
+}
