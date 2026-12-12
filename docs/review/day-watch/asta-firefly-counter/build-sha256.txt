@@ -1,0 +1,2 @@
+a1cfdb8cddaef5637961eab0734af1a12fbba8a9fb2efc57eb638b0e86c81f31  counter/.cache/galaxy-delivery/Infinity-Galaxy.html
+3ce9141ff1a87861b4e75026c249ba8f0d3844b4cf8b7fd13132a23c05efac4b  counter/.cache/desktop-preview/game.html

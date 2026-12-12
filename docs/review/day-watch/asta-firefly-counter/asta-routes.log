@@ -1,0 +1,16 @@
+▶ the two firefly swarms are counted offline from the title and saved map
+  ✔ harbour · el-GR · touch (5362.679652ms)
+  ✔ saved map · el-GR · touch (5324.793595ms)
+  ✔ harbour · de-DE · keyboard (2083.339935ms)
+  ✔ saved map · de-DE · keyboard (2296.322917ms)
+  ✔ harbour · en-GB · mouse (3913.629611ms)
+  ✔ saved map · en-GB · mouse (4086.893946ms)
+✔ the two firefly swarms are counted offline from the title and saved map (23933.969424ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24201.092895
