@@ -1,0 +1,99 @@
+.marit-lanterns {
+  box-sizing: border-box;
+  width: min(100%, 46rem);
+  margin-inline: auto;
+  padding: 0.45rem;
+  background: #253d40;
+  color: #fff4d5;
+  border: 1px solid #d5b984;
+  border-radius: 1rem;
+}
+.marit-lanterns header,
+.marit-gallery,
+.marit-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.marit-lanterns header {
+  justify-content: space-between;
+}
+.marit-lanterns h2 {
+  margin: 0.25rem;
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+}
+.marit-bench {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+  touch-action: pinch-zoom;
+  margin: 0.25rem 0;
+}
+.marit-bench [role='button'] {
+  cursor: grab;
+}
+.marit-bench [role='button']:active {
+  cursor: grabbing;
+}
+.marit-gallery,
+.marit-tools {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.marit-lanterns button {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-grid;
+  place-items: center;
+  background: #405651;
+  border: 2px solid #d7bc8d;
+  border-radius: 0.65rem;
+  color: #fff0c1;
+  padding: 0.28rem;
+}
+.marit-lanterns button svg {
+  width: 26px;
+  height: 26px;
+}
+.marit-lanterns button:disabled {
+  opacity: 0.42;
+}
+.marit-lanterns button[aria-pressed='true'],
+.marit-lanterns button[data-marit-action='keep']:enabled {
+  background: #52763f;
+  border-color: #ffe682;
+}
+.marit-lanterns :focus-visible {
+  outline: 3px solid #ffe79e;
+  outline-offset: 1px;
+}
+.marit-gallery button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 49%;
+  font-size: 0.84rem;
+  text-align: start;
+}
+.marit-gallery img {
+  width: 36px;
+  height: 31px;
+  object-fit: contain;
+}
+.marit-hint {
+  display: grid;
+  margin: 0.35rem 0.25rem 0.1rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.marit-hint span,
+.marit-hint p {
+  grid-area: 1/1;
+  margin: 0;
+}
+.marit-hint span {
+  visibility: hidden;
+  pointer-events: none;
+}

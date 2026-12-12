@@ -459,7 +459,17 @@ import { PaperLoopGarlands } from './paper-loop-garlands/PaperLoopGarlands';
 import { garlandCopy } from './paper-loop-garlands/copy';
 import garlandCopyInvitation from './paper-loop-garlands/invitation.webp';
 
+import { RainbowLanterns } from './rainbow-lanterns/RainbowLanterns';
+import { lanternCopy } from './rainbow-lanterns/copy';
+import lanternCopyInvitation from './rainbow-lanterns/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'rainbow-lanterns',
+    Board: RainbowLanterns,
+    copy: lanternCopy,
+    image: lanternCopyInvitation,
+  },
   {
     id: 'paper-loop-garlands',
     Board: PaperLoopGarlands,
