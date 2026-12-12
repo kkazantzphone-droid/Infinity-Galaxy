@@ -151,6 +151,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Junia the hedgehog with a blue-handled cotton loop                     | Push coloured rods into the clay, then pull the loop down to cut a badge. Try a different depth or tilt to reveal new spots and petals. At the picnic bags, touch each badge and slide its cut face against its matching stump. |
 | Sigrid at the canal with a red towline and a flower ferry              | Let the ferry drift to the jetty. Wrap the line around the post and hold its tail. An extra turn helps you hold the heavier flower cargo. Tow the boat back if it floats past, then visit both landings.                        |
 | Hilde and Poppy in yellow and pink winter hats                         | Give a penguin a push. Its soft ring glides until it meets a friend or a snowbank. Put a friend in the way to stop beside a lantern. Follow your coloured skate tracks on both finished postcards.                              |
+| Tiril the squirrel with a wooden brace at the summer market            | Push the top corner and watch the stall lean. Hook a brace to one bottom corner and lift it to the opposite pin. Hang the awning and pull the basket to try the sturdy frame. Visit your berry and flower stalls again.         |
 
 ## Night Watch stories
 

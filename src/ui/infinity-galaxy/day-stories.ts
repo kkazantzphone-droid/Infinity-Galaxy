@@ -487,7 +487,17 @@ import { IceSkatingFriends } from './ice-skating-friends/IceSkatingFriends';
 import { skaterCopy } from './ice-skating-friends/copy';
 import skaterCopyInvitation from './ice-skating-friends/invitation.webp';
 
+import { FoldingMarketStalls } from './folding-market-stalls/FoldingMarketStalls';
+import { stallCopy } from './folding-market-stalls/copy';
+import stallCopyInvitation from './folding-market-stalls/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'folding-market-stalls',
+    Board: FoldingMarketStalls,
+    copy: stallCopy,
+    image: stallCopyInvitation,
+  },
   {
     id: 'ice-skating-friends',
     Board: IceSkatingFriends,
