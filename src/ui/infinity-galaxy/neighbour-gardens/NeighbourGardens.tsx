@@ -1,133 +1,85 @@
-import { useState } from 'react';
-import type { CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { StoryButton } from '../StoryButton';
+import { useStoryMotion } from '../useStoryMotion';
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
-import { gardens, inspectGarden } from './plan';
-import type { Flower, GardenMap } from './plan';
+import { gardens, inspectGarden, type Flower } from './plan';
 import { gardenCopy } from './copy';
+import {
+  empty,
+  flowers,
+  idleBee,
+  kinds,
+  nearest,
+  put,
+  touchingCorners,
+  type Garden,
+  type Point,
+} from './planting';
+import { GardenField } from './GardenField';
+import { Bee, Plots, Sprite } from './Plots';
 import art from './beds.webp';
 import './gardens.css';
-const kinds: Flower[] = ['star', 'bell', 'daisy', 'pearl'];
-function Bloom({ kind }: { kind: Flower | null }) {
-  return (
-    <svg viewBox="0 0 40 40" aria-hidden="true">
-      <path
-        d="M20 33V17M20 28Q10 29 9 23Q17 22 20 28"
-        stroke="#455d36"
-        fill="#73905d"
-        strokeWidth="2"
-      />
-      {kind === 'star' ? (
-        <path
-          fill="#f3c452"
-          stroke="#7e5d28"
-          d="M20 3l4 9 10 1-8 7 2 10-8-5-9 5 2-10-8-7 11-1Z"
-        />
-      ) : kind === 'bell' ? (
-        <path
-          fill="#ef997f"
-          stroke="#813e3b"
-          d="M10 24q4-3 4-10a7 7 0 0114 0q0 7 4 10l-6-2-5 5-5-4Z"
-        />
-      ) : kind === 'daisy' ? (
-        <g>
-          {[0, 60, 120, 180, 240, 300].map((a) => (
-            <ellipse
-              key={a}
-              transform={`rotate(${a} 20 17)`}
-              cx="20"
-              cy="10"
-              rx="4"
-              ry="7"
-              fill="#91beed"
-              stroke="#446481"
-            />
-          ))}
-          <circle cx="20" cy="17" r="4" fill="#f4cf77" />
-        </g>
-      ) : kind === 'pearl' ? (
-        <g fill="#fff3cd" stroke="#927c62">
-          <circle cx="16" cy="17" r="7" />
-          <circle cx="24" cy="17" r="7" />
-          <circle cx="20" cy="11" r="7" />
-        </g>
-      ) : (
-        <path d="M19 21q0-12 10-12-1 9-10 12" fill="#9aaa79" />
-      )}
-    </svg>
-  );
+type Trip = {
+  kind: Flower | null;
+  path: Point[];
+  leg: number;
+  progress: number;
+  pause: number;
+};
+const rest = (): Trip => ({
+  kind: null,
+  path: [idleBee],
+  leg: 0,
+  progress: 0,
+  pause: 0,
+});
+function position(trip: Trip) {
+  const a = trip.path[trip.leg] ?? idleBee,
+    b = trip.path[trip.leg + 1] ?? a;
+  const value = trip.progress;
+  return {
+    x: a.x + (b.x - a.x) * value,
+    y:
+      a.y +
+      (b.y - a.y) * value -
+      Math.sin(Math.PI * value) *
+        Math.min(16, Math.hypot(b.x - a.x, b.y - a.y) / 5),
+  };
 }
-function Plan({
-  map,
-  plants,
-  onPlant,
-  focus,
-  labels,
-}: {
-  map: GardenMap;
-  plants: readonly (Flower | null)[];
-  onPlant?: (bed: number) => void;
-  focus?: Flower | null;
-  labels: ReturnType<typeof gardenCopy>;
-}) {
-  const seen = new Set<number>();
-  return (
-    <div className="tuva-plan">
-      {map.flatMap((row, y) =>
-        row.map((id, x) => {
-          const first = !seen.has(id);
-          seen.add(id);
-          const flower = plants[id] ?? null;
-          const style: CSSProperties = {};
-          for (const [side, other] of [
-            ['Top', map[y - 1]?.[x]],
-            ['Right', row[x + 1]],
-            ['Bottom', map[y + 1]?.[x]],
-            ['Left', row[x - 1]],
-          ] as const) {
-            const match =
-              other !== undefined &&
-              other !== id &&
-              flower !== null &&
-              plants[other] === flower;
-            Object.assign(style, {
-              ['border' + side]:
-                other === id
-                  ? '0'
-                  : match
-                    ? '4px dashed #733147'
-                    : '2px solid #d5bd8d',
-            });
-          }
-          const picture = <Bloom kind={flower} />,
-            className =
-              'tuva-bed' + (focus === flower && flower ? ' tuva-found' : '');
-          return onPlant ? (
-            <button
-              key={y + '-' + x}
-              data-bed={id}
-              data-flower={flower ?? ''}
-              tabIndex={first ? 0 : -1}
-              className={className}
-              style={style}
-              aria-label={
-                labels.bed +
-                ' ' +
-                (id + 1) +
-                (flower ? ', ' + labels[flower] : '')
-              }
-              onClick={() => onPlant(id)}
-            >
-              {picture}
-            </button>
-          ) : (
-            <span key={y + '-' + x} className={className} style={style}>
-              {picture}
-            </span>
-          );
-        }),
-      )}
-    </div>
+function facing(t: Trip) {
+  const a = t.path[t.leg] ?? idleBee,
+    b = t.path[t.leg + 1] ?? t.path[t.leg - 1];
+  return b
+    ? (t.leg === t.path.length - 1 ? a.x - b.x : b.x - a.x) < 0
+      ? -1
+      : 1
+    : 1;
+}
+function travel(t: Trip, dt: number): Trip {
+  const a = t.path[t.leg] ?? idleBee,
+    b = t.path[t.leg + 1];
+  if (!b) return t;
+  if (t.pause > 0) return { ...t, pause: Math.max(0, t.pause - dt) };
+  const progress = Math.min(
+    1,
+    t.progress + (dt * 150) / Math.max(1, Math.hypot(b.x - a.x, b.y - a.y)),
   );
+  return progress >= 1
+    ? { ...t, leg: t.leg + 1, progress: 0, pause: 0.38 }
+    : { ...t, progress };
+}
+function pickPath(start: Point, g: Garden, index: 0 | 1, kind: Flower) {
+  const spots = flowers(gardens[index], g).filter((b) => b.kind === kind);
+  const path = [start];
+  while (spots.length) {
+    const src = path[path.length - 1] ?? start;
+    const best = nearest(spots, src, Infinity);
+    if (!best) break;
+    spots.splice(spots.indexOf(best), 1);
+    if (Math.hypot(best.head.x - src.x, best.head.y - src.y) > 0.01)
+      path.push(best.head);
+  }
+  return path;
 }
 export function NeighbourGardens({
   locale,
@@ -137,100 +89,238 @@ export function NeighbourGardens({
   onHome: () => void;
 }) {
   const t = gardenCopy(locale),
-    [kept, setKept] = useState<Flower[][]>([]),
-    [plants, setPlants] = useState<(Flower | null)[]>([]),
+    motion = useStoryMotion(),
+    [kept, setKept] = useState<Garden[]>([]),
+    [garden, setGarden] = useState<Garden>(empty),
     [selected, setSelected] = useState<Flower>('star'),
     [tried, setTried] = useState(false),
-    [visits, setVisits] = useState([-1, -1]);
-  const done = kept.length === 2,
-    map = gardens[kept.length === 0 ? 0 : 1],
-    result = inspectGarden(map, plants);
+    [active, setActive] = useState<0 | 1>(0),
+    [visits, setVisits] = useState<Trip[]>(() => [rest(), rest()]),
+    [held, setHeld] = useState(false);
+  const root = useRef<HTMLElement>(null),
+    pointerAction = useRef(false),
+    done = kept.length === 2,
+    idx = kept.length === 0 ? 0 : 1,
+    map = gardens[idx],
+    result = inspectGarden(map, garden.plants),
+    shown = done ? (kept[active] ?? garden) : garden,
+    trip = visits[active] ?? rest(),
+    running = done && trip.leg < trip.path.length - 1;
+  const matches = touchingCorners(map).some(
+    (c) => garden.plants[c.a] && garden.plants[c.a] === garden.plants[c.b],
+  );
+  useLayoutEffect(() => {
+    const n = root.current;
+    if (!n) return;
+    const focus = done ? '[data-visit="0"]' : '[data-kind="star"]';
+    if (kept.length || !n.contains(document.activeElement))
+      n.querySelector<HTMLElement>(focus)?.focus({ preventScroll: true });
+  }, [kept.length, done]);
+  useEffect(() => {
+    if (!motion || held || !running) return;
+    let prev = performance.now(),
+      frame = 0;
+    const tick = (time: number) => {
+      const dt = Math.max(0, Math.min(0.1, (time - prev) / 1000));
+      prev = Math.max(time, prev);
+      setVisits((old) => old.map((v, i) => (i === active ? travel(v, dt) : v)));
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [motion, held, running, active]);
+  function plant(cell: number, k: Flower, p?: Point) {
+    setGarden((g) => put(g, map, cell, k, p));
+    setTried(false);
+  }
   function finish() {
     if (!result.complete) {
       setTried(true);
       return;
     }
-    setKept([...kept, plants.filter((f): f is Flower => f != null)]);
-    setPlants([]);
+    setKept([...kept, garden]);
+    setGarden(empty());
     setTried(false);
+  }
+  function look(i: 0 | 1) {
+    const plan = kept[i];
+    if (!plan) return;
+    setActive(i);
+    setVisits((old) =>
+      old.map((v, j) => {
+        if (j !== i) return v;
+        const choices = kinds.filter((k) => plan.plants.includes(k)),
+          kind =
+            choices[(choices.indexOf(v.kind as Flower) + 1) % choices.length];
+        if (!kind) return v;
+        return {
+          kind,
+          path: pickPath(position(v), plan, i, kind),
+          leg: 0,
+          progress: 0,
+          pause: 0,
+        };
+      }),
+    );
+  }
+  function visitAt(p: Point) {
+    const flower = nearest(flowers(gardens[active], shown), p, 46);
+    setVisits((old) =>
+      old.map((v, j) =>
+        j === active
+          ? {
+              kind: flower?.kind ?? v.kind,
+              path: [position(v), flower?.head ?? p],
+              leg: 1,
+              progress: 0,
+              pause: 0,
+            }
+          : v,
+      ),
+    );
+  }
+  function next() {
+    if (!running) {
+      look(active);
+      return;
+    }
+    setVisits((old) =>
+      old.map((v, j) =>
+        j === active
+          ? {
+              ...v,
+              leg: Math.min(v.leg + 1, v.path.length - 1),
+              progress: 0,
+              pause: 0.38,
+            }
+          : v,
+      ),
+    );
   }
   return (
     <section
       className="tuva"
+      ref={root}
       data-neighbour-gardens=""
       lang={locale}
       data-stage={kept.length}
       data-clashes={result.clashes.length}
+      data-active-garden={active}
+      onPointerDownCapture={() => {
+        pointerAction.current = false;
+      }}
+      onClickCapture={(e) => {
+        if (pointerAction.current && e.detail) {
+          pointerAction.current = false;
+          e.stopPropagation();
+          e.preventDefault();
+        }
+      }}
     >
       <header>
         <img src={art} alt="" />
         <h2>{t.title}</h2>
-        <button data-tuva-home="" aria-label={t.home} onClick={onHome}>
-          🗺️
-        </button>
+        <StoryButton data-tuva-home="" aria-label={t.home} press={onHome}>
+          ⌂
+        </StoryButton>
       </header>
-      {!done && (
-        <>
-          <div className="tuva-palette">
-            {kinds.map((k) => (
-              <button
-                key={k}
-                data-kind={k}
-                aria-label={t[k]}
-                aria-pressed={selected === k}
-                onClick={() => setSelected(k)}
-              >
-                <Bloom kind={k} />
-              </button>
-            ))}
-          </div>
-          <Plan
-            map={map}
-            plants={plants}
-            labels={t}
-            onPlant={(bed) => {
-              const next = [...plants];
-              next[bed] = selected;
-              setPlants(next);
-              setTried(false);
-            }}
-          />
-          <button data-gate="" aria-label={t.finish} onClick={finish}>
-            🌷 ➜
-          </button>
-        </>
-      )}
       {done && (
         <div className="tuva-tour">
-          {kept.map((p, i) => {
-            const planted = kinds.filter((k) => p.includes(k));
-            const viewing = planted[visits[i] ?? -1] ?? null;
+          {kept.map((g, n) => {
+            const index = n === 0 ? 0 : 1,
+              v = visits[index] ?? rest();
             return (
-              <div key={i} data-kept={p.join(',')}>
-                <Plan
-                  map={gardens[i === 0 ? 0 : 1]}
-                  plants={p}
-                  labels={t}
-                  focus={viewing}
-                />
-                <button
-                  data-visit={i}
-                  aria-label={t.visit}
-                  onClick={() =>
-                    setVisits(
-                      visits.map((v, j) =>
-                        i === j ? (v + 1) % planted.length : v,
-                      ),
-                    )
-                  }
+              <div key={index} data-kept={g.plants.join(',')}>
+                <StoryButton
+                  data-visit={index}
+                  aria-label={t.visit + ' · ' + t.garden + ' ' + (n + 1)}
+                  aria-pressed={active === index}
+                  press={() => look(index)}
                 >
-                  🐝 <Bloom kind={viewing} />
-                </button>
+                  <svg viewBox="130 0 465 425" aria-hidden="true">
+                    <Plots
+                      map={gardens[index]}
+                      garden={g}
+                      twilight
+                      search={v.kind}
+                    />
+                    <Bee head={position(v)} facing={facing(v)} />
+                  </svg>
+                  <span>
+                    {t.garden} {n + 1}
+                  </span>
+                </StoryButton>
               </div>
             );
           })}
         </div>
       )}
+      <GardenField
+        key={done ? 'tour' : idx}
+        map={done ? gardens[active] : map}
+        garden={shown}
+        labels={t}
+        selected={selected}
+        twilight={done || idx === 1}
+        choose={setSelected}
+        plant={plant}
+        onHandled={() => {
+          pointerAction.current = true;
+        }}
+        tour={done}
+        bee={position(trip)}
+        facing={facing(trip)}
+        search={trip.kind}
+        route={[...trip.path.slice(0, trip.leg + 1), position(trip)]}
+        onVisit={visitAt}
+        advance={next}
+        hold={setHeld}
+      />
+      <div className="tuva-actions">
+        {done ? (
+          <>
+            <StoryButton data-tuva-next="" aria-label={t.visit} press={next}>
+              <svg viewBox="0 0 40 34" aria-hidden="true">
+                <Sprite index={4} at={{ x: 19, y: 16 }} size={35} />
+              </svg>
+              <span>{t.visit}</span>
+            </StoryButton>
+            <StoryButton
+              data-tuva-replay=""
+              aria-label={t.again}
+              press={() => {
+                setKept([]);
+                setGarden(empty());
+                setSelected('star');
+                setTried(false);
+                setActive(0);
+                setVisits([rest(), rest()]);
+              }}
+            >
+              ↻
+            </StoryButton>
+          </>
+        ) : (
+          <StoryButton data-gate="" aria-label={t.finish} press={finish}>
+            <svg width="37" height="31" viewBox="0 0 40 34" aria-hidden="true">
+              <path
+                d="M4 30V6m28 24V6M7 25h23M7 13h23m-21 0v15m7-16v16m7-16v16"
+                fill="none"
+                stroke="#f9d991"
+                strokeWidth="3"
+                strokeLinecap="round"
+              />
+              <path
+                d="m29 7 6-4-1 6"
+                fill="none"
+                stroke="#a9dab1"
+                strokeWidth="2.5"
+              />
+            </svg>
+            <span>{t.finish}</span>
+          </StoryButton>
+        )}
+      </div>
       <p role="status">
         {done
           ? t.end
@@ -238,23 +328,10 @@ export function NeighbourGardens({
             ? t.clash
             : tried
               ? t.empty
-              : t.start}
+              : matches
+                ? t.corner
+                : t.start}
       </p>
-      {done && (
-        <button
-          data-tuva-replay=""
-          aria-label={t.again}
-          onClick={() => {
-            setKept([]);
-            setPlants([]);
-            setSelected('star');
-            setTried(false);
-            setVisits([-1, -1]);
-          }}
-        >
-          ↻
-        </button>
-      )}
     </section>
   );
 }

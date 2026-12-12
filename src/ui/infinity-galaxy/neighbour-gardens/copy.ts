@@ -1,6 +1,8 @@
 import type { PrototypeLocale } from '../../../presentation/localisation/locales';
 const words = {
   'en-GB': {
+    garden: 'Garden',
+    corner: 'These two beds touch at just one corner. Their flowers can match.',
     title: 'Tuva’s Neighbour Gardens',
     start:
       'Choose a flower and plant a bed. Across each stone wall, plant a different flower.',
@@ -18,6 +20,9 @@ const words = {
     pearl: 'Ivory pearl',
   },
   'el-GR': {
+    garden: 'Κήπος',
+    corner:
+      'Αυτά τα παρτέρια αγγίζονται μόνο σε μια γωνία. Εκεί χωρούν ίδια λουλούδια.',
     title: 'Τα γειτονικά παρτέρια της Τούβα',
     start:
       'Διάλεξε λουλούδι και φύτεψε ένα παρτέρι. Στην άλλη πλευρά κάθε τοίχου βάλε διαφορετικό λουλούδι.',
@@ -35,6 +40,9 @@ const words = {
     pearl: 'Λευκό μαργαριτάρι',
   },
   'de-DE': {
+    garden: 'Garten',
+    corner:
+      'Diese Beete berühren sich nur an einer Ecke. Dort dürfen die gleichen Blumen wachsen.',
     title: 'Tuvas Nachbargärten',
     start:
       'Wähle eine Blume und bepflanze ein Beet. Jenseits jeder Steinmauer soll eine andere Blume wachsen.',
