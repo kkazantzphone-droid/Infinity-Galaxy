@@ -1,0 +1,134 @@
+.pebble-paths {
+  box-sizing: border-box;
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4d8;
+  line-height: 1.13;
+}
+.pebble-paths header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 8px;
+}
+.pebble-paths h2 {
+  color: #ffdc95;
+  margin: 0;
+  text-align: left;
+  line-height: 1.1;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+}
+.pebble-paths header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.45rem;
+  padding: 0;
+}
+.pebble-paths > p {
+  display: grid;
+  align-content: center;
+  height: 3.5em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.1;
+}
+.pebble-paths .pebble-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: auto;
+  max-height: min(48vh, 425px);
+  border: 1px solid #d5ba82;
+  border-radius: 12px;
+  background: #225031;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.pebble-field [data-pebble-grip] {
+  cursor: grab;
+}
+.pebble-field [data-pebble-view] {
+  cursor: pointer;
+}
+.pebble-field:focus-visible,
+.pebble-paths button:focus-visible {
+  outline: 3px solid #ffe085;
+  outline-offset: 1px;
+}
+.pebble-tools {
+  display: grid;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.pebble-tools > div {
+  display: grid;
+  gap: 5px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.pebble-paths .pebble-tools button {
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 3px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #b5ba9b;
+  background: #2d4d40;
+  color: #fff4dc;
+  line-height: 1.08;
+  font-weight: 650;
+  font-size: 0.88rem;
+  white-space: normal;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.pebble-paths .pebble-tools button[aria-pressed='true'] {
+  background: #765232;
+  border-color: #ffc264;
+}
+.pebble-paths button:disabled {
+  opacity: 0.52;
+}
+.pebble-tools i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffdda0;
+  font-size: 1.35rem;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  line-height: 1;
+}
+.pebble-tools button > svg {
+  width: 32px;
+  height: 28px;
+  display: block;
+  flex: none;
+}
+@media (max-width: 540px) {
+  .pebble-paths .pebble-field {
+    max-height: none;
+  }
+  .pebble-paths .pebble-tools button {
+    padding: 3px 2px;
+    font-size: 0.78rem;
+    gap: 3px;
+  }
+  .pebble-tools button > svg {
+    width: 24px;
+    height: 22px;
+  }
+  .pebble-tools i {
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 540px) {
+  .pebble-paths .pebble-tools > div:nth-child(n + 3) button {
+    flex-direction: column;
+  }
+}
