@@ -427,7 +427,17 @@ import { PicnicFlatbreads } from './picnic-flatbreads/PicnicFlatbreads';
 import { flatbreadCopy } from './picnic-flatbreads/copy';
 import flatbreadCopyInvitation from './picnic-flatbreads/invitation.webp';
 
+import { TicketPress } from './ticket-press/TicketPress';
+import { ticketCopy } from './ticket-press/copy';
+import ticketCopyInvitation from './ticket-press/booth.webp';
+
 export const dayStories = [
+  {
+    id: 'ticket-press',
+    Board: TicketPress,
+    copy: ticketCopy,
+    image: ticketCopyInvitation,
+  },
   {
     id: 'picnic-flatbreads',
     Board: PicnicFlatbreads,
