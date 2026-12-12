@@ -1,0 +1,124 @@
+.oskar-walk {
+  color: #fff3ca;
+  background: #183c43;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.oskar-walk header,
+.oskar-destinations,
+.oskar-tools,
+.oskar-pictures {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.oskar-walk header {
+  justify-content: space-between;
+}
+.oskar-walk h2 {
+  margin: 0.25rem 0;
+}
+.oskar-walk button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.22rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.2rem 0.48rem;
+  border: 1px solid #c0caae;
+  border-radius: 0.65rem;
+  color: #fff4d8;
+  background: #2c504c;
+  font: inherit;
+}
+.oskar-walk button[aria-pressed='true'] {
+  border: 2px solid #ffd178;
+  background: #524e38;
+}
+.oskar-walk button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.oskar-walk button:disabled {
+  opacity: 0.55;
+}
+.oskar-walk button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.oskar-walk [data-oskar-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 47vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.7rem;
+}
+.oskar-walk [data-oskar-cross],
+.oskar-walk [data-oskar-grip] {
+  cursor: pointer;
+}
+.oskar-walk button img {
+  width: 39px;
+  height: 36px;
+  object-fit: contain;
+}
+.oskar-tools {
+  margin-top: 0.35rem;
+}
+.oskar-hint {
+  display: grid;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+.oskar-hint > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.oskar-hint > span {
+  visibility: hidden;
+}
+.oskar-walk [data-oskar-destination] {
+  position: relative;
+  padding: 0.12rem 0.45rem;
+}
+.oskar-walk [data-oskar-destination] span {
+  font-size: 0.82rem;
+  color: #ffdc81;
+}
+.oskar-walk[data-oskar-stuck='true'] [data-oskar-action='undo'] {
+  border: 3px solid #ffdc81;
+}
+.oskar-walk [data-oskar-action='keep'] {
+  background: #33634e;
+  border-color: #ffc575;
+}
+@media (max-width: 440px) {
+  .oskar-walk {
+    padding: 0.32rem;
+  }
+  .oskar-walk header button {
+    font-size: 0.78rem;
+  }
+  .oskar-walk h2 {
+    font-size: 1.04rem;
+  }
+  .oskar-walk button {
+    font-size: 0.83rem;
+  }
+  .oskar-destinations,
+  .oskar-tools {
+    gap: 0.22rem;
+  }
+}
