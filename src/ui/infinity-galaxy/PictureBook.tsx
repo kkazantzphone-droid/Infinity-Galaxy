@@ -108,6 +108,10 @@ for (const id of [
   'ribbon-swings',
   'wax-fish',
   'painted-rollers',
+  'striped-parade',
+  'lace-up-cards',
+  'ticket-press',
+  'suction-signs',
 ])
   topicsByStory.set(id, 'craft');
 for (const id of [
@@ -134,6 +138,8 @@ for (const id of [
   'flower-trailer',
   'wobbly-tables',
   'whisker-tunnel',
+  'pebble-paths',
+  'picnic-flatbreads',
 ])
   topicsByStory.set(id, 'garden');
 for (const id of [
@@ -173,6 +179,7 @@ for (const id of [
   'skipping-pond',
   'bottle-divers',
   'curling-pond',
+  'spiral-brook',
 ])
   topicsByStory.set(id, 'water');
 for (const id of [
@@ -189,6 +196,7 @@ for (const id of [
   'balancing-stones',
   'marble-hills',
   'tin-can-walk',
+  'bumper-carts',
 ])
   topicsByStory.set(id, 'journey');
 for (const id of [
@@ -208,6 +216,7 @@ for (const id of [
   'kite-meadow',
   'comet-ribbons',
   'glass-kaleidoscope',
+  'secret-light-pictures',
 ])
   topicsByStory.set(id, 'sky');
 
