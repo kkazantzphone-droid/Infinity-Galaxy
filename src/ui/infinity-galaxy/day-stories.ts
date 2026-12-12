@@ -503,7 +503,17 @@ import { NeighbourGardens } from './neighbour-gardens/NeighbourGardens';
 import { gardenCopy } from './neighbour-gardens/copy';
 import gardenCopyInvitation from './neighbour-gardens/beds.webp';
 
+import { RibbonReels } from './ribbon-reels/RibbonReels';
+import { reelCopy } from './ribbon-reels/copy';
+import reelCopyInvitation from './ribbon-reels/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'ribbon-reels',
+    Board: RibbonReels,
+    copy: reelCopy,
+    image: reelCopyInvitation,
+  },
   {
     id: 'neighbour-gardens',
     Board: NeighbourGardens,
