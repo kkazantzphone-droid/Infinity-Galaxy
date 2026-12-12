@@ -535,7 +535,17 @@ import { DumplingBasket } from './dumpling-basket/DumplingBasket';
 import { dumplingCopy } from './dumpling-basket/copy';
 import dumplingCopyInvitation from './dumpling-basket/invitation.webp';
 
+import { StretchyShapeBoard } from './stretchy-shape-board/StretchyShapeBoard';
+import { bandCopy as stretchyShapeBoardCopy } from './stretchy-shape-board/copy';
+import stretchyShapeBoardCopyInvitation from './stretchy-shape-board/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'stretchy-shape-board',
+    Board: StretchyShapeBoard,
+    copy: stretchyShapeBoardCopy,
+    image: stretchyShapeBoardCopyInvitation,
+  },
   {
     id: 'dumpling-basket',
     Board: DumplingBasket,

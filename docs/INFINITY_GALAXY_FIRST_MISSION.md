@@ -163,6 +163,7 @@ The Windows app saves each move on this Windows account. Close the game and choo
 | Yrsa with two sandglasses and two woodland guests                      | Turn the sandglasses and watch one run empty. Turn a partly filled glass to steep each guest’s tea for just long enough. Bring the two cups to the table and revisit your flips.                                                |
 | Asta with two wooden counting wheels beside a firefly pond             | Move the handle one notch for each firefly. Turn across the seam to carry a full group into a lantern, or turn back to borrow it. Open both pond records to count the lights inside.                                            |
 | Mei with her bamboo basket and a folded dumpling                       | Place the vegetables inside a round wrapper. Lift one edge over the filling and pinch the open parts of the rim. Give each guest a dumpling and open it to find the filling you chose.                                          |
+| Oda stretching an elastic loop around wooden pegs                      | Pull the loop over high and low pegs to make a kite. Turn the hook and bring the far edge into its mouth to make a swallowtail flag. Fly both outlines in your own colours.                                                     |
 
 ## Night Watch stories
 
