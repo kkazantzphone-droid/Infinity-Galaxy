@@ -1,0 +1,11 @@
+{
+  "revision": "4d2e3c13c744c54b9014b15f004fc4e8355f4621",
+  "zipSHA256": "aaa287f1d7a782202bbe93c99ce1de1b1a1964bb4a5a10dfa340c7d32e6a2ac9",
+  "executableSHA256": "431b29f923afd501c421813b14d39741fd86acfcb1e0bf908d44d2d1ba37c967",
+  "sourceArchiveSHA256": "3efc920c09b7456044de6bc092d90314f0577e23a99bdc56a257c5517ac82f09",
+  "embeddedResource": "InfinityGalaxy.Game",
+  "rendererBytes": 92313535,
+  "rendererSHA256": "0216c2999a986895905da564f24cb985662448b57e13f50578cfa92dd9573111",
+  "desktopBuildFileMatches": true,
+  "zipMembers": null
+}

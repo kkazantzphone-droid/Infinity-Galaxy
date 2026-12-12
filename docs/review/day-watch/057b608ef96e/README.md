@@ -16,3 +16,5 @@ The corrected offline game reached all 140 endings from both entrances in three 
 [Earlier 140-story matrix and input findings](../f41daebad799/README.md)
 
 The installed Chrome suite was still running. All 30 cases in the seven priority files passed. [Timestamped shipped-test progress and original observations](installed-chrome-0922z.json)
+
+[Large-text Windows title and Gulls checks](shared-windows/README.md)

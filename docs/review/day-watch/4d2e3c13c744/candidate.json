@@ -1,0 +1,107 @@
+{
+  "source": "4d2e3c13c744c54b9014b15f004fc4e8355f4621",
+  "parent": "5e2c2c47c9c760354061f961d0a48dcbe3ec28f6",
+  "classification": "Private candidate with a focused portable verification",
+  "portable": {
+    "sha256": "4b5f0db0346119a10f008a791f92880e6a9dcee6a77ec00c6e68baadd5b38a9d",
+    "bytes": 92223407
+  },
+  "savedThreeBeaconExport": "4778ce7c9fa0530fa61cd0e3dffcad88dff89824af4ed175a889428387530fb5",
+  "previousManifest": "5526e5965f1849cf0c5500ad861334deb55038b6dfa35974d8293a72f189c917",
+  "ordinary": {
+    "first": 6,
+    "total": 6,
+    "languages": [
+      "el-GR",
+      "de-DE",
+      "en-GB"
+    ],
+    "entries": [
+      "harbour",
+      "saved map"
+    ]
+  },
+  "physical": {
+    "first": 4,
+    "total": 4,
+    "events": [
+      {
+        "entry": "harbour",
+        "requestedPauseMs": 0,
+        "measuredGapMs": 156,
+        "point": [
+          160,
+          613.9500122070312
+        ],
+        "firstClosed": true,
+        "cardFocused": true
+      },
+      {
+        "entry": "harbour",
+        "requestedPauseMs": 800,
+        "measuredGapMs": 940,
+        "point": [
+          160,
+          613.9500122070312
+        ],
+        "firstClosed": true,
+        "cardFocused": true
+      },
+      {
+        "entry": "saved",
+        "requestedPauseMs": 0,
+        "measuredGapMs": 157,
+        "point": [
+          160,
+          613.9500122070312
+        ],
+        "firstClosed": true,
+        "cardFocused": true
+      },
+      {
+        "entry": "saved",
+        "requestedPauseMs": 800,
+        "measuredGapMs": 941,
+        "point": [
+          160,
+          613.9500122070312
+        ],
+        "firstClosed": true,
+        "cardFocused": true
+      }
+    ]
+  },
+  "cancel": [
+    {
+      "entry": "harbour",
+      "cancelKeptOpen": true,
+      "releaseAwayKeptOpen": true,
+      "nextTapClosed": true,
+      "returnedToCard": true
+    },
+    {
+      "entry": "saved",
+      "cancelKeptOpen": true,
+      "releaseAwayKeptOpen": true,
+      "nextTapClosed": true,
+      "returnedToCard": true
+    }
+  ],
+  "project": {
+    "testFiles": 167,
+    "tests": 767,
+    "prettier": true,
+    "eslint": true,
+    "typecheckConfigurations": 3,
+    "build": true,
+    "initialLauncher": "Child process could not resolve Corepack. Repeated using the pinned project PATH."
+  },
+  "windowsCoverage": "See separate Windows evidence when available. This receipt covers the portable build.",
+  "traceSha256": {
+    "originalFirst": "fe90db1c8ad9a505f2ffce25dcd869d66dae060646bfc240973a03adc4a86b93",
+    "originalTimed": "dae9f669eee8a6a3eeafeac76754ec786f0bbff8833b331150f66bd596598a87",
+    "correctedTimed": "d7f0af6095e2e33181763671f6adc9439955f2963e597b620cdd165390aa5a8e",
+    "correctedCancellation": "5ac400f83e87310ed694b4c1f3da89dbaad7d41dec36a1f41f05ef4d7e1a0a92"
+  },
+  "nativeReadout": "native-marta/README.md"
+}

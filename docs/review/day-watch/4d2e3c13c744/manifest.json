@@ -1,0 +1,40 @@
+{
+  "revision": "4d2e3c13c744c54b9014b15f004fc4e8355f4621",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 1312,
+      "sha256": "2b7424844013412cb15470261a298c9ccad1398d9804097caf7cb79c9cb087e8"
+    },
+    {
+      "file": "cancel.json",
+      "bytes": 341,
+      "sha256": "5ac400f83e87310ed694b4c1f3da89dbaad7d41dec36a1f41f05ef4d7e1a0a92"
+    },
+    {
+      "file": "candidate.json",
+      "bytes": 2848,
+      "sha256": "bd581debaffc81e54ed274ecad7258e562142e15c54f395f0285db3bae097938"
+    },
+    {
+      "file": "marta-ordinary.log",
+      "bytes": 589,
+      "sha256": "b99c907fdbb8b2844ce9f810994dbfd039ab81e9b41aac1e4f86452b3c7f8a6d"
+    },
+    {
+      "file": "results.json",
+      "bytes": 10820,
+      "sha256": "d7f0af6095e2e33181763671f6adc9439955f2963e597b620cdd165390aa5a8e"
+    },
+    {
+      "file": "ribbon-trails-harbour-ending.png",
+      "bytes": 141095,
+      "sha256": "5ee8293fd362e5e1f67f70634db9781b2cf89bcbebcc1fd156c10a164b00ccca"
+    },
+    {
+      "file": "ribbon-trails-saved-ending.png",
+      "bytes": 140890,
+      "sha256": "02884d19d28fd1b719ad90e1dd064bb98c6c16769036ccf9513fd840d623081e"
+    }
+  ]
+}

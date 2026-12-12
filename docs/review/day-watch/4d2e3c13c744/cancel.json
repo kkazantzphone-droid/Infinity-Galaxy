@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "entry": "harbour",
+      "cancelKeptOpen": true,
+      "releaseAwayKeptOpen": true,
+      "nextTapClosed": true,
+      "returnedToCard": true
+    },
+    {
+      "entry": "saved",
+      "cancelKeptOpen": true,
+      "releaseAwayKeptOpen": true,
+      "nextTapClosed": true,
+      "returnedToCard": true
+    }
+  ]
+}
