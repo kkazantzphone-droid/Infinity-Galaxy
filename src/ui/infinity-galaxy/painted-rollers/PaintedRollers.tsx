@@ -128,7 +128,7 @@ export function PaintedRollers({
         ? Math.max(1450, Math.min(4600, (film.to - film.from) * 30))
         : 145;
     const tick = (t: number) => {
-      const a = Math.min(1, (t - start) / duration);
+      const a = Math.max(0, Math.min(1, (t - start) / duration));
       seek(Math.round(film.from + (film.to - film.from) * a));
       if (a < 1) raf = requestAnimationFrame(tick);
     };

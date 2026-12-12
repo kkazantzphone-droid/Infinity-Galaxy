@@ -145,7 +145,7 @@ export function DucklingCanoe({
     const start = performance.now();
     setFrame({ ...to, cursor: from, moving: true, sweep: 0 });
     const tick = (now: number) => {
-      const u = Math.min(1, (now - start) / ms);
+      const u = Math.max(0, Math.min(1, (now - start) / ms));
       setFrame({
         ...to,
         cursor: Math.min(end, from + Math.floor((end - from) * u)),

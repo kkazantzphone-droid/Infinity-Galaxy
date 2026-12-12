@@ -132,7 +132,7 @@ export function DancingSeeds({
         ? Math.max(1250, Math.min(4500, (film.to - film.from) * 24))
         : (film.to - film.from) * 24;
     const step = (t: number) => {
-      const a = Math.min(1, (t - start) / Math.max(1, duration));
+      const a = Math.max(0, Math.min(1, (t - start) / Math.max(1, duration)));
       seek(Math.round(film.from + (film.to - film.from) * a));
       if (a < 1) raf = requestAnimationFrame(step);
     };

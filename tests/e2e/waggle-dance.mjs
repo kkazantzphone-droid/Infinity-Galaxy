@@ -8,6 +8,30 @@ import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
 import { assertThreeBeacons, threeBeaconMap } from './gulls-side-trip.mjs';
 import { waggle } from './waggle-dance-route.mjs';
+import {
+  firstFrameSamples,
+  openAnimatedStory,
+} from './first-animation-frame.mjs';
+
+test('a late first scout flight frame leaves the hive in the indicated direction', async (t) => {
+  const page = await openAnimatedStory(
+    t,
+    'waggle-dance',
+    process.env.INFINITY_GALAXY_WAGGLE_HTML,
+  );
+  const positions = await firstFrameSamples(
+    page.locator('[data-waggle-action="send"]'),
+    '[data-waggle-flight]',
+    'y2',
+    () => page.locator('[data-waggle-action="again"]:enabled').waitFor(),
+  );
+  assert.equal(positions[0], 265);
+  assert.ok(positions.at(-1) < 210);
+  assert.ok(
+    positions.every((v, i) => !i || v < positions[i - 1]),
+    positions.join(', '),
+  );
+});
 
 const game = process.env.INFINITY_GALAXY_WAGGLE_HTML
   ? pathToFileURL(resolve(process.env.INFINITY_GALAXY_WAGGLE_HTML))

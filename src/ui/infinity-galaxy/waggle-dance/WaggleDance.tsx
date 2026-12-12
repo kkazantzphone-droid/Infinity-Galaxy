@@ -277,7 +277,7 @@ export function WaggleDance({
     const at = performance.now(),
       duration = phase === 'replaying' ? 620 : 530;
     function tick(now: number) {
-      const value = Math.min(1, (now - at) / duration);
+      const value = Math.max(0, Math.min(1, (now - at) / duration));
       setProgress({ key, value });
       if (value === 1) {
         if (document.activeElement?.matches('[data-waggle-action="next"]'))
