@@ -1,0 +1,101 @@
+.anouk {
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  color: #fff4d6;
+  background: #24363d;
+  padding: 0.45rem;
+  border: 1px solid #d5ac71;
+  border-radius: 1rem;
+  box-sizing: border-box;
+}
+.anouk header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.anouk h2 {
+  margin: 0.08rem 0.4rem;
+  font-size: clamp(1rem, 3vw, 1.55rem);
+}
+.anouk-window {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0.26rem 0;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  touch-action: pinch-zoom;
+}
+.anouk [data-light-ring],
+.anouk [data-light-ring] * {
+  touch-action: pinch-zoom;
+  cursor: grab;
+}
+.anouk [data-light-ring]:active {
+  cursor: grabbing;
+}
+.anouk-film {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.anouk-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.23rem;
+}
+.anouk button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.18rem 0.3rem;
+  border: 2px solid #e6ba80;
+  border-radius: 0.62rem;
+  background: #3e514f;
+  color: #fff3be;
+}
+.anouk button svg {
+  width: 26px;
+  height: 26px;
+}
+.anouk button:disabled {
+  opacity: 0.52;
+}
+.anouk button[aria-pressed='true'],
+.anouk button[data-light-action='keep']:enabled {
+  background: #386746;
+  border-color: #ffe391;
+}
+.anouk :focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.anouk .anouk-dots {
+  display: flex;
+  gap: 2px;
+}
+.anouk-dots i {
+  width: 5px;
+  height: 4px;
+  border: 1px solid #eee6bf;
+  border-radius: 80%;
+}
+.anouk-dots i.on {
+  background: #ffd273;
+}
+.anouk p {
+  margin: 0.35rem 0.4rem 0.1rem;
+  min-height: 2.5em;
+  line-height: 1.26;
+  text-align: center;
+}
+.anouk [data-light-piece='0'] svg {
+  transform: rotate(21deg);
+}
+.anouk [data-light-piece='2'] svg {
+  transform: rotate(-25deg);
+}
