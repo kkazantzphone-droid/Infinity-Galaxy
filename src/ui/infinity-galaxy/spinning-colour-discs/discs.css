@@ -1,0 +1,152 @@
+.kaisa {
+  width: min(43rem, calc(100vw - 1.25rem));
+  box-sizing: border-box;
+  padding: clamp(0.4rem, 1.3vw, 0.8rem);
+  border-radius: 1rem;
+  background: #23474c;
+  color: #fff4d8;
+  text-align: center;
+  overflow: hidden;
+}
+.kaisa header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.kaisa h2 {
+  flex: 1;
+  margin: 0;
+  text-align: start;
+  font-size: clamp(1.05rem, 3.8vw, 1.5rem);
+  line-height: 1.1;
+}
+.kaisa h2:focus {
+  outline: none;
+}
+.kaisa .kaisa-field {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 48vh;
+  touch-action: none;
+  user-select: none;
+  border: 1px solid #ac925e;
+  border-radius: 0.65rem;
+  box-sizing: border-box;
+}
+.kaisa button {
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1.6px solid #d6b17c;
+  border-radius: 0.55rem;
+  color: #fff4d8;
+  background: #2c4149;
+  line-height: 1.07;
+  padding: 0.16rem 0.25rem;
+  font-size: 1.25rem;
+  touch-action: manipulation;
+}
+.kaisa button[aria-pressed='true'] {
+  border: 2px solid #fddd9c;
+  background: #555742;
+}
+.kaisa button:disabled {
+  opacity: 0.55;
+}
+.kaisa button:focus-visible {
+  outline: 3px solid #baf9ef;
+  outline-offset: -3px;
+}
+.kaisa-projects,
+.kaisa-tools {
+  display: grid;
+  gap: 0.27rem;
+  margin: 0.28rem 0;
+}
+.kaisa-projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.kaisa .kaisa-projects button {
+  display: flex;
+  gap: 0.35rem;
+}
+.kaisa-tools {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.kaisa .kaisa-tools button {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  white-space: normal;
+  overflow-wrap: normal;
+  padding: 0.16rem 0.12rem;
+}
+.kaisa small {
+  font-size: clamp(0.64rem, 2.4vw, 0.83rem);
+  font-family: inherit;
+  line-height: 1.1;
+}
+.kaisa p {
+  margin: 0.35rem 0.15rem 0;
+  min-height: 2.55em;
+  line-height: 1.2;
+  font-size: clamp(0.8rem, 2.3vw, 0.98rem);
+}
+.kaisa-fair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #d0a873;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  margin: 0.35rem 0;
+}
+.kaisa .kaisa-fair button {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+  border-radius: 0;
+}
+.kaisa-fair svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.kaisa-fair b {
+  display: block;
+  font-size: clamp(0.72rem, 2.4vw, 0.95rem);
+  white-space: nowrap;
+  padding: 0.24rem;
+}
+.kaisa > button[data-disc-action='replay'] {
+  display: inline-flex;
+  gap: 0.4rem;
+  padding: 0.16rem 0.6rem;
+}
+@media (min-width: 650px) {
+  .kaisa-tools {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+@media (max-width: 440px) {
+  .kaisa .kaisa-projects button {
+    padding: 0.1rem 0.15rem;
+    gap: 3px;
+  }
+  .kaisa .kaisa-projects svg {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+  .kaisa .kaisa-projects small {
+    white-space: nowrap;
+  }
+}
