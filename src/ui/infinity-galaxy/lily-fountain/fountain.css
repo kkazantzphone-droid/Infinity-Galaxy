@@ -1,0 +1,132 @@
+.lulu-fountain {
+  width: min(100%, 43rem);
+  min-width: 0;
+  margin: auto;
+  display: grid;
+  gap: 0.45rem;
+  color: #f5f4dd;
+}
+.lulu-fountain header,
+.fountain-summary,
+.fountain-stamps {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.lulu-fountain h2 {
+  flex: 1;
+  margin: 0;
+  font:
+    700 clamp(1.05rem, 3.8vw, 1.6rem)/1.13 Georgia,
+    serif;
+  color: #f2dfa4;
+}
+.fountain-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 53dvh;
+  aspect-ratio: 3/2;
+  touch-action: none;
+  user-select: none;
+  background: #25574e;
+  border-radius: 12px;
+}
+.fountain-scene [data-fountain-grip='pump'],
+.fountain-scene [data-fountain-grip='angle'] {
+  cursor: grab;
+}
+.fountain-scene [data-fountain-grip='tap'],
+.fountain-scene [data-fountain-grip='vent'],
+[data-fountain-phase='garden'] .fountain-scene [data-fountain-cup] {
+  cursor: pointer;
+}
+.fountain-summary p {
+  margin: 0;
+  flex: 1;
+  min-height: 2.55em;
+  font-size: 0.92rem;
+  line-height: 1.24;
+}
+.fountain-stamps {
+  border-radius: 1rem;
+  background: #22493f;
+  border: 1px solid #769a80;
+  padding: 2px 6px;
+}
+.fountain-stamps svg {
+  width: 28px;
+  height: 28px;
+}
+.fountain-tools {
+  display: flex;
+  gap: 0.33rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+}
+.night-story-dialog .lulu-fountain button {
+  color: #fff4d8;
+  background: #324e42;
+  border: 1.5px solid #99ae87;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: 650;
+  font-size: 0.9rem;
+  line-height: 1.1;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.2rem 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.lulu-fountain button svg {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+}
+.night-story-dialog .lulu-fountain button[data-fountain-action='open'],
+.night-story-dialog .lulu-fountain button[data-fountain-action='garden'] {
+  background: #765034;
+  border-color: #e4c57c;
+}
+.night-story-dialog .lulu-fountain button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.night-story-dialog .lulu-fountain button:focus-visible,
+.fountain-scene:focus-visible {
+  outline: 3px solid #f6db86;
+  outline-offset: 1px;
+}
+@media (max-width: 500px) {
+  .fountain-tools {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .night-story-dialog .fountain-tools button {
+    padding: 0.17rem 0.15rem;
+    gap: 0.12rem;
+    line-height: 1.1;
+    font-size: 0.8rem;
+    flex-direction: column;
+  }
+  .lulu-fountain .fountain-tools button svg {
+    width: 22px;
+    height: 22px;
+  }
+  .fountain-summary {
+    min-height: 3rem;
+  }
+  .fountain-summary p {
+    font-size: 0.86rem;
+  }
+  .fountain-stamps {
+    gap: 0;
+    padding: 1px 3px;
+  }
+}

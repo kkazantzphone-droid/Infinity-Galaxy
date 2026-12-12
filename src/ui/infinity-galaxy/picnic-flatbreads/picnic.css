@@ -1,0 +1,76 @@
+.magda {
+  box-sizing: border-box;
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  padding: 0.45rem;
+  background: #3c4937;
+  border: 1px solid #e4c59d;
+  border-radius: 1rem;
+  color: #fff4d7;
+}
+.magda header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.magda h2 {
+  margin: 0.12rem 0.45rem;
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+}
+.magda-board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+  touch-action: pinch-zoom;
+  margin: 0.25rem 0;
+}
+.magda [data-bread-roller],
+.magda [data-bread-cutter] {
+  cursor: grab;
+}
+.magda [data-bread-roller]:active,
+.magda [data-bread-cutter]:active {
+  cursor: grabbing;
+}
+.magda-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+}
+.magda button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0.3rem;
+  border: 2px solid #e2c89b;
+  border-radius: 0.6rem;
+  background: #544d3a;
+  color: #fff0c1;
+}
+.magda button svg {
+  width: 26px;
+  height: 26px;
+}
+.magda button:disabled {
+  opacity: 0.55;
+}
+.magda [aria-pressed='true'],
+.magda[data-bread-mode='cut'][data-bread-fit='ready']
+  [data-bread-action='lift'] {
+  background: #427451;
+  border-color: #ffe490;
+}
+.magda :focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 1px;
+}
+.magda p {
+  min-height: 2.55em;
+  line-height: 1.26;
+  margin: 0.32rem 0.3rem 0.1rem;
+  text-align: center;
+}

@@ -1,0 +1,141 @@
+.tula-wool {
+  width: min(100%, 42rem);
+  margin: auto;
+  min-width: 0;
+  display: grid;
+  gap: 0.32rem;
+  color: #fff4db;
+}
+.tula-wool header,
+.wool-tags,
+.wool-palette,
+.wool-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+.tula-wool header h2 {
+  flex: 1;
+  margin: 0;
+  color: #ffdfa9;
+  font:
+    700 clamp(1.05rem, 3.8vw, 1.58rem)/1.08 Georgia,
+    serif;
+}
+.night-story-dialog .tula-wool button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  padding: 0.2rem 0.48rem;
+  border: 1.5px solid #8da099;
+  background: #344945;
+  border-radius: 0.65rem;
+  color: #fff6da;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.14;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.night-story-dialog .tula-wool button:focus-visible,
+.tula-wool [data-wool-scene]:focus-visible {
+  outline: 3px solid #ffe593;
+  outline-offset: 1px;
+}
+.night-story-dialog .tula-wool button[aria-pressed='true'],
+.night-story-dialog .tula-wool button.wool-lit {
+  border-color: #f5ce70;
+  background: #684c33;
+}
+.tula-wool button svg {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+}
+.wool-tags button {
+  flex: 1 1 auto;
+}
+.wool-palette {
+  justify-content: center;
+}
+.wool-palette button svg {
+  width: 28px;
+  height: 28px;
+}
+.tula-wool [data-wool-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 53dvh;
+  aspect-ratio: 3/2;
+  display: block;
+  touch-action: none;
+  user-select: none;
+  background: #29445a;
+  border-radius: 12px;
+}
+.tula-wool [data-wool-grab] {
+  cursor: grab;
+}
+.tula-wool [data-wool-grab]:active {
+  cursor: grabbing;
+}
+.tula-wool p {
+  margin: 0;
+  min-height: 2.55em;
+  font-size: 0.9rem;
+  line-height: 1.24;
+}
+.wool-controls {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.wool-controls button {
+  flex: 1;
+}
+@media (max-width: 540px) {
+  .tula-wool {
+    gap: 0.23rem;
+  }
+  .night-story-dialog .tula-wool .wool-controls button {
+    min-height: 48px;
+    flex-direction: column;
+    padding: 0.16rem 0.18rem;
+    font-size: 0.78rem;
+    line-height: 1.1;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .wool-controls {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.19rem;
+  }
+  .wool-controls:has(> button:nth-child(2):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wool-controls button svg {
+    width: 20px;
+    height: 21px;
+  }
+  .night-story-dialog .tula-wool .wool-tags button {
+    padding-inline: 0.25rem;
+    font-size: 0.86rem;
+  }
+  .wool-tags button svg {
+    width: 22px;
+    height: 22px;
+  }
+  .tula-wool p {
+    font-size: 0.84rem;
+    min-height: 2.55em;
+  }
+  .night-story-dialog .tula-wool .wool-palette button {
+    width: 54px;
+  }
+  .wool-palette {
+    gap: 0.45rem;
+  }
+}

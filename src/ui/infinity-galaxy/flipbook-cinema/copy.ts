@@ -1,0 +1,111 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Tiko’s Flipbook Cinema',
+  ending: 'Movie night on the roof',
+  home: 'Back to the map',
+  replay: 'Make a new film',
+  left: 'Move left',
+  right: 'Move right',
+  up: 'Move up',
+  down: 'Move down',
+  tuck: 'Fold the legs',
+  spring: 'Bend the legs',
+  stretch: 'Stretch the legs',
+  record: 'Take picture',
+  retake: 'Retake',
+  project: 'Show my film',
+  next: 'Next picture',
+  play: 'Play the film',
+  crank: 'Turn the projector handle',
+  scene: 'Place the paper frog. Drag it or use the arrow keys.',
+  legs: 'Pose the paper legs',
+  strip: 'Your pictures',
+  directions: [
+    'Place the frog on the first lily pad and take its picture.',
+    'Lift the frog toward the dotted patch. Give its legs a new pose.',
+    'Move a little farther through the air. Choose how your frog flies.',
+    'Land on the far lily pad and take your last picture.',
+  ],
+  wrong:
+    'That hop skipped a picture. Move the frog into the dotted patch and try again.',
+  wrongLegs: 'The frog has moved! Pick a different leg pose for takeoff.',
+  ready: 'Four pictures! Take your film up to Tiko’s rooftop screen.',
+  screening:
+    'Turn the projector handle or step through the pictures to see your hop.',
+  watched: 'Your paper frog made it across! You can show the film again.',
+};
+const el: typeof en = {
+  title: 'Το σινεμά του Τίκο',
+  ending: 'Σινεμά στην ταράτσα',
+  home: 'Πίσω στον χάρτη',
+  replay: 'Φτιάξε νέα ταινία',
+  left: 'Πήγαινε αριστερά',
+  right: 'Πήγαινε δεξιά',
+  up: 'Πήγαινε πάνω',
+  down: 'Πήγαινε κάτω',
+  tuck: 'Μάζεψε τα πόδια',
+  spring: 'Λύγισε τα πόδια',
+  stretch: 'Τέντωσε τα πόδια',
+  record: 'Βγάλε φωτογραφία',
+  retake: 'Τράβα ξανά',
+  project: 'Δείξε την ταινία',
+  next: 'Επόμενη εικόνα',
+  play: 'Παίξε την ταινία',
+  crank: 'Γύρισε τη μανιβέλα',
+  scene: 'Μετακίνησε τον χάρτινο βάτραχο. Σύρε τον ή πάτησε τα βέλη.',
+  legs: 'Διάλεξε πώς θα σταθούν τα πόδια',
+  strip: 'Οι φωτογραφίες σου',
+  directions: [
+    'Βάλε τον βάτραχο στο πρώτο νούφαρο και βγάλε φωτογραφία.',
+    'Σήκωσε τον βάτραχο προς τις τελείες. Άλλαξε τη στάση των ποδιών του.',
+    'Πήγαινε λίγο πιο πέρα στον αέρα. Πώς θα πετάξει ο βάτραχός σου;',
+    'Προσγειώσου στο απέναντι νούφαρο και βγάλε την τελευταία φωτογραφία.',
+  ],
+  wrong:
+    'Λείπει μια κίνηση από το άλμα. Φέρε τον βάτραχο μέσα στις τελείες και δοκίμασε ξανά.',
+  wrongLegs:
+    'Ο βάτραχος μετακινήθηκε! Άλλαξε τη στάση των ποδιών του για το άλμα.',
+  ready: 'Τέσσερις φωτογραφίες! Ώρα να δείξεις την ταινία σου στην ταράτσα.',
+  screening:
+    'Γύρισε τη μανιβέλα ή πάτα την επόμενη εικόνα για να δεις το άλμα.',
+  watched:
+    'Ο βάτραχός σου έφτασε απέναντι! Μπορείς να δείξεις ξανά την ταινία.',
+};
+const de: typeof en = {
+  title: 'Tikos Papierkino',
+  ending: 'Kino auf dem Dach',
+  home: 'Zurück zur Karte',
+  replay: 'Neuen Film machen',
+  left: 'Nach links',
+  right: 'Nach rechts',
+  up: 'Nach oben',
+  down: 'Nach unten',
+  tuck: 'Beine anziehen',
+  spring: 'Beine beugen',
+  stretch: 'Beine ausstrecken',
+  record: 'Bild aufnehmen',
+  retake: 'Neu aufnehmen',
+  project: 'Meinen Film zeigen',
+  next: 'Nächstes Bild',
+  play: 'Film abspielen',
+  crank: 'Projektorkurbel drehen',
+  scene: 'Setze den Papierfrosch hin. Zieh ihn oder benutze die Pfeiltasten.',
+  legs: 'Stell die Froschbeine ein',
+  strip: 'Deine Bilder',
+  directions: [
+    'Setz den Frosch aufs erste Seerosenblatt und mach ein Bild.',
+    'Heb den Frosch ins gepunktete Feld. Gib seinen Beinen eine neue Haltung.',
+    'Bewege ihn in der Luft ein Stück weiter. Wie soll dein Frosch fliegen?',
+    'Lande auf dem anderen Seerosenblatt und mach das letzte Bild.',
+  ],
+  wrong:
+    'Da fehlt ein Stück vom Sprung. Setz den Frosch ins gepunktete Feld und probier es noch einmal.',
+  wrongLegs:
+    'Der Frosch ist weiter! Verändere zum Absprung auch seine Beinhaltung.',
+  ready: 'Vier Bilder! Bring deinen Film zu Tikos Dachkino.',
+  screening:
+    'Dreh die Kurbel oder schalte Bild für Bild weiter, um deinen Sprung zu sehen.',
+  watched: 'Dein Frosch hat es geschafft! Zeig deinen Film ruhig noch einmal.',
+};
+const copies = { 'en-GB': en, 'el-GR': el, 'de-DE': de };
+export const cinemaCopy = (locale: PrototypeLocale) => copies[locale];

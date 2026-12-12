@@ -1,0 +1,112 @@
+.nesting-families {
+  width: min(100%, 760px);
+  box-sizing: border-box;
+  margin: auto;
+  color: #fff4db;
+  text-align: center;
+  line-height: 1.13;
+}
+.nesting-families header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 6px;
+}
+.nesting-families h2 {
+  color: #ffe0a2;
+  text-align: left;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+  line-height: 1.1;
+  margin: 0;
+}
+.nesting-families header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.5rem;
+  padding: 0;
+}
+.nesting-families > p {
+  display: grid;
+  align-content: center;
+  height: 3.5em;
+  margin: 2px 0 4px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+}
+.nest-field {
+  width: 100%;
+  max-height: min(48vh, 425px);
+  display: block;
+  border: 1px solid #bcab84;
+  border-radius: 12px;
+  box-sizing: border-box;
+  background: #735a45;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.nest-controls {
+  min-height: 196px;
+  display: grid;
+  grid-auto-rows: minmax(44px, auto);
+  align-content: start;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.nest-controls > div {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 5px;
+}
+.nesting-families .nest-controls button {
+  min-width: 0;
+  min-height: 44px;
+  padding: 2px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  white-space: normal;
+  font-size: 0.86rem;
+  background: #3c554e;
+  color: #fff5da;
+  border: 1px solid #c1a17f;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.nest-controls button > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.34rem;
+}
+.nest-controls button > span svg {
+  width: 25px;
+  height: 25px;
+}
+.nesting-families .nest-controls button[aria-pressed='true'] {
+  background: #66563c;
+  border: 2px solid #ffdc92;
+}
+.nesting-families .nest-controls button:disabled {
+  opacity: 0.55;
+}
+.nesting-families button:focus-visible {
+  outline: 3px solid #ffdc7f;
+  outline-offset: 1px;
+}
+@media (max-width: 480px) {
+  .nesting-families .nest-controls button {
+    font-size: 0.77rem;
+    gap: 3px;
+    padding: 2px;
+  }
+  .nest-controls button > span {
+    font-size: 1.1rem;
+  }
+  .nest-controls > div {
+    gap: 3px;
+  }
+}

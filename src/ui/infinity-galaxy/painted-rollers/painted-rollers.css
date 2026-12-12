@@ -1,0 +1,143 @@
+.painted-rollers {
+  box-sizing: border-box;
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4d8;
+  line-height: 1.13;
+}
+.painted-rollers header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 8px;
+}
+.painted-rollers h2 {
+  color: #ffdc95;
+  margin: 0;
+  text-align: left;
+  line-height: 1.1;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+}
+.painted-rollers header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.45rem;
+  padding: 0;
+}
+.painted-rollers > p {
+  display: grid;
+  align-content: center;
+  min-height: 3.3em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.1;
+}
+.painted-rollers .roller-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: auto;
+  max-height: min(48vh, 425px);
+  border: 1px solid #d5ba82;
+  border-radius: 12px;
+  background: #5d5536;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.roller-field [data-roller-grip] {
+  cursor: grab;
+}
+.roller-field [data-roller-view] {
+  cursor: pointer;
+}
+.roller-field:focus-visible,
+.painted-rollers button:focus-visible {
+  outline: 3px solid #ffe085;
+  outline-offset: 1px;
+}
+.roller-tools {
+  display: grid;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.roller-tools > div {
+  display: grid;
+  gap: 5px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.painted-rollers .roller-tools button {
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 3px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #b5ba9b;
+  background: #2d4d40;
+  color: #fff4dc;
+  line-height: 1.08;
+  font-weight: 650;
+  font-size: 0.88rem;
+  white-space: normal;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.painted-rollers .roller-tools button[aria-pressed='true'] {
+  background: #765232;
+  border-color: #ffc264;
+}
+.painted-rollers button:disabled {
+  opacity: 0.52;
+}
+.roller-tools i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffdda0;
+  font-size: 1.35rem;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  line-height: 1;
+}
+.roller-tools button > svg {
+  width: 32px;
+  height: 28px;
+  display: block;
+  flex: none;
+}
+@media (max-width: 540px) {
+  .painted-rollers .roller-field {
+    max-height: none;
+  }
+  .painted-rollers .roller-tools button {
+    padding: 3px 2px;
+    font-size: 0.78rem;
+    gap: 3px;
+  }
+  .roller-tools button > svg {
+    width: 24px;
+    height: 22px;
+  }
+  .roller-tools i {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 470px) {
+  .painted-rollers .roller-tools > div:nth-child(n + 3) button {
+    flex-flow: column;
+    gap: 0;
+  }
+  .roller-tools button > svg {
+    width: 20px;
+    height: 20px;
+  }
+  .roller-tools i {
+    font-size: 1.04rem;
+  }
+}

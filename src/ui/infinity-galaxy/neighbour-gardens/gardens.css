@@ -1,0 +1,144 @@
+.tuva {
+  box-sizing: border-box;
+  width: min(38rem, calc(100vw - 1rem));
+  padding: clamp(0.24rem, 1.1vw, 0.65rem);
+  border-radius: 0.85rem;
+  background: #30473a;
+  color: #fff4db;
+  text-align: center;
+}
+.tuva header {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.28rem;
+  text-align: start;
+}
+.tuva header img {
+  width: clamp(36px, 6.8vw, 56px);
+  height: 44px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+.tuva h2 {
+  flex: 1;
+  font-size: clamp(1rem, 3.8vw, 1.45rem);
+  line-height: 1.04;
+  margin: 0;
+}
+.tuva button {
+  min-width: 44px;
+  min-height: 44px;
+  background: #3c5044;
+  color: #fff1ce;
+  border: 2px solid #d5bc8a;
+  border-radius: 0.6rem;
+  line-height: 1.12;
+  touch-action: manipulation;
+}
+.tuva button:focus-visible {
+  outline: 3px solid #fbf8b5;
+  outline-offset: -3px;
+  z-index: 3;
+}
+.tuva-canvas {
+  position: relative;
+  width: clamp(min(100%, 286px), 57vh, 100%);
+  margin: auto;
+  touch-action: none;
+  user-select: none;
+  isolation: isolate;
+  border-radius: 0.6rem;
+  overflow: hidden;
+}
+.tuva-canvas > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.tuva .tuva-canvas .tuva-hit {
+  position: absolute;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  border-radius: 0.25rem;
+  min-width: 0;
+  min-height: 0;
+  touch-action: none;
+  box-shadow: none;
+}
+.tuva .tuva-canvas .tuva-bee-hit {
+  width: 46px;
+  height: 46px;
+  transform: translate(-50%, -50%);
+  cursor: grab;
+}
+.tuva .tuva-canvas [data-kind] {
+  cursor: grab;
+}
+.tuva .tuva-canvas [data-cell-target] {
+  cursor: pointer;
+}
+.tuva .tuva-canvas .tuva-hit:focus-visible {
+  outline: 3px dashed #fff9b4;
+  outline-offset: -5px;
+}
+.tuva-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0.28rem 0;
+}
+.tuva .tuva-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.12rem 0.65rem;
+  font-size: clamp(0.82rem, 2.4vw, 1rem);
+  font-weight: 600;
+}
+.tuva-actions button > svg {
+  width: 36px;
+  height: 32px;
+}
+.tuva-tour {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0 auto 0.3rem;
+  justify-content: center;
+}
+.tuva-tour > div {
+  flex: 0 1 11rem;
+  min-width: 0;
+}
+.tuva .tuva-tour button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  justify-content: center;
+  font-size: 0.79rem;
+  line-height: 1;
+  padding: 0.12rem 0.2rem;
+  white-space: nowrap;
+}
+.tuva .tuva-tour button[aria-pressed='true'] {
+  border-color: #ffe7a3;
+  background: #546248;
+}
+.tuva-tour button > svg {
+  width: clamp(66px, 17vw, 86px);
+  height: clamp(50px, 12vw, 61px);
+}
+.tuva p {
+  min-height: 2.5em;
+  margin: 0.2rem 0.1rem 0;
+  font-size: clamp(0.77rem, 2.55vw, 0.96rem);
+  line-height: 1.2;
+}
+@media (min-width: 640px) and (min-height: 700px) {
+  .tuva-canvas {
+    width: clamp(min(100%, 286px), 61vh, 100%);
+  }
+}

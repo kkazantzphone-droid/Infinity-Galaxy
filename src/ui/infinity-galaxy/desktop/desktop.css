@@ -388,3 +388,45 @@ body:has(.desktop-game) {
     color: ButtonText;
   }
 }
+@media (max-width: 260px) {
+  [data-desktop-menu] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  [data-desktop-menu] .desktop-routes {
+    grid-row: 1;
+    margin-block-start: 0.25rem;
+  }
+  .desktop-routes .gull-invitation {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 0;
+  }
+  .desktop-routes .gull-invitation img {
+    min-block-size: 0;
+    block-size: 3.2rem;
+    object-position: center 48%;
+  }
+  .desktop-routes .gull-invitation strong {
+    padding: 0.3rem 0.42rem;
+    text-align: center;
+  }
+  .desktop-routes .gull-invitation-play {
+    position: absolute;
+    top: 0.22rem;
+    right: 0.22rem;
+    inline-size: 1.65rem;
+    font-size: 0.86rem;
+  }
+  .desktop-routes .desktop-ship-shortcut {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 0.15rem;
+    padding: 0.32rem 0.42rem;
+  }
+  .desktop-ship-shortcut strong {
+    text-align: center;
+  }
+}

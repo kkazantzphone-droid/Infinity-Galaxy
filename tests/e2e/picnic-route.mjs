@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { setTimeout as sleep } from 'node:timers/promises';
 
@@ -18,7 +19,8 @@ const meals = new WeakMap();
 export async function picnicKey(control) {
   const page = control.page(),
     id = await control.getAttribute('data-picnic-basket');
-  for (let i = 0; i < 80; i++) {
+  const limit = await tabBudget(page);
+  for (let i = 0; i < limit; i++) {
     if (await control.evaluate((el) => document.activeElement === el)) {
       await page.keyboard.press(
         id !== null && Number(id) % 2 === 0 ? 'Space' : 'Enter',

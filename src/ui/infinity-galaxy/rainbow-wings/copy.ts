@@ -1,0 +1,122 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Asha’s Rainbow Wings',
+  ending: 'Asha’s butterfly garden',
+  home: 'Back to the map',
+  mark: 'Pick a pen and tap the paper to leave an inky dot.',
+  marked: 'One dot is enough. Add another or take your paper to the jar.',
+  needDot: 'The paper is waiting for its first dot. Tap the little ring.',
+  dipHelp:
+    'Pull the paper down by its clip. Just wet the tip and keep the ink above the water.',
+  wick: 'Look at the colours climbing! Lift the paper when you see two colours.',
+  paused:
+    'One little sip! Put the paper back so the colours can spread farther.',
+  washed:
+    'Splash! The dot washed into the jar. Try a fresh sheet and dip just the tip.',
+  kept: 'You made butterfly wings from your own ink marks!',
+  ready: 'Both paper butterflies are ready. Open the garden gate!',
+  garden: 'Tap a butterfly to fold or open the wings you coloured.',
+  round: 'Round-wing butterfly',
+  tail: 'Swallowtail butterfly',
+  berry: 'Berry pen',
+  leaf: 'Leaf pen',
+  dot: 'Make a dot',
+  undo: 'Undo a dot',
+  dip: 'Take it to the jar',
+  deeper: 'Lower the paper',
+  shallower: 'Raise the paper',
+  soak: 'Dip the tip',
+  step: 'Watch a little',
+  lift: 'Lift the paper',
+  resume: 'Let it drink again',
+  again: 'Fresh paper',
+  next: 'Next butterfly',
+  show: 'Open the garden',
+  replay: 'Make new wings',
+  watchRound: 'Open or fold the round wings',
+  watchTail: 'Open or fold the swallowtail',
+  scene:
+    'Tap the paper to mark it. Arrow keys move the pen and Enter makes a dot. At the jar, drag the clip, or use the up and down keys and Enter.',
+};
+const el: typeof en = {
+  title: 'Τα πολύχρωμα φτερά της Άσα',
+  ending: 'Ο κήπος με τις πεταλούδες',
+  home: 'Πίσω στον χάρτη',
+  mark: 'Διάλεξε μαρκαδόρο και πάτησε το χαρτί για να αφήσεις μια κουκκίδα.',
+  marked: 'Μια κουκκίδα φτάνει. Βάλε κι άλλη ή πήγαινε το χαρτί στο βάζο.',
+  needDot: 'Το χαρτί περιμένει την πρώτη κουκκίδα. Πάτησε το κυκλάκι.',
+  dipHelp:
+    'Πιάσε το κλιπ και σύρε το χαρτί προς τα κάτω. Βρέξε μόνο την άκρη. Άφησε το μελάνι πάνω από το νερό.',
+  wick: 'Τα χρώματα ανεβαίνουν! Σήκωσε το χαρτί όταν δεις δύο χρώματα.',
+  paused:
+    'Ήπιε λιγάκι! Βάλε το χαρτί ξανά στο νερό για να απλωθούν τα χρώματα.',
+  washed:
+    'Πλατς! Η κουκκίδα έφυγε στο νερό. Πάρε νέο χαρτί και βούτηξε μόνο την άκρη.',
+  kept: 'Έφτιαξες φτερά με τις δικές σου κουκκίδες!',
+  ready: 'Οι δυο χάρτινες πεταλούδες είναι έτοιμες. Άνοιξε τον κήπο!',
+  garden:
+    'Πάτησε μια πεταλούδα για να κλείσεις ή να ανοίξεις τα φτερά που χρωμάτισες.',
+  round: 'Πεταλούδα με στρογγυλά φτερά',
+  tail: 'Πεταλούδα με μυτερά φτερά',
+  berry: 'Μωβ μαρκαδόρος',
+  leaf: 'Πράσινος μαρκαδόρος',
+  dot: 'Βάλε κουκκίδα',
+  undo: 'Σβήσε την τελευταία',
+  dip: 'Πήγαινε στο βάζο',
+  deeper: 'Πιο βαθιά',
+  shallower: 'Πιο ψηλά',
+  soak: 'Βούτηξε την άκρη',
+  step: 'Λίγο ακόμα',
+  lift: 'Σήκωσε το χαρτί',
+  resume: 'Βάλ’ το πάλι στο νερό',
+  again: 'Καινούργιο χαρτί',
+  next: 'Επόμενη πεταλούδα',
+  show: 'Άνοιξε τον κήπο',
+  replay: 'Φτιάξε νέα φτερά',
+  watchRound: 'Ανοιγόκλεισε τα στρογγυλά φτερά',
+  watchTail: 'Ανοιγόκλεισε τα μυτερά φτερά',
+  scene:
+    'Πάτησε στο χαρτί για μια κουκκίδα. Τα βελάκια μετακινούν τον μαρκαδόρο και το Enter βάζει κουκκίδα. Στο βάζο σύρε το κλιπ ή πάτησε πάνω, κάτω και Enter.',
+};
+const de: typeof en = {
+  title: 'Ashas Regenbogenflügel',
+  ending: 'Ashas Schmetterlingsgarten',
+  home: 'Zurück zur Karte',
+  mark: 'Wähle einen Stift und tupfe einen Punkt aufs Papier.',
+  marked: 'Ein Punkt reicht. Mach noch einen oder bring das Papier zum Glas.',
+  needDot:
+    'Dein Papier wartet auf den ersten Punkt. Tippe auf den kleinen Ring.',
+  dipHelp:
+    'Zieh das Papier am Clip hinunter. Nur die Spitze soll ins Wasser. Lass die Tinte darüber.',
+  wick: 'Schau, die Farben klettern! Heb das Papier hoch, wenn du zwei Farben siehst.',
+  paused:
+    'Nur ein kleiner Schluck! Tauch das Papier wieder ein, damit die Farben weiterwandern.',
+  washed:
+    'Platsch! Die Tinte schwimmt im Glas. Nimm frisches Papier und tauche nur die Spitze ein.',
+  kept: 'Deine Tintenpunkte sind jetzt Schmetterlingsflügel!',
+  ready: 'Beide Papierfalter sind fertig. Öffne das Gartentor!',
+  garden: 'Tippe auf einen Falter und öffne oder schließe seine bunten Flügel.',
+  round: 'Falter mit runden Flügeln',
+  tail: 'Schwalbenschwanz',
+  berry: 'Beerenstift',
+  leaf: 'Blattstift',
+  dot: 'Punkt tupfen',
+  undo: 'Punkt zurücknehmen',
+  dip: 'Zum Wasserglas',
+  deeper: 'Papier senken',
+  shallower: 'Papier heben',
+  soak: 'Spitze eintauchen',
+  step: 'Ein Stück weiter',
+  lift: 'Papier herausheben',
+  resume: 'Weitertrinken lassen',
+  again: 'Frisches Papier',
+  next: 'Nächster Falter',
+  show: 'Garten öffnen',
+  replay: 'Neue Flügel machen',
+  watchRound: 'Runde Flügel öffnen oder schließen',
+  watchTail: 'Schwalbenschwanz öffnen oder schließen',
+  scene:
+    'Tippe aufs Papier. Mit den Pfeiltasten bewegst du den Stift. Enter tupft einen Punkt. Zieh am Glas den Clip, oder nimm die Pfeiltasten und Enter.',
+};
+export const wingCopy = (locale: PrototypeLocale) =>
+  locale === 'el-GR' ? el : locale === 'de-DE' ? de : en;

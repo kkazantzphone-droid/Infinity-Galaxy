@@ -1,0 +1,213 @@
+.waggle-dance {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: clamp(0.65rem, 2.4vw, 1.12rem);
+  color: #fff3dc;
+  background: linear-gradient(145deg, #5b5945, #324c43);
+  font-family: system-ui, sans-serif;
+  text-align: start;
+}
+.waggle-head,
+.waggle-actions,
+.waggle-reels,
+.waggle-pouch {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.waggle-head {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.waggle-head h2 {
+  min-width: 0;
+  margin: 0;
+  color: #ffe4a0;
+  font:
+    700 clamp(1.33rem, 3.8vw, 2.05rem)/1.07 Georgia,
+    serif;
+}
+.waggle-head h2:focus {
+  outline: 0;
+}
+.waggle-dance button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #c1bba4;
+  border-radius: 0.64rem;
+  background: #545e4b;
+  color: #fff4dc;
+  font:
+    650 0.96rem/1.12 system-ui,
+    sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.waggle-dance button:focus-visible {
+  position: relative;
+  outline: 3px solid white;
+  outline-offset: 2px;
+  z-index: 2;
+}
+.waggle-home {
+  max-width: 42%;
+  flex: none;
+}
+.waggle-dance button svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+}
+.waggle-picture {
+  position: relative;
+  isolation: isolate;
+  border: 2px solid #c5b78b;
+  border-radius: 0.78rem;
+  overflow: hidden;
+}
+.waggle-picture img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  user-select: none;
+  pointer-events: none;
+}
+.waggle-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.waggle-studio {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 2vw, 1rem);
+  margin-block-start: 0.46rem;
+}
+.waggle-comb {
+  position: relative;
+  max-width: 210px;
+  width: 44%;
+  border: 2px solid #a48a61;
+  border-radius: 0.48rem;
+  background: #cca66b;
+  overflow: hidden;
+  flex: none;
+}
+.waggle-comb > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.waggle-dance .waggle-control,
+.waggle-dance .waggle-control:focus-visible {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  touch-action: none;
+  cursor: crosshair;
+}
+.waggle-dance .waggle-control:focus-visible {
+  outline-offset: -4px;
+}
+.waggle-instruments {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3rem;
+  min-width: 0;
+}
+.waggle-pouch {
+  grid-column: span 2;
+}
+.waggle-pouch svg {
+  width: 2.55rem;
+}
+.waggle-note {
+  display: grid;
+  align-items: start;
+  margin: 0.45rem 0;
+  font:
+    550 clamp(0.93rem, 2vw, 1.04rem)/1.25 system-ui,
+    sans-serif;
+}
+.waggle-note > * {
+  grid-area: 1/1;
+  margin: 0;
+}
+.waggle-note > [aria-hidden] {
+  visibility: hidden;
+}
+.waggle-actions button[data-waggle-cue='true'] {
+  background: #efd397;
+  color: #3a3125;
+  border-color: #ffe9b7;
+}
+.waggle-memories {
+  margin-block-start: 0.45rem;
+}
+.waggle-reels {
+  margin-block-end: 0.34rem;
+  flex-wrap: wrap;
+}
+.waggle-reels button[aria-pressed='true'] {
+  border-color: #f6d79a;
+  box-shadow: inset 0 0 0 1px #e2ba6e;
+}
+.waggle-film {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.waggle-film > svg {
+  display: block;
+  min-width: 0;
+  border: 2px solid #bca371;
+  border-radius: 0.45rem;
+}
+.waggle-film > svg:first-child {
+  width: 26%;
+  max-width: 135px;
+}
+.waggle-film > svg:last-child {
+  width: 52%;
+  max-width: 230px;
+}
+@media (max-width: 540px) {
+  .waggle-head .waggle-home {
+    max-width: none;
+    padding: 0.25rem;
+  }
+  .waggle-home span,
+  .waggle-instruments button span {
+    display: none;
+  }
+  .waggle-dance .waggle-instruments button {
+    min-width: 44px;
+    padding: 0.15rem 0.3rem;
+  }
+  .waggle-comb {
+    width: 52%;
+  }
+  .waggle-film > svg:first-child {
+    width: 33%;
+  }
+  .waggle-film > svg:last-child {
+    width: 60%;
+  }
+  .waggle-dance .waggle-reels button {
+    padding: 0.25rem;
+    font-size: 0.94rem;
+  }
+}

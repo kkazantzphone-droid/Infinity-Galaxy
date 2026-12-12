@@ -1,0 +1,111 @@
+.tin-story {
+  width: min(100%, 45rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4d6;
+}
+.tin-story header,
+.tin-controls > div {
+  display: flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+.tin-story header {
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+.tin-story h2 {
+  margin: 0;
+  text-align: start;
+  color: #ffe0a2;
+  font:
+    700 clamp(1.2rem, 4vw, 2rem)/1.1 Georgia,
+    serif;
+}
+.tin-stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 53vh;
+  background: #879a53;
+  outline: 1px solid #d5bd98;
+  border-radius: 0.75rem;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.tin-stage [data-tin-body-grip],
+.tin-stage [data-tin-can-grip] {
+  cursor: grab;
+}
+.tin-stage [data-tin-stone],
+.tin-stage [data-tin-postcard] {
+  cursor: pointer;
+}
+.tin-controls {
+  display: grid;
+  align-content: center;
+  min-height: 100px;
+}
+.tin-controls > div {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.1rem 0;
+}
+.tin-story button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.22rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.2rem 0.38rem;
+  background: #3c5549;
+  border: 1.75px solid #dfcf9e;
+  color: #fff5da;
+  border-radius: 0.55rem;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.tin-story button img,
+.tin-story button svg {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.tin-controls button:has(img) > svg {
+  width: 20px;
+}
+.tin-story [data-tin-cue='true'] {
+  border-color: #ffe58a;
+  box-shadow: inset 0 -3px #ffd17a;
+}
+.tin-story button[aria-pressed='true'] {
+  background: #526e55;
+}
+.tin-story button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 2px;
+}
+.tin-hint {
+  display: grid;
+  line-height: 1.25;
+  max-width: 48ch;
+  margin: 0.32rem auto;
+}
+.tin-hint p {
+  grid-area: 1/1;
+  align-self: start;
+  margin: 0;
+}
+.tin-hint [aria-hidden='true'] {
+  visibility: hidden;
+}
+@media (min-width: 700px) {
+  .tin-stage {
+    max-height: 47vh;
+  }
+}

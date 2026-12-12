@@ -1,0 +1,136 @@
+.dew-garden {
+  box-sizing: border-box;
+  padding: clamp(8px, 2vw, 16px);
+  background: #f9edcb;
+  color: #392d1e;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+.dew-garden header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.dew-garden h2 {
+  margin: 0;
+  font:
+    700 clamp(1.05rem, 3vw, 1.55rem)/1.15 Georgia,
+    serif;
+}
+.night-story-dialog .dew-garden button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 2px solid #736449;
+  border-radius: 12px;
+  background: #fffae7;
+  color: #273e39;
+  font-weight: 650;
+  cursor: pointer;
+}
+.night-story-dialog .dew-garden button:focus-visible {
+  outline: 3px solid #144fac;
+  outline-offset: 2px;
+}
+.dew-scene {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.dew-scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.dew-scene img.dew-flower {
+  position: absolute;
+  inset: 0;
+}
+.dew-flower.flower-0 {
+  clip-path: inset(0 32% 0 54%);
+}
+.dew-flower.flower-1 {
+  clip-path: inset(0 19% 0 68%);
+}
+.dew-flower.flower-2 {
+  clip-path: inset(0 0 0 81%);
+}
+.dew-vessels,
+.dew-beds {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin: 6px 0;
+}
+.dew-vessels button {
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: 3px;
+  padding: 8px 2px;
+}
+.dew-garden p {
+  min-height: 2.7em;
+  margin: 6px 0;
+  line-height: 1.3;
+}
+.dew-glass {
+  position: relative;
+  box-sizing: border-box;
+  border: 3px solid #366b70;
+  border-radius: 5px 5px 12px 12px;
+  background: #d6f5f0;
+  overflow: hidden;
+  width: 48px;
+  height: 53px;
+}
+.dew-glass.vessel-1 {
+  width: 37px;
+  height: 48px;
+}
+.dew-glass.vessel-2 {
+  width: 32px;
+  height: 32px;
+}
+.dew-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(#75d9e3, #17809a);
+}
+.dew-glass i {
+  position: absolute;
+  right: 0;
+  width: 30%;
+  border-top: 2px solid #385764;
+}
+.dew-drops {
+  font-size: 0.77rem;
+  letter-spacing: 1px;
+  color: #22677d;
+}
+.night-story-dialog .dew-garden [aria-pressed='true'] {
+  background: #aee4e9;
+  border-color: #096578;
+}
+.night-story-dialog .dew-garden [data-cue='true'] {
+  box-shadow: inset 0 0 0 3px #eca832;
+}
+.dew-beds button:disabled {
+  opacity: 0.75;
+}
+@media (min-width: 640px) {
+  .dew-scene {
+    max-height: 34vh;
+  }
+  .dew-scene img {
+    margin-top: -8%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .night-story-dialog:not([data-motion='off'] *) .dew-fill {
+    transition: height 0.25s ease;
+  }
+}

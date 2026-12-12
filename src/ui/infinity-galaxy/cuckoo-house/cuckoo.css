@@ -1,0 +1,165 @@
+.tansy-house {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  color: #fff4db;
+  text-align: center;
+}
+.tansy-house header,
+.cuckoo-tools,
+.cuckoo-actions,
+.cuckoo-tools > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.tansy-house header {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.tansy-house h2 {
+  color: #ffe7b0;
+  font:
+    700 clamp(1.2rem, 3vw, 2rem)/1.12 Georgia,
+    serif;
+  text-align: left;
+  margin: 0;
+}
+.tansy-house :focus-visible {
+  outline: 3px solid #fff3ac;
+  outline-offset: 2px;
+}
+.tansy-house h2:focus {
+  outline: none;
+}
+.tansy-house button {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  border: 2px solid #958a72;
+  border-radius: 0.65rem;
+  background: #3a5254;
+  color: #fff3db;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.tansy-house button svg {
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+.tansy-house button[data-cuckoo-select-bird] svg,
+.tansy-house button[data-cuckoo-encore] svg {
+  width: 31px;
+  height: 31px;
+}
+.tansy-house button[aria-pressed='true'] {
+  border-color: #b4e4cb;
+  background: #355955;
+}
+.tansy-house button.cuckoo-lead {
+  border-color: #efcf89;
+  background: #755843;
+}
+.tansy-house button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.tansy-house button b {
+  position: absolute;
+  bottom: 0;
+  right: 2px;
+  color: #ffe1a0;
+  font-size: 12px;
+}
+.cuckoo-stage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 3/2;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: #47746a;
+  box-shadow: 0 0 0 1px #918872;
+}
+.cuckoo-stage > img,
+.cuckoo-stage > svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.cuckoo-stage > svg {
+  touch-action: none;
+  cursor: grab;
+}
+.cuckoo-stage > svg:active {
+  cursor: grabbing;
+}
+.cuckoo-stage > svg:focus-visible {
+  outline-offset: -4px;
+}
+.cuckoo-status {
+  display: grid;
+  align-items: center;
+  margin: 0.45rem 0;
+}
+.cuckoo-status p,
+.cuckoo-status span {
+  grid-area: 1/1;
+  margin: 0;
+  font-size: clamp(0.88rem, 1.8vw, 1.04rem);
+  line-height: 1.28;
+}
+.cuckoo-status span {
+  visibility: hidden;
+  pointer-events: none;
+}
+.cuckoo-tools,
+.cuckoo-actions {
+  flex-wrap: wrap;
+}
+.cuckoo-tools > div {
+  gap: 3px;
+  padding: 0.18rem;
+  border: 1px solid #687c78;
+  border-radius: 0.8rem;
+}
+.cuckoo-actions {
+  margin-top: 0.45rem;
+}
+@media (max-width: 480px) {
+  .tansy-house header {
+    margin-bottom: 0.35rem;
+    gap: 0.25rem;
+  }
+  .tansy-house h2 {
+    font-size: 1.2rem;
+  }
+  .cuckoo-tools,
+  .cuckoo-actions {
+    gap: 0.3rem;
+  }
+  .cuckoo-tools > div {
+    padding: 0;
+    border: 0;
+    gap: 2px;
+  }
+  .cuckoo-tools button,
+  .cuckoo-actions button {
+    padding: 0.15rem 0.34rem;
+  }
+  .cuckoo-actions span {
+    font-size: 0.87rem;
+  }
+}

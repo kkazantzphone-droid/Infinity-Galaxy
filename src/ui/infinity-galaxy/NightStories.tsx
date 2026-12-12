@@ -49,16 +49,23 @@ import { CometOrchard } from './CometOrchard';
 import orchardFruit from './art/comet-orchard-fruit.webp';
 import { CloudwhalePostOffice } from './CloudwhalePostOffice';
 import cloudwhalePost from './art/cloudwhale-post.webp';
+import { dayStories, type DayStoryId } from './day-stories';
+import { pictureStoriesCopy } from '../../presentation/localisation/picture-stories-copy';
+import { StoryButton } from './StoryButton';
+import { PictureBook } from './PictureBook';
 
 export function NightStories({
   locale,
   disabled = false,
+  onBackToMap,
 }: {
   readonly locale: PrototypeLocale;
   readonly disabled?: boolean;
+  readonly onBackToMap?: (() => void) | undefined;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [active, setActive] = useState<
+    | DayStoryId
     | 'cloudwhale-post'
     | 'comet-orchard'
     | 'firefly-choir'
@@ -94,7 +101,12 @@ export function NightStories({
   const pinecone = pineconeCopy(locale);
   const fox = foxCopy(locale);
   const pottery = potteryCopy(locale);
+  const ActiveDayStory = dayStories.find((story) => story.id === active)?.Board;
   const stories = [
+    ...dayStories.map(({ id, copy, image }) => {
+      const { title } = copy(locale);
+      return { id, title, invitation: title, image };
+    }),
     {
       id: 'pottery-wheel',
       invitation: pottery.title,
@@ -191,8 +203,35 @@ export function NightStories({
     setActive(null);
     dialog.current?.close();
   }
+  function openStory(id: (typeof stories)[number]['id']) {
+    setActive(id);
+    dialog.current?.showModal();
+  }
   return (
     <div className="night-stories">
+      <div
+        className={
+          onBackToMap
+            ? 'picture-book-tools night-stories-map'
+            : 'picture-book-tools'
+        }
+      >
+        <PictureBook
+          stories={stories}
+          locale={locale}
+          disabled={disabled}
+          openStory={openStory}
+        />
+        {onBackToMap && (
+          <StoryButton
+            data-stories-back=""
+            disabled={disabled}
+            press={onBackToMap}
+          >
+            <span aria-hidden="true">←</span> {pictureStoriesCopy(locale).map}
+          </StoryButton>
+        )}
+      </div>
       {stories.map((story) => (
         <button
           key={story.id}
@@ -200,10 +239,7 @@ export function NightStories({
           className="night-story-card"
           data-night-story={story.id}
           disabled={disabled}
-          onClick={() => {
-            setActive(story.id);
-            dialog.current?.showModal();
-          }}
+          onClick={() => openStory(story.id)}
         >
           <img src={story.image} alt="" draggable={false} />
           <strong>{story.invitation}</strong>
@@ -219,6 +255,7 @@ export function NightStories({
           close();
         }}
       >
+        {ActiveDayStory && <ActiveDayStory locale={locale} onHome={close} />}
         {active === 'cloudwhale-post' && (
           <CloudwhalePostOffice locale={locale} onHome={close} />
         )}

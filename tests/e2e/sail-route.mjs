@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 
 const root = '[data-sail-loft]';
@@ -14,7 +15,8 @@ const attr = (page, name) =>
   page.locator(root).getAttribute('data-sail-' + name);
 
 async function keyboardPress(button) {
-  for (let i = 0; i < 80; i++) {
+  const limit = await tabBudget(button.page());
+  for (let i = 0; i < limit; i++) {
     if (await button.evaluate((el) => el === el.ownerDocument.activeElement)) {
       await button.page().keyboard.press('Space');
       return;

@@ -1,0 +1,142 @@
+.demi-pond {
+  width: min(100%, 46rem);
+  margin-inline: auto;
+  color: #fff4d7;
+  text-align: center;
+}
+.demi-pond header,
+.demi-rows > div {
+  display: flex;
+  align-items: center;
+  gap: 0.36rem;
+}
+.demi-pond header {
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
+}
+.demi-pond h2 {
+  margin: 0;
+  text-align: start;
+  color: #ffdfa8;
+  font:
+    700 clamp(1.2rem, 4vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.demi-stage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 450/270;
+  overflow: hidden;
+  border: 1px solid #d5bd98;
+  border-radius: 0.9rem;
+}
+.demi-stage > img,
+.demi-stage > svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.demi-stage > img {
+  pointer-events: none;
+  object-fit: fill;
+}
+.demi-stage > svg {
+  touch-action: none;
+}
+.demi-pond [data-curl-broom-grip],
+.demi-pond [data-curl-stone-grip] {
+  cursor: grab;
+}
+.demi-pond [data-curl-ice] {
+  cursor: crosshair;
+}
+.demi-lodge > svg {
+  inset: 29% 0 auto 17%;
+  width: 81%;
+  height: 66%;
+  overflow: visible;
+}
+.demi-rows {
+  display: grid;
+  align-content: center;
+  min-height: 100px;
+}
+.demi-rows > div {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.16rem 0;
+}
+.demi-pond button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.26rem 0.44rem;
+  border: 1.75px solid #dfc995;
+  border-radius: 0.65rem;
+  background: #204f55;
+  color: #fff4db;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+  touch-action: manipulation;
+}
+.demi-pond button img,
+.demi-pond button svg {
+  width: 29px;
+  height: 29px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.demi-pond button:focus-visible {
+  outline: 3px solid #ffdc72;
+  outline-offset: 2px;
+}
+.demi-pond button img {
+  border-radius: 0.24rem;
+  background: #fae7bc;
+  padding: 1px;
+}
+.demi-pond button[aria-pressed='true'] {
+  box-shadow: inset 0 -3px #ffd17a;
+}
+.demi-pond [data-curl-action='send'],
+.demi-pond [data-curl-action='glide'],
+.demi-pond [data-curl-action='keep'] {
+  background: #386347;
+}
+.demi-pond p {
+  max-width: 48ch;
+  min-height: 2.6em;
+  margin: 0.3rem auto;
+  line-height: 1.25;
+}
+.demi-pond .demi-album button {
+  width: min(44%, 11rem);
+  padding: 2px;
+  overflow: hidden;
+}
+.demi-pond .demi-album button svg {
+  width: 100%;
+  height: auto;
+  max-height: 62px;
+}
+@media (max-width: 380px) {
+  .demi-rows > div {
+    gap: 0.22rem;
+  }
+  .demi-pond button {
+    padding: 0.17rem 0.28rem;
+  }
+  .demi-pond button svg,
+  .demi-pond button img {
+    width: 25px;
+    height: 25px;
+  }
+}

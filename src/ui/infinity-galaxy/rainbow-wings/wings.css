@@ -1,0 +1,138 @@
+.asha-wings {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff4d8;
+}
+.asha-wings header,
+.asha-actions,
+.asha-tools,
+.asha-tools > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.asha-wings header {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.asha-wings h2 {
+  margin: 0;
+  text-align: left;
+  color: #ffe1a0;
+  font:
+    700 clamp(1.25rem, 3.8vw, 2rem)/1.12 Georgia,
+    serif;
+}
+.asha-wings button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.3rem 0.6rem;
+  border: 1.75px solid #99b4a0;
+  border-radius: 0.72rem;
+  background: #31544b;
+  color: #fff2ce;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.asha-wings button:hover {
+  background: #43675c;
+}
+.asha-wings .wings-lead {
+  background: #ffe5ad;
+  color: #383c33;
+  border-color: #fff1cf;
+}
+.asha-wings .wings-lead:hover {
+  background: #ffefcd;
+}
+.asha-wings [aria-pressed='true'] {
+  border-color: #ffe291;
+  background: #5a6450;
+}
+.asha-wings button:disabled {
+  opacity: 0.55;
+}
+.asha-wings button svg {
+  width: 26px;
+  height: 26px;
+}
+.asha-wings button img {
+  width: 31px;
+  height: 32px;
+  object-fit: contain;
+}
+.asha-wings :focus-visible {
+  outline: 3px solid #ffe6aa;
+  outline-offset: 2px;
+}
+.asha-bench {
+  width: 100%;
+  aspect-ratio: 620/365;
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #8e9b86;
+  border-radius: 0.85rem;
+  background: #bac7a4;
+}
+.asha-bench > img,
+.asha-bench > svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.asha-bench > img {
+  object-fit: fill;
+}
+.asha-bench > svg:focus-visible {
+  outline-offset: -4px;
+}
+.asha-bench > svg {
+  touch-action: none;
+}
+.asha-wings [data-wings-grip] {
+  cursor: grab;
+}
+.asha-bench > svg:active [data-wings-grip] {
+  cursor: grabbing;
+}
+.asha-wings [data-wings-pen],
+.asha-wings [data-wings-keepsake],
+.asha-wings [data-wings-cue] {
+  cursor: pointer;
+}
+.asha-status {
+  margin: 0.45rem auto;
+  line-height: 1.3;
+  max-width: 48ch;
+}
+.asha-actions,
+.asha-tools {
+  flex-wrap: wrap;
+  margin: 0.45rem 0;
+}
+@media (max-width: 420px) {
+  .asha-tools,
+  .asha-tools > div {
+    gap: 0.22rem;
+  }
+  .asha-wings .asha-tools button {
+    min-width: 44px;
+    padding: 0.25rem;
+  }
+  .asha-bench {
+    border-radius: 0.6rem;
+  }
+}

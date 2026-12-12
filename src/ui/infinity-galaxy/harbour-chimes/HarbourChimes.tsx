@@ -219,7 +219,7 @@ function Trolley({ state }: { state: CraneState }) {
     setHeight(startHeight);
     let frame = 0;
     function advance(now: number) {
-      const t = Math.min(1, (now - start) / (hoistTime - 150));
+      const t = Math.max(0, Math.min(1, (now - start) / (hoistTime - 150)));
       const eased = t * t * (3 - 2 * t);
       setHeight(startHeight + (finalHeight - startHeight) * eased);
       if (t < 1) frame = requestAnimationFrame(advance);

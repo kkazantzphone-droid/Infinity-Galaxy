@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { setTimeout as sleep } from 'node:timers/promises';
 
@@ -16,7 +17,8 @@ async function keyboardPress(control) {
     await scene(control.page()).press('Space');
     return;
   }
-  for (let i = 0; i < 80; i++) {
+  const limit = await tabBudget(control.page());
+  for (let i = 0; i < limit; i++) {
     if (await control.evaluate((el) => document.activeElement === el)) {
       await control.page().keyboard.press('Enter');
       return;

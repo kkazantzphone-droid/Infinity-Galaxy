@@ -1,0 +1,90 @@
+.oda-band {
+  background: #3d4d40;
+  color: #fff4db;
+  border-radius: 1rem;
+  padding: 0.65rem;
+  overflow: hidden;
+}
+.oda-band header,
+.band-tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+}
+.oda-band header {
+  justify-content: space-between;
+}
+.oda-band h2 {
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+  margin: 0.2rem 0;
+}
+.oda-band button {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #dcbf87;
+  border-radius: 0.65rem;
+  color: #fff4df;
+  background: #465945;
+  font: inherit;
+}
+.oda-band button:focus-visible {
+  outline: 3px solid #ffd66d;
+  outline-offset: 1px;
+}
+.oda-band button[aria-pressed='true'] {
+  background: #785334;
+  border: 2px solid #ffc96e;
+}
+.oda-band button:disabled {
+  opacity: 0.55;
+}
+.oda-band button i {
+  border: 2px solid #fff1bd;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+}
+.oda-band button img {
+  width: 24px;
+  height: 26px;
+  object-fit: contain;
+}
+.oda-band [data-band-scene] {
+  width: 100%;
+  height: auto;
+  max-height: 49vh;
+  display: block;
+  margin: 0.35rem auto;
+  touch-action: none;
+  user-select: none;
+  border-radius: 0.65rem;
+}
+.oda-band [data-band-grip] {
+  cursor: grab;
+}
+.band-tools + .band-tools {
+  margin-top: 0.3rem;
+}
+.oda-band p {
+  font-size: 0.95rem;
+  margin: 0.5rem 0.15rem 0;
+  min-height: 2.8em;
+}
+@media (max-width: 440px) {
+  .oda-band {
+    padding: 0.32rem;
+  }
+  .oda-band button {
+    font-size: 0.82rem;
+  }
+  .band-tools {
+    gap: 0.22rem;
+  }
+}

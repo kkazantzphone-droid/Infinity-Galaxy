@@ -414,7 +414,7 @@ export function PineconeAlley({
     } else {
       const start = performance.now();
       function advance(now: number) {
-        const progress = (now - start) / travelTime;
+        const progress = Math.max(0, (now - start) / travelTime);
         if (progress >= 1 + tipDuration) {
           act({ type: 'settle' });
           return;

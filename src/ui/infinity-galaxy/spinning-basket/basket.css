@@ -1,0 +1,115 @@
+.runa {
+  width: min(100%, 760px);
+  box-sizing: border-box;
+  margin: auto;
+  color: #fff4db;
+  text-align: center;
+  line-height: 1.13;
+}
+.runa header {
+  display: grid;
+  grid-template-columns: 1fr 46px;
+  align-items: center;
+  gap: 7px;
+}
+.runa h2 {
+  color: #ffe0a2;
+  text-align: left;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+  line-height: 1.1;
+  margin: 0;
+}
+.runa header button,
+.runa > [data-runa-replay] {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 2px 6px;
+}
+.runa header button {
+  font-size: 1.4rem;
+}
+.runa > p {
+  margin: 2px 0 5px;
+  height: 3.5em;
+  display: grid;
+  align-content: center;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+}
+.runa .runa-scene {
+  display: block;
+  width: 100%;
+  margin: auto;
+  box-sizing: border-box;
+  max-height: min(48vh, 425px);
+  border: 1px solid #bcab84;
+  border-radius: 12px;
+  background: #806447;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.runa [data-runa-grip] {
+  cursor: pointer;
+}
+.runa [data-runa-grip='crank'] {
+  cursor: grab;
+}
+.runa-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin: 6px 0;
+}
+.runa-plates {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 5px 0;
+}
+.runa .runa-tools button,
+.runa .runa-plates button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 2px 5px;
+  border: 1px solid #bfac83;
+  border-radius: 8px;
+  background: #344f47;
+  color: #fff4d6;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  white-space: normal;
+  font-size: 0.86rem;
+}
+.runa .runa-tools button > span {
+  font-size: 1.35rem;
+}
+.runa .runa-plates button {
+  flex: 1;
+}
+.runa .runa-plates button[aria-pressed='true'] {
+  border: 2px solid #edc46f;
+  background: #5a5641;
+}
+.runa-plates svg {
+  width: 26px;
+  height: 31px;
+}
+.runa button:focus-visible {
+  outline: 3px solid #ffdc7f;
+  outline-offset: 1px;
+}
+@media (max-width: 480px) {
+  .runa .runa-tools button,
+  .runa .runa-plates button {
+    font-size: 0.77rem;
+    gap: 3px;
+    padding: 2px;
+  }
+  .runa .runa-tools button > span {
+    font-size: 1.13rem;
+  }
+}

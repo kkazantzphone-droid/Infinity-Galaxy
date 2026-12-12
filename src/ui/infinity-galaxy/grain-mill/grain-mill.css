@@ -1,0 +1,152 @@
+.grain-mill {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d9;
+  font-family: inherit;
+}
+.grain-mill header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+}
+.grain-mill header h2 {
+  margin: 0;
+  line-height: 1.04;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+.grain-mill header button {
+  font-size: 1.35rem;
+}
+.grain-mill [data-mill-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #d1be9d;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.grain-mill [data-mill-field]:active {
+  cursor: grabbing;
+}
+.grain-mill .mill-message {
+  font-size: clamp(0.9rem, 2.5vw, 1.08rem);
+  margin: 0.35rem 0;
+  line-height: 1.2;
+  min-height: 2.4em;
+}
+.grain-mill .mill-controls {
+  display: grid;
+  gap: 5px;
+  margin: 5px 0;
+}
+.grain-mill .mill-gaps {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.grain-mill .mill-supplies {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.grain-mill .mill-guests {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.grain-mill .mill-controls button,
+.grain-mill .mill-visit,
+.grain-mill header button {
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #d5b879;
+  border-radius: 9px;
+  color: #43301e;
+  background: #f0d7a4;
+  padding: 4px 8px;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.grain-mill .mill-controls button:disabled {
+  opacity: 0.64;
+  cursor: default;
+}
+.grain-mill .mill-controls button[aria-pressed='true'],
+.grain-mill .mill-turn,
+.grain-mill .mill-visit {
+  background: #ffdf89;
+  box-shadow: inset 0 0 0 2px #a36730;
+}
+.grain-mill :focus-visible {
+  outline: 3px solid #fff3a7;
+  outline-offset: 2px;
+}
+.grain-mill .mill-controls svg {
+  width: 32px;
+  height: 26px;
+  flex-shrink: 0;
+}
+.grain-mill .mill-guests img {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.grain-mill .mill-visit {
+  margin: 5px auto;
+  min-width: 60%;
+  font-weight: 750;
+}
+.grain-mill .mill-controls button > span[aria-hidden],
+.grain-mill .mill-visit span {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.mill-kernel {
+  display: inline-block;
+  width: 25px;
+  height: 14px;
+  border: 1px solid #855631;
+  border-radius: 75% 30% 65% 35%;
+  background: linear-gradient(165deg, #efc680 42%, #9f6b36 46%, #dca74e 56%);
+  transform: rotate(-13deg);
+  flex-shrink: 0;
+}
+.mill-kernel.red {
+  background: linear-gradient(165deg, #c77960 42%, #85483e 46%, #c78869 56%);
+}
+@media (max-width: 570px) {
+  .grain-mill .mill-controls button {
+    font-size: 0.77rem;
+    line-height: 1.08;
+    padding: 3px;
+    gap: 2px;
+  }
+  .grain-mill .mill-gaps button,
+  .grain-mill .mill-supplies button {
+    flex-direction: column;
+  }
+  .grain-mill .mill-gaps svg {
+    width: 26px;
+    height: 16px;
+  }
+  .grain-mill .mill-guests img {
+    width: 30px;
+    height: 30px;
+  }
+  .grain-mill .mill-supplies .mill-kernel {
+    width: 20px;
+    height: 11px;
+  }
+  .grain-mill .mill-controls button > span[aria-hidden] {
+    font-size: 1.15rem;
+  }
+}

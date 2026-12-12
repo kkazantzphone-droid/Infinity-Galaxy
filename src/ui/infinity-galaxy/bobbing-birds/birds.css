@@ -1,0 +1,91 @@
+.moa-birds {
+  box-sizing: border-box;
+  width: min(100%, 46rem);
+  margin-inline: auto;
+  padding: 0.45rem;
+  background: #334844;
+  color: #fff4d4;
+  border: 1px solid #d4ae75;
+  border-radius: 0.9rem;
+}
+.moa-birds header,
+.moa-gallery,
+.moa-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.moa-birds header {
+  justify-content: space-between;
+}
+.moa-birds h2 {
+  margin: 0.25rem;
+  font-size: clamp(1.05rem, 3vw, 1.55rem);
+}
+.moa-scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.64rem;
+  touch-action: pinch-zoom;
+  margin: 0.25rem 0;
+}
+.moa-scene [data-moa-crank],
+.moa-scene [data-moa-axle] {
+  cursor: pointer;
+}
+.moa-scene [data-moa-crank]:active {
+  cursor: grabbing;
+}
+.moa-tools,
+.moa-gallery {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.moa-birds button {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-grid;
+  place-items: center;
+  background: #405b52;
+  border: 2px solid #cfbc8d;
+  border-radius: 0.65rem;
+  color: #fff2c4;
+  padding: 0.28rem;
+}
+.moa-birds button svg {
+  width: 26px;
+  height: 26px;
+}
+.moa-birds button:disabled {
+  opacity: 0.44;
+}
+.moa-birds button[aria-pressed='true'],
+.moa-birds button[data-moa-action='keep']:enabled {
+  background: #52763f;
+  border-color: #ffe682;
+}
+.moa-birds :focus-visible {
+  outline: 3px solid #ffe79e;
+  outline-offset: 1px;
+}
+.moa-gallery button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 49%;
+  font-size: 0.84rem;
+  text-align: start;
+}
+.moa-gallery img {
+  width: 33px;
+  height: 31px;
+  object-fit: contain;
+}
+.moa-birds p {
+  margin: 0.38rem 0.25rem 0.1rem;
+  min-height: 2.4em;
+  line-height: 1.2;
+  text-align: center;
+}

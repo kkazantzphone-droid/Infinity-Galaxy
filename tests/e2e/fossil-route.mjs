@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { setTimeout as sleep } from 'node:timers/promises';
 
@@ -25,7 +26,8 @@ const pebble = [50.5, 89.5];
 export async function activate(control, input) {
   if (input === 'touch') return control.tap();
   if (input === 'mouse') return control.click();
-  for (let step = 0; step < 80; step++) {
+  const limit = await tabBudget(control.page());
+  for (let step = 0; step < limit; step++) {
     if (await control.evaluate((el) => el === document.activeElement)) {
       return control.page().keyboard.press('Enter');
     }

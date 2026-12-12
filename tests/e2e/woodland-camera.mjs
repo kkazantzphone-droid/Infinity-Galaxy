@@ -1,3 +1,4 @@
+import { tabBudget } from './story-keyboard.mjs';
 import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
 import { mkdtemp, readFile, rm, rmdir } from 'node:fs/promises';
@@ -22,7 +23,8 @@ const action = (page, name) =>
 const scene = (page) => board(page).locator('[data-camera-scene]');
 
 async function tabTo(target) {
-  for (let steps = 0; steps < 80; steps++) {
+  const limit = await tabBudget(target.page());
+  for (let steps = 0; steps < limit; steps++) {
     if (await target.evaluate((element) => element === document.activeElement))
       return;
     await target.page().keyboard.press('Tab');

@@ -1,0 +1,111 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Rosa’s Daisy Wheels',
+  ending: 'Flowers for the bandstand',
+  home: 'Back to the map',
+  start:
+    'Roll the little wheel around the ring. A pencil in the middle makes a circle. Try another hole for petals.',
+  line: 'The teeth are rolling together. Follow the ring a little farther to bring the petals back round.',
+  circle:
+    'A round line! Put your pencil in a hole away from the centre to grow petals.',
+  up: 'The pencil is up. The wheel rolls without leaving a line.',
+  down: 'The pencil is on the paper. Roll the wooden wheel around the ring.',
+  slip: 'The wheel slipped out of the ring. Catch the wooden wheel again to keep drawing.',
+  wrong:
+    'Try the wheel on your guest’s picture. The lines you already drew are still there.',
+  more: 'Keep rolling until the flower meets its first petal.',
+  made: 'Your flower is ready! Add another colour or hang your picture.',
+  next: 'Now make a flower for the butterfly. Its wheel needs three trips around the ring.',
+  fair: 'Touch a guest to show off its drawing. Every coloured line is yours.',
+  clover: 'Choose the three-petal wheel',
+  aster: 'Choose the five-petal wheel',
+  centre: 'Centre pencil hole',
+  middle: 'Middle pencil hole',
+  rim: 'Outer pencil hole',
+  rose: 'Rose pencil',
+  blue: 'Blue pencil',
+  gold: 'Gold pencil',
+  pen: 'Lift or lower the pencil',
+  step: 'Roll one short step',
+  round: 'Roll once around the ring',
+  hang: 'Hang my picture',
+  replay: 'Make new flowers',
+  bee: 'Bee’s picture',
+  butterfly: 'Butterfly’s picture',
+  scene:
+    'Touch a hole to put the pencil there. Lead the wooden wheel around the inside of the ring.',
+};
+const el: typeof en = {
+  title: 'Τα λουλούδια της Ρόζας',
+  ending: 'Λουλούδια στο πάλκο',
+  home: 'Πίσω στον χάρτη',
+  start:
+    'Κύλησε τη ροδίτσα μέσα στο στεφάνι. Με το μολύβι στο κέντρο βγαίνει κύκλος. Δοκίμασε άλλη τρύπα για πέταλα.',
+  line: 'Τα δοντάκια κυλούν μαζί. Συνέχισε γύρω γύρω για να ενωθούν τα πέταλα.',
+  circle:
+    'Ένας κύκλος! Βάλε το μολύβι σε τρύπα πιο έξω για να φυτρώσουν πέταλα.',
+  up: 'Το μολύβι είναι ψηλά. Η ρόδα κυλάει χωρίς να γράφει.',
+  down: 'Το μολύβι ακουμπά στο χαρτί. Κύλησε τη ροδίτσα γύρω από το στεφάνι.',
+  slip: 'Η ροδίτσα γλίστρησε έξω. Πιάσε την ξανά για να συνεχίσεις.',
+  wrong:
+    'Δοκίμασε τη ρόδα στην εικόνα του φίλου σου. Οι γραμμές που έφτιαξες μένουν.',
+  more: 'Κύλησε κι άλλο ώσπου το λουλούδι να ενωθεί με το πρώτο του πέταλο.',
+  made: 'Έτοιμο το λουλούδι! Βάλε κι άλλο χρώμα ή κρέμασε την εικόνα.',
+  next: 'Τώρα ένα λουλούδι για την πεταλούδα! Με τη δική της ρόδα κάνε τρεις γύρους.',
+  fair: 'Άγγιξε έναν φίλο για να δεις τη ζωγραφιά του. Κάθε γραμμή είναι δική σου.',
+  clover: 'Ρόδα με τρία πέταλα',
+  aster: 'Ρόδα με πέντε πέταλα',
+  centre: 'Τρύπα στο κέντρο',
+  middle: 'Μεσαία τρύπα',
+  rim: 'Εξωτερική τρύπα',
+  rose: 'Ροζ μολύβι',
+  blue: 'Μπλε μολύβι',
+  gold: 'Χρυσαφί μολύβι',
+  pen: 'Σήκωσε ή κατέβασε το μολύβι',
+  step: 'Μικρό βηματάκι',
+  round: 'Ένας γύρος',
+  hang: 'Κρέμασε την εικόνα',
+  replay: 'Νέα λουλούδια',
+  bee: 'Η εικόνα της μέλισσας',
+  butterfly: 'Η εικόνα της πεταλούδας',
+  scene:
+    'Άγγιξε μια τρύπα για να βάλεις το μολύβι. Οδήγησε την ξύλινη ροδίτσα μέσα στο στεφάνι.',
+};
+const de: typeof en = {
+  title: 'Rosas Blumenräder',
+  ending: 'Blumen am Musikpavillon',
+  home: 'Zurück zur Karte',
+  start:
+    'Rolle das kleine Rad innen am Ring entlang. In der Mitte malt der Stift einen Kreis. Probiere ein anderes Loch für Blütenblätter.',
+  line: 'Die Zähne rollen ineinander. Folge dem Ring weiter, bis die Blüte wieder am Anfang ankommt.',
+  circle:
+    'Ein Kreis! Stecke den Stift weiter außen ins Rad, damit Blütenblätter wachsen.',
+  up: 'Der Stift ist oben. Das Rad rollt, ohne eine Linie zu malen.',
+  down: 'Der Stift berührt das Papier. Rolle das Holzrad im Ring herum.',
+  slip: 'Das Rad ist herausgerutscht. Fass es noch einmal, um weiterzumalen.',
+  wrong:
+    'Probiere das Rad auf dem Bild deines Gastes. Deine Linien bleiben erhalten.',
+  more: 'Rolle weiter, bis sich die Blütenblätter am Anfang wieder treffen.',
+  made: 'Deine Blüte ist fertig! Nimm noch eine Farbe oder hänge das Bild auf.',
+  next: 'Jetzt eine Blume für den Schmetterling! Sein Rad braucht drei Runden.',
+  fair: 'Tippe auf einen Gast und schau dir sein Bild an. Jede Linie hast du selbst gemalt.',
+  clover: 'Rad für drei Blütenblätter',
+  aster: 'Rad für fünf Blütenblätter',
+  centre: 'Stiftloch in der Mitte',
+  middle: 'Mittleres Stiftloch',
+  rim: 'Äußeres Stiftloch',
+  rose: 'Rosa Stift',
+  blue: 'Blauer Stift',
+  gold: 'Goldener Stift',
+  pen: 'Stift heben oder senken',
+  step: 'Ein kleines Stück rollen',
+  round: 'Eine Runde rollen',
+  hang: 'Bild aufhängen',
+  replay: 'Neue Blumen malen',
+  bee: 'Bild der Biene',
+  butterfly: 'Bild des Schmetterlings',
+  scene:
+    'Tippe auf ein Loch für den Stift. Führe das Holzrad innen am Ring entlang.',
+};
+export const daisyCopy = (locale: PrototypeLocale) =>
+  locale === 'el-GR' ? el : locale === 'de-DE' ? de : en;

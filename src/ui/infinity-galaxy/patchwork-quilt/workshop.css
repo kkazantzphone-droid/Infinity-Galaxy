@@ -1,0 +1,136 @@
+.ivy {
+  background-size: cover;
+  background-position: 5% center;
+  border-radius: 1rem;
+  overflow: hidden;
+  text-align: center;
+  color: #fff4d8;
+}
+.ivy header,
+.ivy footer {
+  background: #1b342eea;
+  padding: 0.4rem;
+}
+.ivy header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+.ivy h2 {
+  margin: 0;
+  font:
+    bold clamp(1.05rem, 3vw, 1.8rem) Georgia,
+    serif;
+}
+.ivy button {
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.ivy button:focus-visible {
+  outline: 3px solid #ffc660;
+  outline-offset: 1px;
+}
+.ivy-work,
+.ivy-finish {
+  display: flex;
+  min-height: clamp(200px, 34vh, 300px);
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 3%;
+}
+.ivy-grid,
+.ivy-blanket {
+  display: grid;
+  border: 5px solid #b68352;
+  box-shadow: 0 4px 8px #2b231e88;
+  border-radius: 7px;
+  background: #d9bc93;
+}
+.ivy .ivy-cell {
+  border: 1px dashed #896d50;
+  border-radius: 2px;
+  background: #ecd9ae;
+  color: #68432c;
+  padding: 0;
+  font-size: 1.55rem;
+  width: clamp(44px, 6.6vw, 63px);
+  height: clamp(44px, 6.6vw, 63px);
+}
+.ivy .ivy-aim {
+  box-shadow: inset 0 0 0 3px #ffd575;
+}
+.ivy .ivy-leaf {
+  background: #627748;
+  fill: #627748;
+  color: #edf4b5;
+}
+.ivy .ivy-berry {
+  background: #a44c49;
+  fill: #a44c49;
+  color: #ffe4ce;
+}
+.ivy .ivy-ray {
+  background: #c78d36;
+  fill: #c78d36;
+  color: #fff2ba;
+}
+.ivy .ivy-rain {
+  background: #416e85;
+  fill: #416e85;
+  color: #deeff6;
+}
+.ivy-pieces {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+.ivy-pieces button {
+  touch-action: none;
+  width: 52px;
+  padding: 2px;
+}
+.ivy-pieces button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #ffc660;
+}
+.ivy .ivy-pieces svg {
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin: auto;
+}
+.ivy footer > button {
+  margin: 3px;
+}
+.ivy p {
+  margin: 0.25rem 0;
+}
+.ivy-finish {
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-content: center;
+  gap: 8px;
+}
+.ivy-blanket {
+  border-radius: 8px 8px 18px 18px;
+  border-bottom-width: 10px;
+  overflow: hidden;
+}
+.ivy-blanket span {
+  display: grid;
+  place-items: center;
+  width: clamp(24px, 6vw, 42px);
+  height: clamp(27px, 6vw, 44px);
+  border: 1px dashed #e8c897;
+}
+
+.ivy-ghost {
+  opacity: 0.42;
+}
+
+@media (max-width: 420px) {
+  .ivy:not([data-stage='2']) {
+    background-position-x: calc(28% + 10px);
+  }
+}

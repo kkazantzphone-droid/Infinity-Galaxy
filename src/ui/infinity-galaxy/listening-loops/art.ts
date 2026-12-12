@@ -1,0 +1,10 @@
+import bird from './bird.webp';
+import mouse from './mouse.webp';
+export const friends = [bird, mouse] as const;
+export { default as table } from './table.webp';
+export { default as ring } from './joint.webp';
+export { default as horn } from './horn.webp';
+export { default as handle } from './handle.webp';
+export { default as feather } from './feather.webp';
+export { default as hedda } from './hedda.webp';
+export { default as bellows } from './bellows.webp';

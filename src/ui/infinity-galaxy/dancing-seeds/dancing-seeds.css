@@ -1,0 +1,129 @@
+.dancing-seeds {
+  box-sizing: border-box;
+  width: min(100%, 760px);
+  margin: auto;
+  text-align: center;
+  color: #fff4d8;
+  line-height: 1.13;
+}
+.dancing-seeds header {
+  display: grid;
+  grid-template-columns: 1fr 44px 44px;
+  align-items: center;
+  gap: 8px;
+}
+.dancing-seeds h2 {
+  color: #ffdc95;
+  margin: 0;
+  text-align: left;
+  line-height: 1.1;
+  font-size: clamp(1.05rem, 3.8vw, 1.65rem);
+}
+.dancing-seeds header button {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.45rem;
+  padding: 0;
+}
+.dancing-seeds > p {
+  display: grid;
+  align-content: center;
+  min-height: 3.3em;
+  margin: 2px 0 5px;
+  font-size: clamp(0.8rem, 2.1vw, 0.97rem);
+  line-height: 1.1;
+}
+.dancing-seeds .seed-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: auto;
+  max-height: min(48vh, 425px);
+  border: 1px solid #d5ba82;
+  border-radius: 12px;
+  background: #234449;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.seed-field [data-seed-grip] {
+  cursor: grab;
+}
+.seed-field [data-seed-view] {
+  cursor: pointer;
+}
+.seed-field:focus-visible,
+.dancing-seeds button:focus-visible {
+  outline: 3px solid #ffe085;
+  outline-offset: 1px;
+}
+.seed-tools {
+  display: grid;
+  gap: 5px;
+  margin: 6px auto 0;
+}
+.seed-tools > div {
+  display: grid;
+  gap: 5px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.dancing-seeds .seed-tools button {
+  min-height: 44px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 3px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #b5ba9b;
+  background: #2d4d40;
+  color: #fff4dc;
+  line-height: 1.08;
+  font-weight: 650;
+  font-size: 0.88rem;
+  white-space: normal;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.dancing-seeds .seed-tools button[aria-pressed='true'] {
+  background: #765232;
+  border-color: #ffc264;
+}
+.dancing-seeds button:disabled {
+  opacity: 0.52;
+}
+.seed-tools i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffdda0;
+  font-size: 1.35rem;
+  font-family: system-ui, sans-serif;
+  font-style: normal;
+  line-height: 1;
+}
+.seed-tools button > svg {
+  width: 32px;
+  height: 28px;
+  display: block;
+  flex: none;
+}
+@media (max-width: 540px) {
+  .dancing-seeds .seed-field {
+    max-height: none;
+  }
+  .dancing-seeds .seed-tools button {
+    padding: 3px 2px;
+    font-size: 0.78rem;
+    gap: 3px;
+  }
+  .seed-tools button > svg {
+    width: 24px;
+    height: 22px;
+  }
+  .seed-tools i {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,114 @@
+.crumb-trail {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d9;
+  font-family: inherit;
+}
+.crumb-trail header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+}
+.crumb-trail header h2 {
+  margin: 0;
+  line-height: 1.04;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  overflow-wrap: anywhere;
+}
+.crumb-trail [data-crumb-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #d7bc91;
+  touch-action: none;
+  user-select: none;
+  cursor: crosshair;
+}
+.crumb-trail .crumb-message {
+  margin: 0.35rem 0;
+  font-size: clamp(0.9rem, 2.5vw, 1.08rem);
+  min-height: 2.5em;
+  line-height: 1.15;
+}
+.crumb-trail .crumb-tools,
+.crumb-trail .crumb-paths {
+  display: grid;
+  gap: 6px;
+  margin: 5px 0;
+}
+.crumb-trail .crumb-tools {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.crumb-trail .crumb-paths {
+  grid-template-columns: minmax(44px, 1fr) minmax(0, 3fr) minmax(44px, 1fr);
+}
+.crumb-trail .crumb-tools button,
+.crumb-trail .crumb-paths button,
+.crumb-trail .crumb-walk,
+.crumb-trail header button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  color: #403721;
+  background: #f0d7a4;
+  padding: 5px 9px;
+  border: 1px solid #c8ab6e;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  cursor: pointer;
+}
+.crumb-trail .crumb-tools button[aria-pressed='true'] {
+  background: #e2edb9;
+  box-shadow: inset 0 0 0 2px #6c854d;
+}
+.crumb-trail .crumb-tools svg {
+  width: 37px;
+  height: 32px;
+  flex-shrink: 0;
+}
+.crumb-trail .crumb-walk {
+  min-width: 65%;
+  margin: 5px auto;
+  background: #ffe19c;
+  box-shadow: inset 0 0 0 1px #bc8e46;
+}
+.crumb-trail .crumb-walk span,
+.crumb-trail header button {
+  font-size: 1.3rem;
+}
+.crumb-trail :focus-visible {
+  outline: 3px solid #fff4ab;
+  outline-offset: 2px;
+}
+.crumb-trail button:disabled {
+  opacity: 0.62;
+}
+.crumb-trail .crumb-tools button[data-recovery-cue='true'] {
+  outline: 3px solid #ffdc7b;
+  outline-offset: -3px;
+}
+@media (max-width: 520px) {
+  .crumb-trail .crumb-tools button,
+  .crumb-trail .crumb-paths button,
+  .crumb-trail .crumb-walk {
+    font-size: 0.87rem;
+    padding: 4px 5px;
+  }
+  .crumb-trail .crumb-tools svg {
+    width: 28px;
+    height: 26px;
+  }
+  .crumb-trail .crumb-message {
+    min-height: 3.45em;
+  }
+}

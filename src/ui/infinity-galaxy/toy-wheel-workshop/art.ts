@@ -1,0 +1,11 @@
+import wheel from './wheel.webp';
+import rotor from './rotor.webp';
+import cart from './cart.webp';
+import stand from './stand.webp';
+export const wheels = [wheel, rotor] as const;
+export const toys = [cart, stand] as const;
+export { default as nut } from './nut.webp';
+export { default as washer } from './ring.webp';
+export { default as bolt } from './bolt.webp';
+export { default as bench } from './bench.webp';
+export { default as rakel } from './rakel.webp';

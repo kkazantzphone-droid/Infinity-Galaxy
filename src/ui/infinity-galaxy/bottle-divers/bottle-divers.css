@@ -1,0 +1,115 @@
+.bottle-divers {
+  max-width: 760px;
+  margin: auto;
+  color: #fff4d9;
+  font-family: inherit;
+}
+.bottle-divers header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 5px;
+}
+.bottle-divers h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  line-height: 1.04;
+  overflow-wrap: break-word;
+}
+.bottle-divers [data-diver-field] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: #417e81;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.bottle-divers .diver-grip {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: ew-resize;
+}
+.bottle-divers .diver-clear {
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  cursor: pointer;
+}
+.bottle-divers .diver-note {
+  height: 2.6em;
+  line-height: 1.13;
+  margin: 5px 0;
+  font-size: clamp(0.88rem, 2.6vw, 1.05rem);
+}
+.bottle-divers .diver-palette,
+.bottle-divers .diver-tools {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 5px;
+  margin: 4px 0;
+}
+.bottle-divers header button,
+.bottle-divers .diver-tools button,
+.bottle-divers .diver-palette button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  gap: 6px;
+  padding: 4px 7px;
+  background: #e8e4c9;
+  border: 1px solid #b5b79d;
+  border-radius: 9px;
+  color: #29474a;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  cursor: pointer;
+}
+.bottle-divers button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #946939;
+  background: #ffdc91;
+}
+.bottle-divers button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.bottle-divers button i {
+  display: flex;
+  align-items: center;
+  font-style: normal;
+  font-size: 1.3em;
+  line-height: 1;
+}
+.bottle-divers button i svg {
+  width: 29px;
+  height: 29px;
+}
+.bottle-divers :focus-visible {
+  outline: 3px solid #fff3a6;
+  outline-offset: 2px;
+}
+@media (max-width: 540px) {
+  .bottle-divers .diver-note {
+    height: 3.7em;
+  }
+  .bottle-divers .diver-palette button,
+  .bottle-divers .diver-tools button {
+    font-size: 0.83rem;
+    padding: 3px 4px;
+    gap: 3px;
+  }
+  .bottle-divers .diver-tools button {
+    flex-direction: column;
+  }
+}

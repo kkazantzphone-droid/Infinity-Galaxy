@@ -1,0 +1,125 @@
+.pony-brushes {
+  color: #fff3dd;
+  max-width: 760px;
+  margin: auto;
+  font-family: inherit;
+}
+.pony-brushes header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.3rem;
+}
+.pony-brushes h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 4vw, 2.1rem);
+  line-height: 1.04;
+  overflow-wrap: break-word;
+}
+.pony-brushes [data-brush-field] {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #486349;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pony-brushes .pony-hit {
+  width: 100%;
+  height: 100%;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+}
+.pony-brushes .pony-bow-target {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.pony-brushes .pony-note {
+  height: 2.5em;
+  margin: 0.35rem 0;
+  line-height: 1.17;
+  font-size: clamp(0.88rem, 2.6vw, 1.05rem);
+}
+.pony-brushes .pony-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 5px 0;
+  gap: 5px;
+}
+.pony-brushes .pony-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.pony-brushes .pony-trio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pony-brushes .pony-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.pony-brushes header button,
+.pony-brushes .pony-row button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  gap: 6px;
+  padding: 4px 8px;
+  border: 1px solid #bcad96;
+  border-radius: 9px;
+  background: #eae0cb;
+  color: #403733;
+  font: inherit;
+  font-weight: 650;
+  line-height: 1.08;
+  overflow-wrap: normal;
+  word-break: normal;
+  cursor: pointer;
+}
+.pony-brushes .pony-row .pony-bright,
+.pony-brushes .pony-row [aria-pressed='true'] {
+  background: #ffdf91;
+  box-shadow: inset 0 0 0 2px #a37a3f;
+}
+.pony-brushes .pony-row svg {
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+}
+.pony-brushes button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.pony-brushes button:focus-visible {
+  outline: 3px solid #fff3a8;
+  outline-offset: 2px;
+}
+@media (max-width: 540px) {
+  .pony-brushes .pony-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pony-brushes .pony-note {
+    height: 3.55em;
+  }
+  .pony-brushes .pony-row button {
+    font-size: 0.84rem;
+    line-height: 1.08;
+    gap: 3px;
+    padding: 3px;
+  }
+  .pony-brushes .pony-trio button {
+    flex-direction: column;
+  }
+  .pony-brushes .pony-row svg {
+    width: 25px;
+    height: 25px;
+  }
+}

@@ -1,0 +1,47 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+
+const copies = {
+  'en-GB': {
+    title: 'Puffin’s Wind Post',
+    up: 'Fly in the upper wind',
+    down: 'Fly in the lower wind',
+    drift: 'Ride the wind',
+    drop: 'Lower the flag',
+    home: 'Back to the map',
+    replay: 'Fly again',
+    fly: 'Catch the wind towards the matching flagpole.',
+    retry: 'Your flag is safe. Look for its twin on the cliff.',
+    edge: 'The cliffs shelter you here. Try the other wind.',
+    arrived: 'Over the pole! Lower your flag.',
+    end: 'Three cliff nests are flying your flags!',
+  },
+  'el-GR': {
+    title: 'Το αερόστατο του θαλασσοψιττακού',
+    up: 'Ανέβα στον πάνω άνεμο',
+    down: 'Κατέβα στον κάτω άνεμο',
+    drift: 'Ταξίδεψε με τον άνεμο',
+    drop: 'Κατέβασε το σημαιάκι',
+    home: 'Πίσω στον χάρτη',
+    replay: 'Νέα πτήση',
+    fly: 'Διάλεξε τον άνεμο που σε πάει στο ίδιο σημαιάκι.',
+    retry: 'Το σημαιάκι σου είναι ασφαλές. Βρες το όμοιό του στον βράχο.',
+    edge: 'Εδώ σε προστατεύουν τα βράχια. Δοκίμασε τον άλλο άνεμο.',
+    arrived: 'Έφτασες! Κατέβασε το σημαιάκι σου.',
+    end: 'Τα σημαιάκια σου κυματίζουν στις τρεις φωλιές!',
+  },
+  'de-DE': {
+    title: 'Papageitauchers Windpost',
+    up: 'Im oberen Wind fliegen',
+    down: 'Im unteren Wind fliegen',
+    drift: 'Mit dem Wind treiben',
+    drop: 'Wimpel herablassen',
+    home: 'Zurück zur Karte',
+    replay: 'Noch einmal fliegen',
+    fly: 'Nimm den Wind zum passenden Mast.',
+    retry: 'Dein Wimpel ist sicher. Finde sein Muster am Felsen.',
+    edge: 'Hier schützen dich die Felsen. Probiere den anderen Wind.',
+    arrived: 'Am Mast! Lass den Wimpel herunter.',
+    end: 'An allen drei Nestern flattern deine Wimpel!',
+  },
+};
+export const windCopy = (locale: PrototypeLocale) => copies[locale];

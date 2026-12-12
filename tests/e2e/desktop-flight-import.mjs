@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { mkdtemp, readFile, rmdir, unlink } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -22,18 +23,52 @@ test('a saved ship previews imports and preserves its route until confirmation',
     new URL('../../desktop/build-game.mjs', import.meta.url),
   );
   execFileSync(process.execPath, [builder, document]);
-  const html = await readFile(document);
+  const bytes = await readFile(document);
+  const expected = createHash('sha256').update(bytes).digest('hex');
+  const html = bytes.toString('utf8');
   const browser = await chromium.launch({ channel: 'chrome' });
   t.after(() => browser.close());
   const context = await browser.newContext({ offline: true });
   const origin = 'https://game.math-adventure.invalid/index.html';
   await context.route('**/*', (route) =>
     route.request().url() === origin
-      ? route.fulfill({ contentType: 'text/html', body: html })
+      ? route.fulfill({ contentType: 'text/html', body: '<!doctype html>' })
       : route.abort(),
   );
+  async function openGame(page) {
+    await page.goto(origin);
+    // Keep individual DevTools messages small as the illustrated game grows.
+    const chunks = await page.evaluateHandle(() => []);
+    try {
+      const size = 4 * 1024 * 1024;
+      for (let start = 0; start < html.length; start += size) {
+        await chunks.evaluate(
+          (parts, text) => {
+            parts.push(text);
+          },
+          html.slice(start, start + size),
+        );
+      }
+      const digest = await chunks.evaluate(async (parts) => {
+        const text = parts.join('');
+        const hash = await window.crypto.subtle.digest(
+          'SHA-256',
+          new window.TextEncoder().encode(text),
+        );
+        window.document.open();
+        window.document.write(text);
+        window.document.close();
+        return Array.from(new Uint8Array(hash), (byte) =>
+          byte.toString(16).padStart(2, '0'),
+        ).join('');
+      });
+      assert.equal(digest, expected);
+    } finally {
+      await chunks.dispose();
+    }
+  }
   const page = await context.newPage();
-  await page.goto(origin);
+  await openGame(page);
   await page.locator('[data-desktop-locale]').selectOption('en-GB');
   await page.locator('[data-desktop-slot="comet"]').click();
   await page.locator('[data-desktop-new]').click();
@@ -110,7 +145,7 @@ test('a saved ship previews imports and preserves its route until confirmation',
   await openFile('IG1-H-0-O');
   await preview.waitFor();
   const other = await context.newPage();
-  await other.goto(origin);
+  await openGame(other);
   await other.evaluate(
     (k) => window.localStorage.setItem(k, '{"version":2}'),
     key,
