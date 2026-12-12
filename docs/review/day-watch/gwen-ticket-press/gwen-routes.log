@@ -1,0 +1,16 @@
+▶ the two parade tickets are stamped offline from the title and saved map
+  ✔ harbour · el-GR · touch (3050.911437ms)
+  ✔ saved map · el-GR · touch (3099.24325ms)
+  ✔ harbour · de-DE · keyboard (1840.6753ms)
+  ✔ saved map · de-DE · keyboard (2072.910896ms)
+  ✔ harbour · en-GB · mouse (2493.502212ms)
+  ✔ saved map · en-GB · mouse (2545.244305ms)
+✔ the two parade tickets are stamped offline from the title and saved map (15985.048175ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16252.534319

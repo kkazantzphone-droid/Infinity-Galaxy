@@ -1,0 +1,7 @@
+# Gwen’s Parade Ticket Press
+
+Tested isolated source 8384077aaf2040d707fb46ffa9589b576c36b857, tree 66cef5015de044edf95fc16895c27b8a23d175bd. The forward pawl feeds the illustrated ribbon. The holding pawl catches whole teeth, so an incomplete stroke rolls back under tension. The child returns the lever to its stop and stamps two different tickets, then turns over the chosen pair.
+
+Pinned verification passed formatting, lint, type checks, 132 unit tests and the release build. Offline HTML and the desktop HTML payload each completed six routes from title/harbour and saved map. They cover Greek touch, German keyboard and British English mouse, a premature stamp, a repeated motif, two distinct endings, replay and return. Offline tests used real pointer travel on the slider for touch and mouse, verified two teeth stayed after the lever returned, and checked that the exported three-beacon map stayed byte-identical. Desktop Chromium tests closed and relaunched the game page, retained all three synthetic ship slots and checked the unfinished Numeria sequence. The desktop checker runs beside game.html in .cache/desktop-preview. File digests and screenshots accompany both logs. An integrated Windows x64 playthrough remains with Local.
+
+Integration uses the ticket-press directory, its unit test, the two ticket-press E2E files and the small NightStories registration. Merge the registration into the current catalogue. Test the integrated HTML and actual extracted Windows executable before counting.
