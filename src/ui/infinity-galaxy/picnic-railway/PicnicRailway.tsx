@@ -247,7 +247,7 @@ export function PicnicRailway({
         ? Math.max(240, Math.abs(moving.to - moving.from) * 2.1)
         : 900;
     function tick(now: number) {
-      const value = Math.min(1, (now - begin) / duration);
+      const value = Math.max(0, Math.min(1, (now - begin) / duration));
       setProgress({ key, value });
       if (value < 1) raf = requestAnimationFrame(tick);
       else end();
