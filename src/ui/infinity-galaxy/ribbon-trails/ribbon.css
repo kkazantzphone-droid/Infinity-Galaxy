@@ -1,0 +1,61 @@
+.marta {
+  width: min(100%, 40rem);
+  background: #fff0d6;
+  color: #3a3123;
+  text-align: center;
+  padding: 0 0 0.6rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  font: 600 1rem/1.35 system-ui;
+}
+.marta header {
+  min-height: clamp(5rem, 23vh, 11rem);
+  display: grid;
+  align-content: end;
+  background-position: center 45%;
+  background-size: cover;
+  text-align: left;
+}
+.marta header h2 {
+  color: #fff;
+  margin: 0.5rem 1rem;
+}
+.marta p {
+  margin: 0.35rem;
+}
+.marta > svg {
+  display: block;
+  width: min(100%, 22rem);
+  margin: auto;
+  background: #fff7e7;
+  border-radius: 45%;
+}
+.marta button {
+  min-width: 44px;
+  min-height: 44px;
+  margin: 2px;
+  font: 700 1.15rem system-ui;
+  cursor: pointer;
+}
+.marta button[aria-pressed='true'] {
+  outline: 3px solid #b87e2e;
+  outline-offset: -3px;
+}
+.marta .marta-route > div {
+  display: flex;
+  justify-content: center;
+  margin: 0.15rem;
+}
+.marta-route span {
+  min-width: 1.75rem;
+  background: #efcd94;
+  color: #53363a;
+  padding: 3px;
+}
+.marta-route [data-face='true'] span {
+  background: #eeb7bd;
+}
+.marta-route .here {
+  box-shadow: inset 0 0 0 3px #8a3031;
+  border-radius: 4px;
+}
