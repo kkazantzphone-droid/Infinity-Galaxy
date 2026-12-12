@@ -245,12 +245,17 @@ public final class GameActivity extends Activity {
             super.onBackPressed();
             return;
         }
-        game.evaluateJavascript("!!document.querySelector('dialog[open]')", hasDialog -> {
+        String backAction = "(function(){"
+            + "if(document.querySelector('dialog[open]'))return 'dialog';"
+            + "const button=document.querySelector('[data-gulls-home]')"
+            + "??document.querySelector('[data-desktop-pause]');"
+            + "if(button){button.click();return 'handled';}return 'exit';})()";
+        game.evaluateJavascript(backAction, action -> {
             if (game == null) return;
-            if ("true".equals(hasDialog)) {
+            if ("\"dialog\"".equals(action)) {
                 game.dispatchKeyEvent(new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_ESCAPE));
                 game.dispatchKeyEvent(new KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_ESCAPE));
-            } else {
+            } else if (!"\"handled\"".equals(action)) {
                 super.onBackPressed();
             }
         });
