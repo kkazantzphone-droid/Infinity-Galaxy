@@ -439,7 +439,17 @@ import { SuctionSigns } from './suction-signs/SuctionSigns';
 import { suctionCopy } from './suction-signs/copy';
 import suctionCopyInvitation from './suction-signs/invitation.webp';
 
+import { BobbingBirds } from './bobbing-birds/BobbingBirds';
+import { birdsCopy } from './bobbing-birds/copy';
+import birdsCopyInvitation from './bobbing-birds/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'bobbing-birds',
+    Board: BobbingBirds,
+    copy: birdsCopy,
+    image: birdsCopyInvitation,
+  },
   {
     id: 'suction-signs',
     Board: SuctionSigns,

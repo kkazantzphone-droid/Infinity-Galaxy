@@ -1,0 +1,85 @@
+import type { PrototypeLocale } from '../../../presentation/localisation/locales';
+const en = {
+  title: 'Moa’s Bobbing Birds',
+  hen: 'The pecking hen',
+  woodpecker: 'The woodpecker’s bow',
+  home: 'Back to my map',
+  start: 'Turn the red handle. See the hen’s head ride on the wooden wheel!',
+  tryHole:
+    'She needs a deeper peck. Tap the gold axle to move it to the outer hole.',
+  tryTail:
+    'Help the woodpecker bow with her tail up. Turn the little blue wheel a half-turn on the axle.',
+  rise: 'A good peck! Keep turning to bring her head back up.',
+  ready: 'There it is! Keep this bird’s dance or try another wheel.',
+  ending: 'Your two wooden birds',
+  again: 'Make two new birds',
+  spin: 'Turn the handle',
+  back: 'Turn back',
+  head: 'Beak wheel',
+  tail: 'Tail wheel',
+  hole: 'Change the axle hole',
+  round: 'Round wheel',
+  oval: 'Oval wheel',
+  phase: 'Move the blue peg half a turn',
+  keep: 'Keep this bird',
+  replay: 'Turn your bird',
+  show: 'Your wooden bird and its moving wheels',
+  choose: 'Choose a bird and turn the red handle to play its dance again.',
+};
+const de: typeof en = {
+  title: 'Moas nickende Vögel',
+  hen: 'Das pickende Huhn',
+  woodpecker: 'Die Verbeugung des Spechts',
+  home: 'Zurück zu meiner Karte',
+  start: 'Dreh die rote Kurbel. Der Kopf des Huhns folgt der Holzscheibe!',
+  tryHole:
+    'Für die Körner muss es tiefer picken. Tippe auf die goldene Achse und versetze sie ins äußere Loch.',
+  tryTail:
+    'Beim Nicken soll der Schwanz hochgehen. Versetze das blaue Rad um eine halbe Drehung.',
+  rise: 'Gepickt! Dreh weiter, bis der Kopf wieder oben ist.',
+  ready: 'Geschafft! Behalte den Tanz oder probiere ein anderes Rad.',
+  ending: 'Deine zwei Holzvögel',
+  again: 'Zwei neue Vögel bauen',
+  spin: 'Kurbel drehen',
+  back: 'Zurückdrehen',
+  head: 'Schnabelrad',
+  tail: 'Schwanzrad',
+  hole: 'Achsloch wechseln',
+  round: 'Runde Scheibe',
+  oval: 'Ovale Scheibe',
+  phase: 'Blauen Stift um eine halbe Drehung versetzen',
+  keep: 'Diesen Vogel behalten',
+  replay: 'Deinen Vogel drehen',
+  show: 'Dein Holzvogel mit beweglichen Scheiben',
+  choose: 'Wähle einen Vogel. Dreh die rote Kurbel für seinen Tanz.',
+};
+const el: typeof en = {
+  title: 'Τα ξύλινα πουλιά της Μόα',
+  hen: 'Η κότα τσιμπολογά',
+  woodpecker: 'Η υπόκλιση του δρυοκολάπτη',
+  home: 'Πίσω στον χάρτη μου',
+  start:
+    'Γύρισε το κόκκινο χερούλι. Δες πώς ο ξύλινος τροχός κινεί το κεφάλι της κότας!',
+  tryHole:
+    'Για να φάει, πρέπει να σκύψει κι άλλο. Άγγιξε τον χρυσό άξονα για να πάει στην εξωτερική τρύπα.',
+  tryTail:
+    'Βοήθησε τον δρυοκολάπτη να σκύψει με την ουρά ψηλά. Στρέψε τον μπλε τροχό μισή στροφή πάνω στον άξονα.',
+  rise: 'Τσίμπησε! Γύρισε κι άλλο για να ανέβει το κεφάλι.',
+  ready: 'Τα κατάφερες! Κράτα τον χορό ή δοκίμασε άλλον τροχό.',
+  ending: 'Τα δύο ξύλινα πουλιά σου',
+  again: 'Φτιάξε δύο νέα πουλιά',
+  spin: 'Γύρισε το χερούλι',
+  back: 'Γύρισε πίσω',
+  head: 'Τροχός του ράμφους',
+  tail: 'Τροχός της ουράς',
+  hole: 'Άλλαξε τρύπα στον άξονα',
+  round: 'Στρογγυλός τροχός',
+  oval: 'Οβάλ τροχός',
+  phase: 'Μετακίνησε τον μπλε πείρο μισή στροφή',
+  keep: 'Κράτα αυτό το πουλί',
+  replay: 'Κίνησε το πουλί σου',
+  show: 'Το ξύλινο πουλί και οι δυο τροχοί του',
+  choose: 'Διάλεξε ένα πουλί και γύρισε το κόκκινο χερούλι για τον χορό του.',
+};
+export const birdsCopy = (locale: PrototypeLocale) =>
+  ({ 'en-GB': en, 'de-DE': de, 'el-GR': el })[locale];
