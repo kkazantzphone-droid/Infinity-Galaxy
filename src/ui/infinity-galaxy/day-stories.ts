@@ -419,7 +419,17 @@ import { SecretLightPictures } from './secret-light-pictures/SecretLightPictures
 import { lightPictureCopy } from './secret-light-pictures/copy';
 import lightPictureCopyInvitation from './secret-light-pictures/invitation.webp';
 
+import { LaceUpCards } from './lace-up-cards/LaceUpCards';
+import { laceCopy } from './lace-up-cards/copy';
+import laceCopyInvitation from './lace-up-cards/invitation.webp';
+
 export const dayStories = [
+  {
+    id: 'lace-up-cards',
+    Board: LaceUpCards,
+    copy: laceCopy,
+    image: laceCopyInvitation,
+  },
   {
     id: 'secret-light-pictures',
     Board: SecretLightPictures,
